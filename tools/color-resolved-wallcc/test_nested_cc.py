@@ -7,6 +7,7 @@ from pathlib import Path
 import shutil
 
 import nested_cc
+from cubing import cover, make_tree, propagator
 from nested_cc import NestedRun, atomic_json, inner_coverage, read_json
 from problem import digest, file_hash, json_bytes
 
@@ -96,13 +97,107 @@ class DeepForcedOpen(OneForcedOpen):
                                solver_sha256=file_hash(BINARY),
                                conflicts=self.spec["conflicts"],
                                checker_sha256=file_hash(Path(self.spec["checker"]))))
-        atomic_json(self.receipt_path(node), rec)
+        self.store_split_receipt(node, rec)
         return children
+
+
+def test_root_cube():
+    clauses = [[1, 2], [1, -2], [-1, 2], [1, 3], [2, 3]]
+    for root in ([], [1], [1, 2]):
+        solver, fixed, ok = propagator(clauses)
+        assert ok
+        depth = len(root) + 1
+        splits = make_tree(clauses, 3, [], [], depth, 8, solver, fixed, True,
+                           root_cube=root)
+        assert len(splits) == 1 and splits["r"] not in root
+        assert -splits["r"] not in root
+        leaves = cover(splits, 3, depth, root_cube=root)
+        variable = splits["r"]
+        assert leaves == [("r0", tuple(root) + (-variable,)),
+                          ("r1", tuple(root) + (variable,))], leaves
+    for function, args in ((make_tree, (clauses, 3, [], [], 3, 8)),
+                           (cover, ({}, 3, 3))):
+        arguments = list(args)
+        if function is make_tree:
+            solver, fixed, ok = propagator(clauses)
+            assert ok
+            arguments += [solver, fixed, True]
+        try:
+            function(*arguments, root_cube=[1, 2, 3])
+        except ValueError as exc:
+            assert "absolute depth" in str(exc), str(exc)
+        else:
+            raise AssertionError("a truncated root_cube depth was accepted")
+    # Passing a stale ancestor choice to the helper is explicitly rejected.
+    try:
+        cover({"r": 1}, 3, 2, root_cube=[1])
+    except ValueError as exc:
+        assert "invalid split" in str(exc), str(exc)
+    else:
+        raise AssertionError("cover reselected an ancestor literal")
+    print("PASS: real root_cube lookahead helpers prevent ancestor re-selection")
+
+
+def test_origin_rebinding():
+    """Synthetic wall origin, without requiring any retained wall checkpoint."""
+    out = (WORK / "origin-control").resolve()
+    out.mkdir(parents=True, exist_ok=True)
+    row = {"id": "synthetic-control"}
+    body = b"p cnf 3 3\n1 2 0\n-1 3 0\n-2 -3 0\n"
+    real_row_formula, real_lookup = nested_cc.row_formula, nested_cc.lookup
+    nested_cc.row_formula = lambda unused_row, unused_tier: body
+    nested_cc.lookup = lambda unused_id: row
+    try:
+        spec = dict(seconds=60, total_seconds=600, conflicts=10000,
+                    check_seconds=300, lookahead=12, native_policy="default",
+                    method="isolated", again=False, row=row, tier="first",
+                    checker=str(ROOT / "tools" / "drat-trim"))
+        run = NestedRun.new(row, [1], out, spec)
+        assert NestedRun.resume(out).spec["plan_id"] == run.spec["plan_id"]
+        increased = NestedRun.resume(out, {"total_seconds": 700})
+        assert increased.spec["total_seconds"] == 700
+        assert (out / "budget.json").exists()
+        # A subsequent plain resume cannot silently refund or revoke the grant.
+        assert NestedRun.resume(out).spec["total_seconds"] == 700
+        assert NestedRun.resume(out).spec["plan_id"] == run.spec["plan_id"]
+        report = run.report(None, [])
+        assert report["assumed_cube"] == [1] and report["nested_root_cube"] == []
+        assert report["query_sha256"] == run.spec["query_sha256"]
+        path = out / "plan.json"
+        saved = path.read_bytes()
+        # Changing supplied budgets silently must fail plan-identity validation.
+        tampered = read_json(path)
+        tampered["total_seconds"] += 1
+        atomic_json(path, tampered)
+        try:
+            NestedRun.resume(out)
+        except ValueError as exc:
+            assert "identity" in str(exc), str(exc)
+        else:
+            raise AssertionError("a plan with changed identity was accepted")
+        # Remove the now-tested budget so its valid plan guard does not mask
+        # the separate origin/query consistency check below.
+        (out / "budget.json").unlink()
+        tampered["origin"]["initial_cube"] = [2]
+        tampered["plan_id"] = nested_cc.plan_identity(tampered)
+        atomic_json(path, tampered)
+        try:
+            NestedRun.resume(out)
+        except ValueError as exc:
+            assert "initial cube" in str(exc), str(exc)
+        else:
+            raise AssertionError("an origin inconsistent with the query was accepted")
+        path.write_bytes(saved)
+    finally:
+        nested_cc.row_formula, nested_cc.lookup = real_row_formula, real_lookup
+    print("PASS: plan identity and wall-origin cube are rebound on resume")
 
 
 def main():
     shutil.rmtree(WORK, ignore_errors=True)
     WORK.mkdir(parents=True)
+    test_root_cube()
+    test_origin_rebinding()
     forbidden = [(1, 2, 3), (1, 2, -3), (1, -2, 3), (1, -2, -3),
                  (-1, 2, 3), (-1, 2, -3), (-1, -2, 3), (-1, -2, -3)]
     # Construct the tiny plan directly, keeping the real engine and checker.
@@ -119,6 +214,10 @@ def main():
     replay = first.rerun_verification()
     assert replay["status"] == "VERIFIED_UNSAT", replay
     assert first.real_calls == 2, first.real_calls
+    root_account = first.receipt(dict(node="r", cube=[]))
+    assert abs(root_account["accounted_wall_s"]
+               - root_account["split_wall_s"] - 0.02) < 1e-12, root_account
+    paid_before_restart = first.spent_records()
 
     # A duplicate start must not overwrite the working query before refusing.
     query_hash = file_hash(first.base)
@@ -152,10 +251,25 @@ def main():
     saved.joinpath("query.cnf").write_bytes(good_query)
     receipt_file.write_bytes(receipt_bytes)
 
+    # A cached SPLIT must recheck its cover before entering either child.
+    root_receipt_path = first.receipt_path(dict(node="r", cube=[]))
+    root_receipt_bytes = root_receipt_path.read_bytes()
+    broken = read_json(root_receipt_path)
+    broken["cover"]["exhaustive"] = False
+    atomic_json(root_receipt_path, broken)
+    try:
+        first.probe(dict(node="r", cube=[]), 60)
+    except ValueError as exc:
+        assert "cover" in str(exc), str(exc)
+    else:
+        raise AssertionError("an invalid cached SPLIT was descended without a cover check")
+    root_receipt_path.write_bytes(root_receipt_bytes)
+
     restarted = OneForcedOpen.resume(first.out)
     resumed_calls = restarted.execute()
     assert resumed_calls["status"] == "VERIFIED_UNSAT", resumed_calls
     assert restarted.real_calls == 0, restarted.real_calls
+    assert restarted.spent_records() == paid_before_restart
 
     # A truncated stored proof must not become a valid cached terminal result.
     leaf = next(p for rec in leaves for p in [first._root / rec["node"] / "proof.drat"])
@@ -240,6 +354,22 @@ def main():
     else:
         raise AssertionError("a missing or misnamed inner child was accepted")
     root_receipt_path.write_bytes(root_receipt_bytes)
+
+    # The no-fresh-literal exit also retains the preceding paid OPEN attempt.
+    no_fresh_base = setup("no-fresh", forbidden, 3)
+    no_fresh = OneForcedOpen(no_fresh_base.out, no_fresh_base.spec)
+    node = dict(node="r", cube=[])
+    assert no_fresh.probe(node, 60)["status"] == "OPEN"
+    real_make_tree = nested_cc.make_tree
+    nested_cc.make_tree = lambda *args, **kwargs: {}
+    try:
+        assert no_fresh.split(node) == []
+    finally:
+        nested_cc.make_tree = real_make_tree
+    rec = read_json(no_fresh.receipt_path(node))
+    assert rec["status"] == "OPEN"
+    assert rec["accounted_wall_s"] >= rec["elapsed_wall_s"] + 0.02 - 1e-12
+    assert abs(no_fresh.spent_records() - rec["accounted_wall_s"]) < 1e-12
     print("PASS: nested global paths, both DRAT export modes and missing-child rejection")
 
 

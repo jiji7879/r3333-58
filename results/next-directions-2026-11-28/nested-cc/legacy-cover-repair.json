@@ -1,0 +1,46 @@
+{
+  "plan_id": "a69b85ffb9201c73abb1158c5be40eec767f53f068023f7aba676f6b0f18aaaa",
+  "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
+  "repairs": [
+    {
+      "after": {
+        "blocking_sha256": "b4509956d968c328afec6295478d9cb2c086e507ad37b5f86b000244396fa15d",
+        "exhaustive": true,
+        "parent_cube": [],
+        "replay_exhaustive": true,
+        "status": "SPLIT"
+      },
+      "before": {
+        "backup": "legacy-cover-repair/r",
+        "blocking_sha256": "968714fbda7e5e81b1a78b52d90109a5d5d04055813a26bd59921a461b19058d",
+        "exhaustive": true,
+        "status": "SPLIT"
+      },
+      "node": "r",
+      "repair_and_check_seconds": 0.1451536628883332,
+      "root_status": "OPEN"
+    },
+    {
+      "after": {
+        "blocking_sha256": "b909be1522345ec12e8e3064d597417e004c64fad3a936e4257a5aac6d497a44",
+        "exhaustive": true,
+        "parent_cube": [
+          -294
+        ],
+        "replay_exhaustive": true,
+        "status": "SPLIT"
+      },
+      "before": {
+        "backup": "legacy-cover-repair/r0",
+        "blocking_sha256": "aa9e6adb9fe5e7ca6af58b730a6ae82e4b989eacf207f3d62ba07992eefbfa4f",
+        "exhaustive": false,
+        "status": "SPLIT"
+      },
+      "node": "r0",
+      "repair_and_check_seconds": 0.14290046086534858,
+      "root_status": "OPEN"
+    }
+  ],
+  "scope": "metadata/coverage repair only; no leaf search, no new UNSAT leaf, no root closure",
+  "status": "PASS"
+}

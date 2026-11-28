@@ -46,6 +46,11 @@ def read_json(path):
     return json.loads(Path(path).read_bytes())
 
 
+def plan_identity(spec):
+    return digest(json_bytes({k: spec[k] for k in sorted(spec)
+                             if k not in ("plan_id", "deadline")}))
+
+
 def inner_coverage(children, parent, workdir, *, parent_cube=(), conflicts=10000, seconds=60):
     """Refute ``parent AND every negated child cube``.
 
@@ -140,8 +145,7 @@ class NestedRun:
         require(all(abs(v) <= nv for v in cube), "initial cube exceeds host variable range")
         spec["variables"] = nv
         spec["clauses"] = len(clauses)
-        spec["plan_id"] = digest(json_bytes({k: spec[k] for k in sorted(spec)
-                                           if k not in ("plan_id", "deadline")}))
+        spec["plan_id"] = plan_identity(spec)
         run.spec = spec
         atomic_json(run.out / "plan.json", spec)
         return run
@@ -151,17 +155,61 @@ class NestedRun:
         overrides = overrides or {}
         out = Path(out).resolve()
         spec = read_json(out / "plan.json")
-        if total := overrides.get("total_seconds"):
-            require(total >= spec["total_seconds"], "cannot reduce cumulative campaign budget")
+        require(plan_identity(spec) == spec["plan_id"], "stored plan identity mismatch")
+        original_total = spec["total_seconds"]
+        budget_path = out / "budget.json"
+        if budget_path.exists():
+            budget = read_json(budget_path)
+            require(budget["plan_id"] == spec["plan_id"]
+                    and budget.get("original_plan_seconds") == original_total
+                    and type(budget.get("total_seconds")) is int
+                    and budget["total_seconds"] >= original_total,
+                    "stored budget is inconsistent with the immutable plan")
+            spec["total_seconds"] = budget["total_seconds"]
+        total = overrides.get("total_seconds")
+        if total is not None:
+            require(type(total) is int and total >= spec["total_seconds"],
+                    "cannot reduce cumulative campaign budget")
             spec["total_seconds"] = total
         require(not overrides.get("new", False), "explicit duplicate start is not allowed")
         run = cls(out, spec)
+        run.verify_origin()
         require(file_hash(run.base) == spec["query_sha256"], "stored query bytes changed")
+        if total is not None:
+            atomic_json(budget_path, {"plan_id": spec["plan_id"],
+                                      "original_plan_seconds": original_total,
+                                      "total_seconds": total})
         # Keep the immutable original identity in the receipt chain, while a
         # larger total explicitly authorises more future work, never more past work.
         spec["previous_plan_id"] = spec.get("previous_plan_id", spec["plan_id"])
         spec["current_budget_seconds"] = spec["total_seconds"]
         return run
+
+    def verify_origin(self):
+        """Recompute a wall query, including its explicit initial assumptions."""
+        origin = self.spec["origin"]
+        if origin["kind"] != "wall":
+            return
+        row = lookup(origin["id"])
+        require(self.spec.get("row") == row, "wall row metadata does not match its ID")
+        require(origin["tier"] in ("first", "retry"), "unknown wall tier")
+        parent = row_formula(row, origin["tier"])
+        require(digest(parent) == origin["parent_sha256"], "stored wall parent hash changed")
+        cube = origin["initial_cube"]
+        require(isinstance(cube, list) and all(type(v) is int for v in cube)
+                and len(cube) == len(set(cube)) and all(-v not in cube for v in cube),
+                "invalid stored initial cube")
+        if cube:
+            check_cube(cube, self.spec["variables"])
+        # extend_dimacs must never read and write the same file. The expected
+        # query is built separately, so a failed check cannot truncate the run.
+        with tempfile.TemporaryDirectory(prefix="origin-", dir=self.out) as temp:
+            raw = Path(temp) / "parent.cnf"
+            query = Path(temp) / "query.cnf"
+            raw.write_bytes(parent)
+            extend_dimacs(raw, query, [(v,) for v in cube])
+            require(file_hash(query) == self.spec["query_sha256"],
+                    "query is not the frozen wall row plus the recorded initial cube")
 
     def node_dir(self, node):
         return self._root / node["node"]
@@ -204,6 +252,7 @@ class NestedRun:
             rec = self.receipt(node)
             status = rec["status"]
             if status == "SPLIT":
+                self.verify_cover_rec(node, rec)
                 return rec
             if status == "CHECKED_UNSAT":
                 return rec
@@ -257,6 +306,10 @@ class NestedRun:
             else:
                 raise ValueError(f"solver failed before evidence: {result}")
             rec.update(solver=result, elapsed_wall_s=time.monotonic() - started)
+        previous = read_json(existing) if existing.exists() else None
+        carried = (previous.get("accounted_wall_s", previous.get("elapsed_wall_s", 0.0))
+                   if previous is not None else 0.0)
+        rec["accounted_wall_s"] = carried + rec["elapsed_wall_s"]
         # An UNSAT proof is named only after successful replay. A failed check
         # leaves CHECK_FAILED, not a reusable proof receipt.
         atomic_json(self.receipt_path(node), rec)
@@ -282,7 +335,12 @@ class NestedRun:
                        policy=dict(engine="native", native_policy=self.spec["native_policy"],
                                    solver_sha256=file_hash(BINARY), conflicts=self.spec["conflicts"],
                                    checker_sha256=file_hash(Path(self.spec["checker"]))))
-            atomic_json(self.receipt_path(node), rec)
+            previous_path = self.receipt_path(node)
+            previous = read_json(previous_path) if previous_path.exists() else None
+            carried = (previous.get("accounted_wall_s", previous.get("elapsed_wall_s", 0.0))
+                       if previous is not None else 0.0)
+            rec["accounted_wall_s"] = carried + rec["elapsed_wall_s"]
+            atomic_json(previous_path, rec)
             return []
         require(len(splits) == 1, "invalid fresh split count; solve must not be skipped")
         split_var = next(iter(splits.values()))
@@ -314,18 +372,33 @@ class NestedRun:
                    policy=dict(engine="native", native_policy=self.spec["native_policy"],
                                solver_sha256=file_hash(BINARY), conflicts=self.spec["conflicts"],
                                checker_sha256=file_hash(Path(self.spec["checker"]))))
-        atomic_json(self.receipt_path(node), rec)
         require(ok, f"independent inner coverage proof failed at {node['node']}")
+        self.store_split_receipt(node, rec)
         return children
 
-    def spent_records(self):
-        """Non-refundable work across every actual past attempt, including checks.
+    def store_split_receipt(self, node, rec):
+        """Keep the preceding attempt as well as this split in the accounting."""
+        previous_path = self.receipt_path(node)
+        previous = read_json(previous_path) if previous_path.exists() else None
+        carried = (previous.get("accounted_wall_s", previous.get("elapsed_wall_s", 0.0))
+                   if previous is not None else 0.0)
+        timing = rec["split_wall_s"]
+        require(type(timing) in (int, float) and timing >= 0, "invalid split cost")
+        rec["accounted_wall_s"] = carried + timing
+        atomic_json(previous_path, rec)
 
-        Native=1.9s/native.json unused historical files are not read. Each fresh
-        solve/check spends once; cached closed leaves contribute their recorded
-        cost from the original attempt, not a new attempt.
+    def spent_records(self):
+        """Non-refundable work across recorded attempts, checks and splits.
+
+        Cached replay time is not a new attempt. Native and split costs replace
+        each receipt atomically while retaining their accumulated accounting;
+        external process deadlines and untracked I/O remain excluded. In the
+        original pilot, OPEN costs overwritten by old split receipts cannot be
+        recovered, so that pilot's figure remains only a lower bound.
         """
-        return sum(rec.get("elapsed_wall_s", rec.get("split_wall_s", 0.0))
+        return sum(rec.get("accounted_wall_s",
+                           rec.get("elapsed_wall_s", rec.get("split_wall_s", 0.0)
+                                   + rec.get("conditional_cover_repair_seconds", 0.0)))
                    for path in self._root.glob("r*/receipt.json") for rec in (read_json(path),))
 
     def remaining(self):
@@ -355,6 +428,29 @@ class NestedRun:
         from problem import check_model
         check_model(clauses, node["cube"], model, nv)
 
+    def verify_cover_rec(self, node, rec):
+        require(rec["status"] == "SPLIT" and
+                rec.get("children") == [node["node"] + "1", node["node"] + "0"],
+                f"wrong or missing children at {node['node']}")
+        value = rec.get("split")
+        require(type(value) is int and 1 <= value <= self.spec["variables"],
+                f"invalid stored split at {node['node']}")
+        children = [node["cube"] + [value], node["cube"] + [-value]]
+        cover = rec["cover"]
+        require(cover.get("parent_cube") == node["cube"]
+                and cover.get("parent_query_sha256") == file_hash(self.base),
+                f"cover lacks the exact ancestor context at {node['node']}")
+        require(cover["exhaustive"] and cover["solver"]["drat"]["verified"],
+                f"cover replay missing at {node['node']}")
+        with tempfile.TemporaryDirectory(prefix="covercheck-", dir=self.node_dir(node)) as temp:
+            result = inner_coverage(children, self.base, Path(temp),
+                                    parent_cube=node["cube"], conflicts=10000,
+                                    seconds=self.spec["check_seconds"])
+            require(result["exhaustive"], f"inner cover is not exhaustive at {node['node']}")
+            require(file_hash(Path(temp) / "blocking.cnf") == cover["blocking_sha256"],
+                    f"inner cover input changed at {node['node']}")
+        return result
+
     def verify_subtree(self, node):
         """Replay the complete local induction; empty inputs are not closed."""
         directory = self.node_dir(node)
@@ -378,17 +474,7 @@ class NestedRun:
             return "CHECKED_SAT"
         if states != ["CHECKED_UNSAT"] * 2:
             return "OPEN"
-        cover = rec["cover"]
-        require(cover["exhaustive"] and cover["solver"]["drat"]["verified"], f"cover replay missing at {node['node']}")
-        # Rebuild the independent blocking proof from the stored children, not
-        # from the expected order of some external tree.
-        with tempfile.TemporaryDirectory(prefix="covercheck-", dir=directory) as temp:
-            result = inner_coverage([c["cube"] for c in children], self.base, Path(temp),
-                                    parent_cube=node["cube"],
-                                    conflicts=10000, seconds=self.spec["check_seconds"])
-            require(result["exhaustive"], f"inner cover is not exhaustive at {node['node']}")
-            require(file_hash(Path(temp) / "blocking.cnf") == cover["blocking_sha256"],
-                    f"inner cover input changed at {node['node']}")
+        self.verify_cover_rec(node, rec)
         return "CHECKED_UNSAT"
 
     def export(self, checker, checker_seconds=300):
@@ -408,7 +494,8 @@ class NestedRun:
             ok, log = check_trace(self.base, target, checker, checker_seconds, *options)
             require(ok, f"stored exported parent DRAT failed replay: {log}")
             return {"status": "VERIFIED_UNSAT", "drat_sha256": file_hash(target),
-                    "drat_bytes": target.stat().st_size, "query_sha256": file_hash(self.base)}
+                    "drat_bytes": target.stat().st_size, "query_sha256": file_hash(self.base),
+                    "method": method}
         target.parent.mkdir(parents=True, exist_ok=True)
         used, splits = {}, {}
         for rec in nodes:
@@ -483,7 +570,7 @@ class NestedRun:
                 queue.extendleft(reversed(children))
                 self.update_cursor("DESCENDING", queue.copy())
             elif rec["status"] == "SPLIT":
-                queue.extendleft(reversed([subcube(node, False), subcube(node, True)]))
+                queue.extendleft(reversed([subcube(node, True), subcube(node, False)]))
         return self.report(None, queue)
 
     def report(self, model_rec, queue):
@@ -499,8 +586,9 @@ class NestedRun:
             else:
                 report = {"status": "OPEN", "reason": "budget exhausted" if self.remaining() <= 0
                           else "unverified remaining branches"}
-        report.update({"root_cube": [], "origin": self.spec["origin"],
-                       "remaining_wall_s": round(self.remaining(), 3),
+        report.update({"nested_root_cube": [], "assumed_cube": self.spec["origin"].get("initial_cube", []),
+                       "query_sha256": file_hash(self.base), "origin": self.spec["origin"],
+                       "remaining_budget_s": round(self.remaining(), 3),
                        "proof_state": "logged partial results; OPEN is not refutation"})
         atomic_json(self.out / "result.json", report)
         return report
@@ -512,15 +600,16 @@ class NestedRun:
         if state == "CHECKED_UNSAT":
             target = self.out / "parent.drat"
             if target.exists():
-                require(file_hash(target) == read_json(self.out / "result.json").get("drat_sha256", file_hash(target)),
+                result = read_json(self.out / "result.json")
+                require(file_hash(target) == result.get("drat_sha256", file_hash(target)),
                         "exported parent proof identity mismatch")
-                method = self.spec.get("method", "isolated")
+                method = result.get("method", self.spec.get("method", "isolated"))
                 require(method in ("compact", "isolated"), "unknown composition method")
                 options = ("-U",) if method == "compact" else ()
                 ok, log = check_trace(self.base, target, self.spec["checker"],
                                       self.spec["check_seconds"], *options)
                 require(ok, f"stored parent proof failed replay: {log}")
-                return {"status": "VERIFIED_UNSAT", "parent_sha256": file_hash(self.base),
+                return {"status": "VERIFIED_UNSAT", "query_sha256": file_hash(self.base),
                         "proof_sha256": file_hash(target)}
             return self.export( self.spec["checker"], self.spec["check_seconds"])
         return {"status": "OPEN", "note": "not every inner branch has been DRAT checked"}
@@ -535,7 +624,8 @@ def main(argv=None):
         p.add_argument("out", type=Path)
         p.add_argument("--seconds", type=int, default=60)
         p.add_argument("--conflicts", type=int, default=100000)
-        p.add_argument("--total-seconds", type=int, default=900)
+        p.add_argument("--total-seconds", type=int, default=None,
+                       help="recorded attempt/split budget (new runs default to 900 seconds)")
         p.add_argument("--check-seconds", type=int, default=300)
         p.add_argument("--lookahead", type=int, default=12)
         p.add_argument("--method", choices=("compact", "isolated"), default="isolated",
@@ -546,16 +636,18 @@ def main(argv=None):
         if name == "run": parser.set_defaults(cmd="run")
         if name == "run":
             p.add_argument("--row", required=True)
-            p.add_argument("--cube", default="-1413,1014")
+            p.add_argument("--cube", default="",
+                           help="explicit comma-separated assumptions; default is no assumed cube")
             p.add_argument("--tier", choices=("first", "retry"), default="first")
     args = parser.parse_args(argv)
     if args.cmd == "run":
-        require(args.seconds > 0 and args.conflicts > 0 and args.total_seconds >= args.seconds,
+        total_seconds = 900 if args.total_seconds is None else args.total_seconds
+        require(args.seconds > 0 and args.conflicts > 0 and total_seconds >= args.seconds,
                 "invalid cumulative budget")
         cube = find_row_cube(args.cube)
         row = lookup(args.row)
         out = args.out.resolve()
-        spec = dict(seconds=args.seconds, conflicts=args.conflicts, total_seconds=args.total_seconds,
+        spec = dict(seconds=args.seconds, conflicts=args.conflicts, total_seconds=total_seconds,
                     check_seconds=args.check_seconds, lookahead=args.lookahead,
                     native_policy=args.native_policy, method=args.method, again=args.again, row=row)
         # Used only in the pilot CLI mapping. Import lazily to keep construction pure.
@@ -567,8 +659,7 @@ def main(argv=None):
         atomic_json(out / "report.json", report)
         return report
     if args.cmd == "resume":
-        run = NestedRun.resume(args.out, dict(total_seconds=args.total_seconds)
-                              if args.total_seconds != 900 else {})
+        run = NestedRun.resume(args.out, dict(total_seconds=args.total_seconds))
         run.spec.update(seconds=args.seconds, conflicts=args.conflicts, check_seconds=args.check_seconds,
                         lookahead=args.lookahead, native_policy=args.native_policy, again=args.again)
         report = run.execute() if not args.no_execute else {"status": "PREPARED"}

@@ -1,0 +1,17 @@
+{
+  "base_query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
+  "checked_unsat_leaves": 11,
+  "explainer": "Each saved leaf query was rebuilt byte-exactly from the frozen base query and ordered full path and its DRAT was replayed by nested_cc.verify_leaf_rec. Every inner conditional cover was regenerated and replayed by verify_cover_rec. This is complete subtree induction, not a whole-query or row claim.",
+  "initial_assumptions": [
+    -1413,
+    1014
+  ],
+  "native_wall_leaf_searches_started": 0,
+  "nested_cube_depth": 38,
+  "replay_seconds": 21.456903601065278,
+  "root_node": "r00111111111111111111100000110011001001",
+  "split_nodes": 10,
+  "status": "CHECKED_UNSAT",
+  "subtree_query_sha256": "0c8cf9b7f40ffe1fadebd1d003987340a776bda4d594a3f8e42a2cb68bd0a828",
+  "total_assumption_literals": 40
+}

@@ -32,14 +32,21 @@ root_query AND C(n) AND NOT C(n0) AND NOT C(n1).
 
 The initial query includes any chosen initial cube; the explicit `C(n)` units
 are important to the conditional-cover construction. Each negated cube is one
-clause, not a set of independently negated units. `cover` uses its local `r`,
+clause, not a set of independently negated units. For a complementary binary
+split this proof is unit-propagation-trivial: it checks the exact child-pair
+construction, not an arbitrary multi-way cover or the actual UNSAT/SAT status of
+children. Closure still requires both child refutations. `cover` uses its local `r`,
 `r0`, `r1` names; `nested_cc.subcube` constructs the actual global path.
 `cubing.make_tree` and `cubing.cover` accept `root_cube=()` so an inner split
-cannot reselect an ancestor literal. Their empty-root default is unchanged.
+cannot reselect an ancestor literal. With a nonempty root, depth is an absolute
+cube length and must exceed its length; an accidentally truncated depth is an
+error, not an empty tree. Their empty-root default is unchanged.
 
 `verify_subtree` returns `CHECKED_UNSAT` for an inner node only after both child
-subtrees replay and this coverage check replays. The saved inner receipt remains
-a `SPLIT` record; no status string alone closes a tree. A full parent result
+subtrees replay and this coverage check replays. Cached `SPLIT` receipts are also
+cover-checked before either child is visited; a failing cover is never published
+as a fresh split. The saved inner receipt remains a `SPLIT` record; no status
+string alone closes a tree. A full parent result
 additionally requires composition of every terminal leaf, emission of the
 bottom-up split guards, and actual DRAT replay of the resulting `parent.drat`
 against the root query. The composition defaults to **isolated** mode: native
@@ -67,7 +74,21 @@ composition and explicitly requires RUP-only replay.
 
 The command is relative to the repository root. `verify` takes the run directory
 and replays the saved tree. `resume` continues its receipt frontier. A duplicate
-`run` is rejected before it can overwrite the working query.
+`run` is rejected before it can overwrite the working query. Its default is **no
+initial assumption**; the displayed pair must be explicitly selected for this
+pilot.
+
+Resume recomputes the plan identity and, for a wall origin, rebuilds the frozen
+row plus `origin.initial_cube` and checks its exact query hash. Result metadata
+uses `nested_root_cube` for the empty recursive root, `assumed_cube` for that
+initial assumption, and `query_sha256` for the actual pinned query (distinct from
+the unpinned wall-parent hash). Budget increases are stored in `budget.json`,
+bound to the unchanged plan ID, and are never reduced silently.
+
+Solver hash, native policy, checker hash and conflict cap are receipt policy.
+Changing them may require a fresh run directory rather than editing a closed
+tree's receipts. Neither a different solver policy nor a different cube is
+silently adopted.
 
 Use exactly **one writer per run directory**. There is currently no process lock;
 independent runs need separate output directories. Do not interrupt a check and
@@ -75,10 +96,14 @@ assume that a temporary attempt became a receipt. The receipt tree, rather than
 `report.json` or a possibly stale `cursor.json`, is authoritative for resume.
 The stored `report.json` may say `PREPARED` after an externally killed process.
 
-`total_seconds` is cumulative accounting of recorded attempt and split/check
-times. It is not a hard deadline on every replay, construction, disk write or
-external process. The outer process deadline must be reported separately.
-Proof export/replay costs and storage remain explicit costs of this prototype.
+`total_seconds` is cumulative accounting of recorded attempts and split/check
+times. New receipts preserve earlier costs with `accounted_wall_s`; a budget
+increase survives the next plain resume. It is not a hard deadline on every
+replay, construction, disk write or external process. The outer process deadline
+must be reported separately. Proof export/replay costs and storage remain
+explicit costs of this prototype. Legacy receipt cost is incomplete: old code
+overwrote OPEN-attempt timings when creating a split, and those costs are not
+recoverable from the 245 old receipts.
 
 ## Preserved bounded pilot: what it establishes
 
@@ -103,30 +128,46 @@ cover, or an R_4(3) bound.
 
 The preserved run was externally stopped after about 1,000 seconds. It has 245
 receipts: 109 checked UNSAT leaves, 135 SPLIT nodes, and one OPEN node. The
-receipt topology gives 206 closed nodes including leaves, but that count is not
-a claim that every such subtree was freshly replayed. Two selected subtrees were
+receipt topology gives 206 closed nodes including leaves, with 12 maximal
+structurally closed subtrees. There are exactly 27 unfinished leaves, including
+26 without a receipt. The structural counts are not a claim that every leaf or
+maximal subtree was freshly replayed. Two selected subtrees were
 independently replayed: node `r00111111111111111111101`, whose two leaves are at
 nested depth 24, and the depth-43 parent recorded in `resumed-parent-replay.json`.
 The deepest saved checked leaf uses nested depth 45. These counts exclude the two
 initial assumptions; add two for the total initial-plus-nested literal depth.
 
 After one resumed child (split literal `-3906`), exact leaf-DRAT size is
-1,167,842,671 bytes and the run directory occupies about 1.9 GiB. Cumulative
-receipt-recorded time is 567.369 seconds: 508.834 seconds in attempts/checks and
-58.535 seconds in splits/cover checks. These are neither CPU time nor a complete
-measure of outer-process time. The mechanism works on the tested subtrees, but
+1,167,842,671 bytes. Two pre-parent-cube cover records (`r` and `r0`) were
+regenerated and checked, with their original records archived under the raw
+run's `legacy-cover-repair/` directory. This changed no leaf or branch status.
+The run directory plus those preserved originals is still about 1.9 GiB.
+Current receipt accounting is 567.657 seconds: the old lower-bound 567.369
+seconds plus 0.288 seconds of explicitly recorded cover-repair time. The old
+567.369 comprises 508.834 seconds in retained attempt/check records and 58.535
+seconds in split/cover records; the old split receipts lost the preceding
+OPEN-attempt costs. The audit measured a roughly 994-second receipt-time span
+for the corresponding continuous run, so this is emphatically not a faithful
+full wall-time accounting. The mechanism works on the tested subtrees, but
 this pilot demonstrates neither a storage win nor a general speedup. The whole
 root query remains OPEN. Its 1.9 GiB checkpoint is intentionally untracked and
 must be retained for independent replay or resumption; it is not a repository
 release artifact.
 
-Small immutable receipts and the procedure for reproducing these counts are in
-`results/next-directions-2026-11-28/nested-cc/`. All reported DRAT checks are
+Small receipts, the exact pending frontier and the audit/repair record are in
+`results/next-directions-2026-11-28/nested-cc/`, especially `AUDIT.md`. All reported DRAT checks are
 native checks by the bundled tooling, not a formally verified proof checker.
+`bounded-subtree-verification.json` records a complete 11-leaf/10-cover replay
+at nested depth 38. A member's separately reported 302 MB compact composition
+passed RUP-only checking, but the generated artifact was deleted after hashing;
+its storage or checking cost is not a whole-tree benchmark.
 
 ## Tests
 
-From the repository root:
+From the repository root. These commands use the pinned project environment
+with `python-sat==1.9.dev22`; `./k58.sh setup` in the unpacked solver bundle
+creates that environment. Its absolute `.scratch` path is VM-local, not a
+clone-independent artifact.
 
 ```sh
 .scratch/k58/.venv/bin/python tools/color-resolved-wallcc/test_nested_cc.py
@@ -137,6 +178,8 @@ From the repository root:
 
 The nested controls exercise a forced timeout, two levels of splitting, exact
 full-path coverage, checked DRAT composition, restart without new native calls,
-SAT, budget exhaustion, duplicate-start preservation, reordered-query rejection
-and truncated-proof rejection. Compact export's RUP-only checker option is also
-observed directly. They do not benchmark the wall formula.
+SAT, budget exhaustion, duplicate-start preservation, reordered-query and
+origin/plan rejection, persistent budget increases, cumulative split accounting,
+cached-cover rejection, exact absolute-depth guards and truncated-proof
+rejection. Direct `root_cube` helpers are tested too. Compact export's RUP-only
+checker option is observed directly. They do not benchmark the wall formula.

@@ -1,0 +1,69 @@
+m4 audit of the nested-cc pilot -- independently replayed and COMPOSED subtree
+=============================================================================
+Read-only on .scratch/nested-cc-pilot/run. No new search. Full write-up:
+.ultramath/smx0rigya/m4/REPORT.md (member m4, swarm smx0rigya, 2026-11-28).
+
+Verified object (the strongest artifact produced so far from this checkpoint):
+  subtree root  r00111111111111111111100000110011001001
+                (cube depth 38, 11 leaves at depths 39-45, 10 internal nodes)
+  query         row formula + 38 assumed literals
+                sha256 0c8cf9b7f40ffe1fadebd1d003987340a776bda4d594a3f8e42a2cb68bd0a828
+  composed DRAT sha256 086009b5db253891a4cb74977fdb9f3e61d6ac0f6853c96735c3d6e7657f99da
+                302,287,093 bytes, built with export()'s own rule
+                (compact_leaf per leaf, one lemma -s v -cube per split, deepest first)
+  drat-trim -i -U  s VERIFIED, 111.6 s
+                core 6944/184375 input clauses, 525687/2881910 lemmas,
+                0 RAT lemmas in core
+  control        the same proof vs the unconditioned input/query.cnf:
+                "c ERROR: no conflict", s NOT VERIFIED
+  => base AND 38 assumed literals is unsatisfiable. NOTHING about the row, the
+     whole query, or 51 <= R_4(3) <= 62 follows: the pilot's root is OPEN.
+
+Also reproduced, without reading the receipt: node r00111111111111111111101
+(2 leaves, depth 23) -- composed 36,418,480 B
+sha256 5b816c5ad01a0d027c8173a983610640376eb4b3608cd50e6b690b8453117d84,
+VERIFIED against its own query (sha256 e57f6e09...) and NOT against the
+unconditioned query.
+
+Whole-checkpoint checks (post-repair, fresh processes):
+  109/109 leaf query.cnf rebuild byte-exactly from input/query.cnf + ordered cube
+        units; all 109 proof hashes match the receipts.
+  135/135 blocking.cnf rebuild byte-exactly under the current conditional rule
+        (base AND node-cube units AND every negated child cube); each cover is
+        UNSAT with 0 solver conflicts; every stored cover DRAT replays VERIFIED;
+        the tool's own verify_cover_rec accepts 135/135.
+  135 SPLIT / 109 CHECKED_UNSAT / 1 OPEN; 206 closed nodes (97 internal + 109
+        leaves); largest closed subtree r00111111111111111111100001 (44 leaves);
+        frontier = 26 never-created child receipts + the OPEN leaf r1 (cube [294],
+        conflict-capped at 100003/100000 in 2.76 s).
+  verify_subtree(r0) with the prototype's own code replays all 108 closed leaves
+        beneath r0 and every cover it reaches (218 s), returning OPEN only because
+        of that frontier.
+
+Corrections / hazards worth carrying forward
+  1. The conditional cover check is a tautology: base AND (units C) AND
+     (-C v -s) AND (-C v s) is refuted by unit propagation alone, independent of
+     base (0 conflicts, 25-46-clause cores). It certifies that the children are
+     exactly node_cube +/- one fresh literal. Do not cite the 135 covers as
+     search evidence; the weight is in the 109 leaf proofs plus the partition.
+  2. Until 19:10 the two ancestor receipts (r, r0) were stale: r's cover was the
+     27-byte unconditional form (base omitted), r0's was built with the run-level
+     initial cube instead of the node cube and was recorded exhaustive:false after
+     UNKNOWN. Both were re-derived at 19:10:21 and now match, byte for byte, the
+     hashes computed independently here (r b4509956..., r0 b909be15...).
+     probe() used to return a cached SPLIT receipt without re-deriving it; the
+     current verify_cover_rec() closes that hole.
+  3. progress.json (18:28) is one leaf stale (says 108/244/199/1,158,583,543; the
+     tree has 109/245/206/1,167,842,671 -- the delta is continuation.json's
+     9,259,128-byte proof). updated-progress.json (18:48) already carries the
+     correct 109/245/1,167,842,671/567.369351 figures, which agree exactly with
+     this independent recomputation. cursor.json's 29 entries are stale and no
+     code path reads it.
+  4. Budget accounting is non-monotone: driver.log shows reported spend falling
+     6.133 -> 3.991 s across a resume, so spent_records() is a lower bound
+     (567.37 s of 900 s; 567.66 s under the current formula).
+  5. The pilot's split bugs are documented by its own log: repeated ancestor
+     literal (driver.log 3-21: leafcert.LeafError "cube repeats literal 294") and
+     wrong global names in cover() (driver.log 26-39: AssertionError producing
+     r0/r1 where r00/r01 were expected). The uncommitted cubing.py root_cube
+     threading is what prevents both.

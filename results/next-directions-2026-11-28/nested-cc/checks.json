@@ -2,29 +2,87 @@
   "checks": [
     {
       "command": ".scratch/k58/.venv/bin/python tools/color-resolved-wallcc/test_nested_cc.py",
-      "elapsed_seconds": 1.6336722639389336,
+      "elapsed_seconds": 1.6948938299901783,
       "exit_status": 0,
-      "sha256": "8b56fda7cc86245f888e06c09f9d7c00fd04c5a6c2262c1380b44e20a8b480ed"
+      "markers": [
+        "PASS: real root_cube lookahead helpers prevent ancestor re-selection",
+        "PASS: plan identity and wall-origin cube are rebound on resume",
+        "PASS: timeout -> independent binary coverage -> nested proofs -> verified parent",
+        "PASS: restart reused closed sibling proofs without a fresh solver call",
+        "PASS: truncated leaf proof rejected; budget exhaustion and SAT stay non-refutations",
+        "PASS: nested global paths, both DRAT export modes and missing-child rejection"
+      ],
+      "test_source_sha256": "37ac90066df54c31206f4930ad260f3600988bd54013bd58cd98e646b0584e27"
     },
     {
       "command": ".scratch/k58/.venv/bin/python tools/color-resolved-wallcc/test_native_leaf.py",
-      "elapsed_seconds": 0.7835899021010846,
+      "elapsed_seconds": 0.7693469570949674,
       "exit_status": 0,
-      "sha256": "a5dfb58c8789e580351a961eee9915309a90f5354f39830432ceedb1a1cb2344"
+      "markers": [
+        "PASS native SAT, UNSAT replay, corrupt-proof rejection, bounded OPEN, unknown/invalid policies, resume budget binding and unchanged PySAT defaults."
+      ],
+      "test_source_sha256": "a5dfb58c8789e580351a961eee9915309a90f5354f39830432ceedb1a1cb2344"
     },
     {
       "command": ".scratch/k58/.venv/bin/python tools/color-resolved-wallcc/leafcert_selftest.py",
-      "elapsed_seconds": 0.8350745232310146,
+      "elapsed_seconds": 0.8018644319381565,
       "exit_status": 0,
-      "sha256": "6b91aab3fe06389e540842da45a53c4a6bc7260b253bc0a041ade783358b8e8f"
+      "markers": [
+        "PASS freeze: header clause count grows by |cube|",
+        "PASS freeze: base body byte-identical",
+        "PASS freeze: units appended exactly",
+        "PASS freeze: variable count unchanged",
+        "PASS freeze: DIMACS clause count matches file",
+        "PASS freeze refuses out-of-range literal (variable collision)",
+        "PASS freeze refuses contradictory cube",
+        "PASS freeze refuses empty cube",
+        "PASS freeze refuses a 'p inccnf' base",
+        "PASS freeze refuses a wrong base hash",
+        "PASS coverage refuses duplicate cubes",
+        "PASS coverage: [-1],[1] is exhaustive",
+        "PASS coverage: [-1],[1,2] is NOT exhaustive",
+        "PASS leaf [-1,2] is UNSAT",
+        "PASS leaf [-1,2] DRAT verifies",
+        "PASS solve: conflict counter parsed",
+        "PASS leaf [1,2] is SAT (no certificate possible)",
+        "PASS NEG: leaf proof does NOT verify against the base alone (cube units are load-bearing)",
+        "PASS NEG: leaf proof does NOT verify against a satisfiable sibling leaf (wrong-leaf swap caught)",
+        "PASS inccnf run exits 20 (all cubes UNSAT)",
+        "PASS certify: partial leaf list -> NO CLOSURE",
+        "PASS certify: SAT leaf counted",
+        "PASS certify: certified leaves are UNSAT_VERIFIED",
+        "PASS certify: non-exhaustive cubes -> NO CLOSURE",
+        "PASS certify: exhaustive + all verified -> BASE UNSAT",
+        "PASS replay: independent rebuild + fresh drat-trim agrees",
+        "PASS NEG: replay rejects UNKNOWN and checks its leaf hash",
+        "PASS NEG: replay rejects a bad hash on a recorded UNSAT leaf",
+        "PASS dimacs_header rejects a non-numeric header",
+        "22/22 checks passed"
+      ],
+      "test_source_sha256": "6b91aab3fe06389e540842da45a53c4a6bc7260b253bc0a041ade783358b8e8f"
     },
     {
       "command": ".scratch/k58/.venv/bin/python tools/color-resolved-wallcc/selftest.py",
-      "elapsed_seconds": 2.6424925818573684,
+      "elapsed_seconds": 2.4911773989442736,
       "exit_status": 0,
-      "sha256": "006f09ae9fac63cde9a4da8bd860f25daee647be3394eb39868cbbba2b6c02eb"
+      "markers": [
+        "PASS  K5/K6, all split assignments, sharding, same-plan resume, missing sibling, damaged proof and model with updated hashes, capped retry, both DRAT exports, and DIMACS edge cases"
+      ],
+      "test_source_sha256": "006f09ae9fac63cde9a4da8bd860f25daee647be3394eb39868cbbba2b6c02eb"
     }
   ],
-  "note": "All four commands exited zero on the current sources. Tiny controls and existing regressions; root wall query was not rerun.",
+  "environment": {
+    "drat_checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+    "native_solver_sha256": "a4a6dc61458f4fbb86cd4084e0249b0e93aae239816d58c3fb707a0a0bc7e48b",
+    "python": "3.12.14",
+    "python_sat": "1.9.dev22",
+    "vm_local_interpreter": ".scratch/k58/.venv/bin/python"
+  },
+  "note": "All four commands exited zero on the completed sources. Tiny controls and existing regressions, not another root wall-query search or full checkpoint replay.",
+  "sources": {
+    "tools/color-resolved-wallcc/cubing.py": "d1a192e587708af72d40bde1ccb939ea2d266beb7e24d64aac79a755c3178b46",
+    "tools/color-resolved-wallcc/nested_cc.py": "c2d26eb96333ea5f121d564c31b5e60d07c13e23b4c1f10524606f2e6822d0f2",
+    "tools/color-resolved-wallcc/test_nested_cc.py": "37ac90066df54c31206f4930ad260f3600988bd54013bd58cd98e646b0584e27"
+  },
   "status": "PASS"
 }

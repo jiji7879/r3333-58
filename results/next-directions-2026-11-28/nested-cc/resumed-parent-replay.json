@@ -3,8 +3,9 @@
     "r00111111111111111111100000110011001001000001",
     "r00111111111111111111100000110011001001000000"
   ],
-  "independent_replay_seconds": 3.9173342569265515,
+  "independent_replay_seconds": 3.755979500943795,
   "nested_cube_depth": 43,
+  "origin_validation": "plan identity and frozen row + initial-cube bytes rechecked on resume",
   "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
   "replay_note": "Current verifier: exact expected child names, rebuilt parent+ordered-cube queries, leaf DRATs and inner coverage.",
   "root_node": "r0011111111111111111110000011001100100100000",

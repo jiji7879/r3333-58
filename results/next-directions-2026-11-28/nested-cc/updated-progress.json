@@ -1,10 +1,14 @@
 {
+  "all_split_covers_have_exact_ancestor_context": true,
   "checked_unsat_leaves": 109,
-  "closed_subtree_note": "closure derived from saved receipt topology; not a fresh replay of every closed subtree",
+  "closed_subtree_note": "structural closure from saved receipt topology; not an independent DRAT replay of every leaf or all 12 maximal closed subtrees",
+  "conditional_cover_repair_s": 0.2880541237536818,
+  "current_code_accounting": "New probe/split replacements preserve prior accounted_wall_s; cached replays are not charged as new attempts.",
   "deepest_checked_unsat_nested_cube": 45,
   "deepest_nested_cube": 45,
   "depth_convention": "nested_cube excludes the two initial assumptions [-1413,1014]",
-  "file_elapsed_records_s": 567.3693511211313,
+  "file_elapsed_records_s": 567.657405244885,
+  "frontier_pending_leaves": 27,
   "initial_assumptions": [
     -1413,
     1014
@@ -18,14 +22,155 @@
     "r001111111111111111111011",
     "r0011111111111111111110001"
   ],
+  "legacy_lost_probe_time": "Old split receipts lack the preceding OPEN attempt time; it is unrecoverable from these receipts.",
+  "legacy_timing_is_a_lower_bound": true,
   "origin_parent_sha256": "90d06e3254f64986032a66f619ba6e7ae273d89850a7d245b7992e0b860f56ae",
+  "pending_frontier": [
+    {
+      "nested_depth": 1,
+      "node": "r1",
+      "receipt_status": "OPEN"
+    },
+    {
+      "nested_depth": 2,
+      "node": "r01",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 38,
+      "node": "r00111111111111111111100000110011001000",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 35,
+      "node": "r00111111111111111111100000110011000",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 32,
+      "node": "r00111111111111111111100000110010",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 31,
+      "node": "r0011111111111111111110000011000",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 28,
+      "node": "r0011111111111111111110000010",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 27,
+      "node": "r001111111111111111111000000",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 21,
+      "node": "r001111111111111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 20,
+      "node": "r00111111111111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 19,
+      "node": "r0011111111111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 18,
+      "node": "r001111111111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 17,
+      "node": "r00111111111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 16,
+      "node": "r0011111111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 15,
+      "node": "r001111111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 14,
+      "node": "r00111111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 13,
+      "node": "r0011111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 12,
+      "node": "r001111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 11,
+      "node": "r00111111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 10,
+      "node": "r0011111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 9,
+      "node": "r001111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 8,
+      "node": "r00111110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 7,
+      "node": "r0011110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 6,
+      "node": "r001110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 5,
+      "node": "r00110",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 4,
+      "node": "r0010",
+      "receipt_status": "MISSING"
+    },
+    {
+      "nested_depth": 3,
+      "node": "r000",
+      "receipt_status": "MISSING"
+    }
+  ],
   "plan_id": "a69b85ffb9201c73abb1158c5be40eec767f53f068023f7aba676f6b0f18aaaa",
   "proof_bytes_unsat": 1167842671,
   "query_scope": "only parent conjoined with [-1413,1014]; not the whole wall row or Ramsey bound",
   "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
   "rear_wall_stopped": true,
+  "recorded_accounting_s": 567.657405244885,
   "records": 245,
   "root_closed": false,
+  "root_status_note": "no parent.drat and no whole-query result; data repair and replay of selected subtrees only",
   "search_accounts_s": 508.8344137566164,
   "split_and_cover_accounts_s": 58.53493736451492,
   "status_counts": {
@@ -35,5 +180,6 @@
     "OPEN": 1,
     "SPLIT": 135
   },
+  "stored_split_blocking_hashes_match": true,
   "structurally_closed_recursive_subtrees_including_leaves": 206
 }

@@ -2,47 +2,58 @@
 
 ## Outcome
 
-The nested mechanism has small end-to-end controls and a resumable, DRAT-checked
-pilot. **The root query and wall row are still OPEN, and no Ramsey bound changed.**
+The nested mechanism has small end-to-end controls, a resumable DRAT-checked
+pilot, and an independent source/artifact review. **The root query and wall row
+are still OPEN, and no Ramsey bound changed.** No unbudgeted whole-pilot
+continuation was run.
 
 The selected input is the reconstructed `(16,16,14,11)` parent conjoined with
-the chosen cube `[-1413,1014]`. These literals are not units, pins, or root-unit
-propagation consequences. This propagation check is not being presented as a
-proof of logical nonimplication; the point is that the literals were chosen
-without a derivation, so closing this specialised input alone would not close
+the explicitly chosen cube `[-1413,1014]`. These are not unit/pin or
+root-propagation consequences. This is not being presented as a proof of
+logical nonimplication. Closing this specialised input alone would not close
 the parent or row. No other branch was discharged by this experiment.
 
-The source API, checkpoint semantics and execution limits are documented in
-`tools/color-resolved-wallcc/NESTED.md`. Ordinary `wallcc` and its defaults are
-unchanged.
+Read **[AUDIT.md](AUDIT.md)** for the confirmed defects and their checked
+repairs, and `tools/color-resolved-wallcc/NESTED.md` for the source API,
+checkpoint semantics and execution limits. Ordinary `wallcc` and its defaults
+are unchanged.
 
-## Records
+## Current records
 
-- `progress.json`: the older 244-receipt checkpoint before the one-child
-  continuation. Its depth terminology follows the original pilot summary.
-- `continuation.json`: the new checked child underneath
-  `r0011111111111111111110000011001100100100000`, with exact query/proof hashes.
-- `resumed-parent-replay.json`: replay of that resumed depth-43 parent using the
-  strengthened verifier (exact child names, rebuilt ordered-cube query, leaf
-  DRAT replay and conditional-cover replay).
+- `updated-progress.json`: direct structural counts from all 245 saved receipts,
+  **including the exact 27-leaf pending frontier**. There are 109 checked
+  leaves, 135 splits, one OPEN record and 12 maximal structurally closed
+  subtrees. Structural closure is not an independent replay of every subtree.
+  Old timing is a lower bound, not a complete wall-clock measurement.
+- `origin-validation.json`: plan identity and exact frozen-row-plus-initial-cube
+  validation under the repaired `resume`.
+- `legacy-cover-repair.json`: preservation, regeneration and replay of the two
+  legacy `r`/`r0` covers. Original proofs, CNFs and receipts are archived in the
+  raw run. No leaf or branch status changed.
+- `continuation.json`: the checked child underneath
+  `r0011111111111111111110000011001100100100000`, with query/proof hashes.
+- `bounded-subtree-verification.json`: coordinator replay of the full 11-leaf,
+  10-split depth-38 subtree. Its query is the already conditioned base query
+  plus 38 nested literals (40 assumptions overall).
+- `m4-subtree-replay-audit.txt`: member m4's additional standalone compact
+  composition and RUP-only replay log for that same bounded subtree. Its large
+  generated proof was not retained for a second coordinator replay; this is
+  separate evidence from the complete 11-leaf coordinator replay immediately
+  above.
+- `resumed-parent-replay.json`: that parent's replay under the strengthened
+  verifier; the origin rebind is recorded separately above.
 - `inner-subtree-replay.json`: the earlier independent two-child replay beneath
-  node `r00111111111111111111101`.
-- `updated-progress.json`: direct structural counts from all 245 saved receipts.
-  The 206 "closed" nodes include 109 leaves and are a receipt-topology count,
-  **not** a fresh replay of every completed subtree. Nested depth excludes the
-  initial two literals. Recorded costs are not total outer-process wall time.
-- `checks.json`: exit-zero runs of the nested control, native-leaf regression,
-  22-check leaf-cert self-test and existing self-test on the final sources.
+  `r00111111111111111111101`.
+- `progress.json`: the older 244-receipt snapshot, retained for provenance.
 - `closed-subtree-example.txt`: old shallowest structurally closed-node names.
+- `checks.json`: all four control commands exit zero on the final sources.
 
-The root query remains open. The raw run has about 1.9 GiB of evidence and
-1,167,842,671 bytes of checked leaf DRATs. It is deliberately retained outside
-Git at `.scratch/nested-cc-pilot/run/`; no proof archive is committed here.
-This is not a storage or general-speed improvement result.
+The raw run has about 1.9 GiB of evidence, including archived legacy copies.
+Its checked leaf DRATs total 1,167,842,671 bytes. It remains outside Git at
+`.scratch/nested-cc-pilot/run/`; no proof archive is committed. This is neither
+a storage win nor a general solver speedup.
 
-## Final control result
-
-All of these commands exited 0 on the final source versions:
+## Final control commands
 
 ```sh
 .scratch/k58/.venv/bin/python tools/color-resolved-wallcc/test_nested_cc.py
@@ -51,15 +62,16 @@ All of these commands exited 0 on the final source versions:
 .scratch/k58/.venv/bin/python tools/color-resolved-wallcc/selftest.py
 ```
 
-The nested controls exercise two-level global paths, conditional coverage,
-parent DRAT composition in isolated and compact modes (the latter explicitly
-`-U`), restart with no new native solve, SAT/model handling, duplicate-start
-write protection, ordered-cube rebinding, truncated proofs and missing children.
-They do not replay or certify the whole wall pilot.
+The pinned environment uses `python-sat==1.9.dev22`; its `.scratch` path is
+VM-local. See the source documentation for setup and exact limitation details.
+Native proof checking is not a formally verified checker.
 
 ## Next experiment
 
-Do not repeat the same unbounded deep-first traversal as an expected speedup.
-Use an explicitly bounded selected subtree or pending child, with proof-storage
-and replay costs reported in advance. **No whole-pilot continuation was run.**
-The checkpoint still has only one writer at a time; no process lock is claimed.
+Do not assume that deeper-first traversal is faster or that the roughly 994 s
+observed legacy receipt span can be charged against a 900 s attempt budget.
+Do not launch another global deep run as an expected speedup. If a bounded
+continuation is authorised, select an explicit pending child from
+`updated-progress.json`, use a single writer, and charge new attempts/splits and
+storage explicitly. The terminal DRAT composition and replay are unmeasured at
+whole-tree scale, even if the 27 pending leaves eventually close.

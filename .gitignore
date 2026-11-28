@@ -1,5 +1,6 @@
 .scratch/
 .ultramath/
+tools/color-resolved-wallcc/selftest-work/
 attachments/
 __pycache__/
 *.pyc

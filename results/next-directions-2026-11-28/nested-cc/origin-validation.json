@@ -1,0 +1,13 @@
+{
+  "assumed_cube": [
+    -1413,
+    1014
+  ],
+  "note": "Origin and query identity checked without changing the plan ID or saved evidence.",
+  "origin_parent_sha256": "90d06e3254f64986032a66f619ba6e7ae273d89850a7d245b7992e0b860f56ae",
+  "plan_id": "a69b85ffb9201c73abb1158c5be40eec767f53f068023f7aba676f6b0f18aaaa",
+  "plan_identity_recomputed": true,
+  "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
+  "row_formula_and_initial_cube_rebuilt": true,
+  "status": "PASS"
+}

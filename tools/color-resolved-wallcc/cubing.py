@@ -26,8 +26,11 @@ def make_tree(clauses, limit, special, tables, depth, width, solver, fixed, feas
 
     The default empty root is the original flat-wall behaviour. A nested driver
     must supply its full current path so an inner call cannot choose an ancestor
-    literal again, or return an already-covered child.
+    literal again, or return an already-covered child. A nonempty root makes
+    ``depth`` the absolute cube length; it is not a relative depth budget.
     """
+    require(not root_cube or len(root_cube) < depth,
+            "nonempty root_cube must be shorter than the absolute depth")
     ranked = ranked_variables(clauses, limit)
     splits = {}
 
@@ -85,6 +88,8 @@ def make_tree(clauses, limit, special, tables, depth, width, solver, fixed, feas
 
 def cover(splits, limit, depth, root_cube=()):
     require(isinstance(splits, dict), "invalid split tree")
+    require(not root_cube or len(root_cube) < depth,
+            "nonempty root_cube must be shorter than the absolute depth")
     pending = [("r", tuple(root_cube))]
     leaves, reached = [], set()
     while pending:
