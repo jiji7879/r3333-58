@@ -187,3 +187,50 @@ origin/plan rejection, persistent budget increases, cumulative split accounting,
 cached-cover rejection, exact absolute-depth guards and truncated-proof
 rejection. Direct `root_cube` helpers are tested too. Compact export's RUP-only
 checker option is observed directly. They do not benchmark the wall formula.
+
+## Generic external DIMACS input
+
+`nested_external.py` uses the same checked recursive engine without a K58 wall
+row or marked-variable policy. A supplied CNF is canonicalised and frozen in the
+run directory. Its default root has no additional assumptions and `row` is
+`null`, so K58 special variables and physical limits are not inherited. The
+splitter ranks the supplied formula's actual variables, including any ordering
+auxiliaries. An optional nonempty `root_cube` is an explicit assumption, not a
+pin or implication of the case.
+
+```sh
+.scratch/k58/.venv/bin/python tools/color-resolved-wallcc/nested_external.py run \
+  --out .scratch/k52-six/star0-pilot \
+  .scratch/k52-six/package/general/52_star_0.cnf.gz \
+  --seconds 60 --total-seconds 240 --check-seconds 120 \
+  --conflicts 100000 --max-nodes 32 --method isolated
+```
+
+Use a new output directory; duplicate starts are refused before query files are
+overwritten. `--seconds` and `--conflicts` bound each fresh native attempt.
+`--total-seconds` is accumulated attempt/split accounting, not a complete outer
+wall deadline. `--max-nodes` is an optional number of receipts (default 32 for
+this adapter; leaving `nested_cc` directly without that setting is unbounded).
+Give the whole command its own outer timeout too. Cached receipts are reused,
+including their preceding attempt accounting. As with the ordinary nested
+runner, use one writer per output directory.
+
+`nested_external.py verify --out DIRECTORY` rechecks the retained tree. Resume
+uses the same directory with `--total-seconds SECONDS` or an increased
+`--max-nodes`. Engine and native policies remain bound to the plan.
+`--method isolated` remains the safe default for native RAT proofs;
+`--method compact` is available with the same explicit RUP-only replay.
+Zero-byte DRAT is permitted only after the real checker returns
+`s VERIFIED` on an UP-inconsistent query; all nonempty stream-length checks are
+unchanged.
+
+For a `.cnf.gz` input, `origin.source_sha256` identifies the uncompressed source
+text, whereas `query_sha256` and `input/query.cnf` identify the exact frozen CNF
+used by the solver and proof checker. Neither is the gzip container's hash;
+record the archive and member hashes separately when preserving provenance.
+
+The K52 pilot needs an archive extraction step under `.scratch/k52-six/package`,
+not a K58 reconstruction. All six supplied formula generators reproduced byte
+identical CNFs and all six supplied K50 controls validated. That is a check of
+these case formulas and their controls, not a general theorem about a complete
+run or any other template family.

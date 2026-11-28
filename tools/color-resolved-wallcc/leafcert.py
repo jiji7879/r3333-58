@@ -151,13 +151,13 @@ def _cpu_children():
 def run_kissat(cnf, proof, conflicts, seconds, extra=()):
     cmd = [DEFAULT_KISSAT, f"--conflicts={conflicts}", f"--time={seconds}", *extra,
            str(cnf), str(proof)]
-    return _run_solver(cmd, cnf, proof, parser=_kissat_stats)
+    return _run_solver(cmd, cnf, proof, parser=_kissat_stats, seconds=seconds)
 
 
 def run_cadical(cnf, proof, conflicts, seconds, extra=()):
     cmd = [DEFAULT_CADICAL, "--stats", "--binary=false", "-c", str(conflicts),
            "-t", str(seconds), *extra, str(cnf), str(proof)]
-    return _run_solver(cmd, cnf, proof, parser=_cadical_stats)
+    return _run_solver(cmd, cnf, proof, parser=_cadical_stats, seconds=seconds)
 
 
 def _kissat_stats(text):
@@ -195,11 +195,34 @@ def _cadical_stats(text):
     return out
 
 
-def _run_solver(cmd, cnf, proof, parser):
+def _run_solver(cmd, cnf, proof, parser, seconds):
+    """Use a real subprocess deadline in addition to cooperative solver flags."""
     if Path(proof).exists():
         Path(proof).unlink()
+    deadline = max(0.1, float(seconds) + 2.0)
     t0, c0 = time.monotonic(), _cpu_children()
-    res = subprocess.run(cmd, capture_output=True, text=True)
+    try:
+        res = subprocess.run(cmd, capture_output=True, text=True, timeout=deadline)
+    except subprocess.TimeoutExpired as exc:
+        wall, dcpu = time.monotonic() - t0, _cpu_children() - c0
+        def tail(value):
+            if value is None:
+                return ""
+            if isinstance(value, bytes):
+                value = value.decode(errors="replace")
+            return "\n".join(str(value).splitlines()[-6:])
+        rec = {"cmd": cmd, "rc": None, "verdict": "UNKNOWN",
+               "reason": "external wall-time limit",
+               "deadline_seconds": deadline,
+               "wall_seconds": round(wall, 3),
+               "child_cpu_seconds": round(dcpu, 3),
+               "stdout_tail": tail(exc.stdout), "stderr_tail": tail(exc.stderr)}
+        if Path(proof).exists():
+            rec.update(proof=str(proof), proof_bytes=Path(proof).stat().st_size,
+                       proof_sha256=sha256(proof))
+        else:
+            rec.update(proof=None, proof_bytes=0)
+        return rec
     wall, dcpu = time.monotonic() - t0, _cpu_children() - c0
     verdict = RC_VERDICT.get(res.returncode, f"ERROR({res.returncode})")
     rec = {"cmd": cmd, "rc": res.returncode, "verdict": verdict,

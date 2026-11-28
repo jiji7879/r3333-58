@@ -1,0 +1,47 @@
+{
+  "archive_member_hashes": "438 of 438 non-manifest members verified",
+  "cases": [
+    {
+      "case": "52_star_0",
+      "clauses": 98378,
+      "cnf_sha256": "1a660925135154c8557a0aa7526d5138b2aaf8d3e9939293d5e6e9d0c13601fe",
+      "sat50_control_validates": true,
+      "variables": 5688
+    },
+    {
+      "case": "52_star_1",
+      "clauses": 98190,
+      "cnf_sha256": "8d142cedaa3d8fdce1fc91fa4a08c6acd8bbaa6e7887c39250916c549f1d0a6e",
+      "sat50_control_validates": true,
+      "variables": 5665
+    },
+    {
+      "case": "52_star_2",
+      "clauses": 98105,
+      "cnf_sha256": "59a16a05e620b959edaf394ee50cd8bc60f98022d0c4ccf39c7cba7e8c51ffa6",
+      "sat50_control_validates": true,
+      "variables": 5644
+    },
+    {
+      "case": "52_triangle_0",
+      "clauses": 98378,
+      "cnf_sha256": "a51ee3660469c1a034d2bfe23d85648bc0f962f7b95ccf851209ea5508937a7d",
+      "sat50_control_validates": true,
+      "variables": 5688
+    },
+    {
+      "case": "52_triangle_1",
+      "clauses": 98190,
+      "cnf_sha256": "996765d40f9b319dff9afbe7119b6923158f14a7656a23015aadc709723838e4",
+      "sat50_control_validates": true,
+      "variables": 5665
+    },
+    {
+      "case": "52_triangle_2",
+      "clauses": 98105,
+      "cnf_sha256": "0374b9f8b0f4c25d196d687c70fc49ff8cd2a6f35b4f73caaccc44a17e0edca9",
+      "sat50_control_validates": true,
+      "variables": 5644
+    }
+  ]
+}

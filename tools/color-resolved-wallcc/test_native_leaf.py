@@ -63,6 +63,19 @@ def main():
         else:
             raise AssertionError('warning-suppressed checker invocation was accepted')
 
+        # UP-inconsistent formulas need no DRAT steps. Their zero-byte proof is
+        # valid; the same empty file on a consistent formula is not evidence.
+        up_unsat = out / 'up-unsat.cnf'
+        up_unsat.write_text('p cnf 2 3\n1 0\n-1 2 0\n-2 0\n')
+        empty = out / 'empty.drat'
+        empty.write_bytes(b'')
+        good, log = check_trace(up_unsat, empty, ROOT / 'tools/drat-trim', 10)
+        assert good, log
+        consistent = out / 'consistent.cnf'
+        consistent.write_text('p cnf 2 2\n1 0\n2 0\n')
+        good, _ = check_trace(consistent, empty, ROOT / 'tools/drat-trim', 10)
+        assert not good, 'zero-byte proof accepted for a consistent formula'
+
         parent.write_bytes(ramsey(6))
         result = native_leaf.solve(parent, out, [], args(conflicts=1), True)
         assert result['status'] == 'OPEN' and result['reason'] == 'conflict limit'

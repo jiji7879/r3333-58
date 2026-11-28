@@ -1,0 +1,48 @@
+{"cached_input": false, "cube_depth": 0, "node": "r", "spent_wall_s": 2.916, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 1, "node": "r1", "spent_wall_s": 6.192, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 2, "node": "r11", "spent_wall_s": 8.532, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 3, "node": "r111", "spent_wall_s": 9.021, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 3, "node": "r110", "spent_wall_s": 11.862, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 4, "node": "r1101", "spent_wall_s": 12.217, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 4, "node": "r1100", "spent_wall_s": 14.707, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 5, "node": "r11001", "spent_wall_s": 15.222, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 5, "node": "r11000", "spent_wall_s": 18.206, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 6, "node": "r110001", "spent_wall_s": 18.563, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 6, "node": "r110000", "spent_wall_s": 21.441, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 7, "node": "r1100001", "spent_wall_s": 22.486, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 7, "node": "r1100000", "spent_wall_s": 25.422, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 8, "node": "r11000001", "spent_wall_s": 25.782, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 8, "node": "r11000000", "spent_wall_s": 28.563, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 9, "node": "r110000001", "spent_wall_s": 29.322, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 9, "node": "r110000000", "spent_wall_s": 32.237, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 10, "node": "r1100000001", "spent_wall_s": 32.586, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 10, "node": "r1100000000", "spent_wall_s": 35.233, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 11, "node": "r11000000001", "spent_wall_s": 38.187, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 12, "node": "r110000000011", "spent_wall_s": 38.534, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 12, "node": "r110000000010", "spent_wall_s": 41.25, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 13, "node": "r1100000000101", "spent_wall_s": 41.609, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 13, "node": "r1100000000100", "spent_wall_s": 44.307, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 14, "node": "r11000000001001", "spent_wall_s": 44.68, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 14, "node": "r11000000001000", "spent_wall_s": 47.613, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 15, "node": "r110000000010001", "spent_wall_s": 47.967, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 15, "node": "r110000000010000", "spent_wall_s": 50.409, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 16, "node": "r1100000000100001", "spent_wall_s": 50.753, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 16, "node": "r1100000000100000", "spent_wall_s": 53.171, "status": "OPEN"}
+{"cached_input": false, "cube_depth": 17, "node": "r11000000001000001", "spent_wall_s": 53.518, "status": "CHECKED_UNSAT"}
+{"cached_input": false, "cube_depth": 17, "node": "r11000000001000000", "spent_wall_s": 55.928, "status": "OPEN"}
+{
+  "assumed_cube": [],
+  "nested_root_cube": [],
+  "origin": {
+    "initial_cube": [],
+    "kind": "dimacs",
+    "parent_sha256": "1a660925135154c8557a0aa7526d5138b2aaf8d3e9939293d5e6e9d0c13601fe",
+    "source_name": "52_star_0.cnf.gz",
+    "source_sha256": "1a660925135154c8557a0aa7526d5138b2aaf8d3e9939293d5e6e9d0c13601fe"
+  },
+  "proof_state": "logged partial results; OPEN is not refutation",
+  "query_sha256": "1a660925135154c8557a0aa7526d5138b2aaf8d3e9939293d5e6e9d0c13601fe",
+  "reason": "unverified remaining branches",
+  "remaining_budget_s": 183.838,
+  "status": "OPEN"
+}

@@ -1,0 +1,123 @@
+{
+  "accounted_attempt_split_seconds": 56.162,
+  "budget": {
+    "conflicts_per_leaf": 100000,
+    "lookahead": 12,
+    "max_nodes": 32,
+    "method": "isolated",
+    "native_policy": "default",
+    "outer_deadline_s": 600,
+    "recorded_attempt_budget_s": 240,
+    "seconds_per_leaf": 60
+  },
+  "case": "52_star_0",
+  "case_status": "OPEN",
+  "closed_internal_subtrees": [],
+  "closed_subtrees_including_leaves": 14,
+  "count_records": 32,
+  "deepest_checked_unsat_cube": 17,
+  "input": {
+    "archive_sha256": "1499967aa8d146c0827859f11d137a132c45e5532bd3cded71b3a9170176e162",
+    "clauses": 98378,
+    "initial_cube": [],
+    "row_policy": null,
+    "sha256": "1a660925135154c8557a0aa7526d5138b2aaf8d3e9939293d5e6e9d0c13601fe",
+    "variables": 5688
+  },
+  "note": "Most OPEN leaves are conflict-capped within seconds, not necessarily at the 60 s wall cap. No solver-speedup comparison is licensed.",
+  "proof_bytes_unsat": 7669625,
+  "remaining_frontier": [
+    {
+      "cube": [
+        65,
+        89,
+        -113,
+        -117,
+        -109,
+        -121,
+        -105,
+        -125,
+        -101,
+        -129,
+        130,
+        -149,
+        -145,
+        -141,
+        -137,
+        -157,
+        -153,
+        161
+      ],
+      "depth": 18,
+      "node": "r110000000010000001",
+      "receipt_status": "MISSING"
+    },
+    {
+      "cube": [
+        65,
+        89,
+        -113,
+        -117,
+        -109,
+        -121,
+        -105,
+        -125,
+        -101,
+        -129,
+        130,
+        -149,
+        -145,
+        -141,
+        -137,
+        -157,
+        -153,
+        -161
+      ],
+      "depth": 18,
+      "node": "r110000000010000000",
+      "receipt_status": "MISSING"
+    },
+    {
+      "cube": [
+        65,
+        89,
+        -113,
+        -117,
+        -109,
+        -121,
+        -105,
+        -125,
+        -101,
+        -129,
+        -130
+      ],
+      "depth": 11,
+      "node": "r11000000000",
+      "receipt_status": "MISSING"
+    },
+    {
+      "cube": [
+        65,
+        -89
+      ],
+      "depth": 2,
+      "node": "r10",
+      "receipt_status": "MISSING"
+    },
+    {
+      "cube": [
+        -65
+      ],
+      "depth": 1,
+      "node": "r0",
+      "receipt_status": "MISSING"
+    }
+  ],
+  "scope": "one of six exhaustive fixed-anchor K52 case formulas; not a whole problem or Ramsey-bound result",
+  "status_counts": {
+    "CHECKED_UNSAT": 14,
+    "SPLIT": 18
+  },
+  "verification": "nested_external.py verify replayed every saved closed leaf against rebuilt ordered-cube inputs and left root OPEN; no parent DRAT exists",
+  "wall_seconds_driver_approx": 58.136
+}

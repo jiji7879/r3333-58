@@ -1,0 +1,144 @@
+{
+  "case_root": "OPEN",
+  "closed_four_way_cubes": {
+    "r0": [
+      181
+    ],
+    "r1": [
+      182
+    ],
+    "r20": [
+      183,
+      173
+    ],
+    "r23": [
+      183,
+      176
+    ]
+  },
+  "logs": [
+    {
+      "cube": [
+        181
+      ],
+      "kind": "four-way-leaf",
+      "node": "r0",
+      "proof_sha256": "7d493d6e6ab41c6f63807b01da953f8a9c56ad2add3fcd087b05ddace1e1c21e",
+      "query_sha256": "c4730367d07b88b7430c1038e0eab1c87203b01eb11f43fa6e88686f69914b95",
+      "verified": true
+    },
+    {
+      "cube": [
+        182
+      ],
+      "kind": "four-way-leaf",
+      "node": "r1",
+      "proof_sha256": "ff751a6eb5f6dd775a4309c6ca2f7548f21ad463961663963329f4132c2f599f",
+      "query_sha256": "9e2284ab3032f20af4bcf9be62fce3f13d1b204691125f8081e41af83376bf86",
+      "verified": true
+    },
+    {
+      "cube": [
+        183,
+        173
+      ],
+      "kind": "four-way-leaf",
+      "node": "r20",
+      "proof_sha256": "a96346410120e152aabfc9b04e836be09c15d435495186408ae125fdf75012d6",
+      "query_sha256": "d976d6bc5e4ea2ddd31612fba26cc1fe9584535c42b3e33fade1da51276af2bc",
+      "verified": true
+    },
+    {
+      "cube": [
+        183,
+        176
+      ],
+      "kind": "four-way-leaf",
+      "node": "r23",
+      "proof_sha256": "ae399f94c60de0de50988ccd947ee04358456f28c81c7e46f2ae4385f58ce44b",
+      "query_sha256": "67cf6b433820b52ea9d1a5fac36d519ea1d3eb8955f2d2b0e619ecba1ebb9a6e",
+      "verified": true
+    },
+    {
+      "cube": [
+        -65,
+        69
+      ],
+      "kind": "adaptive-zero-proof-leaf",
+      "node": "r01",
+      "proof_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "query_sha256": "6f5e8d7d85b884ee74a5a194332f8fd6752565d30dce129834ddc7f01079b518",
+      "verified": true
+    },
+    {
+      "cube": [
+        65,
+        -89,
+        93
+      ],
+      "kind": "adaptive-zero-proof-leaf",
+      "node": "r101",
+      "proof_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "query_sha256": "914725770dac4c4581a0a2fbb28e6c3ab3870161ac1b402d35428df60d997954",
+      "verified": true
+    },
+    {
+      "blocking_sha256": "4850494f8d199292670a0fbafe33d7870644f1fdb0b3cbf2d14899e41b5971d1",
+      "kind": "four-way-root-cover",
+      "verified": true
+    },
+    {
+      "full_path_blocking_sha256": "1812d4f0353c8c07479bd9f132aa0aac6e051e85dfd4263d178484ecdd41a61c",
+      "kind": "inner-colour-cover",
+      "note": "Stored new-hue exclusions and full child-cube negations are equivalent under parent unit 183.",
+      "stored_blocking_sha256": "dc71c0ea0c4438d04f2df26e78fb09dfe270dd6bbf723a4df9631431e82de569",
+      "verified": true
+    },
+    {
+      "kind": "terminal-frontier-cover",
+      "reconstructed_full_path_blocking_sha256": "ba86deb1cc9428d06563b3807a3286c5b95a5fa167e6209e9c9546ad869508a0",
+      "stored_blocking_sha256": "ada18028e3d0c53dc8d7535f38d4a05993e33ad3499b809c7c118db9970e1408",
+      "verified": true
+    }
+  ],
+  "open_four_way_frontier": {
+    "r21": [
+      183,
+      174
+    ],
+    "r22": [
+      183,
+      175
+    ],
+    "r3": [
+      184
+    ]
+  },
+  "replayed_four_way_leaf_proofs": 4,
+  "replayed_zero_byte_unit_proofs": 2,
+  "scope": "Independent native replay of selected K52 leaves and full frontier covers. No complete template case, unrestricted problem or Ramsey bound was closed.",
+  "status": "PASS",
+  "unresolved_adaptive_cubes": [
+    [
+      -65,
+      -69,
+      -61
+    ],
+    [
+      -65,
+      -69,
+      61
+    ],
+    [
+      65,
+      -89,
+      -93
+    ],
+    [
+      65,
+      89,
+      -113
+    ]
+  ],
+  "verified_cover_forms": 3
+}

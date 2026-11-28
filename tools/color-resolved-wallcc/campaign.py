@@ -178,8 +178,11 @@ def check_trace(formula, trace, checker, seconds, *options):
     consumed = re.search(r'finished parsing, read (\d+) bytes from proof file', log)
     if passed:
         if consumed is None:
-            return False, 'checker did not account for the complete proof stream'
-        if int(consumed.group(1)) != trace.stat().st_size:
+            # A zero-byte proof contains every byte of the empty stream. In that
+            # case drat-trim omits the nonempty byte-count diagnostic.
+            if trace.stat().st_size != 0:
+                return False, 'checker did not account for the complete proof stream'
+        elif int(consumed.group(1)) != trace.stat().st_size:
             return False, 'checker accepted a valid prefix without consuming the entire proof'
     # The bundled drat-trim prints VERIFIED but exits 1 if it parses an
     # explicit empty input clause. Check that syntactic contradiction directly.

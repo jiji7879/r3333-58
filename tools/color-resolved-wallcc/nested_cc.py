@@ -24,8 +24,8 @@ from cubing import cover, make_tree, propagator
 from export_drat import binary_steps, compact_leaf, isolated_leaf, put
 from leafcert import check_cube, dimacs_header, run_kissat, verify_drat
 from native_leaf import BINARY, solve
-from problem import (digest, extend_dimacs, file_hash, json_bytes, lookup,
-                     read_dimacs, require, row_formula)
+from problem import (digest, extend_dimacs, external_formula, file_hash, json_bytes,
+                     lookup, read_dimacs, require, row_formula)
 
 SCHEMA = "nested-cc-1"
 
@@ -145,6 +145,38 @@ class NestedRun:
         require(all(abs(v) <= nv for v in cube), "initial cube exceeds host variable range")
         spec["variables"] = nv
         spec["clauses"] = len(clauses)
+        spec["plan_id"] = plan_identity(spec)
+        run.spec = spec
+        atomic_json(run.out / "plan.json", spec)
+        return run
+
+    @classmethod
+    def new_external(cls, source, out, spec, cube=()):
+        """Create a frozen run from a supplied DIMACS file, with no wall recipe.
+
+        No K58-specific marked-variable or physical-variable policy is applied.
+        An optional initial cube is an explicit assumption, never a derived pin.
+        """
+        source = Path(source).resolve()
+        out = Path(out).resolve()
+        require(not (out / "plan.json").exists(), "run already has a plan; use resume")
+        formula, origin_source = external_formula(source)
+        run = cls(out, dict(spec, row=None, tier="external"))
+        run.base.parent.mkdir(parents=True, exist_ok=True)
+        raw = run.base.parent / "source-without-cube.cnf"
+        raw.write_bytes(formula)
+        extend_dimacs(raw, run.base, [(v,) for v in cube])
+        raw.unlink()
+        nv, clauses = read_dimacs(run.base.read_bytes())
+        if cube:
+            check_cube(cube, nv)
+        spec = dict(spec, row=None, tier="external", origin={
+            "kind": "dimacs", "source_name": source.name, **origin_source,
+            "parent_sha256": digest(formula), "initial_cube": list(cube)},
+            query_sha256=file_hash(run.base), solver_sha256=file_hash(BINARY))
+        require(spec.get("method", "isolated") in ("compact", "isolated"),
+                "unknown composition method")
+        spec["variables"], spec["clauses"] = nv, len(clauses)
         spec["plan_id"] = plan_identity(spec)
         run.spec = spec
         atomic_json(run.out / "plan.json", spec)
@@ -538,6 +570,14 @@ class NestedRun:
         queue = deque([dict(node="r", cube=[])])
         while queue:
             node = queue.popleft()
+            limit_nodes = self.spec.get("max_nodes")
+            if limit_nodes is not None:
+                require(type(limit_nodes) is int and limit_nodes > 0,
+                        "max_nodes must be a positive integer")
+                used = sum(1 for _ in self._root.glob("r*/receipt.json"))
+                if used >= limit_nodes:
+                    queue.appendleft(node)
+                    break
             if self.remaining() <= 0:
                 queue.appendleft(node)
                 break
