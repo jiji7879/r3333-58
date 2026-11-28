@@ -100,7 +100,9 @@ cost. `remaining_budget_s`, rather than the old misleading wall-time name, is
 the remaining attempt-accounting budget in new reports.
 
 All 109 checked UNSAT leaf proofs still total **1,167,842,671 bytes**. The run
-is about 1.9 GiB including the preserved originals. No storage win or solver
+directory currently measures about **2.0 GiB allocated** (2,043,715,584 bytes
+by `du -sB1`) including the preserved originals. The corresponding `du` value
+is a measurement, not the sum of mathematical leaf-DRAT sizes. No storage win or solver
 speedup follows. No full parent export was performed. One measured real leaf
 required 49.37 MB of isolated composition versus 15.43 MB of compact
 composition, starting from a 10.54 MB leaf proof; these are single-leaf cost
@@ -120,6 +122,11 @@ measurements, not validated whole-tree projections.
   sign-preserving variable permutation can transport a proof or merge branches.
   This is a result about this encoding, not an impossibility theorem for a
   different encoding. The coordinator independently reran that computation.
+- Re-running the splitting heuristic in the pinned environment reproduced all
+  **135/135** recorded split literals exactly, and all receipt cubes matched the
+  path-derived cubes. The 27 pending node names agree independently; see
+  `split-reproducibility.json`. This is environment-specific determinism, not a
+  cross-platform guarantee or a closure proof.
 - Unit propagation of the parent fixes 1,813 literals, including none of
   `±1413` and `±1014`; neither is a unit/pin. That is a propagation check, not
   a proof of logical nonimplication. Closing the restricted query would remove
@@ -137,7 +144,8 @@ pass, including `leafcert`'s 22/22 checks and `selftest`'s empty-root exports.
 They do not certify the whole wall run.
 
 Native `drat-trim` is a checker, not a formally verified checker. The audit
-swarm's evidence remains under `.ultramath/smx0rigya/`; only the compact human
+swarm completed with six accepted directions; its evidence remains under
+`.ultramath/smx0rigya/`; only the compact human
 summary and replay metadata are in this directory. Raw proof archives stay out
 of Git, and one writer per run directory remains a requirement rather than an
 implemented lock.

@@ -95,6 +95,9 @@ independent runs need separate output directories. Do not interrupt a check and
 assume that a temporary attempt became a receipt. The receipt tree, rather than
 `report.json` or a possibly stale `cursor.json`, is authoritative for resume.
 The stored `report.json` may say `PREPARED` after an externally killed process.
+In the pinned Python/PySAT environment, a coordinator rerun reproduced all 135
+nested split choices exactly; this is an environment-specific reproducibility
+result, not a platform-independent API guarantee.
 
 `total_seconds` is cumulative accounting of recorded attempts and split/check
 times. New receipts preserve earlier costs with `accounted_wall_s`; a budget
@@ -141,7 +144,8 @@ After one resumed child (split literal `-3906`), exact leaf-DRAT size is
 1,167,842,671 bytes. Two pre-parent-cube cover records (`r` and `r0`) were
 regenerated and checked, with their original records archived under the raw
 run's `legacy-cover-repair/` directory. This changed no leaf or branch status.
-The run directory plus those preserved originals is still about 1.9 GiB.
+The run directory plus those preserved originals measures about 2.0 GiB
+allocated (2,043,715,584 bytes by `du -sB1` after repairs).
 Current receipt accounting is 567.657 seconds: the old lower-bound 567.369
 seconds plus 0.288 seconds of explicitly recorded cover-repair time. The old
 567.369 comprises 508.834 seconds in retained attempt/check records and 58.535

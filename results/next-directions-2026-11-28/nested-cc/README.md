@@ -46,9 +46,13 @@ are unchanged.
   `r00111111111111111111101`.
 - `progress.json`: the older 244-receipt snapshot, retained for provenance.
 - `closed-subtree-example.txt`: old shallowest structurally closed-node names.
+- `split-reproducibility.json`: the coordinator independently reran the frozen
+  heuristic and recovered all 135 recorded split decisions and all 27 pending
+  node names in this pinned environment.
 - `checks.json`: all four control commands exit zero on the final sources.
 
-The raw run has about 1.9 GiB of evidence, including archived legacy copies.
+The raw run has about 2.0 GiB allocated, including archived legacy copies
+(2,043,715,584 bytes measured by `du -sB1` after repairs).
 Its checked leaf DRATs total 1,167,842,671 bytes. It remains outside Git at
 `.scratch/nested-cc-pilot/run/`; no proof archive is committed. This is neither
 a storage win nor a general solver speedup.

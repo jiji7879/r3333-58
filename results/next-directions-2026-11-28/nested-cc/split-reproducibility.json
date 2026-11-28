@@ -1,0 +1,15 @@
+{
+  "audit_command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=tools/color-resolved-wallcc .scratch/k58/.venv/bin/python .ultramath/smx0rigya/m2/split_oracle.py",
+  "coordinator_rerun_seconds": 27.9,
+  "lookahead": 12,
+  "no_wall_leaf_search": true,
+  "pending_frontier_nodes_match_rebuilt_tree": 27,
+  "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
+  "receipt_cubes_matching_path_cubes": 135,
+  "root_split": 294,
+  "same_root_split_under_empty_initial_cube": true,
+  "scope": "Reproducibility in this CPython/pinned-PySAT environment; no claim of platform-independent heuristic determinism or closure.",
+  "splits_checked": 135,
+  "splits_matching_receipts": 135,
+  "status": "PASS"
+}

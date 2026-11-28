@@ -171,6 +171,8 @@
   "records": 245,
   "root_closed": false,
   "root_status_note": "no parent.drat and no whole-query result; data repair and replay of selected subtrees only",
+  "run_directory_du_allocated_bytes": 2043715584,
+  "run_directory_du_measurement": "du -sB1 .scratch/nested-cc-pilot/run after legacy-cover preservation; excludes separately generated composed proofs",
   "search_accounts_s": 508.8344137566164,
   "split_and_cover_accounts_s": 58.53493736451492,
   "status_counts": {
