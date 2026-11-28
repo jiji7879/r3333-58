@@ -1,0 +1,6 @@
+binary-pin             rank 1297: VERIFIED  exit=0  warnings=0
+binary-pin             rank 1300: VERIFIED  exit=0  warnings=0
+star4                  rank 1297: VERIFIED  exit=0  warnings=0
+star4                  rank 1300: clause absent from that bank
+prior-example          rank 1297: clause absent from that bank
+prior-example          rank 1300: clause absent from that bank

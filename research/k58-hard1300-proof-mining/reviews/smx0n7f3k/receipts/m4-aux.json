@@ -1,0 +1,25 @@
+{
+  "queries": 1830,
+  "cpu_seconds": 21.848377142,
+  "per_parent": {
+    "1297": {
+      "aux_clauses": 76066,
+      "queried": 610,
+      "active_queries": [],
+      "snapshot_unit_count": null
+    },
+    "1300": {
+      "aux_clauses": 76066,
+      "queried": 610,
+      "active_queries": [],
+      "snapshot_unit_count": null
+    },
+    "1289": {
+      "aux_clauses": 76066,
+      "queried": 610,
+      "active_queries": [],
+      "snapshot_unit_count": null
+    }
+  },
+  "meaning": "After each same UP and cube rollback state (including pivot pivots when separately passed) count auxiliary clauses with unassigned<=1 and no satisfied literal. No sample on depth 1..2 branches here uses unsupported mathematical claim."
+}

@@ -7,3 +7,6 @@
 7. CHECK #4 [self]: PASS: compared the complete claim to the cohort definition and every native/reduced-core receipt; failed checker/mining routes and raw-versus-normalized scopes are separately retained, with no extrapolation beyond the two hard cases. — checks/2-read.md
 8. CHECK #4 [compute]: PASS: actual standard-library/input regeneration, native DRAT and strict reduced-proof replay, semantic clause-set comparison, exact native clause instances and complete shared-candidate filter reproduce the finite analysis in the gate claim. — checks/2-compute.md
 - checkpoint after #8: progress
+9. PROVED [case]: Verified by smx0n7f3k: depth-one support content, exact width-4..8 depth-two checks, and shared-prefix analysis yield bounded obstructions but no new nontrivial reusable clause; the undecoded star-cascade residue is the remaining lead, not a closed absence result. — reviews/smx0n7f3k/README.md
+10. CHECK #9 [compute]: PASS: independently replayed destination/branch controls, checked sampled aux-reason support, audited all 1,830 aux-activation queries, rebuilt and compared m2 propagation engine, and reproduced 3,722 irredundant clauses in both prefix banks. No global absence, solver-speed or reusable theorem is claimed. — reviews/smx0n7f3k/CHECKS.md
+- checkpoint after #10: stalled 1

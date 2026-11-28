@@ -1,0 +1,938 @@
+{
+  "native": [
+    {
+      "query": {
+        "bytes": 4024734,
+        "sha256": "81b7b21306d7aa56c103e383a41d1a455ccac3acea6ed82215238e70cacce6d7"
+      },
+      "proof": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "exit": 0,
+      "marker": "s VERIFIED",
+      "log": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/dest-query.cnf.replay.log",
+      "flags": [
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/dest-query.cnf",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/dest-proof.drat",
+        "-I",
+        "-W",
+        "-U"
+      ],
+      "file": "dest-query.cnf"
+    },
+    {
+      "query": {
+        "bytes": 51,
+        "sha256": "93c54cda6c74130e041e655281fbfa1e4f043de006e5c9797b7eb7055868f4c9"
+      },
+      "proof": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "exit": 0,
+      "marker": "s VERIFIED",
+      "log": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/dest-mini.cnf.replay.log",
+      "flags": [
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/dest-mini.cnf",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/dest-proof.drat",
+        "-I",
+        "-W",
+        "-U"
+      ],
+      "file": "dest-mini.cnf"
+    },
+    {
+      "query": {
+        "bytes": 4024734,
+        "sha256": "677baf49504ec05754e4ebdd7fa953026b2f56e2f2fdf1785595a39a6de9b22b"
+      },
+      "proof": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "exit": 1,
+      "marker": "s NOT VERIFIED",
+      "log": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/control-altered-colour.cnf.replay.log",
+      "flags": [
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/control-altered-colour.cnf",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/dest-proof.drat",
+        "-I",
+        "-W",
+        "-U"
+      ],
+      "file": "control-altered-colour.cnf"
+    },
+    {
+      "query": {
+        "bytes": 4024728,
+        "sha256": "37723ca780a4ee7434b2eac7cbae93aa9e054cff15a045ae15d3d8a450bedfad"
+      },
+      "proof": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "exit": 1,
+      "marker": "s NOT VERIFIED",
+      "log": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/control-strengthened.cnf.replay.log",
+      "flags": [
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/control-strengthened.cnf",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/dest-proof.drat",
+        "-I",
+        "-W",
+        "-U"
+      ],
+      "file": "control-strengthened.cnf"
+    },
+    {
+      "query": {
+        "bytes": 44,
+        "sha256": "84a3a0ca3e1d1ebb51b689525aeabb0c4d11900eb425664c81983746116f98df"
+      },
+      "proof": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "exit": 1,
+      "marker": "s NOT VERIFIED",
+      "log": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/control-mini-no-unit.cnf.replay.log",
+      "flags": [
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/control-mini-no-unit.cnf",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/dest-proof.drat",
+        "-I",
+        "-W",
+        "-U"
+      ],
+      "file": "control-mini-no-unit.cnf"
+    },
+    {
+      "query": {
+        "bytes": 4058480,
+        "sha256": "f04367b9453d7b05637f10554ddeb018f3d250c769b04c324bf11cc70d78197d"
+      },
+      "proof": {
+        "bytes": 2,
+        "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      },
+      "exit": 1,
+      "marker": "s NOT VERIFIED",
+      "log": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/control-wrong-parent.cnf.replay.log",
+      "flags": [
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/control-wrong-parent.cnf",
+        "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx0n7f3k/m1/work/checks/dest-proof.drat",
+        "-I",
+        "-W",
+        "-U"
+      ],
+      "file": "control-wrong-parent.cnf"
+    }
+  ],
+  "toys": [
+    {
+      "case": "aux_unit_and_conflict_chain",
+      "conflict": 2,
+      "support": [
+        1,
+        2,
+        3
+      ],
+      "aux_support": [
+        1,
+        2
+      ],
+      "passed": true
+    },
+    {
+      "case": "ordinary_unit_propagation",
+      "derived_literal": 2,
+      "passed": true
+    }
+  ],
+  "samples": {
+    "1297": [
+      {
+        "literals": [
+          -4171,
+          -4802,
+          -3262
+        ],
+        "native_support_size": 106,
+        "independent_support_size": 65,
+        "kinds": {
+          "tri": 49,
+          "alo": 16
+        }
+      },
+      {
+        "literals": [
+          4681,
+          -4558,
+          4539,
+          4529
+        ],
+        "native_support_size": 92,
+        "independent_support_size": 54,
+        "kinds": {
+          "alo": 14,
+          "tri": 40
+        }
+      },
+      {
+        "literals": [
+          -4563,
+          -3722,
+          3264,
+          5129
+        ],
+        "native_support_size": 91,
+        "independent_support_size": 51,
+        "kinds": {
+          "alo": 13,
+          "tri": 38
+        }
+      },
+      {
+        "literals": [
+          -4171,
+          4278,
+          -3262
+        ],
+        "native_support_size": 87,
+        "independent_support_size": 48,
+        "kinds": {
+          "alo": 12,
+          "tri": 36
+        }
+      },
+      {
+        "literals": [
+          -4025,
+          -3407,
+          -4543,
+          4666
+        ],
+        "native_support_size": 86,
+        "independent_support_size": 48,
+        "kinds": {
+          "alo": 12,
+          "tri": 36
+        }
+      },
+      {
+        "literals": [
+          -4431,
+          -4689,
+          -4681
+        ],
+        "native_support_size": 84,
+        "independent_support_size": 49,
+        "kinds": {
+          "alo": 12,
+          "tri": 37
+        }
+      },
+      {
+        "literals": [
+          -3544,
+          -4147,
+          4414,
+          3407
+        ],
+        "native_support_size": 44,
+        "independent_support_size": 27,
+        "kinds": {
+          "tri": 20,
+          "alo": 7
+        }
+      },
+      {
+        "literals": [
+          -5006,
+          4995,
+          -4703,
+          3544
+        ],
+        "native_support_size": 38,
+        "independent_support_size": 19,
+        "kinds": {
+          "alo": 5,
+          "tri": 14
+        }
+      },
+      {
+        "literals": [
+          4782,
+          4681,
+          -4539,
+          4653
+        ],
+        "native_support_size": 35,
+        "independent_support_size": 18,
+        "kinds": {
+          "tri": 13,
+          "alo": 5
+        }
+      },
+      {
+        "literals": [
+          -5153,
+          -4563
+        ],
+        "native_support_size": 33,
+        "independent_support_size": 17,
+        "kinds": {
+          "alo": 4,
+          "tri": 13
+        }
+      },
+      {
+        "literals": [
+          -4143,
+          3599,
+          4043,
+          3858
+        ],
+        "native_support_size": 33,
+        "independent_support_size": 18,
+        "kinds": {
+          "tri": 13,
+          "alo": 5
+        }
+      },
+      {
+        "literals": [
+          4317,
+          -4001,
+          -3262
+        ],
+        "native_support_size": 31,
+        "independent_support_size": 16,
+        "kinds": {
+          "alo": 4,
+          "tri": 12
+        }
+      },
+      {
+        "literals": [
+          -4661,
+          -4449,
+          3898,
+          -3744
+        ],
+        "native_support_size": 30,
+        "independent_support_size": 16,
+        "kinds": {
+          "alo": 4,
+          "tri": 12
+        }
+      },
+      {
+        "literals": [
+          -3561,
+          3428,
+          -4667,
+          4414
+        ],
+        "native_support_size": 27,
+        "independent_support_size": 15,
+        "kinds": {
+          "tri": 11,
+          "alo": 4
+        }
+      },
+      {
+        "literals": [
+          5129,
+          5104,
+          5143,
+          5103
+        ],
+        "native_support_size": 25,
+        "independent_support_size": 13,
+        "kinds": {
+          "alo": 4,
+          "tri": 9
+        }
+      },
+      {
+        "literals": [
+          -5022,
+          -5103,
+          5015,
+          5013
+        ],
+        "native_support_size": 21,
+        "independent_support_size": 11,
+        "kinds": {
+          "alo": 3,
+          "tri": 8
+        }
+      },
+      {
+        "literals": [
+          -4782,
+          -4673,
+          4779,
+          4803
+        ],
+        "native_support_size": 21,
+        "independent_support_size": 11,
+        "kinds": {
+          "tri": 8,
+          "alo": 3
+        }
+      },
+      {
+        "literals": [
+          5134,
+          -4019,
+          4798,
+          5133
+        ],
+        "native_support_size": 18,
+        "independent_support_size": 10,
+        "kinds": {
+          "alo": 3,
+          "tri": 7
+        }
+      },
+      {
+        "literals": [
+          -5153,
+          5152
+        ],
+        "native_support_size": 17,
+        "independent_support_size": 8,
+        "kinds": {
+          "tri": 6,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -4288,
+          3566,
+          -5125
+        ],
+        "native_support_size": 15,
+        "independent_support_size": 8,
+        "kinds": {
+          "tri": 6,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -4574,
+          -4529,
+          4579,
+          4563
+        ],
+        "native_support_size": 12,
+        "independent_support_size": 7,
+        "kinds": {
+          "tri": 5,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -4183,
+          5052,
+          5050,
+          4044
+        ],
+        "native_support_size": 11,
+        "independent_support_size": 6,
+        "kinds": {
+          "alo": 2,
+          "tri": 4
+        }
+      },
+      {
+        "literals": [
+          -3853,
+          3886,
+          3887,
+          3850
+        ],
+        "native_support_size": 11,
+        "independent_support_size": 6,
+        "kinds": {
+          "tri": 4,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -4012,
+          3250,
+          3251,
+          4907
+        ],
+        "native_support_size": 11,
+        "independent_support_size": 6,
+        "kinds": {
+          "alo": 2,
+          "tri": 4
+        }
+      },
+      {
+        "literals": [
+          -4599,
+          5657,
+          -4539
+        ],
+        "native_support_size": 8,
+        "independent_support_size": 4,
+        "kinds": {
+          "tri": 3,
+          "alo": 1
+        }
+      },
+      {
+        "literals": [
+          -4037,
+          4006,
+          4007
+        ],
+        "native_support_size": 6,
+        "independent_support_size": 3,
+        "kinds": {
+          "tri": 2,
+          "alo": 1
+        }
+      },
+      {
+        "literals": [
+          -3893,
+          3890,
+          3891
+        ],
+        "native_support_size": 6,
+        "independent_support_size": 3,
+        "kinds": {
+          "alo": 1,
+          "tri": 2
+        }
+      },
+      {
+        "literals": [
+          -4829,
+          3759,
+          3758
+        ],
+        "native_support_size": 6,
+        "independent_support_size": 3,
+        "kinds": {
+          "tri": 2,
+          "alo": 1
+        }
+      }
+    ],
+    "1300": [
+      {
+        "literals": [
+          -5117,
+          -4159,
+          -4034,
+          -4685
+        ],
+        "native_support_size": 222,
+        "independent_support_size": 141,
+        "kinds": {
+          "tri": 106,
+          "alo": 35
+        }
+      },
+      {
+        "literals": [
+          -3850,
+          4125,
+          4994,
+          -3592
+        ],
+        "native_support_size": 112,
+        "independent_support_size": 67,
+        "kinds": {
+          "alo": 17,
+          "tri": 50
+        }
+      },
+      {
+        "literals": [
+          -4183,
+          3555,
+          -4673,
+          -5041
+        ],
+        "native_support_size": 112,
+        "independent_support_size": 68,
+        "kinds": {
+          "alo": 17,
+          "tri": 51
+        }
+      },
+      {
+        "literals": [
+          -3870,
+          4125,
+          4994,
+          -3592
+        ],
+        "native_support_size": 103,
+        "independent_support_size": 63,
+        "kinds": {
+          "tri": 47,
+          "alo": 16
+        }
+      },
+      {
+        "literals": [
+          -4545,
+          -4685,
+          -3736,
+          -4061
+        ],
+        "native_support_size": 91,
+        "independent_support_size": 57,
+        "kinds": {
+          "tri": 43,
+          "alo": 14
+        }
+      },
+      {
+        "literals": [
+          3590,
+          -3892,
+          -4159,
+          -4167
+        ],
+        "native_support_size": 89,
+        "independent_support_size": 52,
+        "kinds": {
+          "alo": 13,
+          "tri": 39
+        }
+      },
+      {
+        "literals": [
+          -4671,
+          4411,
+          -3251,
+          5018
+        ],
+        "native_support_size": 58,
+        "independent_support_size": 31,
+        "kinds": {
+          "tri": 23,
+          "alo": 8
+        }
+      },
+      {
+        "literals": [
+          -3586,
+          3246,
+          -4645,
+          4673
+        ],
+        "native_support_size": 50,
+        "independent_support_size": 27,
+        "kinds": {
+          "tri": 20,
+          "alo": 7
+        }
+      },
+      {
+        "literals": [
+          -3388,
+          5812,
+          3421,
+          3443
+        ],
+        "native_support_size": 33,
+        "independent_support_size": 18,
+        "kinds": {
+          "alo": 5,
+          "tri": 13
+        }
+      },
+      {
+        "literals": [
+          -3707,
+          3238,
+          -5106,
+          3239
+        ],
+        "native_support_size": 26,
+        "independent_support_size": 15,
+        "kinds": {
+          "tri": 11,
+          "alo": 4
+        }
+      },
+      {
+        "literals": [
+          -3582,
+          3570,
+          3575,
+          -4997
+        ],
+        "native_support_size": 21,
+        "independent_support_size": 11,
+        "kinds": {
+          "tri": 8,
+          "alo": 3
+        }
+      },
+      {
+        "literals": [
+          -4553,
+          -4452,
+          4678,
+          4677
+        ],
+        "native_support_size": 20,
+        "independent_support_size": 11,
+        "kinds": {
+          "tri": 8,
+          "alo": 3
+        }
+      },
+      {
+        "literals": [
+          -4938,
+          4919,
+          -3595,
+          4904
+        ],
+        "native_support_size": 20,
+        "independent_support_size": 11,
+        "kinds": {
+          "tri": 8,
+          "alo": 3
+        }
+      },
+      {
+        "literals": [
+          -5050,
+          -4576,
+          5015,
+          5047
+        ],
+        "native_support_size": 20,
+        "independent_support_size": 11,
+        "kinds": {
+          "tri": 8,
+          "alo": 3
+        }
+      },
+      {
+        "literals": [
+          -4451,
+          4822,
+          3598,
+          3599
+        ],
+        "native_support_size": 19,
+        "independent_support_size": 10,
+        "kinds": {
+          "tri": 7,
+          "alo": 3
+        }
+      },
+      {
+        "literals": [
+          5018,
+          -3720,
+          4670,
+          5017
+        ],
+        "native_support_size": 18,
+        "independent_support_size": 10,
+        "kinds": {
+          "tri": 7,
+          "alo": 3
+        }
+      },
+      {
+        "literals": [
+          -5153,
+          5108
+        ],
+        "native_support_size": 16,
+        "independent_support_size": 8,
+        "kinds": {
+          "tri": 6,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -3553,
+          5006,
+          -4139
+        ],
+        "native_support_size": 15,
+        "independent_support_size": 8,
+        "kinds": {
+          "tri": 6,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -3897,
+          -3878,
+          3859,
+          3850
+        ],
+        "native_support_size": 13,
+        "independent_support_size": 7,
+        "kinds": {
+          "tri": 5,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -3574,
+          3592,
+          -3572,
+          3555
+        ],
+        "native_support_size": 13,
+        "independent_support_size": 7,
+        "kinds": {
+          "tri": 5,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -4657,
+          3554,
+          -3572,
+          4138
+        ],
+        "native_support_size": 13,
+        "independent_support_size": 7,
+        "kinds": {
+          "tri": 5,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -4773,
+          4823,
+          -4796,
+          4779
+        ],
+        "native_support_size": 12,
+        "independent_support_size": 7,
+        "kinds": {
+          "tri": 5,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -3853,
+          5114,
+          -4535,
+          4778
+        ],
+        "native_support_size": 12,
+        "independent_support_size": 7,
+        "kinds": {
+          "alo": 2,
+          "tri": 5
+        }
+      },
+      {
+        "literals": [
+          -3428,
+          4303,
+          4302,
+          4167
+        ],
+        "native_support_size": 11,
+        "independent_support_size": 6,
+        "kinds": {
+          "tri": 4,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -3577,
+          3563,
+          3548,
+          3564
+        ],
+        "native_support_size": 11,
+        "independent_support_size": 6,
+        "kinds": {
+          "tri": 4,
+          "alo": 2
+        }
+      },
+      {
+        "literals": [
+          -5570,
+          -5006,
+          5069
+        ],
+        "native_support_size": 8,
+        "independent_support_size": 4,
+        "kinds": {
+          "tri": 3,
+          "alo": 1
+        }
+      },
+      {
+        "literals": [
+          -3553,
+          3706,
+          3707
+        ],
+        "native_support_size": 6,
+        "independent_support_size": 3,
+        "kinds": {
+          "alo": 1,
+          "tri": 2
+        }
+      },
+      {
+        "literals": [
+          -4681,
+          4668,
+          4666
+        ],
+        "native_support_size": 6,
+        "independent_support_size": 3,
+        "kinds": {
+          "tri": 2,
+          "alo": 1
+        }
+      }
+    ]
+  },
+  "proof_bytes": 2,
+  "native_summary": {
+    "accepted": 2,
+    "rejected": 4
+  },
+  "sample_counts": {
+    "1297": 28,
+    "1300": 28
+  },
+  "scope": "Independent receiver checks and sampled naive UP attribution, not an exhaustive independent census. Native destination accepts and four wrong/strengthened/missing premise controls have the required outcomes."
+}

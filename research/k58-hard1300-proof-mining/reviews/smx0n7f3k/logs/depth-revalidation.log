@@ -1,0 +1,138 @@
+[
+  {
+    "rank": 1297,
+    "candidate": [
+      -3567,
+      -3258,
+      3239,
+      3271
+    ],
+    "pivot": 3237,
+    "parent_sha256": "d75196e6a5445f2035b84777720e99a0c10482fe591f4bb17139b12f744c61a6",
+    "query_sha256": "903a234a175414484264e09efb03abf0f60cd2fe9cad851dcd66a4f558602050",
+    "exit": 0,
+    "marker": "s VERIFIED",
+    "proof_bytes": 2,
+    "command": [
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/depth1-plus.cnf",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/depth1-plus.drat",
+      "-I",
+      "-W",
+      "-U",
+      "-t",
+      "30"
+    ]
+  },
+  {
+    "rank": 1297,
+    "candidate": [
+      -3567,
+      -3258,
+      3239,
+      3271
+    ],
+    "pivot": -3237,
+    "parent_sha256": "d75196e6a5445f2035b84777720e99a0c10482fe591f4bb17139b12f744c61a6",
+    "query_sha256": "e5761b8d0a970456bb5d6a1cf76d854aa106577e50a0dcc12a2eb7d46b307925",
+    "exit": 0,
+    "marker": "s VERIFIED",
+    "proof_bytes": 2,
+    "command": [
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/depth1-minus.cnf",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/depth1-minus.drat",
+      "-I",
+      "-W",
+      "-U",
+      "-t",
+      "30"
+    ]
+  },
+  {
+    "rank": 1300,
+    "candidate": [
+      -5022,
+      5011,
+      5033,
+      5035
+    ],
+    "pivot": [
+      -5009,
+      5010
+    ],
+    "parent_sha256": "56ad3dc529f1b855e65fa3f3f5363e8275930a7cb6ea5b04dc01a112535b0837",
+    "query_sha256": "f47b09be120951a4849685c69495d69efd3cf62cc91a8c2baa358f8e9e26a638",
+    "exit": 0,
+    "marker": "s VERIFIED",
+    "proof_bytes": 2,
+    "command": [
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/rank1300-depth2.cnf",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/rank1300-depth2.drat",
+      "-I",
+      "-W",
+      "-U",
+      "-t",
+      "30"
+    ]
+  },
+  {
+    "rank": 1289,
+    "candidate": [
+      -4809,
+      4778,
+      4779,
+      4794
+    ],
+    "pivot": [
+      4777,
+      4778
+    ],
+    "parent_sha256": "669910a518534c1504ac42dfb8328acf1814156142615fda975847c822fb51d9",
+    "query_sha256": "66e89a8feeb851d46828e4f1ac2d74a86259035d5503350e12764830dcb32be1",
+    "exit": 0,
+    "marker": "s VERIFIED",
+    "proof_bytes": 2,
+    "command": [
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/rank1289-depth2.cnf",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/rank1289-depth2.drat",
+      "-I",
+      "-W",
+      "-U",
+      "-t",
+      "30"
+    ]
+  },
+  {
+    "rank": 1289,
+    "candidate": [
+      -4685,
+      4706,
+      4707,
+      6086,
+      6087
+    ],
+    "pivot": [
+      -4685,
+      4686
+    ],
+    "parent_sha256": "669910a518534c1504ac42dfb8328acf1814156142615fda975847c822fb51d9",
+    "query_sha256": "2fb5426b0d890b290f5d793dfb702352382c630212287ccdef3def1ea84a8aad",
+    "exit": 0,
+    "marker": "s VERIFIED",
+    "proof_bytes": 2,
+    "command": [
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/explicit-width5-shape.cnf",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/hard1300-mining-review/depth-native/explicit-width5-shape.drat",
+      "-I",
+      "-W",
+      "-U",
+      "-t",
+      "30"
+    ]
+  }
+]
+all 610 records and depth tallies match the report
