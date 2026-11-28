@@ -20,7 +20,14 @@ def propagator(clauses):
     return solver, set(units).union(implied or ()), ok
 
 
-def make_tree(clauses, limit, special, tables, depth, width, solver, fixed, feasible):
+def make_tree(clauses, limit, special, tables, depth, width, solver, fixed, feasible,
+              root_cube=()):
+    """Generate split decisions using unit assumptions along ``root_cube``.
+
+    The default empty root is the original flat-wall behaviour. A nested driver
+    must supply its full current path so an inner call cannot choose an ancestor
+    literal again, or return an already-covered child.
+    """
     ranked = ranked_variables(clauses, limit)
     splits = {}
 
@@ -64,7 +71,7 @@ def make_tree(clauses, limit, special, tables, depth, width, solver, fixed, feas
                 best, winner = score, v
         return winner
 
-    pending = [("r", [])] if feasible else []
+    pending = [("r", list(root_cube))] if feasible else []
     while pending:
         node, cube = pending.pop()
         if len(cube) >= depth:
@@ -76,9 +83,9 @@ def make_tree(clauses, limit, special, tables, depth, width, solver, fixed, feas
     return splits
 
 
-def cover(splits, limit, depth):
+def cover(splits, limit, depth, root_cube=()):
     require(isinstance(splits, dict), "invalid split tree")
-    pending = [("r", ())]
+    pending = [("r", tuple(root_cube))]
     leaves, reached = [], set()
     while pending:
         node, cube = pending.pop()

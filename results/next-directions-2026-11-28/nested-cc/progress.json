@@ -1,0 +1,34 @@
+{
+  "checked_unsat_leaves": 108,
+  "closed_recursive_subtrees_including_leaves": 199,
+  "deepest_checked_unsat_cube": 45,
+  "deepest_recorded_cube": 45,
+  "file_elapsed_records_s": 563.4024107682053,
+  "initial_assumptions": [
+    -1413,
+    1014
+  ],
+  "input_bytes_still_match": true,
+  "largest_closed_subtrees_by_depth": [
+    "r001111111111111111111000001100110010010010001",
+    "r001111111111111111111000001100110010010010000",
+    "r00111111111111111111100000110011001001001000",
+    "r00111111111111111111100000110011001001001001",
+    "r00111111111111111111100000110011001001000001",
+    "r0011111111111111111110000011001100100100101"
+  ],
+  "origin_parent_sha256": "90d06e3254f64986032a66f619ba6e7ae273d89850a7d245b7992e0b860f56ae",
+  "proof_bytes_unsat": 1158583543,
+  "query_scope": "only parent conjoined with [-1413,1014]; not the whole wall row or Ramsey bound",
+  "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
+  "rear_wall_stopped": true,
+  "records": 244,
+  "root_closed": false,
+  "search_accounts_s": 504.8674734036904,
+  "split_and_cover_accounts_s": 58.53493736451492,
+  "status_counts": {
+    "CHECKED_UNSAT": 108,
+    "OPEN": 1,
+    "SPLIT": 135
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "children": [
+    "r001111111111111111111011",
+    "r001111111111111111111010"
+  ],
+  "depth": 23,
+  "independent_replay_seconds": 2.3827271058689803,
+  "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
+  "root_node": "r00111111111111111111101",
+  "scope": "one complete two-child nested subtree, not a closed wall query",
+  "status": "CHECKED_UNSAT"
+}

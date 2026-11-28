@@ -1,0 +1,14 @@
+{
+  "additional_replay_seconds": 3.2967392310965806,
+  "allocated_seconds": 60,
+  "child": "r00111111111111111111100000110011001001000000",
+  "child_proof_sha256": "835b181b4ac979af52e415a964f63d74949f696ca7cd78b1477bc5893ced2155",
+  "child_query_sha256": "df10cd410c8f60211e65d66cbb696423caa43228fb81404ee442b4524ca3cba7",
+  "continuation_wall_seconds": 3.9694477999582887,
+  "first_result": "CHECKED_UNSAT",
+  "node_dratreplay": "passed against exact query+cube bytes",
+  "parent": "r0011111111111111111110000011001100100100000",
+  "proof_bytes": 9259128,
+  "spent_wall_seconds": 3.9669403529260308,
+  "status": "CHECKED_UNSAT"
+}

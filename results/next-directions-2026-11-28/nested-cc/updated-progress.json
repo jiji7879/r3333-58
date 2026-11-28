@@ -1,0 +1,39 @@
+{
+  "checked_unsat_leaves": 109,
+  "closed_subtree_note": "closure derived from saved receipt topology; not a fresh replay of every closed subtree",
+  "deepest_checked_unsat_nested_cube": 45,
+  "deepest_nested_cube": 45,
+  "depth_convention": "nested_cube excludes the two initial assumptions [-1413,1014]",
+  "file_elapsed_records_s": 567.3693511211313,
+  "initial_assumptions": [
+    -1413,
+    1014
+  ],
+  "input_bytes_still_match": true,
+  "largest_closed_subtrees_by_depth": [
+    "r0011111111111111111111",
+    "r00111111111111111111101",
+    "r001111111111111111111001",
+    "r001111111111111111111010",
+    "r001111111111111111111011",
+    "r0011111111111111111110001"
+  ],
+  "origin_parent_sha256": "90d06e3254f64986032a66f619ba6e7ae273d89850a7d245b7992e0b860f56ae",
+  "plan_id": "a69b85ffb9201c73abb1158c5be40eec767f53f068023f7aba676f6b0f18aaaa",
+  "proof_bytes_unsat": 1167842671,
+  "query_scope": "only parent conjoined with [-1413,1014]; not the whole wall row or Ramsey bound",
+  "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
+  "rear_wall_stopped": true,
+  "records": 245,
+  "root_closed": false,
+  "search_accounts_s": 508.8344137566164,
+  "split_and_cover_accounts_s": 58.53493736451492,
+  "status_counts": {
+    "CHECKED_SAT": 0,
+    "CHECKED_UNSAT": 109,
+    "CHECK_FAILED": 0,
+    "OPEN": 1,
+    "SPLIT": 135
+  },
+  "structurally_closed_recursive_subtrees_including_leaves": 206
+}

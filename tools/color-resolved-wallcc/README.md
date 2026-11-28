@@ -42,6 +42,8 @@ a new Ramsey bound.
   is intended for output/protocol cost, not promised speedup.
 
 For an explicitly bounded opt-in native CaDiCaL 2.1.2 backend and its policy/budget conventions, see [NATIVE.md](NATIVE.md).
+For the separate experimental recursive splitter, exact path/coverage rules and
+its still-OPEN bounded wall pilot, see [NESTED.md](NESTED.md).
 
 Use the pinned Python 3.10–3.13 environment from `./k58.sh setup`, with
 `python-sat==1.9.dev22`. The current smoke procedure uses PySAT's

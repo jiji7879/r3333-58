@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "command": ".scratch/k58/.venv/bin/python tools/color-resolved-wallcc/test_nested_cc.py",
+      "elapsed_seconds": 1.6336722639389336,
+      "exit_status": 0,
+      "sha256": "8b56fda7cc86245f888e06c09f9d7c00fd04c5a6c2262c1380b44e20a8b480ed"
+    },
+    {
+      "command": ".scratch/k58/.venv/bin/python tools/color-resolved-wallcc/test_native_leaf.py",
+      "elapsed_seconds": 0.7835899021010846,
+      "exit_status": 0,
+      "sha256": "a5dfb58c8789e580351a961eee9915309a90f5354f39830432ceedb1a1cb2344"
+    },
+    {
+      "command": ".scratch/k58/.venv/bin/python tools/color-resolved-wallcc/leafcert_selftest.py",
+      "elapsed_seconds": 0.8350745232310146,
+      "exit_status": 0,
+      "sha256": "6b91aab3fe06389e540842da45a53c4a6bc7260b253bc0a041ade783358b8e8f"
+    },
+    {
+      "command": ".scratch/k58/.venv/bin/python tools/color-resolved-wallcc/selftest.py",
+      "elapsed_seconds": 2.6424925818573684,
+      "exit_status": 0,
+      "sha256": "006f09ae9fac63cde9a4da8bd860f25daee647be3394eb39868cbbba2b6c02eb"
+    }
+  ],
+  "note": "All four commands exited zero on the current sources. Tiny controls and existing regressions; root wall query was not rerun.",
+  "status": "PASS"
+}

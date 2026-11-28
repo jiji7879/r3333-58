@@ -1,0 +1,15 @@
+{
+  "children": [
+    "r00111111111111111111100000110011001001000001",
+    "r00111111111111111111100000110011001001000000"
+  ],
+  "independent_replay_seconds": 3.9173342569265515,
+  "nested_cube_depth": 43,
+  "query_sha256": "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8",
+  "replay_note": "Current verifier: exact expected child names, rebuilt parent+ordered-cube queries, leaf DRATs and inner coverage.",
+  "root_node": "r0011111111111111111110000011001100100100000",
+  "scope": "one completed nested subtree, not a closed wall query or wall row",
+  "split": 3906,
+  "status": "CHECKED_UNSAT",
+  "total_literals_including_initial_assumptions": 45
+}
