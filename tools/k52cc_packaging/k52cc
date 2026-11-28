@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ "$#" -gt 0 ] && [ "$1" = "setup" ]; then
+    shift
+    exec "$ROOT/setup.sh" "$@"
+fi
+if [ ! -x "$ROOT/.venv/bin/python" ] || ! "$ROOT/.venv/bin/python" -c 'import sys,pysat; assert sys.version_info[:2] >= (3,10); assert sys.version_info[:2] < (3,14); assert pysat.__version__=="1.9.dev22"' >/dev/null 2>&1; then
+    "$ROOT/setup.sh"
+fi
+export PYTHONNOUSERSITE=1
+export PYTHONDONTWRITEBYTECODE=1
+export PYTHONPATH="$ROOT/tools/color-resolved-wallcc:$ROOT/tools/color-resolved-wallcc/frozen"
+exec "$ROOT/.venv/bin/python" "$ROOT/tools/color-resolved-wallcc/k52cc.py" "$@"

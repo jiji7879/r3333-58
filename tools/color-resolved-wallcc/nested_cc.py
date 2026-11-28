@@ -19,7 +19,7 @@ import tempfile
 import time
 from types import SimpleNamespace
 
-from campaign import check_trace
+from campaign import check_trace, lock as creation_lock
 from cubing import cover, make_tree, propagator
 from export_drat import binary_steps, compact_leaf, isolated_leaf, put
 from leafcert import check_cube, dimacs_header, run_kissat, verify_drat
@@ -159,27 +159,29 @@ class NestedRun:
         """
         source = Path(source).resolve()
         out = Path(out).resolve()
-        require(not (out / "plan.json").exists(), "run already has a plan; use resume")
-        formula, origin_source = external_formula(source)
-        run = cls(out, dict(spec, row=None, tier="external"))
-        run.base.parent.mkdir(parents=True, exist_ok=True)
-        raw = run.base.parent / "source-without-cube.cnf"
-        raw.write_bytes(formula)
-        extend_dimacs(raw, run.base, [(v,) for v in cube])
-        raw.unlink()
-        nv, clauses = read_dimacs(run.base.read_bytes())
-        if cube:
-            check_cube(cube, nv)
-        spec = dict(spec, row=None, tier="external", origin={
-            "kind": "dimacs", "source_name": source.name, **origin_source,
-            "parent_sha256": digest(formula), "initial_cube": list(cube)},
-            query_sha256=file_hash(run.base), solver_sha256=file_hash(BINARY))
-        require(spec.get("method", "isolated") in ("compact", "isolated"),
-                "unknown composition method")
-        spec["variables"], spec["clauses"] = nv, len(clauses)
-        spec["plan_id"] = plan_identity(spec)
-        run.spec = spec
-        atomic_json(run.out / "plan.json", spec)
+        out.mkdir(parents=True, exist_ok=True)
+        with creation_lock(out / ".input-creation.lock"):
+            require(not (out / "plan.json").exists(), "run already has a plan; use resume")
+            formula, origin_source = external_formula(source)
+            run = cls(out, dict(spec, row=None, tier="external"))
+            run.base.parent.mkdir(parents=True, exist_ok=True)
+            raw = run.base.parent / "source-without-cube.cnf"
+            raw.write_bytes(formula)
+            extend_dimacs(raw, run.base, [(v,) for v in cube])
+            raw.unlink()
+            nv, clauses = read_dimacs(run.base.read_bytes())
+            if cube:
+                check_cube(cube, nv)
+            spec = dict(spec, row=None, tier="external", origin={
+                "kind": "dimacs", "source_name": source.name, **origin_source,
+                "parent_sha256": digest(formula), "initial_cube": list(cube)},
+                query_sha256=file_hash(run.base), solver_sha256=file_hash(BINARY))
+            require(spec.get("method", "isolated") in ("compact", "isolated"),
+                    "unknown composition method")
+            spec["variables"], spec["clauses"] = nv, len(clauses)
+            spec["plan_id"] = plan_identity(spec)
+            run.spec = spec
+            atomic_json(run.out / "plan.json", spec)
         return run
 
     @classmethod
@@ -368,10 +370,14 @@ class NestedRun:
                                    solver_sha256=file_hash(BINARY), conflicts=self.spec["conflicts"],
                                    checker_sha256=file_hash(Path(self.spec["checker"]))))
             previous_path = self.receipt_path(node)
+            previous_path.parent.mkdir(parents=True, exist_ok=True)
             previous = read_json(previous_path) if previous_path.exists() else None
             carried = (previous.get("accounted_wall_s", previous.get("elapsed_wall_s", 0.0))
                        if previous is not None else 0.0)
             rec["accounted_wall_s"] = carried + rec["elapsed_wall_s"]
+            if previous is not None and "reason" in previous:
+                rec["previous_attempt"] = {"reason": previous["reason"],
+                                           "solver": previous.get("solver")}
             atomic_json(previous_path, rec)
             return []
         require(len(splits) == 1, "invalid fresh split count; solve must not be skipped")
@@ -460,14 +466,22 @@ class NestedRun:
         from problem import check_model
         check_model(clauses, node["cube"], model, nv)
 
-    def verify_cover_rec(self, node, rec):
+    def rec_children(self, node, rec):
+        """Reconstruct and validate the exact full-path binary child context."""
         require(rec["status"] == "SPLIT" and
                 rec.get("children") == [node["node"] + "1", node["node"] + "0"],
                 f"wrong or missing children at {node['node']}")
         value = rec.get("split")
         require(type(value) is int and 1 <= value <= self.spec["variables"],
                 f"invalid stored split at {node['node']}")
-        children = [node["cube"] + [value], node["cube"] + [-value]]
+        return [dict(node=child, cube=node["cube"] + [value if child.endswith("1") else -value])
+                for child in rec["children"]]
+
+    def resume_split_children(self, node, rec):
+        return [subcube(node, True), subcube(node, False)]
+
+    def verify_cover_rec(self, node, rec):
+        children = [child["cube"] for child in self.rec_children(node, rec)]
         cover = rec["cover"]
         require(cover.get("parent_cube") == node["cube"]
                 and cover.get("parent_query_sha256") == file_hash(self.base),
@@ -493,18 +507,11 @@ class NestedRun:
             return rec["status"]
         if rec["status"] != "SPLIT":
             return "OPEN"
-        require(rec.get("children") == [node["node"] + "1", node["node"] + "0"],
-                f"wrong or missing children at {node['node']}")
-        require(type(rec["split"]) is int and 1 <= rec["split"] <= self.spec["variables"],
-                f"invalid stored split at {node['node']}")
-        children = [dict(node=c) for c in rec["children"]]
-        for child in children:
-            child["cube"] = node["cube"] + [rec["split"] if child["node"] == node["node"] + "1"
-                                           else -rec["split"]]
+        children = self.rec_children(node, rec)
         states = [self.verify_subtree(child) for child in children]
         if "CHECKED_SAT" in states:
             return "CHECKED_SAT"
-        if states != ["CHECKED_UNSAT"] * 2:
+        if states != ["CHECKED_UNSAT"] * len(children):
             return "OPEN"
         self.verify_cover_rec(node, rec)
         return "CHECKED_UNSAT"
@@ -610,7 +617,7 @@ class NestedRun:
                 queue.extendleft(reversed(children))
                 self.update_cursor("DESCENDING", queue.copy())
             elif rec["status"] == "SPLIT":
-                queue.extendleft(reversed([subcube(node, True), subcube(node, False)]))
+                queue.extendleft(reversed(self.resume_split_children(node, rec)))
         return self.report(None, queue)
 
     def report(self, model_rec, queue):
