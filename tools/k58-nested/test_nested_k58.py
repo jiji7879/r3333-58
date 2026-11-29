@@ -94,6 +94,26 @@ def test_long_context_and_limits(work):
     print("PASS: deep logical names, frontier cap, cached-split replay, resume identity")
 
 
+def test_first_run_report_and_descent(work):
+    out = work / "real-row-first-run"
+    report = main(["run", "--out", str(out), "--row",
+                   "06861a3df60c08e409dd61965819af321f109e9b82bfd3bc5d05b2645362ec06",
+                   "--cube=-1413,1014", "--seconds", "2", "--conflicts", "1000",
+                   "--total-seconds", "30", "--check-seconds", "15", "--depth", "2",
+                   "--frontier", "14", "--max-nodes", "7", "--workers", "2",
+                   "--storage-gb", "2"])
+    query = "8791f627a2e567785018d46b1a6fa15ced009fc0490b3bab4f218108182460a8"
+    assert report["query_sha256"] == query, report
+    assert report["status"] == "OPEN", report
+    assert (out / "report.json").is_file(), "initial run did not publish report.json"
+    assert json.loads((out / "report.json").read_text())["query_sha256"] == query
+    receipts = list((out / "nodes").glob("r*/receipt.json"))
+    assert len(receipts) > 1, "children produced by the root split were not scheduled"
+    assert len(receipts) <= 7, len(receipts)
+    assert report["receipts"] == {"OPEN": 4, "SPLIT": 3}, report["receipts"]
+    print("PASS: first-run report and children scheduled after the root completes")
+
+
 def test_writer_and_outer(work):
     out = work / "lock"
     with writer_lock(out):
@@ -124,5 +144,6 @@ if __name__ == "__main__":
         root = Path(name)
         test_complete_and_corruption(root)
         test_long_context_and_limits(root)
+        test_first_run_report_and_descent(root)
         test_writer_and_outer(root)
         print("ALL K58 NESTED CONTROLS PASSED")

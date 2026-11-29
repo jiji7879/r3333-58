@@ -84,8 +84,12 @@ bind the actual local query; SAT models and DRATs are checked before being used.
 ./k58-nested verify --out runs/nested-pilot --outer-seconds 3600
 ```
 
-Changing per-leaf seconds, conflicts, lookahead, or composition method requires
-a fresh output directory. Depth/frontier/node caps may only increase. Larger
+Every `run`, `resume` or `verify` publishes `report.json` after releasing its
+leaf workers. An initial capped run must also schedule the children produced by
+its OPEN root split before it can stop through resource caps, rather than stop
+at a transient idle point between a completed worker and its queued children.
+
+Changing per-leaf seconds,
 cumulative budgets are retained by the existing `budget.json` mechanism; repeat
 explicit structure-limit increases when invoking a later resume. `status` and
 `verify` also take the writer lock, so an active search must be waited out or
@@ -130,6 +134,8 @@ not a formally verified Lean checker.
 
 Tests include a complete 7-split/8-leaf binary toy proof, parent corruption
 rejection, long logical-path addressing, frontier/cached-split resume,
-immutable policy and actual outer timeout. Legacy nested/native/leaf suites
+immutable policy and actual outer timeout. A frozen-row first-run regression
+checks that newly queued children are actually scheduled and that the initial
+`report.json` exists with the exact query hash. Legacy nested/native/leaf suites
 are retained for the included generic runner. No completed K58 wall row is
 certified by this packaging work, and no Ramsey bound has moved.

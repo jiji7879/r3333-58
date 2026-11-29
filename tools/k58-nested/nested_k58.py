@@ -144,7 +144,6 @@ class HashedNestedRun(NestedRun):
         with ThreadPoolExecutor(max_workers=self.spec["workers"]) as pool:
             futures = {}
             while queue or futures:
-                can_start = False
                 if stop_new is None:
                     if not self.storage_ok():
                         stop_new = "storage_gb"
@@ -175,8 +174,13 @@ class HashedNestedRun(NestedRun):
                     with lock:
                         reserved[0] += self.spec["seconds"]
                     futures[pool.submit(run_task, node)] = node
-                    can_start = True
                 if not futures:
+                    if queue and stop_new is None:
+                        # Only after a submission pass with no worker available is
+                        # this a genuine cap, never merely a completed worker whose
+                        # newly produced children have not yet been submitted.
+                        stop_new = ("max_nodes" if not planned_room(self, planned, queue[0])
+                                    else "attempt_budget")
                     break
                 done, unused = wait(tuple(futures), timeout=0.2,
                                     return_when=FIRST_COMPLETED)
@@ -213,10 +217,7 @@ class HashedNestedRun(NestedRun):
                             deferred.append(node)
                     rec.pop("_children", None)
                     rec.pop("_depth_blocked", None)
-                if (not can_start and queue and not futures):
-                    stop_new = ("max_nodes" if not planned_room(self, planned, queue[0])
-                                else "attempt_budget")
-                    break
+                # Newly queued children are submitted on the next loop iteration.
             if queue:
                 deferred.extend(queue)
         if stop_new == "frontier" or deferred:
@@ -470,8 +471,8 @@ def main(argv=None):
                               **run.run_metadata())
                 if result["status"] == "OPEN":
                     result["pending"] = run.frontier()
-        if args.cmd != "status":
-            atomic_json(out / "report.json", result)
+    if args.cmd in ("run", "resume", "verify"):
+        atomic_json(out / "report.json", result)
     print(json.dumps(result, indent=2, sort_keys=True))
     return result
 

@@ -2,10 +2,18 @@
 
 ## Deliverable
 
-[`.scratch/k58-nested-delivery-v6/k58-nested-solver.zip`](.scratch/k58-nested-delivery-v6/k58-nested-solver.zip)
+[`.scratch/k58-nested-delivery-v7/k58-nested-solver.zip`](.scratch/k58-nested-delivery-v7/k58-nested-solver.zip)
 
-- **52,105,295 bytes** (about 49.7 MiB).
-- SHA-256: `cf05f10203e3d4a8629151adc373c2978ff0e385c7b3786fdca6f499f9c5ae70`.
+- **52,106,032 bytes** (about 49.7 MiB).
+- SHA-256: `df1d6c18e9860c0071f9aea9f8037198239e601451ccdcc1377b4776fa3cb03f`.
+
+This **v7 build supersedes v6**. Comparison against the user's attached solver exposed
+two controller defects in v6: a worker-completion scheduling check could stop
+before submitting newly queued children, and the initial `run` path omitted
+`report.json`. Both are fixed here, with a frozen-row regression that checks
+first-run descendant progress and report publication. These were scheduler and
+metadata bugs, not proof-artifact substitutions. No case or Ramsey claim in the
+earlier report was a completed closure.
 - Original massive archive pin: `cc78f1d9f6f7901615b264c9ceaa3319bd152cd4caccc381a74ed742538bdb6a`.
 - 651 inherited files copied byte for byte. The original `k58.sh`, its ledger,
   and its ordinary `run`/`wallcc` paths are not changed.
@@ -84,9 +92,9 @@ also packaged as `K58_NESTED.md`.
 
 ## Fresh-location checks
 
-Archive: `.scratch/k58-nested-delivery-v6/k58-nested-solver.zip`.
-Resolved test location: `.scratch/k58-nested-release-check-v4/k58-solver`.
-Logs and `validation.json` are in `.scratch/k58-nested-release-check-v4/`.
+Archive: `.scratch/k58-nested-delivery-v7/k58-nested-solver.zip`.
+Resolved test location: `.scratch/k58-nested-release-check-v5/k58-solver`.
+Logs and `validation.json` are in `.scratch/k58-nested-release-check-v5/`.
 
 From the exact downloaded bytes, all of these passed:
 
@@ -119,7 +127,7 @@ r01 [-294,730]
 r00 [-294,-730]
 ```
 
-After resume it had **3 SPLIT + 4 OPEN = 7 receipts**, **2.422 recorded
+After resume it had **3 SPLIT + 4 OPEN = 7 receipts**, **2.554 recorded
 attempt/split seconds**, and approximately 14 MiB of saved files. Its status and
 subsequent verification were both **OPEN**. No `parent.drat` was emitted. This
 confirms frozen-row source reconstruction, hashing, parallel execution, cap
