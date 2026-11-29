@@ -1,0 +1,19 @@
+#!/bin/sh
+# New bounded nested frontend; ./k58.sh is not modified.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+if [ ! -x "$ROOT/.venv/bin/python" ] || \
+  ! "$ROOT/.venv/bin/python" -c 'import pysat; assert pysat.__version__=="1.9.dev22"' >/dev/null 2>&1; then
+    PYTHON="${K58_NESTED_PYTHON:-python3}"
+    command -v "$PYTHON" >/dev/null 2>&1 || { echo "$PYTHON not found (need CPython 3.10-3.13)" >&2; exit 1; }
+    PYTHON=$(command -v "$PYTHON")
+    "$PYTHON" -c 'import sys; raise SystemExit(0 if (3,10) <= sys.version_info[:2] < (3,14) else 2)' || {
+        echo "k58-nested needs CPython 3.10-3.13; set K58_NESTED_PYTHON to one" >&2; exit 1; }
+    BIN_DIR=$(dirname "$PYTHON")
+    PATH="$BIN_DIR:$PATH" PIP_NO_INDEX=1 "$ROOT/k58.sh" setup
+fi
+export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1
+export PYTHONPATH="$ROOT/tools/color-resolved-wallcc:$ROOT/tools/color-resolved-wallcc/frozen:$ROOT/tools/k58-nested"
+export TMPDIR="${TMPDIR:-$ROOT/.scratch/k58-nested}"
+mkdir -p "$TMPDIR"
+exec "$ROOT/.venv/bin/python" "$ROOT/tools/k58-nested/nested_k58.py" "$@"
