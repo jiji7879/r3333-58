@@ -1,0 +1,86 @@
+Coordinator reproduction, 2026-11-29
+Pinned python: Python 3.12.14
+Archive sha256: 57e586f11489ce60676460c0cd6c5aa0751fc7a638e4af68fe9d91d2690752ed
+
+===== stage1.py =====
+parent bytes 3255841 sha256 9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71
+capped bytes 4249442 sha256 244746ab5cef6633fd2258d59f277dba6d79dc6c2a41db0fdc8c3967a633f695
+parent header: b'p cnf 17847 169339'
+capped header: b'p cnf 45437 227582'
+body prefix identical (byte-level, after header): True
+body_p bytes 3255822 body_c bytes 4249423 tail bytes 993601
+[  0.01s] byte checks done
+parsed parent 17847 169339  capped 45437 227582
+clause count arithmetic: 169339 + 58243 = 227582 -> True
+first 169339 clauses identical (list equality): True
+extra clauses: 58243
+extra empty clauses: 0
+[  0.33s] parse done
+max variable actually used: 45437 declared nv: 45437
+aux vars used: 27590 min 17848 max 45437 contiguous: True
+aux interval == [nvp+1, max used]: True
+any extra clause with |lit| in (6612, nvp] (i.e. reusing parent aux): 0
+parent vars in (6612,17847] used by parent: 11235
+[  0.42s] allocation done
+unit clauses: 313 positive 272 negative 41 duplicate units: 0 complementary pairs: 0
+[  0.43s] units done
+host clauses generated: 134995  (40*1653 = 66120 expected 134995
+host clauses missing from parent: 0
+[  0.61s] host membership done
+
+===== stage2b.py =====
+parent distinct clauses: 169339 of 169339
+distinct parent clauses required by the 684 local arguments: 55109
+MISSING from parent: 0 []
+[  0.95s] presence
+all S vertices carry the root unit lit(0,x,i): True
+[  0.95s] units of S vertices
+AMO pairs at the root complete: True
+[  0.95s] root AMO
+
+===== stage3.py =====
+caps reconstructed: 681 clauses consumed: 58243
+[  0.37s] cap boundaries
+caps tested: 681
+direction (a) failures (encoding allows > bound): 0 []
+direction (b) failures (encoding forbids == bound): 0 []
+[  3.39s] per-cap semantic checks
+
+===== stage4.py =====
+2-colourings of K6 with no mono triangle: 0 of 32768
+
+the three skipped triples:
+  (p,d,i)=(16,1,0) |S|=15 pinned-true=5 pinned-false=10 free=0 bound=0
+  (p,d,i)=(16,1,2) |S|=14 pinned-true=5 pinned-false=9 free=0 bound=0
+  (p,d,i)=(16,1,3) |S|=14 pinned-true=5 pinned-false=9 free=0 bound=0
+  vertices of S for (16,1,0): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  their true pins in colour 1 at p=16: [286, 722, 1346, 1546, 2486]
+
+wrote units-only.cnf with 313 unit clauses (no ALO/AMO/triangle clauses)
+
+===== stage5.py =====
+caps 681
+distinct (n,bound) pairs: {(9, 0): 30, (10, 1): 15, (11, 3): 20, (12, 3): 20, (13, 3): 10, (13, 4): 20, (13, 5): 106, (14, 4): 10, (14, 5): 345, (15, 5): 105}
+[  0.28s] pairs
+caps whose free literals occur positively: 0 []
+[  0.29s] downward closure
+  (n=9,k=0) caps=30: weight-k assignments tested 1, failed 0; at-least-1 refuted: True
+[  0.29s]   template (9,0)
+  (n=10,k=1) caps=15: weight-k assignments tested 10, failed 0; at-least-2 refuted: True
+[  0.29s]   template (10,1)
+  (n=11,k=3) caps=20: weight-k assignments tested 165, failed 0; at-least-4 refuted: True
+[  0.29s]   template (11,3)
+  (n=12,k=3) caps=20: weight-k assignments tested 220, failed 0; at-least-4 refuted: True
+[  0.29s]   template (12,3)
+  (n=13,k=3) caps=10: weight-k assignments tested 286, failed 0; at-least-4 refuted: True
+[  0.29s]   template (13,3)
+  (n=13,k=4) caps=20: weight-k assignments tested 715, failed 0; at-least-5 refuted: True
+[  0.29s]   template (13,4)
+  (n=13,k=5) caps=106: weight-k assignments tested 1287, failed 0; at-least-6 refuted: True
+[  0.30s]   template (13,5)
+  (n=14,k=4) caps=10: weight-k assignments tested 1001, failed 0; at-least-5 refuted: True
+[  0.30s]   template (14,4)
+  (n=14,k=5) caps=345: weight-k assignments tested 2002, failed 0; at-least-6 refuted: True
+[  0.31s]   template (14,5)
+  (n=15,k=5) caps=105: weight-k assignments tested 3003, failed 0; at-least-6 refuted: True
+[  0.32s]   template (15,5)

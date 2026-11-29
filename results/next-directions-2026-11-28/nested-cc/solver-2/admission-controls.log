@@ -1,0 +1,5 @@
+H1 input satisfied: True ; false added clauses: 12
+False clauses: [[-3169, 14713], [-3173, 14714], [-3177, 14723], [-3181, 14728], [-3185, 14733], [-3189, 14738], [-3169, 15253], [-3173, 15793], [-3177, 16333], [-3181, 16873], [-3185, 17413], [-3189, 17953]]
+Auxiliary asymmetry control: input SAT: True ; accepted output SAT: False
+Negative-bound receipt: caps=180, aux=[6613,14712], but no emitted variable >6612
+Independent edge literal reconstruction agrees

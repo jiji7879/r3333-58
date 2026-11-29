@@ -1,0 +1,5 @@
+mtime/size digest before/after: 320818b09c6649d2 320818b09c6649d2 unchanged: True
+idempotent: True
+closed 109 pending 27 pending_by_state {'NOT_RUN': 26, 'OPEN': 1} depth {'min': 1, 'median': 14, 'max': 38} spent 567.4 budget 900
+{'CHECKED_UNSAT': (22, 45, 109), 'SPLIT': (0, 44, 135), 'OPEN': (1, 1, 1)}
+root receipt cube: []

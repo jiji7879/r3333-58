@@ -1,0 +1,16 @@
+=== experiment 1: auxiliary-linked asymmetry the tool cannot see
+tool exit 0
+tool stderr (empty)
+receipt twin_groups [[1, 2]] keys [3, 4, 5, 6] ... clauses_added 215 aux_interval [6614, 6627] edge_only_clauses_checked 54
+scope in receipt: input + lex-leader symmetry breaking; aux-variable clauses not checked
+input satisfied by explicit witness: True | witness literals true: 57
+output clause count 272 = input 57 + 215
+output unit propagation: conflict
+output has empty clause: False
+
+=== experiment 2: same toy plus one asymmetric edge-only clause
+tool exit 1 | last stderr line: ['ValueError: input is not symmetric under swapping vertices 1 and 2']
+
+=== experiment 3: lex clause construction, keys [3,4], twin pair (1,2)
+exactly-one colour-vector pairs tested 256, 1 guard vars; solvable 136; disagreements with vx <=lex vy: 0
+keys [3,4,5]: tested 4096, solvable 2080, disagreements 0, guard vars 2

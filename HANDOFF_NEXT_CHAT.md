@@ -10,6 +10,22 @@ dated block at its top says which numbers to ignore.
 
 `R(3,3,3,3) ∈ [51, 62]` (Radziszowski DS1.18). **Nothing has moved the bound.**
 
+**Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
+`smx1dotch` were accepted after two narrow, independently replayed corrections.
+The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh
+variables on the exact frozen parent; its $R(3,3)=6$ semantics and counter
+extensions passed coordinator checks. This is a sound query strengthening, not
+a DRAT derivation. `twin_symmetry.py` can accept a SAT input whose unchecked
+auxiliary clauses make the symmetry-broken output UNSAT. Thus no capped+lex
+UNSAT result upgrades to a row proof without checking relational invariance of
+the exact input's remaining auxiliary layers. Strengthened files enter as
+external DIMACS, not through the ordinary `--row` provenance path. The
+83/145/197/66/86/36 and timing figures have no shipped receipts and no matching
+project tree in the corrected 187-tree census: unverified, not determined
+false. See the [new-archive review](review/K58_NESTED_SOLVER_2_REVIEW.md) and
+[report/log bundle](results/next-directions-2026-11-28/nested-cc/solver-2/README.md).
+No full row was run and no case, cover, solver default or Ramsey bound changed.
+
 **Latest speedup review and implementation.** An explicit opt-in native LRAT path is now in the C&C engine (`--engine native --lrat-trim PATH`), with exact query hashes, independently replayed CAS premises, checker/cache binding and 24/24 controls. Default DRAT is unchanged. It reduces ordinary checker CPU on H8, but raw LRAT is larger and leaf memory higher: no general solver-search claim. `lean/K58/EmittedBridge.lean` and `TargetUnits.lean` close the emitted coordinate-order gap, not `ChainReady`. A 26-test admission gate, preprocessing/memory measurements and the K15 negative result are packaged in [speedups.md](results/next-directions-2026-11-28/speedups.md). Further physical bridge work is preferred over more phase tuning; see [backend guidance](results/next-directions-2026-11-28/backend/ADOPTION.md).
 
 **Latest 2026-11-28: literature-inspired experiments (`smx06hpp8`).** Five directions were accepted; FKR and SMS ended without formal submissions and were independently replayed as bounded results. `K58.cat58` and its attachment bounds, the finite 112-support catalogue, conditional physical transport, and exact readiness of all 15 emitted support steps are Lean-checked in the root build. Physical pinning, emitted atom-order identification, physical criticality, guard=`Sends`, and `ChainReady` remain open. LRAT replays use two independent but unverified checkers. KMT has exact allocation receipts but regresses CPU. The FKR early census reaches 31,712 cases, exceeding its 10,000 continuation gate; the one-colour SMS substitute has no demonstrated useful speedup. See the [experiment index](results/next-directions-2026-11-28/README.md) and the [checked FKR stop](results/next-directions-2026-11-28/attachment/README.md). No bound, wall-row status, production encoding default, or frozen ledger changed.

@@ -1,0 +1,16 @@
+CONTROL: {"budget_seconds": 540, "closed_leaves": 1, "closed_share_uniform": 0.25, "closed_share_weighted": 0.37797814, "nodes": 5, "note": "shares are progress indicators only; OPEN is not a refutation", "open_share_uniform": 0.75, "open_share_weighted": 0.62202186, "pending": 6, "pending_by_state": {"CHECK_FAILED": 1, "NOT_RUN": 4, "OPEN": 1}, "pending_depth": {"max": 2, "median": 2, "min": 1}, "spent_solver_seconds": 19.0, "splits": 2}
+plans found: 433 | excluded as this member's own: ['.ultramath/smx1dotch/m3/.scratch/ctrl', '.ultramath/smx1dotch/m3/.scratch/ctrl2']
+nested-like dirs (own excluded): 187 | errors: 0
+max closed: ('.scratch/nested-cc-pilot/run', 109, 27, 38, 567.4, 900)
+max pending: ('.scratch/nested-cc-pilot/run', 109, 27, 38, 567.4, 900)
+max depth: ('.scratch/nested-cc-pilot/run', 109, 27, 38, 567.4, 900)
+budgets seen: [5, 8, 12, 20, 30, 40, 50, 60, 100, 120, 121, 240, 300, 600, 900]
+trees with closed>=14: [('.ultramath/smx0vew60/m3/work/E2/run', 17, 7, 8, 1.9, 600), ('.scratch/k52-six/star0-pilot', 14, 5, 18, 56.2, 240), ('.scratch/k52-six/evidence-stage/generic', 14, 5, 18, 56.2, 240), ('.scratch/nested-cc-pilot/run', 109, 27, 38, 567.4, 900), ('.scratch/judge-smx0vew60-m3-v1/m3/work/E2/run', 17, 7, 8, 1.9, 600)]
+trees with closed in (83,145) or pending in (197,66) or depth in (36,86): []
+before: {'nodes': 3, 'closed_leaves': 1, 'pending': 1, 'spent_solver_seconds': 16.0, 'budget_seconds': 300, 'open_share_uniform': 0.5, 'open_share_weighted': 0.5}
+after : {'nodes': 4, 'closed_leaves': 1, 'pending': 1, 'spent_solver_seconds': 116.0, 'budget_seconds': 300, 'open_share_uniform': 0.5, 'open_share_weighted': 0.5}
+orphan r9 changes nodes/spent only, closed/pending/shares unchanged: True
+k52cc.status sum: 567.369
+spent_records sum: 567.657
+conditional_cover_repair_seconds total: 0.288
+difference equals cover repair: True

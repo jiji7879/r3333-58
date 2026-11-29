@@ -18,6 +18,15 @@ repairs, and `tools/color-resolved-wallcc/NESTED.md` for the source API,
 checkpoint semantics and execution limits. Ordinary `wallcc` and its defaults
 are unchanged.
 
+**2026-11-29 attached archive review:** all four audits of `smx1dotch` are
+accepted. The exact 681-cap layer is a sound strengthening of the frozen parent,
+but has no cap DRAT derivation. The new symmetry tool has an explicit
+SAT-input/UNSAT-output counterexample when auxiliary clauses are asymmetric;
+its successful guard does not establish the original-row lift. The advertised
+runtime/frontier tables have no backed run receipts here. See the [consolidated
+review](../../../review/K58_NESTED_SOLVER_2_REVIEW.md) and [reproduction
+bundle](solver-2/README.md). No row or cover status changed.
+
 ## Current records
 
 - `updated-progress.json`: direct structural counts from all 245 saved receipts,
