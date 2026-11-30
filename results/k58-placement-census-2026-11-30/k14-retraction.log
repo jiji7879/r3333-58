@@ -1,0 +1,11 @@
+{
+  "supplied_map_entry": 23,
+  "supplied_map_edge_pairs_checked": 91,
+  "supplied_map_violations": 0,
+  "supplied_map_isomorphism_verified": true,
+  "deletions_tested": 30,
+  "proper_isomorphism_missing_count": 0,
+  "all_30_deletions_have_catalogued_isomorphs": true,
+  "previous_K14_incompleteness_claim": "RETRACTED",
+  "K14_completeness_status": "undetermined; only these 30 deletion consistency checks were run"
+}

@@ -1,12 +1,11 @@
 {
-  "K15_templates": 2,
-  "K14_catalogue_entries": 115,
+  "supplied_map_entry": 23,
+  "supplied_map_edge_pairs_checked": 91,
+  "supplied_map_violations": 0,
+  "supplied_map_isomorphism_verified": true,
   "deletions_tested": 30,
-  "profiles_present": 10,
-  "profiles_absent": 20,
-  "example_template": 0,
-  "example_deleted_vertex": 1,
-  "vertices_with_incident_colour_degrees_(3,5,5)": 2,
-  "example_profile_occurs_in_catalogue": false,
-  "status": "K14 CATALOGUE INCOMPLETE -- EXPLICIT COUNTEREXAMPLE"
+  "proper_isomorphism_missing_count": 0,
+  "all_30_deletions_have_catalogued_isomorphs": true,
+  "previous_K14_incompleteness_claim": "RETRACTED",
+  "K14_completeness_status": "undetermined; only these 30 deletion consistency checks were run"
 }

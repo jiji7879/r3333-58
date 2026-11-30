@@ -8,7 +8,17 @@
     "truncated_graphs": 0,
     "geng_seconds": 3.5,
     "catalogue_sha256": "ee0fdde251382ee572a929ad105d8f5aba25b3b76f7af069926c597a1377a548",
-    "g6_sha256": "21cb5c2916433be760c44f12b5eb7397634f01595d68fc4ce0d1fa2f70a068fe"
+    "g6_sha256": "21cb5c2916433be760c44f12b5eb7397634f01595d68fc4ce0d1fa2f70a068fe",
+    "proper_isomorphism_recheck": {
+      "graphs_tested": 388,
+      "graphs_admitting_a_split": 1,
+      "complement_splits": 72,
+      "proper_isomorphism_classes": 2,
+      "two_catalogue_entries_nonisomorphic": true,
+      "all_classes_match_catalogue": true,
+      "raw_profile_prefilter_removed": true,
+      "artifact": "results/k58-placement-census-2026-11-30/k16_proper_iso.json"
+    }
   },
   "placement_census": {
     "records_verified": 8128,
@@ -37,14 +47,6 @@
     "fully_pinned_inner_cases": 16,
     "interpretation": "12,560 valid orbit representatives, not an exact census"
   },
-  "K14_catalogue_incomplete": {
-    "K15_vertex_deletions": 30,
-    "profiles_present": 10,
-    "profiles_absent": 20,
-    "K14_entries": 115,
-    "profile_absence_is_isomorphism_invariant": true,
-    "degree_profile_witness_file": "results/k58-placement-census-2026-11-30/k14_witness.json"
-  },
   "case1100_catalogue_free_closure_unchanged": true,
   "unsat_transport_established": false,
   "row_or_ramsey_claim": false,
@@ -64,5 +66,17 @@
     "raw_catalogue_direct_placement_sets_equal": 60,
     "corrected_non_isomorphic_counterexamples": 0
   },
-  "exact_K15_census_known": false
+  "exact_K15_census_known": false,
+  "K14_catalogue_incompleteness_claim_retracted": true,
+  "K14_current_status": {
+    "status": "undetermined",
+    "previous_claim_retracted": true,
+    "supplied_map_catalogue_entry": 23,
+    "supplied_map_edge_pairs_checked": 91,
+    "supplied_map_violations": 0,
+    "deletions_tested": 30,
+    "proper_isomorphism_missing_count": 0,
+    "all_30_deletions_have_catalogued_isomorphs": true,
+    "note": "Deletion consistency is not a proof of K14 completeness."
+  }
 }

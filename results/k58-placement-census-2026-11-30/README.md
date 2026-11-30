@@ -1,98 +1,73 @@
-# Catalogue audit (30 November 2026; corrected after the $K_{15}$ retraction)
+# Catalogue audit (30 November 2026; corrected after the $K_{14}$ and $K_{15}$ retractions)
 
-## Corrections
+## Current conclusions
 
-An earlier version of this report claimed that the $K_{15}$ catalogue was incomplete and called the
-1,120 shape-555 orbit count exact. **Both claims are withdrawn.** The proof of $K_{16}$ completeness is
-unaffected, and the separate $K_{14}$ counterexample remains valid.
+- **$K_{16}$ is proved complete** by exhaustive graph and complement enumeration.
+- **$K_{15}$ and $K_{14}$ completeness are undetermined.** Both earlier incompleteness claims are
+  withdrawn after independent counterexamples exposed defects in my audit code.
+- The placement records contain valid representatives but **not an exact orbit census**.
+- The 18 direct row-level case closures and the direct case-1100 closure are unaffected.
 
-The cause was twofold in the audit code used to interpret the placement data:
+## What went wrong, and what replaces it
 
-1. The `canonical=True` twin-pruning path discards valid placements before orbit counting. For case
-   64985, `canonical=True` returns one key, while the complete direct search has twelve.
-2. The earlier non-isomorphism comparison used direct placement colours $\{0,2,3\}$ against catalogue
-   colours $\{0,1,2\}$ without normalising the palette, so it manufactured non-isomorphisms.
+The $K_{15}$ analysis had two defects: an unsound `canonical=True` pruning path discarded valid
+placements, and an isomorphism comparison failed to normalise palettes $\{0,2,3\}\leftrightarrow\{0,1,2\}$.
+A corrected audit over 60 cases found equal raw catalogue/direct placement sets in all 60 and no
+corrected non-isomorphism to the supplied $K_{15}$ entries. `k15-retraction.log` records that check.
 
-A corrected 60-case audit finds:
+I also accepted a $K_{14}$ degree-profile "counterexample" too quickly. A supplied explicit map then
+showed that deleting vertex 1 from template 0 is isomorphic to catalogue entry 23: all 91 edge pairs
+agree with its vertex and colour maps. The profile routine's raw prefilter ran before its palette search,
+so it wrongly rejected that isomorphism. A new direct edge-by-edge search with palette permutations
+finds isomorphisms for **all 30** template deletions. The supplied witness is now stored as a
+**counterexample to my earlier claim**, not to the catalogue; see
+[k14_witness.json](results/k58-placement-census-2026-11-30/k14_witness.json) and
+[verify_k14.py](results/k58-placement-census-2026-11-30/verify_k14.py).
 
-- **60/60** cases have exactly equal raw catalogue and direct placement sets;
-- **0** corrected counterexamples to either supplied $K_{15}$ entry after applying
-  $\{0,2,3\}\mapsto\{0,1,2\}$.
+These deletion-consistency checks are not completeness proofs for either $K_{14}$ or $K_{15}$.
+I should not have accepted the earlier incompleteness claims.
 
-For the explicit case 64985, the raw catalogue enumerator and independent DFS both give the same 12
-placements. All 11 placements omitted by the canonical census are isomorphic to supplied template 1.
-The original acceptance of the $K_{15}$ incompleteness claim was therefore an error I made during
-review. It must not be used for proof work.
+## The $K_{16}$ completeness theorem survives
 
-Current status: **$K_{15}$ completeness is undetermined**, not proved either way. The placement census
-records valid representatives but is not an exact count until the raw catalogue sets are re-orbited.
-The log is `k15-retraction.log`.
+Every colour class of a good 3-colouring of $K_{16}$ is triangle-free and 5-regular: each vertex has at
+most five neighbours in any one colour by $R(3,3)=6$, and the three degrees sum to 15.
 
-## What remains proved: $K_{16}$ is complete
+`nauty-geng -t -d5 -D5 16` regenerated exactly **388** such graphs; the input `g16.g6` is byte-identical
+with sha256 `21cb5c2916433be760c44f12b5eb7397634f01595d68fc4ce0d1fa2f70a068fe`.
 
-Every colour class of a good 3-colouring of $K_{16}$ is triangle-free and 5-regular: its vertices
-have at most five neighbours in any one colour by $R(3,3)=6$, and the three degrees sum to 15.
+The exhaustive complement split search gave exactly **1** graph with **72** splits. A fresh isomorphism
+implementation that tries every colour permutation during the backtracking, with no raw profile
+prefilter, gives exactly **2** vertex+colour permutation classes. Both supplied entries occur, no other
+class occurs, and the two supplied entries are non-isomorphic. The corrected recheck is
+[k16_proper_iso.json](results/k58-placement-census-2026-11-30/k16_proper_iso.json).
 
-`nauty-geng -t -d5 -D5 16` regenerated exactly **388** such graphs in 3.50 seconds. The resulting
-`g16.g6` is byte-identical to the audited input, with sha256
-`21cb5c2916433be760c44f12b5eb7397634f01595d68fc4ce0d1fa2f70a068fe`.
+This independently establishes that `r333_16.mc` is complete, rather than relying on an assumption or
+on the defective prefilter.
 
-Rerunning the exhaustive two-colouring search on each graph's complement with triangle propagation
-and no truncation gave:
-
-- exactly **1** graph admitting such a split;
-- exactly **72** splits;
-- exactly **2** vertex+colour permutation isomorphism classes;
-- both supplied catalogue entries found, and no other class.
-
-This proves `r333_16.mc` complete. See `catalogue_check.log`.
-
-## Placement representatives: lower bounds, not an exact census
+## Placement representatives are lower bounds only
 
 `verify_census.py --sample 12` checked all **8,128 records with 0 failures** for representative
 validity: case identities, pins, every representative's triangles, unit hashes, record hashes, and
-pairwise orbit distinctness. That establishes that the recorded representatives are genuine and
-distinct, not that no representative is missing.
+pairwise orbit distinctness. That does not prove that the parent set contains no omitted placements.
 
-The currently recorded numbers are therefore **lower bounds**:
+Consequently:
 
-- 1,120 valid orbit representatives for the 1,024 shape-555 cases;
-- 11,440 valid orbit representatives for the other hard shapes;
-- 12,560 representatives in total.
+- 1,120 valid orbit representatives are recorded for shape 555;
+- 11,440 valid orbit representatives are recorded for the other hard shapes;
+- 12,560 representatives are recorded in total.
 
-The actual orbit totals require recomputation from the complete raw placement sets. Exact $K_{15}$
-counts are likewise open. No UNSAT result or cross-placement proof transport follows.
+These are lower bounds, not exact orbit totals. A fresh exact census must enumerate raw catalogue sets
+without the withdrawn pruning path. No UNSAT result or cross-placement proof transport follows from
+those counts.
 
-## $K_{14}$: the short deletion proof survives
+## Consequences for other work
 
-Deleting every vertex of the two $K_{15}$ templates gives 30 good 3-colourings of $K_{14}$. I
-recomputed each sorted degree profile, listing for every vertex the multiset
-$\{(c,d_c)\ :\ c\in\{0,1,2\}\}$:
+The [case-1100 audit](results/case1100-audit-2026-11-29/README.md) stands: its strongest proof uses
+two complementary formulas and requires no catalogue. Its earlier 144-placement approach is also
+supported by the independently proved $K_{16}$ catalogue.
 
-- **10** profiles occur among the 115 supplied entries;
-- **20** profiles occur in no supplied entry.
+The [18-case direct row-level audit](results/k58-row-level-closures-2026-11-30/README.md) is likewise
+independent of the retracted claims.
 
-For example, delete vertex **1** from template **0**. In the resulting 14-vertex colouring there are
-**two** vertices with incident colour degrees
-
-$$
-(d_0,d_1,d_2)=(3,5,5).
-$$
-
-The complete sorted profile is stored in [k14_witness.json](results/k58-placement-census-2026-11-30/k14_witness.json)
-and occurs in **none** of the 115 supplied entries. A degree profile is invariant under vertex
-re-labelling and colour permutation, so this single deletion is already an explicit counterexample to
-the claimed completeness of $r333_14.mc$. The remaining 20 deletions are not needed for that
-conclusion.
-
-## Consequences for case 1100 and subsequent work
-
-The [case-1100 closure](results/case1100-audit-2026-11-29/README.md) remains valid. Its strongest
-closure needs no catalogue at all: it uses two complementary formulas. The earlier 144-placement
-route is additionally supported by the independently proved $K_{16}$ completeness theorem above.
-
-The [row-level closure audit](results/k58-row-level-closures-2026-11-30/README.md) is also unaffected.
-
-By contrast, **do not use the retracted $K_{15}$ incompleteness assertion, the exact 1,120-orbit claim,
-or exact $n=15$ orbit totals**. A fresh exact census and an independent decision on $K_{15}$
-completeness are still needed.
+Do not cite either of the withdrawn assertions that $K_{14}$ or $K_{15}$ was incomplete, or cite the
+1,120-orbit count as exact. Their current status requires a fresh complete enumeration.

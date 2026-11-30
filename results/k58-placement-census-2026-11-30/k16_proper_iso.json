@@ -1,0 +1,16 @@
+{
+  "graphs_tested": 388,
+  "graphs_admitting_a_split": 1,
+  "splits_found": 72,
+  "proper_isomorphism_classes": 2,
+  "every_catalogue_entry_found": [
+    true,
+    true
+  ],
+  "every_class_in_catalogue": [
+    true,
+    true
+  ],
+  "two_catalogue_entries_nonisomorphic": true,
+  "seconds": 3.14
+}
