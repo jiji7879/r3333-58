@@ -1,0 +1,54 @@
+A  input hashes
+  ok   research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf sha256
+  ok   research/k58-row-00457a253b04/K58-row-handoff/formulas/capped.cnf sha256
+  ok   research/k58-row-00457a253b04/K58-row-handoff/catalogue/r333_16.mc sha256
+  ok   research/k58-row-00457a253b04/case1100-certificate/case1100_pinned.cnf sha256
+  ok   research/k58-row-00457a253b04/case1100-certificate/case1100_trimmed.drat sha256
+  ok   research/k58-row-00457a253b04/case1100-certificate/placement_1100.json sha256
+  ok   .ultramath/smx2gikpr/m7/proofs/case1100.cnf sha256
+  ok   .ultramath/smx2gikpr/m7/proofs/case1100_pinned.cnf sha256
+B  reconstruction by my own generator
+  ok   supplied: byte identity with case1100_pinned.cnf  03a94b01c02fe308
+  ok   supplied: 47 case units + 77 placement units
+  ok   m7 representative: byte identity with case1100_pinned.cnf  7e4970a5f8c6663d
+  ok   m7 representative: 47 case units + 77 placement units
+  ok   parent clause count 228261 + 47
+C  the 144 placements of N_1(17)
+  ok   43 of the 120 inside edges are pinned by the row
+  ok   all 144 are good 3-colourings agreeing with the 43 pins
+  ok   all 144 are distinct
+  ok   S4 x S3 image of the supplied placement == the 144-element set
+D  the recorded mapping
+  ok   push(supplied, sigma) == m7 representative
+  ok   sigma is the unique element of S4xS3 doing that
+E  the 144 refutations
+  ok   144 records, all VERIFIED
+  ok   every recorded formula sha256 reproduces from the generator  []
+{
+ "placements": 144,
+ "verified": 144,
+ "failures": [],
+ "wall_seconds": 361.0,
+ "max_kissat_seconds": 8.72,
+ "median_kissat_seconds": 5.3,
+ "total_proof_bytes": 1182288156,
+ "solver": "4.0.4"
+}
+  ok   re-run of all 144 refutations
+  ok   re-run reproduces every proof bit for bit (kissat is deterministic)
+F  S4 x S3 transfer ingredients
+  ok   row_edge_layer sigma-invariant
+  ok   row_units sigma-invariant
+  ok   capped_edge_additions sigma-invariant
+  ok   pins, classes, root and 16 fixed
+  ok   47 case units sigma-invariant
+  ok   651 cap counters: atom sets inside cap shapes with d ~= i
+  ok   counters monotone in their atoms
+  ok   every counter's bound-subsets extend to its auxiliary variables
+  ok   support table atoms are sigma-fixed
+G  the supplied certificate against the supplied formula
+  ok   drat-trim on case1100_trimmed.drat: s VERIFIED
+
+All machine checks passed.  Conclusion (with the imports listed in
+REPORT.md, in particular the placement cover):  case1100.cnf =
+capped.cnf + 47 case units is UNSAT.

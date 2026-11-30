@@ -1,0 +1,50 @@
+{
+  "case": "1100",
+  "parent_formula": "capped.cnf + 47 case units",
+  "parent_sha256": "e421d684963a180c39ee4751c0fc3b635d4f77925b5114119ba361610a8878f8",
+  "catalogue_completeness_imported": true,
+  "placement_enumeration": {
+    "catalogue_templates": 2,
+    "raw_embeddings": 27648,
+    "raw_embeddings_by_template": [
+      0,
+      27648
+    ],
+    "distinct_labelled_placements": 144,
+    "orbits": 1,
+    "matches_stopped_and_proof_placement_sets_exactly": true,
+    "independent_rerun_seconds": 198.781
+  },
+  "proof_replay": {
+    "placements": 144,
+    "drat_verified": 144,
+    "wall_seconds": 361.0,
+    "max_kissat_seconds": 8.72,
+    "median_kissat_seconds": 5.3,
+    "total_proof_bytes": 1182288156,
+    "cnf_hash_mismatches": [],
+    "proof_hash_mismatches": []
+  },
+  "symmetry_transfer": {
+    "required_for_closure": false,
+    "cap_bound_subsets_checked": 8689,
+    "ingredients_all_verified": true
+  },
+  "single_cover_formula": {
+    "sha256": "ada9be4c598caeb3842ac2d9d36649e0141c27141730aa98cfc20fa6feb68a02",
+    "variables": 45671,
+    "clauses": 239397,
+    "selector_implications": 11088,
+    "disjunction_length": 144,
+    "encoding_rebuilt_exactly": true,
+    "monolithic_proof_regenerated": false
+  },
+  "case1100_previously_in_58754_RUP_set": false,
+  "case1100_previously_in_40425_AC_set": false,
+  "combined_listed_exclusions_including_this_case": 62349,
+  "effective_cases_left_including_this_case": 62899,
+  "hard_parents_left": 8127,
+  "whole_row_or_ramsey_claim": false,
+  "records": ".ultramath/smx2h1nhy/m2/results/placement_refutations.json",
+  "rerun_command": "cd .ultramath/smx2h1nhy/m2 && python3 verify_case1100.py --rerun"
+}
