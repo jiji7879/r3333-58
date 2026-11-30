@@ -1,0 +1,10 @@
+cases 125248 ids contiguous True
+shape counts Counter({'455': 92160, '555': 11264, '545': 10912, '554': 10912})
+hard cases 8128 by shape Counter({'455': 5120, '555': 1024, '545': 992, '554': 992})
+15-literal no-good covers [1100] 1
+results A 30 AC 250
+A covered 30720 nodes 30 AC covered 9705 nodes 250
+recorded covered 40425
+A subset recorded True AC subset recorded True union equals recorded True
+AC disjoint A? 0
+AC-only beyond recorded-A: 0  A beyond recorded: 0

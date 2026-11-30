@@ -1,0 +1,651 @@
+{"i": 2, "w": 34, "p": 3, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 0.4, "trim": ["s VERIFIED"], "proof_bytes": 579138}
+{"i": 3, "w": 25, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 1, "w": 23, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 0, "w": 50, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 10.3, "trim": ["s VERIFIED"], "proof_bytes": 9260376}
+{"i": 6, "w": 28, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 4, "w": 42, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.1}
+{"i": 7, "w": 44, "p": 3, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 26723}
+{"i": 8, "w": 45, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 1.0, "trim": ["s VERIFIED"], "proof_bytes": 869125}
+{"i": 5, "w": 10, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 6.2, "trim": ["s VERIFIED"], "proof_bytes": 7693263}
+{"i": 9, "w": 40, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 12, "w": 36, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 10, "w": 45, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 14, "w": 37, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 11, "w": 54, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 13, "w": 36, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 5.5, "trim": ["s VERIFIED"], "proof_bytes": 6172603}
+{"i": 15, "w": 2, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 8.8, "trim": ["s VERIFIED"], "proof_bytes": 13471753}
+{"i": 18, "w": 46, "p": 3, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 26875}
+{"i": 16, "w": 20, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 17, "w": 17, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 21, "w": 35, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 4.3, "trim": ["s VERIFIED"], "proof_bytes": 7192015}
+{"i": 22, "w": 37, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 19, "w": 56, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 24, "w": 52, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 20, "w": 28, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 26, "w": 6, "p": 0, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 0.8, "trim": ["s VERIFIED"], "proof_bytes": 741726}
+{"i": 27, "w": 46, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 225996}
+{"i": 23, "w": 14, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 6.0, "trim": ["s VERIFIED"], "proof_bytes": 12079039}
+{"i": 29, "w": 41, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 25, "w": 43, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 28, "w": 41, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 32, "w": 20, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 30, "w": 20, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 31, "w": 17, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 34, "w": 36, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 33, "w": 9, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 11.9, "trim": ["s VERIFIED"], "proof_bytes": 32117167}
+{"i": 35, "w": 38, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 37, "w": 9, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 6.3, "trim": ["s VERIFIED"], "proof_bytes": 8993694}
+{"i": 39, "w": 42, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 36, "w": 28, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 41, "w": 7, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 2.4, "trim": ["s VERIFIED"], "proof_bytes": 4399844}
+{"i": 40, "w": 55, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 4.0, "trim": ["s VERIFIED"], "proof_bytes": 8561916}
+{"i": 42, "w": 11, "p": 3, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 38, "w": 24, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 43, "w": 53, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 44, "w": 50, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 45, "w": 24, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 46, "w": 51, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 47, "w": 17, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 48, "w": 27, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 49, "w": 24, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 52, "w": 15, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 3.3, "trim": ["s VERIFIED"], "proof_bytes": 6460477}
+{"i": 53, "w": 52, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 50, "w": 21, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 51, "w": 26, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 56, "w": 45, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 225996}
+{"i": 55, "w": 2, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 4.2, "trim": ["s VERIFIED"], "proof_bytes": 6534987}
+{"i": 54, "w": 6, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 57, "w": 23, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 58, "w": 20, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 59, "w": 35, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 62, "w": 46, "p": 2, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 87284}
+{"i": 60, "w": 4, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 4.6, "trim": ["s VERIFIED"], "proof_bytes": 7394306}
+{"i": 61, "w": 3, "p": 2, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 1.0, "trim": ["s VERIFIED"], "proof_bytes": 1174220}
+{"i": 63, "w": 40, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 64, "w": 28, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 66, "w": 54, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 65, "w": 32, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 67, "w": 4, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 68, "w": 8, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 69, "w": 53, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 70, "w": 39, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 73, "w": 30, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 226000}
+{"i": 71, "w": 27, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 74, "w": 30, "p": 3, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 82454}
+{"i": 72, "w": 44, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 75, "w": 13, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 9.1, "trim": ["s VERIFIED"], "proof_bytes": 13413701}
+{"i": 78, "w": 20, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 76, "w": 24, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 79, "w": 40, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 3.9, "trim": ["s VERIFIED"], "proof_bytes": 7383048}
+{"i": 80, "w": 15, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 3.8, "trim": ["s VERIFIED"], "proof_bytes": 6079917}
+{"i": 82, "w": 22, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 77, "w": 18, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 81, "w": 20, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 83, "w": 48, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 84, "w": 38, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 87, "w": 12, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 0.8, "trim": ["s VERIFIED"], "proof_bytes": 1006006}
+{"i": 85, "w": 21, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 86, "w": 37, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 89, "w": 16, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 1.3, "trim": ["s VERIFIED"], "proof_bytes": 1195293}
+{"i": 91, "w": 50, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 88, "w": 56, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 90, "w": 40, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 6.4, "trim": ["s VERIFIED"], "proof_bytes": 9148290}
+{"i": 93, "w": 57, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 3.5, "trim": ["s VERIFIED"], "proof_bytes": 7870318}
+{"i": 92, "w": 40, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 96, "w": 48, "p": 3, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 27826}
+{"i": 97, "w": 30, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 1.5, "trim": ["s VERIFIED"], "proof_bytes": 4025055}
+{"i": 94, "w": 21, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 99, "w": 37, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 95, "w": 27, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 98, "w": 29, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 100, "w": 37, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 101, "w": 42, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 102, "w": 14, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 7.0, "trim": ["s VERIFIED"], "proof_bytes": 12617165}
+{"i": 105, "w": 33, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 1.6, "trim": ["s VERIFIED"], "proof_bytes": 4050273}
+{"i": 106, "w": 1, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 0.6, "trim": ["s VERIFIED"], "proof_bytes": 1035978}
+{"i": 107, "w": 19, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 108, "w": 23, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 103, "w": 35, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 104, "w": 14, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 111, "w": 16, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 225996}
+{"i": 109, "w": 51, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 2.7, "trim": ["s VERIFIED"], "proof_bytes": 6448607}
+{"i": 112, "w": 14, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 3.6, "trim": ["s VERIFIED"], "proof_bytes": 8375597}
+{"i": 113, "w": 10, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 6.7, "trim": ["s VERIFIED"], "proof_bytes": 14498223}
+{"i": 110, "w": 41, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 115, "w": 34, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 2.7, "trim": ["s VERIFIED"], "proof_bytes": 5230617}
+{"i": 117, "w": 31, "p": 3, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 78670}
+{"i": 114, "w": 28, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 118, "w": 37, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 3.0, "trim": ["s VERIFIED"], "proof_bytes": 9322555}
+{"i": 120, "w": 55, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 121, "w": 23, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 116, "w": 25, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 123, "w": 34, "p": 0, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 0.4, "trim": ["s VERIFIED"], "proof_bytes": 821846}
+{"i": 119, "w": 10, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 7.0, "trim": ["s VERIFIED"], "proof_bytes": 13075522}
+{"i": 124, "w": 38, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 3.3, "trim": ["s VERIFIED"], "proof_bytes": 8285546}
+{"i": 122, "w": 14, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 125, "w": 32, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 126, "w": 14, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 10.9, "trim": ["s VERIFIED"], "proof_bytes": 14097862}
+{"i": 129, "w": 1, "p": 2, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 0.6, "trim": ["s VERIFIED"], "proof_bytes": 760307}
+{"i": 130, "w": 22, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 127, "w": 16, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 128, "w": 50, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 11.8, "trim": ["s VERIFIED"], "proof_bytes": 29761136}
+{"i": 131, "w": 56, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 132, "w": 12, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 135, "w": 43, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 133, "w": 56, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 134, "w": 51, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 136, "w": 56, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 139, "w": 57, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 2.4, "trim": ["s VERIFIED"], "proof_bytes": 4841295}
+{"i": 140, "w": 21, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 138, "w": 55, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 137, "w": 11, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 142, "w": 29, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 141, "w": 53, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 3.8, "trim": ["s VERIFIED"], "proof_bytes": 9005658}
+{"i": 144, "w": 40, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 146, "w": 6, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 0.6, "trim": ["s VERIFIED"], "proof_bytes": 851825}
+{"i": 143, "w": 37, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 145, "w": 26, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 148, "w": 26, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 150, "w": 57, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 147, "w": 39, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 151, "w": 36, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 152, "w": 49, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 3.0, "trim": ["s VERIFIED"], "proof_bytes": 9572135}
+{"i": 149, "w": 17, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 155, "w": 47, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 225996}
+{"i": 153, "w": 57, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 154, "w": 39, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 7.9, "trim": ["s VERIFIED"], "proof_bytes": 10136366}
+{"i": 158, "w": 40, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 156, "w": 17, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 157, "w": 48, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 160, "w": 44, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 1.5, "trim": ["s VERIFIED"], "proof_bytes": 3958791}
+{"i": 159, "w": 29, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 163, "w": 44, "p": 0, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 1.7, "trim": ["s VERIFIED"], "proof_bytes": 3928742}
+{"i": 164, "w": 18, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 165, "w": 57, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 162, "w": 5, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 8.1, "trim": ["s VERIFIED"], "proof_bytes": 12031381}
+{"i": 161, "w": 43, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 166, "w": 39, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 167, "w": 11, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 168, "w": 34, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 171, "w": 28, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 172, "w": 55, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 173, "w": 47, "p": 2, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 81638}
+{"i": 174, "w": 43, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 169, "w": 21, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 176, "w": 31, "p": 2, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 30148}
+{"i": 170, "w": 11, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 178, "w": 48, "p": 0, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.7, "trim": ["s VERIFIED"], "proof_bytes": 699620}
+{"i": 179, "w": 21, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 175, "w": 15, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 177, "w": 29, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 182, "w": 53, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 181, "w": 4, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 7.1, "trim": ["s VERIFIED"], "proof_bytes": 9661246}
+{"i": 180, "w": 8, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 10.6, "trim": ["s VERIFIED"], "proof_bytes": 15388255}
+{"i": 185, "w": 29, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 186, "w": 31, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 2.1, "trim": ["s VERIFIED"], "proof_bytes": 4105392}
+{"i": 183, "w": 42, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 184, "w": 4, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 187, "w": 39, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 188, "w": 22, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 189, "w": 32, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 190, "w": 30, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 191, "w": 52, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 192, "w": 38, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 195, "w": 12, "p": 0, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 0.7, "trim": ["s VERIFIED"], "proof_bytes": 749476}
+{"i": 196, "w": 29, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 193, "w": 13, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 8.7, "trim": ["s VERIFIED"], "proof_bytes": 14015941}
+{"i": 194, "w": 17, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 197, "w": 25, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 198, "w": 53, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 6.4, "trim": ["s VERIFIED"], "proof_bytes": 9004248}
+{"i": 199, "w": 52, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 4.1, "trim": ["s VERIFIED"], "proof_bytes": 7502341}
+{"i": 200, "w": 19, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 202, "w": 42, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 201, "w": 10, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 10.8, "trim": ["s VERIFIED"], "proof_bytes": 20220865}
+{"i": 203, "w": 54, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 3.1, "trim": ["s VERIFIED"], "proof_bytes": 6403797}
+{"i": 205, "w": 1, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 1.2, "trim": ["s VERIFIED"], "proof_bytes": 3997338}
+{"i": 204, "w": 53, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 206, "w": 46, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 207, "w": 51, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 208, "w": 1, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 209, "w": 5, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 210, "w": 37, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 213, "w": 25, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 214, "w": 53, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 212, "w": 8, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 4.8, "trim": ["s VERIFIED"], "proof_bytes": 5717343}
+{"i": 216, "w": 44, "p": 2, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 83560}
+{"i": 211, "w": 50, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 218, "w": 16, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 225996}
+{"i": 219, "w": 16, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 0.9, "trim": ["s VERIFIED"], "proof_bytes": 931104}
+{"i": 217, "w": 48, "p": 0, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 3.4, "trim": ["s VERIFIED"], "proof_bytes": 4134689}
+{"i": 221, "w": 18, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 215, "w": 38, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 10.3, "trim": ["s VERIFIED"], "proof_bytes": 9363392}
+{"i": 220, "w": 49, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 6.1, "trim": ["s VERIFIED"], "proof_bytes": 6170093}
+{"i": 223, "w": 20, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 222, "w": 14, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 10.1, "trim": ["s VERIFIED"], "proof_bytes": 20365907}
+{"i": 226, "w": 33, "p": 3, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 88008}
+{"i": 224, "w": 7, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 228, "w": 48, "p": 2, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 81509}
+{"i": 225, "w": 46, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 3.6, "trim": ["s VERIFIED"], "proof_bytes": 4201173}
+{"i": 229, "w": 51, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 4.0, "trim": ["s VERIFIED"], "proof_bytes": 4993248}
+{"i": 227, "w": 29, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 230, "w": 25, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 233, "w": 27, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 234, "w": 12, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 1.2, "trim": ["s VERIFIED"], "proof_bytes": 1308950}
+{"i": 232, "w": 41, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 6.4, "trim": ["s VERIFIED"], "proof_bytes": 7679986}
+{"i": 231, "w": 55, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 235, "w": 3, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 236, "w": 11, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 237, "w": 49, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 239, "w": 9, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 5.2, "trim": ["s VERIFIED"], "proof_bytes": 6929931}
+{"i": 238, "w": 14, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 240, "w": 52, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 241, "w": 27, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 244, "w": 35, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 242, "w": 18, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 243, "w": 33, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 246, "w": 50, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 248, "w": 24, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 245, "w": 5, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 9.6, "trim": ["s VERIFIED"], "proof_bytes": 11994223}
+{"i": 250, "w": 34, "p": 2, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 28340}
+{"i": 249, "w": 36, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 5.9, "trim": ["s VERIFIED"], "proof_bytes": 6436724}
+{"i": 247, "w": 49, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 252, "w": 47, "p": 3, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 3.2, "trim": ["s VERIFIED"], "proof_bytes": 4258150}
+{"i": 251, "w": 27, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 253, "w": 51, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 254, "w": 36, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 256, "w": 38, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 255, "w": 52, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 4.2, "trim": ["s VERIFIED"], "proof_bytes": 5153018}
+{"i": 259, "w": 44, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 225996}
+{"i": 257, "w": 57, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 258, "w": 13, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 260, "w": 8, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 261, "w": 11, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 262, "w": 31, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 264, "w": 53, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.2, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 263, "w": 6, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 267, "w": 32, "p": 0, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 1.7, "trim": ["s VERIFIED"], "proof_bytes": 1198511}
+{"i": 268, "w": 20, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 265, "w": 18, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 266, "w": 22, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 271, "w": 45, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 2.5, "trim": ["s VERIFIED"], "proof_bytes": 4199985}
+{"i": 269, "w": 6, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 270, "w": 43, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 274, "w": 12, "p": 2, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 0.8, "trim": ["s VERIFIED"], "proof_bytes": 726048}
+{"i": 272, "w": 22, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 273, "w": 20, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 276, "w": 56, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 5.6, "trim": ["s VERIFIED"], "proof_bytes": 5032924}
+{"i": 275, "w": 19, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 278, "w": 35, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 280, "w": 48, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 226000}
+{"i": 281, "w": 43, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 277, "w": 47, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 283, "w": 56, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 284, "w": 34, "p": 2, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 1.1, "trim": ["s VERIFIED"], "proof_bytes": 1051536}
+{"i": 279, "w": 54, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 7.3, "trim": ["s VERIFIED"], "proof_bytes": 10292981}
+{"i": 286, "w": 5, "p": 2, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 282, "w": 22, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 288, "w": 54, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 285, "w": 55, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 287, "w": 2, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 289, "w": 2, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 290, "w": 55, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 291, "w": 19, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 292, "w": 37, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 293, "w": 13, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 8.0, "trim": ["s VERIFIED"], "proof_bytes": 17870027}
+{"i": 294, "w": 40, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 295, "w": 19, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 297, "w": 52, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 4.5, "trim": ["s VERIFIED"], "proof_bytes": 5519220}
+{"i": 296, "w": 57, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 7.9, "trim": ["s VERIFIED"], "proof_bytes": 10231628}
+{"i": 298, "w": 25, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 299, "w": 45, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 301, "w": 34, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 225996}
+{"i": 302, "w": 7, "p": 2, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 1.2, "trim": ["s VERIFIED"], "proof_bytes": 857211}
+{"i": 300, "w": 30, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 305, "w": 39, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 304, "w": 55, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 4.3, "trim": ["s VERIFIED"], "proof_bytes": 6341617}
+{"i": 303, "w": 28, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 306, "w": 8, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 309, "w": 32, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 226000}
+{"i": 307, "w": 52, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 308, "w": 41, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 7.9, "trim": ["s VERIFIED"], "proof_bytes": 10011341}
+{"i": 310, "w": 27, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 311, "w": 34, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 312, "w": 26, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 315, "w": 36, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.2, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 313, "w": 40, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 314, "w": 26, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 316, "w": 39, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 6.2, "trim": ["s VERIFIED"], "proof_bytes": 7286208}
+{"i": 317, "w": 29, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 318, "w": 15, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 321, "w": 49, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 319, "w": 48, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 322, "w": 49, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 320, "w": 13, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 325, "w": 3, "p": 2, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 326, "w": 24, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 323, "w": 4, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 328, "w": 17, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 324, "w": 16, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 327, "w": 15, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 8.8, "trim": ["s VERIFIED"], "proof_bytes": 16193132}
+{"i": 331, "w": 27, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 329, "w": 9, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 330, "w": 5, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 11.1, "trim": ["s VERIFIED"], "proof_bytes": 15654540}
+{"i": 332, "w": 36, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 333, "w": 26, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 335, "w": 39, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 334, "w": 10, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 336, "w": 6, "p": 0, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 3.7, "trim": ["s VERIFIED"], "proof_bytes": 4008227}
+{"i": 338, "w": 48, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 3.4, "trim": ["s VERIFIED"], "proof_bytes": 4035518}
+{"i": 337, "w": 13, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 7.8, "trim": ["s VERIFIED"], "proof_bytes": 7244743}
+{"i": 339, "w": 22, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 340, "w": 19, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 341, "w": 26, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 342, "w": 39, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 345, "w": 1, "p": 0, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 1.1, "trim": ["s VERIFIED"], "proof_bytes": 717951}
+{"i": 343, "w": 43, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 344, "w": 18, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 348, "w": 27, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 346, "w": 42, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 347, "w": 50, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 349, "w": 13, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 350, "w": 24, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 351, "w": 33, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 352, "w": 18, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 353, "w": 46, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 354, "w": 52, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 355, "w": 10, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 358, "w": 24, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 356, "w": 4, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 357, "w": 39, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 11.5, "trim": ["s VERIFIED"], "proof_bytes": 8805309}
+{"i": 359, "w": 38, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 11.8, "trim": ["s VERIFIED"], "proof_bytes": 9099428}
+{"i": 360, "w": 38, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 361, "w": 42, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 6.5, "trim": ["s VERIFIED"], "proof_bytes": 6767059}
+{"i": 364, "w": 7, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 1.9, "trim": ["s VERIFIED"], "proof_bytes": 1225066}
+{"i": 362, "w": 25, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 363, "w": 10, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 366, "w": 32, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 4.1, "trim": ["s VERIFIED"], "proof_bytes": 4845995}
+{"i": 365, "w": 22, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 367, "w": 57, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 368, "w": 1, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 369, "w": 41, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 370, "w": 2, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 8.3, "trim": ["s VERIFIED"], "proof_bytes": 10569027}
+{"i": 371, "w": 3, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 372, "w": 35, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 375, "w": 44, "p": 3, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 1.3, "trim": ["s VERIFIED"], "proof_bytes": 1180772}
+{"i": 373, "w": 19, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 376, "w": 56, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 6.7, "trim": ["s VERIFIED"], "proof_bytes": 7541126}
+{"i": 374, "w": 52, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 378, "w": 30, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 3.1, "trim": ["s VERIFIED"], "proof_bytes": 3850355}
+{"i": 379, "w": 55, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 377, "w": 5, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 11.3, "trim": ["s VERIFIED"], "proof_bytes": 27663509}
+{"i": 381, "w": 12, "p": 3, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 0.7, "trim": ["s VERIFIED"], "proof_bytes": 1068171}
+{"i": 380, "w": 49, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 383, "w": 3, "p": 3, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 3.4, "trim": ["s VERIFIED"], "proof_bytes": 4010056}
+{"i": 382, "w": 21, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 386, "w": 55, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 384, "w": 29, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 385, "w": 41, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 389, "w": 37, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 4.9, "trim": ["s VERIFIED"], "proof_bytes": 5875057}
+{"i": 390, "w": 46, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 1.0, "trim": ["s VERIFIED"], "proof_bytes": 876290}
+{"i": 387, "w": 50, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 388, "w": 18, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 392, "w": 30, "p": 3, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 1.6, "trim": ["s VERIFIED"], "proof_bytes": 1119488}
+{"i": 391, "w": 23, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 393, "w": 35, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 394, "w": 51, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 395, "w": 12, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 396, "w": 45, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 397, "w": 10, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 400, "w": 35, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 4.0, "trim": ["s VERIFIED"], "proof_bytes": 6804066}
+{"i": 398, "w": 19, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 399, "w": 20, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 402, "w": 21, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 403, "w": 54, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 5.2, "trim": ["s VERIFIED"], "proof_bytes": 6353066}
+{"i": 401, "w": 8, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 9.3, "trim": ["s VERIFIED"], "proof_bytes": 8346315}
+{"i": 405, "w": 35, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 404, "w": 17, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 407, "w": 42, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 6.2, "trim": ["s VERIFIED"], "proof_bytes": 7212267}
+{"i": 409, "w": 17, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 410, "w": 45, "p": 0, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.4, "trim": ["s VERIFIED"], "proof_bytes": 601752}
+{"i": 406, "w": 51, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 408, "w": 41, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 411, "w": 29, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 412, "w": 46, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 413, "w": 2, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 416, "w": 7, "p": 0, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 0.2, "trim": ["s VERIFIED"], "proof_bytes": 616735}
+{"i": 414, "w": 49, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 415, "w": 23, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 417, "w": 17, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 420, "w": 7, "p": 3, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 3.1, "trim": ["s VERIFIED"], "proof_bytes": 4249639}
+{"i": 421, "w": 42, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 418, "w": 11, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 419, "w": 20, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 424, "w": 17, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 423, "w": 34, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 1.2, "trim": ["s VERIFIED"], "proof_bytes": 1062239}
+{"i": 422, "w": 28, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 426, "w": 50, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 7.8, "trim": ["s VERIFIED"], "proof_bytes": 7985745}
+{"i": 428, "w": 31, "p": 0, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 0.5, "trim": ["s VERIFIED"], "proof_bytes": 831595}
+{"i": 425, "w": 4, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 430, "w": 49, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 431, "w": 18, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 427, "w": 30, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 429, "w": 14, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 8.4, "trim": ["s VERIFIED"], "proof_bytes": 8489334}
+{"i": 433, "w": 16, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 0.9, "trim": ["s VERIFIED"], "proof_bytes": 929650}
+{"i": 432, "w": 7, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 436, "w": 10, "p": 3, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 435, "w": 7, "p": 0, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 5.4, "trim": ["s VERIFIED"], "proof_bytes": 5994174}
+{"i": 438, "w": 57, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 434, "w": 20, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 437, "w": 44, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 441, "w": 33, "p": 0, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 2.7, "trim": ["s VERIFIED"], "proof_bytes": 4205159}
+{"i": 442, "w": 26, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 439, "w": 40, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 440, "w": 49, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 445, "w": 56, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 446, "w": 23, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 443, "w": 40, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 5.2, "trim": ["s VERIFIED"], "proof_bytes": 10147529}
+{"i": 448, "w": 22, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 447, "w": 46, "p": 3, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 3.1, "trim": ["s VERIFIED"], "proof_bytes": 4045748}
+{"i": 444, "w": 23, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 449, "w": 7, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 450, "w": 35, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 451, "w": 15, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 454, "w": 33, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 225992}
+{"i": 452, "w": 26, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 456, "w": 12, "p": 0, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 0.4, "trim": ["s VERIFIED"], "proof_bytes": 910696}
+{"i": 455, "w": 36, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 453, "w": 11, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 11.5, "trim": ["s VERIFIED"], "proof_bytes": 15314643}
+{"i": 458, "w": 30, "p": 2, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 27656}
+{"i": 459, "w": 33, "p": 3, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 1.3, "trim": ["s VERIFIED"], "proof_bytes": 1058667}
+{"i": 461, "w": 49, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 3.1, "trim": ["s VERIFIED"], "proof_bytes": 5660007}
+{"i": 457, "w": 54, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 462, "w": 48, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 0.8, "trim": ["s VERIFIED"], "proof_bytes": 816642}
+{"i": 460, "w": 53, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 463, "w": 37, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 464, "w": 21, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 465, "w": 55, "p": 2, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 8.9, "trim": ["s VERIFIED"], "proof_bytes": 7699620}
+{"i": 467, "w": 33, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 2.5, "trim": ["s VERIFIED"], "proof_bytes": 3952409}
+{"i": 468, "w": 5, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 4.7, "trim": ["s VERIFIED"], "proof_bytes": 5160756}
+{"i": 466, "w": 11, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 470, "w": 34, "p": 0, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 3.1, "trim": ["s VERIFIED"], "proof_bytes": 4075900}
+{"i": 469, "w": 57, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 472, "w": 48, "p": 3, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 1.4, "trim": ["s VERIFIED"], "proof_bytes": 1133398}
+{"i": 471, "w": 13, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 6.4, "trim": ["s VERIFIED"], "proof_bytes": 13084834}
+{"i": 473, "w": 23, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 474, "w": 2, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 475, "w": 24, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 477, "w": 3, "p": 0, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 5.8, "trim": ["s VERIFIED"], "proof_bytes": 5668792}
+{"i": 476, "w": 54, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 479, "w": 41, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 4.0, "trim": ["s VERIFIED"], "proof_bytes": 5871419}
+{"i": 481, "w": 38, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 482, "w": 32, "p": 3, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 79850}
+{"i": 478, "w": 57, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 483, "w": 1, "p": 3, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 2.7, "trim": ["s VERIFIED"], "proof_bytes": 3801462}
+{"i": 480, "w": 18, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.1}
+{"i": 484, "w": 50, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 485, "w": 21, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 488, "w": 47, "p": 3, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 30186}
+{"i": 487, "w": 32, "p": 3, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 2.1, "trim": ["s VERIFIED"], "proof_bytes": 3511623}
+{"i": 489, "w": 42, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 486, "w": 22, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 490, "w": 36, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 491, "w": 25, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 494, "w": 6, "p": 1, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 492, "w": 54, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 496, "w": 16, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 1.9, "trim": ["s VERIFIED"], "proof_bytes": 3744300}
+{"i": 497, "w": 41, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 498, "w": 33, "p": 0, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 2.0, "trim": ["s VERIFIED"], "proof_bytes": 3539963}
+{"i": 493, "w": 5, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 495, "w": 4, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 499, "w": 45, "p": 0, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 3.6, "trim": ["s VERIFIED"], "proof_bytes": 5227470}
+{"i": 501, "w": 31, "p": 0, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 1.8, "trim": ["s VERIFIED"], "proof_bytes": 3495629}
+{"i": 502, "w": 3, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 2.4, "trim": ["s VERIFIED"], "proof_bytes": 4249498}
+{"i": 500, "w": 37, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 503, "w": 24, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 504, "w": 25, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 505, "w": 43, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 8.8, "trim": ["s VERIFIED"], "proof_bytes": 11794512}
+{"i": 506, "w": 35, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 507, "w": 56, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 508, "w": 24, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 510, "w": 43, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 7.3, "trim": ["s VERIFIED"], "proof_bytes": 8450101}
+{"i": 509, "w": 53, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 511, "w": 42, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 4.7, "trim": ["s VERIFIED"], "proof_bytes": 12200837}
+{"i": 514, "w": 33, "p": 2, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 0.3, "trim": ["s VERIFIED"], "proof_bytes": 622507}
+{"i": 512, "w": 19, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 513, "w": 9, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 9.5, "trim": ["s VERIFIED"], "proof_bytes": 16927579}
+{"i": 515, "w": 15, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 516, "w": 49, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 517, "w": 23, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 519, "w": 44, "p": 0, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.7, "trim": ["s VERIFIED"], "proof_bytes": 758574}
+{"i": 520, "w": 19, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 518, "w": 51, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 523, "w": 51, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 521, "w": 35, "p": 3, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 5.6, "trim": ["s VERIFIED"], "proof_bytes": 8205365}
+{"i": 524, "w": 36, "p": 1, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 5.3, "trim": ["s VERIFIED"], "proof_bytes": 9145831}
+{"i": 526, "w": 30, "p": 0, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 0.4, "trim": ["s VERIFIED"], "proof_bytes": 792370}
+{"i": 522, "w": 52, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 527, "w": 32, "p": 2, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 0.6, "trim": ["s VERIFIED"], "proof_bytes": 860649}
+{"i": 529, "w": 54, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 528, "w": 47, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 2.3, "trim": ["s VERIFIED"], "proof_bytes": 4318879}
+{"i": 525, "w": 40, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 532, "w": 44, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 0.8, "trim": ["s VERIFIED"], "proof_bytes": 881190}
+{"i": 533, "w": 6, "p": 3, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 1.1, "trim": ["s VERIFIED"], "proof_bytes": 1120450}
+{"i": 534, "w": 19, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 535, "w": 34, "p": 3, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 83633}
+{"i": 530, "w": 9, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 531, "w": 43, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 536, "w": 31, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 537, "w": 36, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 538, "w": 26, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 541, "w": 4, "p": 1, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 542, "w": 47, "p": 0, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.6, "trim": ["s VERIFIED"], "proof_bytes": 707992}
+{"i": 543, "w": 26, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 539, "w": 1, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 540, "w": 47, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 544, "w": 9, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 7.3, "trim": ["s VERIFIED"], "proof_bytes": 21215232}
+{"i": 546, "w": 50, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 3.7, "trim": ["s VERIFIED"], "proof_bytes": 9460258}
+{"i": 545, "w": 25, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 548, "w": 4, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 4.9, "trim": ["s VERIFIED"], "proof_bytes": 9112491}
+{"i": 547, "w": 17, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 549, "w": 31, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 550, "w": 42, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 553, "w": 32, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 0.8, "trim": ["s VERIFIED"], "proof_bytes": 869900}
+{"i": 551, "w": 21, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 555, "w": 6, "p": 2, "q": 3, "k": 4, "natoms": 13, "rc": 20, "sec": 0.6, "trim": ["s VERIFIED"], "proof_bytes": 778897}
+{"i": 556, "w": 3, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 0.5, "trim": ["s VERIFIED"], "proof_bytes": 835676}
+{"i": 552, "w": 22, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 558, "w": 41, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 559, "w": 56, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 554, "w": 21, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 561, "w": 31, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 0.9, "trim": ["s VERIFIED"], "proof_bytes": 1034263}
+{"i": 557, "w": 8, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 563, "w": 1, "p": 0, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 2.5, "trim": ["s VERIFIED"], "proof_bytes": 3609334}
+{"i": 560, "w": 16, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 562, "w": 9, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 6.7, "trim": ["s VERIFIED"], "proof_bytes": 8490858}
+{"i": 564, "w": 10, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 567, "w": 50, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 565, "w": 24, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 569, "w": 38, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 566, "w": 9, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 570, "w": 45, "p": 3, "q": 2, "k": 3, "natoms": 12, "rc": 20, "sec": 3.5, "trim": ["s VERIFIED"], "proof_bytes": 4213416}
+{"i": 568, "w": 43, "p": 0, "q": 2, "k": 5, "natoms": 13, "rc": 20, "sec": 6.4, "trim": ["s VERIFIED"], "proof_bytes": 8669435}
+{"i": 573, "w": 31, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 225996}
+{"i": 574, "w": 45, "p": 3, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29282}
+{"i": 571, "w": 11, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 10.3, "trim": ["s VERIFIED"], "proof_bytes": 10638755}
+{"i": 572, "w": 13, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 577, "w": 31, "p": 3, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 1.5, "trim": ["s VERIFIED"], "proof_bytes": 1213892}
+{"i": 575, "w": 23, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 579, "w": 33, "p": 2, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 28613}
+{"i": 580, "w": 32, "p": 0, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 2.8, "trim": ["s VERIFIED"], "proof_bytes": 3858736}
+{"i": 576, "w": 28, "p": 0, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 578, "w": 54, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 581, "w": 39, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 582, "w": 26, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 584, "w": 30, "p": 0, "q": 2, "k": 3, "natoms": 11, "rc": 20, "sec": 2.7, "trim": ["s VERIFIED"], "proof_bytes": 4588363}
+{"i": 586, "w": 47, "p": 2, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.4, "trim": ["s VERIFIED"], "proof_bytes": 730652}
+{"i": 585, "w": 51, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 3.3, "trim": ["s VERIFIED"], "proof_bytes": 5905022}
+{"i": 588, "w": 9, "p": 2, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 589, "w": 51, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 583, "w": 43, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 591, "w": 48, "p": 2, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.3, "trim": ["s VERIFIED"], "proof_bytes": 565950}
+{"i": 587, "w": 12, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 590, "w": 22, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 592, "w": 2, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 9.6, "trim": ["s VERIFIED"], "proof_bytes": 15275616}
+{"i": 593, "w": 28, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 594, "w": 18, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 595, "w": 8, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 596, "w": 15, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 5.8, "trim": ["s VERIFIED"], "proof_bytes": 17572541}
+{"i": 599, "w": 46, "p": 0, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 2.6, "trim": ["s VERIFIED"], "proof_bytes": 4763660}
+{"i": 597, "w": 3, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 598, "w": 47, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 600, "w": 23, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 601, "w": 38, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 603, "w": 6, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 0.6, "trim": ["s VERIFIED"], "proof_bytes": 1091977}
+{"i": 602, "w": 29, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 11.1, "trim": ["s VERIFIED"], "proof_bytes": 19232103}
+{"i": 604, "w": 25, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 605, "w": 5, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 606, "w": 27, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 609, "w": 46, "p": 2, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.7, "trim": ["s VERIFIED"], "proof_bytes": 777563}
+{"i": 607, "w": 27, "p": 2, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 611, "w": 32, "p": 2, "q": 0, "k": 3, "natoms": 13, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 27621}
+{"i": 608, "w": 41, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 610, "w": 53, "p": 0, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 5.1, "trim": ["s VERIFIED"], "proof_bytes": 9907137}
+{"i": 612, "w": 54, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 613, "w": 55, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 615, "w": 31, "p": 2, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 0.4, "trim": ["s VERIFIED"], "proof_bytes": 1028637}
+{"i": 617, "w": 25, "p": 3, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 614, "w": 29, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 619, "w": 56, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 3.5, "trim": ["s VERIFIED"], "proof_bytes": 10547715}
+{"i": 616, "w": 19, "p": 3, "q": 1, "k": 5, "natoms": 13, "rc": 0, "sec": 12.0}
+{"i": 621, "w": 52, "p": 2, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 622, "w": 46, "p": 0, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.3, "trim": ["s VERIFIED"], "proof_bytes": 622904}
+{"i": 618, "w": 8, "p": 1, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 9.9, "trim": ["s VERIFIED"], "proof_bytes": 34107470}
+{"i": 620, "w": 27, "p": 2, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 9.9, "trim": ["s VERIFIED"], "proof_bytes": 13542250}
+{"i": 625, "w": 45, "p": 2, "q": 0, "k": 4, "natoms": 14, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 81925}
+{"i": 623, "w": 28, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 624, "w": 44, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 626, "w": 5, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 20, "sec": 6.3, "trim": ["s VERIFIED"], "proof_bytes": 12240473}
+{"i": 629, "w": 45, "p": 2, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.3, "trim": ["s VERIFIED"], "proof_bytes": 580204}
+{"i": 628, "w": 2, "p": 0, "q": 2, "k": 5, "natoms": 14, "rc": 20, "sec": 6.9, "trim": ["s VERIFIED"], "proof_bytes": 13038776}
+{"i": 627, "w": 28, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 632, "w": 7, "p": 3, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 633, "w": 30, "p": 2, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 0.5, "trim": ["s VERIFIED"], "proof_bytes": 855453}
+{"i": 634, "w": 8, "p": 1, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 635, "w": 47, "p": 0, "q": 2, "k": 4, "natoms": 13, "rc": 20, "sec": 1.2, "trim": ["s VERIFIED"], "proof_bytes": 3750631}
+{"i": 636, "w": 39, "p": 1, "q": 0, "k": 5, "natoms": 15, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 29940}
+{"i": 637, "w": 44, "p": 2, "q": 3, "k": 3, "natoms": 11, "rc": 20, "sec": 0.3, "trim": ["s VERIFIED"], "proof_bytes": 607064}
+{"i": 630, "w": 34, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 631, "w": 33, "p": 0, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 638, "w": 18, "p": 0, "q": 3, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 639, "w": 38, "p": 2, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 641, "w": 1, "p": 1, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 642, "w": 47, "p": 1, "q": 3, "k": 5, "natoms": 13, "rc": 20, "sec": 0.6, "trim": ["s VERIFIED"], "proof_bytes": 886647}
+{"i": 644, "w": 14, "p": 2, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 645, "w": 2, "p": 3, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 646, "w": 13, "p": 2, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.0, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 647, "w": 15, "p": 1, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 640, "w": 57, "p": 3, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 649, "w": 12, "p": 3, "q": 0, "k": 1, "natoms": 10, "rc": 20, "sec": 0.1, "trim": ["s VERIFIED"], "proof_bytes": 5734}
+{"i": 650, "w": 3, "p": 0, "q": 3, "k": 3, "natoms": 12, "rc": 20, "sec": 0.3, "trim": ["s VERIFIED"], "proof_bytes": 613173}
+{"i": 643, "w": 15, "p": 3, "q": 1, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}
+{"i": 648, "w": 53, "p": 1, "q": 2, "k": 5, "natoms": 14, "rc": 0, "sec": 12.0}

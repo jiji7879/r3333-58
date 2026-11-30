@@ -1,0 +1,148 @@
+{
+ "direction": "d4 independent audit of the certified state",
+ "tools": {
+  "drat_trim_src_sha256": "d834b649f437e091597f5347f259b9f681087f89ca0844d0cee250a1a1a0c2ee",
+  "kissat": "4.0.4 (repo build .ultramath/smx2gikpr/m7/bin/kissat)",
+  "cadical": "2.1.2 (/opt/lean/bin/cadical)"
+ },
+ "cuts": {
+  "n": 378,
+  "verified": 378,
+  "solver": "cadical 2.1.2",
+  "cap_s": 10,
+  "wall_s": 121.3,
+  "statement": "row.cnf |= each of the 378 length-5 pentagon cuts"
+ },
+ "cases18": {
+  "n": 18,
+  "formula_hash_matches": 18,
+  "retained_proof_hash_matches": 18,
+  "drat_trim_verified": 18,
+  "fresh_kissat_resolves": [
+   1089,
+   1092,
+   1093,
+   1094,
+   1095,
+   1096,
+   1097,
+   1100,
+   1102,
+   1103,
+   1106
+  ],
+  "fresh_attempts": 14,
+  "fresh_cap_s": 500,
+  "cadical_2_1_2_note": "cadical 2.1.2 did not close row+47 units, row+43 indicators or row+15 no-good in 330 s; kissat does"
+ },
+ "coverage": {
+  "cases": 125248,
+  "shapes": {
+   "555": 11264,
+   "455": 92160,
+   "545": 10912,
+   "554": 10912
+  },
+  "hard": 8128,
+  "hard_by_shape": {
+   "555": 1024,
+   "455": 5120,
+   "545": 992,
+   "554": 992
+  },
+  "A_nodes": 30,
+  "A_cases": 30720,
+  "AC_nodes": 250,
+  "AC_cases": 9705,
+  "AC_disjoint_A": 0,
+  "union_equals_recorded": true,
+  "recorded_total": 40425,
+  "no_good_coverage": [
+   1100
+  ]
+ },
+ "caps": {
+  "components": 651,
+  "attempted": 651,
+  "verified": 335,
+  "open_at_12s": 316,
+  "sat_found": 0,
+  "by_k_n": {
+   "(k=1,n=10)": [
+    15,
+    15
+   ],
+   "(k=3,n=11)": [
+    20,
+    20
+   ],
+   "(k=3,n=12)": [
+    20,
+    20
+   ],
+   "(k=3,n=13)": [
+    10,
+    10
+   ],
+   "(k=4,n=13)": [
+    20,
+    20
+   ],
+   "(k=4,n=14)": [
+    10,
+    10
+   ],
+   "(k=5,n=13)": [
+    63,
+    106
+   ],
+   "(k=5,n=14)": [
+    72,
+    345
+   ],
+   "(k=5,n=15)": [
+    105,
+    105
+   ]
+  },
+  "statement": "edgeonly.cnf (= row.cnf + 378 cuts) |= at-most-k(atoms) for the cap components",
+  "note": "a cap check is not RUP: unit propagation refutes only 3/30,10/30,15/30,17/30 of sampled (k+1)-atom subsets on 4 components"
+ },
+ "read_not_established": {
+  "ac_transfer": "3,594 AC-only cases of the 62,366 total rest on cap entailment; 335/651 verified here, 316 open",
+  "rup_58754": "no per-case certificate or case-id list for the 58,754 RUP layer found in the repo; total is quoted from the owner triage",
+  "certified_floor": "58,754 (imported) + 18 (verified here) = 58,772; 62,366 is not fully machine-checked"
+ },
+ "case1100_three_forms": {
+  "source": ".ultramath/smx2ohdb1/m2/logs/cases_single_052938.json",
+  "checks": [
+   {
+    "tag": "1100_47",
+    "units": 47,
+    "rc": 20,
+    "sec": 79.67,
+    "trim": [
+     "s VERIFIED"
+    ]
+   },
+   {
+    "tag": "1100_43",
+    "units": 43,
+    "rc": 20,
+    "sec": 74.98,
+    "trim": [
+     "s VERIFIED"
+    ]
+   },
+   {
+    "tag": "1100_15",
+    "units": 15,
+    "rc": 20,
+    "sec": 77.45,
+    "trim": [
+     "s VERIFIED"
+    ]
+   }
+  ]
+ }
+}

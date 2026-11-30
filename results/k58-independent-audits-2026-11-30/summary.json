@@ -1,0 +1,34 @@
+{
+  "m2": {
+    "formula_hashes_and_retained_proofs_verified": 18,
+    "pentagon_cuts_verified": 378,
+    "coverage": {"cases": 125248, "hard": 8128, "A": 30720, "AC": 9705, "union": 40425},
+    "direct_cap_entailments_verified": 335,
+    "direct_cap_entailments_open": 316
+  },
+  "cap_bridge": {
+    "lean_axioms": ["propext", "Classical.choice", "Quot.sound"],
+    "all_651_counters_exact": true,
+    "admitted_k_subsets": 1177447,
+    "rejected_k_plus_one_subsets": 1813541,
+    "certified_floor_reduction_adopted": false
+  },
+  "m5": {
+    "outcome": "UNRESOLVED",
+    "new_exclusions": 0,
+    "timeouts_treated_as_evidence": false,
+    "fresh_case1089_promoted_to_retained_certificate": false
+  },
+  "N1_16": {
+    "vertices": 16,
+    "internal_edges_checked": 120,
+    "degree_0_2_3_all_equal_5": true,
+    "monochromatic_triangles": 0,
+    "member_omits_root_in_N1_16": true,
+    "independently_repaired": true
+  },
+  "RUP_ledger": {"cases": 58754, "other_cases": 66494, "total": 125248, "all_24301_direct_proofs_included": true},
+  "current_totals": {"exclusions": 65741, "effective_remaining": 28787, "hard_parents": 8110},
+  "new_exclusions": 0,
+  "row_or_Ramsey_claim": false
+}

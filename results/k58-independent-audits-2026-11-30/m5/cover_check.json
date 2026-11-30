@@ -1,0 +1,32 @@
+{
+ "unsat_A_nodes": 30,
+ "unsat_AC_nodes": 250,
+ "A_node_class0_sizes": {
+  "4": 30,
+  "5": 0
+ },
+ "AC_node_sizes": [
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   5
+  ]
+ ],
+ "a_level_certified_cases": 30720,
+ "ac_level_certified_cases": 9705,
+ "total_covered_cases": 40425,
+ "layers_intersect": 0,
+ "closed18_in_union": [],
+ "claimed": {
+  "a": 30720,
+  "ac": 9705,
+  "total": 40425
+ }
+}

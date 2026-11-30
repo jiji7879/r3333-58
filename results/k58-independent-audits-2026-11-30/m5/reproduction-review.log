@@ -1,0 +1,82 @@
+== 1. row structure + case space (125,248 / 8,128 hard / block ranges)
+{
+ "row_vars": 17847,
+ "row_clauses": 169339,
+ "positive_edge_units": 272,
+ "negative_units": 41,
+ "clause_census": {
+  "quad": 11529,
+  "binary": 23798,
+  "ternary": 133686,
+  "unit": 313,
+  "long72": 13
+ },
+ "root_edges_pinned": true,
+ "class0_edges": 105,
+ "class0_all_pinned": true,
+ "class0_colour_counts": {
+  "1": 35,
+  "2": 35,
+  "3": 35
+ },
+ "class0_has_colour0": false,
+ "N1_16": [
+  1,
+  3,
+  6,
+  7,
+  12,
+  30,
+  31,
+  32,
+  33,
+  34,
+  44,
+  45,
+  46,
+  47,
+  48
+ ],
+ "N1_16_size": 15,
+ "N1_16_edges_all_pinned": true,
+ "N1_16_colours_used": [
+  0,
+  2,
+  3
+ ],
+ "16_colour1_nbrs": [
+  0,
+  1,
+  3,
+  6,
+  7,
+  12,
+  30,
+  31,
+  32,
+  33,
+  34,
+  44,
+  45,
+  46,
+== 2. the 18 closed formulas rebuilt from row.cnf (expect 18/18 twice)
+formulas matching: 18 / 18
+units matching: 18 / 18
+all hard: True
+== 3. A / AC coverage recomputed from the node ids (expect 30720 / 9705 / 40425, exact-pin rule)
+ ],
+ "a_level_certified_cases": 30720,
+ "ac_level_certified_cases": 9705,
+ "total_covered_cases": 40425,
+ "layers_intersect": 0,
+ "closed18_in_union": [],
+ "claimed": {
+  "a": 30720,
+  "ac": 9705,
+  "total": 40425
+ }
+}
+== 4. the 15-literal no-good coverages (expect 1 / 63 / 63 / 3008)
+{'full15': 1, 'drop_class2': 63, 'drop_class3': 63, 'class0_only': 3008}
+== 5. optional: refute case 1089 afresh with both solvers (about 5 minutes)
+== 6. optional: a witness sweep over hard parents (about 12 minutes for 8 cases)
