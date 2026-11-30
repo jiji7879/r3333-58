@@ -1,0 +1,31 @@
+{
+  "verified_nodes": 81,
+  "original_cnf_hash_matches": 81,
+  "exact_literal_containment_coverages_recomputed": 81,
+  "coverage_cases": 4509,
+  "preexisting_union": 62573,
+  "preexisting_parts": {
+    "rup": 58754,
+    "ac": 40425,
+    "direct_row18": 18,
+    "bare_core": 222,
+    "extra_no_good_cases": 2
+  },
+  "bare_core_new_beyond_rup_ac_r18": 205,
+  "new_exclusions": 3168,
+  "new_by_shape": {
+    "545": 1495,
+    "555": 1409,
+    "455": 264
+  },
+  "new_hard_parents": 0,
+  "combined_exclusions": 65741,
+  "effective_cases_remaining": 28787,
+  "hard_parents_remaining": 8110,
+  "reported_open_difference": -78,
+  "reported_open_already_covered_by_bare_or_no_good": 73,
+  "reported_open_in_rup": 5,
+  "propagation_conflicts_superset": 62630,
+  "rup_is_subset_of_propagation_conflicts": true,
+  "cases_with_witness_node": 3168
+}

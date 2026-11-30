@@ -46,5 +46,13 @@
   "rerun_seconds": 268.741,
   "records": ".ultramath/smx2ohdb1/m8/audit/pure_core/records.jsonl",
   "no_goods": ".ultramath/smx2ohdb1/m8/audit/no_goods",
+  "subsequent_pin_node_layer": {
+    "verified_nodes": 81,
+    "new_exclusions": 3168,
+    "total_exclusions": 65741,
+    "effective_cases_remaining": 28787,
+    "hard_parents_remaining": 8110,
+    "artifact": "results/k58-pin-node-closures-2026-11-30/README.md"
+  },
   "no_row_or_ramsey_claim": true
 }

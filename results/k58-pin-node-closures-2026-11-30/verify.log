@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "nodes": 81,
+  "cnf_hashes_and_coverages": 81,
+  "preexisting_union": 62573,
+  "new_exclusions": 3168,
+  "combined_exclusions": 65741,
+  "effective_remaining": 28787,
+  "hard_parents_remaining": 8110,
+  "new_by_shape": {
+    "545": 1495,
+    "555": 1409,
+    "455": 264
+  }
+}

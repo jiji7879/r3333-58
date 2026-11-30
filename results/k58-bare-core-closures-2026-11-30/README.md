@@ -48,7 +48,7 @@ Case 7 is already one of the 222 bare-core refutations, but the other two were n
 previous layer. Appending their larger case unit sets preserves UNSAT, so **two more exclusions** are
 obtained from the same proof.
 
-## Updated state
+## State immediately after this bare-core audit
 
 - New bare-core-only cases: **205**
 - Additional cases covered by the no-good: **2**
@@ -56,6 +56,13 @@ obtained from the same proof.
 - Listed exclusions including all earlier layers: **62,573**
 - Effective cases remaining: **62,675**
 - Hard parents remaining: **8,110**
+
+## Subsequent certified state
+
+A separate 81-node pin-node audit adds **3,168** further exclusions after exact subtraction of this
+audit and every earlier layer. The resulting current totals are **65,741 listed exclusions**,
+**28,787 effective cases remaining**, and **8,110 open hard parents**. See
+[the pin-node closure audit](results/k58-pin-node-closures-2026-11-30/README.md).
 
 No row/profile/cover/Lemma L or Ramsey-bound conclusion follows: these are individual case refutations,
 not a proof that the whole row is UNSAT. The extra constraints in the complete `row.cnf` (including its
