@@ -1,0 +1,57 @@
+== 22? cases 0..299 on the bare core (222 expected UNSAT, all drat-trim VERIFIED)
+  256,
+  259,
+  269,
+  288,
+  289,
+  290,
+  292,
+  293,
+  294,
+  296,
+  297,
+  299
+ ],
+ "unverified": [],
+ "range": [
+  0,
+  299
+ ]
+}
+rebuild: 18 all match: True
+== prune to the bounded retention set and cross-check the AC coverage list
+{
+ "records": 300,
+ "proved_and_drat_vertical": 222,
+ "proofs_retained": [
+  "case122.drat.gz",
+  "case124.drat.gz",
+  "case127.drat.gz",
+  "case157.drat.gz",
+  "case159.drat.gz",
+  "case208.drat.gz",
+  "case214.drat.gz",
+  "case218.drat.gz",
+  "case222.drat.gz",
+  "case223.drat.gz",
+  "case250.drat.gz",
+  "case255.drat.gz",
+  "case285.drat.gz",
+  "case286.drat.gz",
+  "case287.drat.gz",
+  "case63.drat.gz",
+  "case86.drat.gz",
+  "case90.drat.gz",
+  "case94.drat.gz",
+  "case95.drat.gz"
+ ],
+ "proofs_deleted_regenerable": 202,
+ "retained_bytes": 70556,
+ "ac_covered_size": 40425,
+ "proved_inside_ac_covered": [],
+ "proved_not_in_ac_covered": 222
+}
+== re-check the retained proofs from scratch
+retained proofs re-checked: 20 all ok: True
+== rebuild the 13-literal case-7 no-good (byte-identical expected)
+{"index": 7, "status": "no-good", "no_good_size": 13, "no_good_literals": [726, 1146, 2126, 3402, 3406, 3410, 3414, 3418, 3438, 3446, 3458, 3462, 3466], "formula_sha256": "98a82ad00d4448427d1c70b0f39e59af23d697d1a1af4a1f433859bc9b035e04", "proof_sha256": "42462ee12c7089f0fee188faf9d32b1f566fda2d93ba23f0d652c54e506cdb88", "proof_bytes": 1828142, "drat_verified": true, "coverage": 3, "covered_first"

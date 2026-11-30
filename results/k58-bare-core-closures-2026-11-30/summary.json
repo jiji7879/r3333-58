@@ -1,0 +1,50 @@
+{
+  "pure_core_sha256": "b73ed403e0b2ff9079b27af0430374083229a3fa87f7bd0f35112922d3840cb5",
+  "pure_core_clauses": 135308,
+  "cases_attempted": 300,
+  "pure_core_unsat_proofs_verified": 222,
+  "overlap_with_existing_RUP": 17,
+  "overlap_with_AC": 0,
+  "overlap_with_previous_18_closures": 0,
+  "additional_bare_core_exclusions": 205,
+  "no_good": {
+    "literals": 13,
+    "literals_list": [
+      726,
+      1146,
+      2126,
+      3402,
+      3406,
+      3410,
+      3414,
+      3418,
+      3438,
+      3446,
+      3458,
+      3462,
+      3466
+    ],
+    "formula_sha256": "98a82ad00d4448427d1c70b0f39e59af23d697d1a1af4a1f433859bc9b035e04",
+    "proof_sha256": "42462ee12c7089f0fee188faf9d32b1f566fda2d93ba23f0d652c54e506cdb88",
+    "coverage_cases": [
+      7,
+      13319,
+      63495
+    ],
+    "additional_exclusions_beyond_222": 2
+  },
+  "total_new_exclusions": 207,
+  "all_previous_exclusions": 62366,
+  "total_exclusions": 62573,
+  "effective_cases_remaining": 62675,
+  "hard_parents_remaining": 8110,
+  "historical_formula_rebuilds_matched": 18,
+  "formula_hash_mismatches": 0,
+  "unit_hash_mismatches": 0,
+  "proof_hash_mismatches": 0,
+  "retained_proofs_reverified": 20,
+  "rerun_seconds": 268.741,
+  "records": ".ultramath/smx2ohdb1/m8/audit/pure_core/records.jsonl",
+  "no_goods": ".ultramath/smx2ohdb1/m8/audit/no_goods",
+  "no_row_or_ramsey_claim": true
+}
