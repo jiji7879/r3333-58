@@ -43,12 +43,12 @@ supplied trimmed certificate, reproduced byte-for-byte. See `verify-all-compleme
 This is the same single parent as below, not a second exclusion. Its significance is that the earlier
 catalogue-completeness premise is no longer needed.
 
-**Catalogue update.** The catalogue premise used by this earlier route has now been independently
-proved: exhaustive nauty enumeration finds 388 triangle-free 5-regular graphs, of which exactly one
-admits a triangle-free two-colouring of its complement, with 72 splits and exactly the two supplied
-$K_{16}$ isomorphism classes. See [the placement census audit](results/k58-placement-census-2026-11-30/README.md). This is a proof only
-for $K_{16}$: earlier $K_{14}$ and $K_{15}$ counterexamples have both been **retracted** after direct
-isomorphism checks. Their completeness is now undetermined.
+**Catalogue update.** The $K_{16}$ catalogue premise used by this earlier route was independently
+proved in the [placement census audit](results/k58-placement-census-2026-11-30/README.md). A separate
+new graph enumeration now also proves the supplied $K_{14}$ and $K_{15}$ catalogues complete. See
+[the complete-catalogue audit](results/k58-catalogue-completeness-2026-11-30/README.md).
+The earlier alleged $K_{14}$ and $K_{15}$ counterexamples remain **retracted** after direct
+isomorphism checks.
 
 ## Earlier independent check: 144-placement closure (catalogue premise)
 
@@ -114,5 +114,6 @@ semantic combination of proof layers, not one combined DRAT file. See [the 18-ca
 [the 81-node closure audit](results/k58-pin-node-closures-2026-11-30/README.md), whose 3,168 new
 exclusions were computed against the exact 62,573-case old union.
 
-The nearest open problems are the other hard parents, exact $K_{14}$ and $K_{15}$ catalogues, and
-proofs that scale across cases. No row, profile, cover, Lemma L, or Ramsey-bound conclusion follows.
+The nearest open problems are the other hard parents and proofs that scale across cases. The
+$K_{14}$ and $K_{15}$ catalogues are now proved complete by the independent audit above. No row,
+profile, cover, Lemma L, or Ramsey-bound conclusion follows.

@@ -1,0 +1,91 @@
+{
+  "k14": {
+    "candidate_graphs": 12346891,
+    "geng_counts": {
+      "geng_0.g6": 2732221,
+      "geng_1.g6": 3310154,
+      "geng_2.g6": 2921969,
+      "geng_3.g6": 3382547
+    },
+    "colourings": 1562,
+    "classes": 115,
+    "catalogue_entries": 115,
+    "catalogue_classes": 115,
+    "catalogue_entries_pairwise_noniso": true,
+    "catalogue_missing_from_enumeration": 0,
+    "enumeration_classes_not_in_catalogue": 0,
+    "catalogue_sha256": "a382592c186494d50b402a276106eb19e7d2bee2701000ca7ac967f158e59f0c",
+    "all_witness_maps_verified": true
+  },
+  "k15": {
+    "candidate_graphs": 1021416,
+    "geng_counts": [
+      1021416
+    ],
+    "colourings": 72,
+    "classes": 2,
+    "catalogue_entries": 2,
+    "catalogue_classes": 2,
+    "catalogue_entries_pairwise_noniso": true,
+    "catalogue_missing_from_enumeration": 0,
+    "enumeration_classes_not_in_catalogue": 0,
+    "catalogue_sha256": "61b13ee805f60ee76d235fd95b2f2226623d58a52b8ca707b78d4b7fefde56ce",
+    "all_witness_maps_verified": null
+  },
+  "k16": {
+    "candidate_graphs": 388,
+    "geng_counts": [
+      388
+    ],
+    "colourings": 72,
+    "classes": 2,
+    "catalogue_entries": 2,
+    "catalogue_classes": 2,
+    "catalogue_entries_pairwise_noniso": true,
+    "catalogue_missing_from_enumeration": 0,
+    "enumeration_classes_not_in_catalogue": 0,
+    "catalogue_sha256": "ee0fdde251382ee572a929ad105d8f5aba25b3b76f7af069926c597a1377a548",
+    "all_witness_maps_verified": null
+  },
+  "k14_k15_consistency": {
+    "supplied_entry23_witness_verified": true,
+    "deletions_checked": 30,
+    "deletions_all_isomorphic_to_a_k14_entry": true,
+    "deletion_maps_edge_verified": true,
+    "deletion_targets": [
+      22,
+      23,
+      39
+    ],
+    "k14_entries_pairwise_noniso": true
+  },
+  "case64985": {
+    "total_listed_cases": 125248,
+    "cases_by_shape": {
+      "555": 11264,
+      "455": 92160,
+      "545": 10912,
+      "554": 10912
+    },
+    "case1100_formula_sha256_matches_certificate": true,
+    "shape": "455",
+    "raw_placements": 12,
+    "valid_placements": 12,
+    "raw_bijection_maps": 144,
+    "twin_group_order": 12,
+    "twin_orbits": 1,
+    "pinned_pairs_inside_W": 50
+  },
+  "geng_triangle_free_counts": {
+    "n13": 20797002,
+    "n14": 467871369,
+    "oeis_A006785": {
+      "13": 20797002,
+      "14": 467871369,
+      "15": 14232552452
+    },
+    "n13_matches_oeis": true,
+    "n14_matches_oeis": true,
+    "source": "https://oeis.org/A006785/b006785.txt"
+  }
+}

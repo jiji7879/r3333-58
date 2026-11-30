@@ -1,0 +1,460 @@
+{
+  "n": 14,
+  "graphs_with_solutions": 66,
+  "checked_with_solutions": 66,
+  "total_colourings_checked": 1562,
+  "checked_zero": 8,
+  "skipped": [],
+  "all_agree": true,
+  "detail": {
+    "checked_with_solutions": [
+      {
+        "graph": "M?AAD?suCsHK^?Fo?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?AAD@OLfo@{VOig?",
+        "c_count": 16,
+        "sat_count": 16,
+        "agree": true
+      },
+      {
+        "graph": "M?AAD@OZCsBwJgBw?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?AADBOebWBwBwJg?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?AADBOebw@{FoJg?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?AAD`gBolN_m_N_?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?AAD`gBol^?^?m_?",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      },
+      {
+        "graph": "M?AAFBOZ?yDsm_N_?",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      },
+      {
+        "graph": "M?AAFBOZ?yROIgN_?",
+        "c_count": 32,
+        "sat_count": 32,
+        "agree": true
+      },
+      {
+        "graph": "M?AAFBOZ?yROJgN_?",
+        "c_count": 16,
+        "sat_count": 16,
+        "agree": true
+      },
+      {
+        "graph": "M?AAFBOZDsBwJgBw?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?AAFBOZDsBwN_Jg?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?AAFBO^?}VOJgN_?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?AAFBO^?}VOJg}??",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaGZ@YRODg}??",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaIHW{TG^?\\G?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaQFbgTGJWZG?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaQFbgTGJW}??",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaQFdQN_JWZG?",
+        "c_count": 10,
+        "sat_count": 10,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaQFdQN_JW}??",
+        "c_count": 40,
+        "sat_count": 40,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaQVF_TGJWBq?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaQiPYBo^?ZG?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaQiPYBo}?ZG?",
+        "c_count": 18,
+        "sat_count": 18,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAaYFf_TG^?Bq?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAagDksDg^?}??",
+        "c_count": 12,
+        "sat_count": 12,
+        "agree": true
+      },
+      {
+        "graph": "M?ABAagZ@YAse_}??",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      },
+      {
+        "graph": "M?ABCfGF`h^?ZO^??",
+        "c_count": 18,
+        "sat_count": 18,
+        "agree": true
+      },
+      {
+        "graph": "M?ABCfGFbQEc^?}??",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?AEB?oeQXFo^?Fo?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoLfoN_BwFo?",
+        "c_count": 16,
+        "sat_count": 16,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoZ?u^?BwN_?",
+        "c_count": 32,
+        "sat_count": 32,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoZ@k@ku?Eo?",
+        "c_count": 256,
+        "sat_count": 256,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoZ@k@ku?Fo?",
+        "c_count": 128,
+        "sat_count": 128,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoZ@kBW}?Bw?",
+        "c_count": 64,
+        "sat_count": 64,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoZ@k^?FoBw?",
+        "c_count": 32,
+        "sat_count": 32,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoZFo@{FoN_?",
+        "c_count": 16,
+        "sat_count": 16,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoeQXEo^?Fo?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAoeQXFo^?Fo?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAou@kN_BwFo?",
+        "c_count": 32,
+        "sat_count": 32,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAouBWBWN_Bw?",
+        "c_count": 64,
+        "sat_count": 64,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAouBWBwN_Bw?",
+        "c_count": 32,
+        "sat_count": 32,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAouBWEoFoBw?",
+        "c_count": 64,
+        "sat_count": 64,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAouBw@{N_Fo?",
+        "c_count": 16,
+        "sat_count": 16,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBAo}?^N_FoN_?",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBBWDo}FoyC^??",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBBoZ?u^?N_Bw?",
+        "c_count": 16,
+        "sat_count": 16,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBBoZFoFoFoBw?",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      },
+      {
+        "graph": "M?AEBBo}Bw@{FoN_?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?AEFBo}BwFoFoBw?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?`@?b_NAsQoBwos?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?`@?boNAs@{oshQ?",
+        "c_count": 144,
+        "sat_count": 144,
+        "agree": true
+      },
+      {
+        "graph": "M?`@?boNAsSgBwos?",
+        "c_count": 64,
+        "sat_count": 64,
+        "agree": true
+      },
+      {
+        "graph": "M?`@?boNAsSgooBw?",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      },
+      {
+        "graph": "M?`@C`WhKk@w]?Qs?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?`@C`oJQUF_`gs_?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?`@C`oJQUF_`gsc?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?`@Cb_d`wJOBwYS?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?`@E`gJQsU_dgck?",
+        "c_count": 12,
+        "sat_count": 12,
+        "agree": true
+      },
+      {
+        "graph": "M?`@F?kQcKBwsglC?",
+        "c_count": 120,
+        "sat_count": 120,
+        "agree": true
+      },
+      {
+        "graph": "M?`@F?kQckBwsglC?",
+        "c_count": 120,
+        "sat_count": 120,
+        "agree": true
+      },
+      {
+        "graph": "M?`@F@gBpwYOd_Dw?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?`@F@gBpwYOdgDw?",
+        "c_count": 4,
+        "sat_count": 4,
+        "agree": true
+      },
+      {
+        "graph": "M?`D@PO{@XJOdO@{?",
+        "c_count": 12,
+        "sat_count": 12,
+        "agree": true
+      },
+      {
+        "graph": "M?`D@PO{@XJOdO`X?",
+        "c_count": 2,
+        "sat_count": 2,
+        "agree": true
+      },
+      {
+        "graph": "M?`DA`g`^_DgF_Uc?",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      },
+      {
+        "graph": "M?`DAboUdIF_Bo?N_",
+        "c_count": 8,
+        "sat_count": 8,
+        "agree": true
+      }
+    ],
+    "checked_zero": [
+      {
+        "graph": "M??CFBOB_yN?z?@x?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "M??CAA_FF?bW^?@y?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "M??ED@OM@wBWjGx@?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "M??CFBOB`oL_Fo{C?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "M?AAD?W[?Jawi_YB?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "M??CE?oQH[Ein?V_?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "M??CAA_w@aBgN_Rg?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "M???FB_eFGBoXcEq?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      }
+    ],
+    "skipped": []
+  }
+}

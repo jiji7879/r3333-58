@@ -1,0 +1,123 @@
+{
+  "member": "m3",
+  "swarm": "smx2ohdb1",
+  "direction": "C: independent second method for K14/K15/K16 completeness",
+  "results": {
+    "k14": {
+      "candidate_graphs": 12346891,
+      "geng_counts": {
+        "geng_0.g6": 2732221,
+        "geng_1.g6": 3310154,
+        "geng_2.g6": 2921969,
+        "geng_3.g6": 3382547
+      },
+      "colourings": 1562,
+      "classes": 115,
+      "catalogue_entries": 115,
+      "catalogue_classes": 115,
+      "catalogue_entries_pairwise_noniso": true,
+      "catalogue_missing_from_enumeration": 0,
+      "enumeration_classes_not_in_catalogue": 0,
+      "catalogue_sha256": "a382592c186494d50b402a276106eb19e7d2bee2701000ca7ac967f158e59f0c",
+      "all_witness_maps_verified": true
+    },
+    "k15": {
+      "candidate_graphs": 1021416,
+      "geng_counts": [
+        1021416
+      ],
+      "colourings": 72,
+      "classes": 2,
+      "catalogue_entries": 2,
+      "catalogue_classes": 2,
+      "catalogue_entries_pairwise_noniso": true,
+      "catalogue_missing_from_enumeration": 0,
+      "enumeration_classes_not_in_catalogue": 0,
+      "catalogue_sha256": "61b13ee805f60ee76d235fd95b2f2226623d58a52b8ca707b78d4b7fefde56ce",
+      "all_witness_maps_verified": null
+    },
+    "k16": {
+      "candidate_graphs": 388,
+      "geng_counts": [
+        388
+      ],
+      "colourings": 72,
+      "classes": 2,
+      "catalogue_entries": 2,
+      "catalogue_classes": 2,
+      "catalogue_entries_pairwise_noniso": true,
+      "catalogue_missing_from_enumeration": 0,
+      "enumeration_classes_not_in_catalogue": 0,
+      "catalogue_sha256": "ee0fdde251382ee572a929ad105d8f5aba25b3b76f7af069926c597a1377a548",
+      "all_witness_maps_verified": null
+    },
+    "sat_crosscheck": {
+      "n": 15,
+      "graphs_with_solutions": 1,
+      "checked_with_solutions": 1,
+      "total_colourings_checked": 72,
+      "checked_zero": 5,
+      "skipped": 0,
+      "all_agree": true
+    },
+    "k14_k15_consistency": {
+      "supplied_entry23_witness_verified": true,
+      "deletions_checked": 30,
+      "deletions_all_isomorphic_to_a_k14_entry": true,
+      "deletion_maps_edge_verified": true,
+      "deletion_targets": [
+        22,
+        23,
+        39
+      ],
+      "k14_entries_pairwise_noniso": true
+    },
+    "case64985": {
+      "total_listed_cases": 125248,
+      "cases_by_shape": {
+        "555": 11264,
+        "455": 92160,
+        "545": 10912,
+        "554": 10912
+      },
+      "case1100_formula_sha256_matches_certificate": true,
+      "shape": "455",
+      "raw_placements": 12,
+      "valid_placements": 12,
+      "raw_bijection_maps": 144,
+      "twin_group_order": 12,
+      "twin_orbits": 1,
+      "pinned_pairs_inside_W": 50
+    },
+    "geng_triangle_free_counts": {
+      "n13": 20797002,
+      "n14": 467871369,
+      "oeis_A006785": {
+        "13": 20797002,
+        "14": 467871369,
+        "15": 14232552452
+      },
+      "n13_matches_oeis": true,
+      "n14_matches_oeis": true,
+      "source": "https://oeis.org/A006785/b006785.txt"
+    }
+  },
+  "hashes": {
+    "src/threecolour.c": "b7cb92cf9c223eabd22b2a0d2675927036038e4aca3d924af47704e10d3a9c16",
+    "src/check_bounds.c": "0f5aa0e2da4e25ec2a1395e6bb3b3f25ab55ad241afa9e3c0dc8faa4270573b3",
+    "lib/placements.py": "fcadc0f2e10f12a5fbe29b3b11fe04785171aac30533e93363de5a6969c15ba7",
+    "lib/mc.py": "e04da3ac3f3c982e125f479e4292bc03b9041856d6f84d8127803ec15ec927d3",
+    "lib/cgraph.py": "f75d748ce4d4650e40b1d1e5f36184aaa5f34a01d3f8810c2f66ebe8d4c98585",
+    "lib/cases.py": "ec117d30b49d48f8a2ca241f8b980bbbb25300db0d7389d57f5aff57e80db299",
+    "scripts/catalogue_check.py": "0260b05c5b7d96ff9d7655f5aa3e16c8d9d0ab289000b2e69796e06bc50110a1",
+    "scripts/classify.py": "461446108f65641d32d197202c11edfba3c63f0caf65ff5cd57763ea3632ed4e",
+    "scripts/summary.py": "f3486b851bdbfbcdb5fc845117f19680fea7de161439f13c2093d8108c6be736",
+    "scripts/case64985.py": "a0071c1f5cbf21dc388a78d007349fbcfc6964439f22f4deae95a4f8364cd8fb",
+    "scripts/enumerate_n.sh": "89558b42912891c60e5764b1190a70ab8220eda7370b248b8c8423f771c13932",
+    "scripts/k14_k15_consistency.py": "4f9577a3fbc5415c6a49f4d1496cc7292deb7b66cd3c654b46077072845fdfa9",
+    "tests/run_sat_crosscheck.py": "f32da9f1178dd06bfe8eaf935a346b4f26c1222fdc3650f75f6db7ccdb4e3d70",
+    "tests/test_cgraph.py": "153055f67a125be1235f4052cb31cfececa52523b746ac47dcaac924b5dd4abd",
+    "tests/sat_splits.py": "c9e9168ce62b93af07b3aba937aa15ee25074f2ac86c78152d5a36d8d29283b5",
+    "tests/test_pipeline.py": "9df065f434f02604a2a2f7112b405416ba9d3f06a880b6e3fbfd3d727cdd4719"
+  }
+}

@@ -1,0 +1,13 @@
+graphs=2921969 with_solution=24 colourings=1024 bad=0 nodes=3997661106
+  per_graph_hist[0]=2921945
+  per_graph_hist[2]=3
+  per_graph_hist[4]=3
+  per_graph_hist[8]=2
+  per_graph_hist[12]=1
+  per_graph_hist[16]=3
+  per_graph_hist[18]=1
+  per_graph_hist[32]=4
+  per_graph_hist[64]=4
+  per_graph_hist[128]=1
+  per_graph_hist[144]=1
+  per_graph_hist[256]=1

@@ -3,8 +3,9 @@
 ## Current conclusions
 
 - **$K_{16}$ is proved complete** by exhaustive graph and complement enumeration.
-- **$K_{15}$ and $K_{14}$ completeness are undetermined.** Both earlier incompleteness claims are
-  withdrawn after independent counterexamples exposed defects in my audit code.
+- **$K_{16}$ was proved complete here; $K_{14}$ and $K_{15}$ are now also proved complete** by a separate
+  independent graph enumeration. Both earlier incompleteness claims remain withdrawn after the defects
+  described below. See [the complete-catalogue audit](results/k58-catalogue-completeness-2026-11-30/README.md).
 - The legacy placement pipeline alone did **not establish an exact orbit census**. A later independent count now proves the shape-555 total exact; see the update below.
 - The 18 direct row-level case closures and the direct case-1100 closure are unaffected.
 
@@ -24,7 +25,8 @@ finds isomorphisms for **all 30** template deletions. The supplied witness is no
 [k14_witness.json](results/k58-placement-census-2026-11-30/k14_witness.json) and
 [verify_k14.py](results/k58-placement-census-2026-11-30/verify_k14.py).
 
-These deletion-consistency checks are not completeness proofs for either $K_{14}$ or $K_{15}$.
+These deletion-consistency checks were not completeness proofs. Completeness is supplied separately by
+[the exhaustive independent enumeration](results/k58-catalogue-completeness-2026-11-30/README.md).
 I should not have accepted the earlier incompleteness claims.
 
 ## The $K_{16}$ completeness theorem survives

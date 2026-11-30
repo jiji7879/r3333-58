@@ -1,0 +1,103 @@
+{
+  "capped_cnf": "research/k58-row-00457a253b04/K58-row-handoff/formulas/capped.cnf",
+  "total_cases": 125248,
+  "cases_by_shape": {
+    "555": 11264,
+    "455": 92160,
+    "545": 10912,
+    "554": 10912
+  },
+  "case1100": {
+    "shape": "555",
+    "A": [
+      1,
+      3,
+      6,
+      7,
+      12
+    ],
+    "C": [
+      31,
+      35,
+      36,
+      37,
+      38
+    ],
+    "D": [
+      45,
+      48,
+      49,
+      50,
+      51
+    ],
+    "formula_sha256": "e421d684963a180c39ee4751c0fc3b635d4f77925b5114119ba361610a8878f8",
+    "certified_sha256": "e421d684963a180c39ee4751c0fc3b635d4f77925b5114119ba361610a8878f8",
+    "matches": true
+  },
+  "target_case": 64985,
+  "placements": {
+    "shape": "455",
+    "A": [
+      3,
+      6,
+      7,
+      12
+    ],
+    "C": [
+      32,
+      34,
+      35,
+      36,
+      37
+    ],
+    "D": [
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "W": [
+      0,
+      3,
+      6,
+      7,
+      12,
+      32,
+      34,
+      35,
+      36,
+      37,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "n": 15,
+    "pinned_pairs_inside_W": 50,
+    "templates": 2,
+    "palettes": 6,
+    "raw_bijection_maps": 144,
+    "raw_placements": 12,
+    "valid_placements": 12,
+    "twin_groups": [
+      [
+        35,
+        36,
+        37
+      ],
+      [
+        49,
+        50
+      ]
+    ],
+    "twin_group_order": 12,
+    "twin_orbits": 1,
+    "twin_orbit_sizes": [
+      12
+    ],
+    "placement_list_sha256": "426ef71067785cb3266721aa940fee21c1bad476f0a5916f94b1308c49022d17"
+  },
+  "elapsed_s": 0.42
+}

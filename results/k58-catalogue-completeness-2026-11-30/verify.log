@@ -1,0 +1,38 @@
+{
+  "K14": {
+    "candidates": 12346891,
+    "colourings": 1562,
+    "classes": 115,
+    "catalogue_entries": 115,
+    "all_witness_maps_verified": true
+  },
+  "K15": {
+    "candidates": 1021416,
+    "colourings": 72,
+    "classes": 2,
+    "catalogue_entries": 2,
+    "all_witness_maps_verified": true
+  },
+  "K16": {
+    "candidates": 388,
+    "colourings": 72,
+    "classes": 2,
+    "catalogue_entries": 2,
+    "all_witness_maps_verified": true
+  },
+  "sat_crosschecks": {
+    "n14_solvable_graphs": 66,
+    "n14_colourings": 1562,
+    "n14_zero_samples": 8,
+    "n15_solvable_graphs": 1,
+    "n15_colourings": 72,
+    "n15_zero_samples": 5,
+    "all_agree": true
+  },
+  "case64985": {
+    "raw_placements": 12,
+    "twin_orbits": 1,
+    "case1100_formula_hash_matches": true
+  },
+  "status": "PASS"
+}

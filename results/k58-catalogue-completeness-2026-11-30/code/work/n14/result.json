@@ -1,0 +1,114 @@
+{
+  "n": 14,
+  "geng_counts": {
+    "geng_0.g6": 2732221,
+    "geng_1.g6": 3310154,
+    "geng_2.g6": 2921969,
+    "geng_3.g6": 3382547
+  },
+  "candidate_graphs": 12346891,
+  "colourings_per_file": {
+    "colourings_0.txt": 118,
+    "colourings_1.txt": 134,
+    "colourings_2.txt": 1024,
+    "colourings_3.txt": 286
+  },
+  "colourings": 1562,
+  "classes": 115,
+  "catalogue_entries": 115,
+  "catalogue_classes": 115,
+  "catalogue_entries_pairwise_noniso": true,
+  "catalogue_missing_from_enumeration": [],
+  "enumeration_classes_not_in_catalogue": [],
+  "catalogue_sha256": "a382592c186494d50b402a276106eb19e7d2bee2701000ca7ac967f158e59f0c",
+  "all_witness_maps_verified": true,
+  "witnesses": [
+    {
+      "catalogue_entry": 0,
+      "class_rep": "1222111212012212001121020211011022012110000120202011011100000122121201002002120000012212211",
+      "sigma": [
+        7,
+        2,
+        13,
+        11,
+        4,
+        6,
+        0,
+        9,
+        5,
+        12,
+        3,
+        8,
+        1,
+        10
+      ],
+      "pi": [
+        2,
+        0,
+        1
+      ],
+      "edges_checked": true
+    },
+    {
+      "catalogue_entry": 1,
+      "class_rep": "1212211221012210012210001221000012210000012211000001221210000012212210000012211221000001221",
+      "sigma": [
+        0,
+        12,
+        2,
+        3,
+        11,
+        4,
+        10,
+        13,
+        1,
+        7,
+        9,
+        5,
+        8,
+        6
+      ],
+      "pi": [
+        2,
+        1,
+        0
+      ],
+      "edges_checked": true
+    },
+    {
+      "catalogue_entry": 2,
+      "class_rep": "1211222211012121002111010212010102122002001122101002021122010020220210010211210000022112112",
+      "sigma": [
+        7,
+        1,
+        3,
+        10,
+        0,
+        8,
+        11,
+        5,
+        12,
+        6,
+        9,
+        4,
+        2,
+        13
+      ],
+      "pi": [
+        0,
+        2,
+        1
+      ],
+      "edges_checked": true
+    },
+    {
+      "note": "112 more"
+    }
+  ],
+  "seconds_to_load": 2.09,
+  "seconds_to_classify": 8.82,
+  "src_sha256": "b7cb92cf9c223eabd22b2a0d2675927036038e4aca3d924af47704e10d3a9c16",
+  "cgraph_sha256": "f75d748ce4d4650e40b1d1e5f36184aaa5f34a01d3f8810c2f66ebe8d4c98585",
+  "mc_sha256": "e04da3ac3f3c982e125f479e4292bc03b9041856d6f84d8127803ec15ec927d3",
+  "binary_sha256": "7d8e1e3b6e9d5905e5d5b4d8be1ed202416856090b814f5d617c2625eb1d7fd4"
+}

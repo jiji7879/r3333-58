@@ -1,0 +1,52 @@
+{
+  "n": 15,
+  "graphs_with_solutions": 1,
+  "checked_with_solutions": 1,
+  "total_colourings_checked": 72,
+  "checked_zero": 5,
+  "skipped": [],
+  "all_agree": true,
+  "detail": {
+    "checked_with_solutions": [
+      {
+        "graph": "N?`@F?kQcKBwsglCN@?",
+        "c_count": 72,
+        "sat_count": 72,
+        "agree": true
+      }
+    ],
+    "checked_zero": [
+      {
+        "graph": "N??CBAXtFGMOJ_FoRg?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "N?AAD?wTQYEoe_icGKo",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "N??CBbGIdW]?DgV_?m_",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "N?AAD@W[?Mboi_}??}?",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      },
+      {
+        "graph": "N?AA@oww?k|?F_@xWHO",
+        "c_count": 0,
+        "sat_count": 0,
+        "agree": true
+      }
+    ],
+    "skipped": []
+  }
+}

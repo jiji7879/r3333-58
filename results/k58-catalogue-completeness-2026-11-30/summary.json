@@ -1,0 +1,41 @@
+{
+  "K14": {
+    "candidate_graphs": 12346891,
+    "colourings": 1562,
+    "isomorphism_classes": 115,
+    "catalogue_entries": 115,
+    "complete": true
+  },
+  "K15": {
+    "candidate_graphs": 1021416,
+    "colourings": 72,
+    "isomorphism_classes": 2,
+    "catalogue_entries": 2,
+    "complete": true
+  },
+  "K16": {
+    "candidate_graphs": 388,
+    "colourings": 72,
+    "isomorphism_classes": 2,
+    "catalogue_entries": 2,
+    "complete": true
+  },
+  "all_class_sets_missing": 0,
+  "all_class_sets_extra": 0,
+  "all_119_witness_maps_edge_verified": true,
+  "catalogue_witnesses": "catalogue-witnesses.json",
+  "sat_crosschecks": {
+    "K14_solvable_graphs": 66,
+    "K14_colourings": 1562,
+    "K14_zero_samples": 8,
+    "K15_solvable_graphs": 1,
+    "K15_colourings": 72,
+    "K15_zero_samples": 5,
+    "all_agree": true
+  },
+  "case64985_raw_placements": 12,
+  "case64985_twin_orbits": 1,
+  "new_exclusions": 0,
+  "row_or_Ramsey_claim": false,
+  "packaged_verifier": "verify.py"
+}

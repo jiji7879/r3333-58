@@ -1,0 +1,20 @@
+{
+  "n": 15,
+  "geng_args": "nauty-geng -t -d4 -D5",
+  "geng_counts": [
+    1021416
+  ],
+  "candidate_graphs": 1021416,
+  "colourings": 72,
+  "classes": 2,
+  "catalogue_entries": 2,
+  "catalogue_classes": 2,
+  "catalogue_entries_noniso": true,
+  "catalogue_missing_from_enumeration": [],
+  "enumeration_classes_not_in_catalogue": [],
+  "catalogue_sha256": "61b13ee805f60ee76d235fd95b2f2226623d58a52b8ca707b78d4b7fefde56ce",
+  "threecolour_sha256": "7d8e1e3b6e9d5905e5d5b4d8be1ed202416856090b814f5d617c2625eb1d7fd4",
+  "src_sha256": "b7cb92cf9c223eabd22b2a0d2675927036038e4aca3d924af47704e10d3a9c16",
+  "lib_sha256": "f75d748ce4d4650e40b1d1e5f36184aaa5f34a01d3f8810c2f66ebe8d4c98585",
+  "elapsed_s": 277.79
+}
