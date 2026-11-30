@@ -1,0 +1,23 @@
+ok   capped.cnf sha256  2b1ebcee0d7b9a6aa152effa71667dc41f6348d2b6d349433135eefe55eb5cc1
+ok   case1100.cnf rebuilt  e421d684963a180c39ee4751c0fc3b635d4f77925b5114119ba361610a8878f8
+ok   case1100.cnf is capped + 47 units
+ok   orbit size 144  144
+ok   orbit equals stored orbit
+ok   family size in manifest
+ok   every placement agrees with the base units on pinned edges  0 disagreements
+ok   144 branch CNFs rebuilt and proofs re-verified  0 failures
+ok   cover CNF rebuilt  5b4a323b8f979dac94737c6008b36adbfe6b91ace1f908593df7be7c3be2b93f
+ok   cover clause count
+ok   cover proof sha256
+ok   cover proof re-verified  ['s VERIFIED']
+ok   two-proof: pos CNF rebuilt  03a94b01c02fe308b22b388eb2d743f52e59165f606b51e0f2b5380b7966525f
+ok   two-proof: neg CNF rebuilt  50b6ee20400ea6936db36c146df2b0b0005895c6c3f259e4dd0aec3a02d8c2eb
+ok   two-proof: pos CNF is the supplied case1100_pinned.cnf
+ok   two-proof: pos trimmed proof sha256
+ok   two-proof: pos proof re-verified  ['s VERIFIED']
+ok   two-proof: neg trimmed proof sha256
+ok   two-proof: neg proof re-verified  ['s VERIFIED']
+ok   two-proof: the neg clause is not a negated base unit  []
+     two-proof certificate: base + units(p) UNSAT and base + not-units(p) UNSAT, one placement p
+
+AUDIT PASSED: case1100.cnf is refuted by 144 checked branch refutations plus one checked cover refutation, and again by the two-proof certificate.

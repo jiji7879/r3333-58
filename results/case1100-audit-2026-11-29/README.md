@@ -3,8 +3,10 @@
 ## Result and exact scope
 
 **Case 1100 of the second-sender split for K58 row `00457a253b04` is UNSAT without any
-placement assumption or symmetry argument**, subject to the explicitly imported premise that the
-supplied two-class catalogue of good 3-colourings of $K_{16}$ is complete.
+placement assumption, catalogue-completeness assumption, or symmetry argument.** It now has two
+independent closures: a catalogue-free two-formula complementary proof described immediately below,
+and an earlier 144-placement proof whose only external mathematical premise was completeness of the
+supplied two-class catalogue of good 3-colourings of $K_{16}$.
 
 The parent formula is `capped.cnf + 47 case units`, sha256
 `e421d684963a180c39ee4751c0fc3b635d4f77925b5114119ba361610a8878f8`.
@@ -15,7 +17,33 @@ hard parents, not a row, profile, cover, Lemma L, or Ramsey-bound result.
 The original supplied pinned proof was independently checked before this audit; its raw logs are
 `supplied-sha-check.log` and `supplied-drat-trim.log`.
 
-## Independent checks performed here
+## Catalogue-free certificate: two complementary formulas
+
+Let $p$ be the supplied placement on the 77 edges inside $N_1(17)$ not already pinned by the row.
+The two CNFs are the parent plus, respectively:
+
+- all 77 positive placement literals (`pos`, sha256
+  `03a94b01c02fe308b22b388eb2d743f52e59165f606b51e0f2b5380b7966525f`);
+- one 77-literal clause containing the negation of every one of those literals (`neg`, sha256
+  `50b6ee20400ea6936db36c146df2b0b0005895c6c3f259e4dd0aec3a02d8c2eb`).
+
+These cases are complementary: any assignment either agrees with $p$ on all 77 edges or differs on at
+least one. `pos` proves that no parent model carries $p$; `neg` proves that every parent model carries
+it. Both are DRAT-UNSAT, so the parent is UNSAT. No placement orbit or catalogue is used at all.
+
+I reran the full `verify_all.py` audit in 98 seconds. It rebuilt the parent, both complement formulas,
+all 144 orbit-branch formulas and the cover, matched every hash, and checked **all 147** stored
+trimmed proofs with `drat-trim` (144 branches, one cover, `pos`, `neg`). Every result was
+`s VERIFIED`; every placement agreed with the existing pinned edges, and the negative clause was not
+a negated base unit. The negative trimmed proof has sha256
+`e2dd0a56fc9c21d95401a7d9bb2db1bd798a4d17eebdb76793a68fe1cd31fe54`. The positive proof is the
+supplied trimmed certificate, reproduced byte-for-byte. See `verify-all-complement.log` and
+`two-proof-summary.json`.
+
+This is the same single parent as below, not a second exclusion. Its significance is that the earlier
+catalogue-completeness premise is no longer needed.
+
+## Earlier independent check: 144-placement closure (catalogue premise)
 
 ### 1. Exhaustive placement set, replayed from the catalogue templates
 
@@ -65,8 +93,9 @@ The selector/disjunction formula rebuilt exactly with sha256
 45,671 variables and 239,397 clauses, comprising `capped.cnf`, the 47 case units, 11,088 correct
 placement-selector implications, and the expected 144-literal disjunction.
 
-Its deleted 389 MB monolithic proof was **not regenerated** and is **not** relied on here. The
-accepted closure consists of the 144 independently replayed refutations and the placement cover.
+Its deleted 389 MB monolithic proof was **not regenerated** and is **not** relied on by either
+independent closure. The earlier route used the 144 independently replayed refutations and placement
+cover; the current catalogue-free route uses the two complementary refutations above.
 
 ## Consequence and remaining work
 

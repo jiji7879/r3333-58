@@ -1,0 +1,18 @@
+{
+  "parent_sha256": "e421d684963a180c39ee4751c0fc3b635d4f77925b5114119ba361610a8878f8",
+  "pos_cnf_sha256": "03a94b01c02fe308b22b388eb2d743f52e59165f606b51e0f2b5380b7966525f",
+  "neg_cnf_sha256": "50b6ee20400ea6936db36c146df2b0b0005895c6c3f259e4dd0aec3a02d8c2eb",
+  "pos_trimmed_proof_sha256": "ba545916082a4317d8e39d45529f73b241814811ecb550e86cc1f44669c23d7d",
+  "neg_trimmed_proof_sha256": "e2dd0a56fc9c21d95401a7d9bb2db1bd798a4d17eebdb76793a68fe1cd31fe54",
+  "placement_literals": 77,
+  "negated_blocking_clause_literals": 77,
+  "catalogue_completeness_required": false,
+  "relabelling_required": false,
+  "full_verify_all_seconds": 98.01,
+  "total_trimmed_proofs_reverified": 147,
+  "branch_proofs": 144,
+  "cover_proofs": 1,
+  "complement_proofs": 2,
+  "all_verified": true,
+  "artifact": ".ultramath/smx2h1nhy/m4/out/two1100/manifest.json"
+}
