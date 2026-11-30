@@ -1,0 +1,19 @@
+model_21.json: PASS n=21, edges=210, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+model_24.json: PASS n=24, edges=276, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+model_27.json: PASS n=27, edges=351, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+model_30.json: PASS n=30, edges=435, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+model_33.json: PASS n=33, edges=528, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+model_36.json: PASS n=36, edges=630, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+model_39.json: PASS n=39, edges=741, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+model_39p.json: PASS n=39, edges=741, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+model_40p.json: PASS n=40, edges=780, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20, 27]
+model_41d.json: PASS n=41, edges=820, triangles=0, exact_Z_copies=[16, 17, 18, 19, 20]
+K16 exhaustive split/quotient record: PASS, 72 colourings in 2 classes
+K5 census: PASS, 17136 colourings, 16 independence tuples, minimum sum=8
+{
+  "status": "PASS",
+  "models": 10,
+  "largest_order": 41,
+  "K16_classes": 2,
+  "K5_min_sum_alpha": 8
+}
