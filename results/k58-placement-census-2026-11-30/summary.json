@@ -1,0 +1,61 @@
+{
+  "K16_catalogue_complete": true,
+  "K16": {
+    "triangle_free_5_regular_graphs": 388,
+    "graphs_admitting_complement_split": 1,
+    "complement_splits": 72,
+    "isomorphism_classes": 2,
+    "truncated_graphs": 0,
+    "geng_seconds": 3.5,
+    "catalogue_sha256": "ee0fdde251382ee572a929ad105d8f5aba25b3b76f7af069926c597a1377a548",
+    "g6_sha256": "21cb5c2916433be760c44f12b5eb7397634f01595d68fc4ce0d1fa2f70a068fe"
+  },
+  "placement_census": {
+    "records_verified": 8128,
+    "record_failures": 0,
+    "census_sha256": "e957cde09660bb22f49a2c0f3637bc1a426617b79b53091f5182cd8f1882cbf4",
+    "shape_555": {
+      "cases": 1024,
+      "orbits": 1120,
+      "histogram": {
+        "1": 960,
+        "2": 41,
+        "3": 16,
+        "4": 6,
+        "6": 1
+      },
+      "exact": true
+    },
+    "other_shapes": {
+      "cases": 7104,
+      "orbits": 11440,
+      "exact": false,
+      "interpretation": "lower bounds only"
+    },
+    "total_orbits_reported": 12560,
+    "fully_pinned_inner_cases": 16
+  },
+  "K15_catalogue_incomplete": {
+    "sample_size": 60,
+    "catalogue_undercounts": 59,
+    "extra_orbits": 1269,
+    "all_extra_outside_K15_and_all_K16_deletions": true,
+    "catalogue_sha256": "61b13ee805f60ee76d235fd95b2f2226623d58a52b8ca707b78d4b7fefde56ce"
+  },
+  "K14_catalogue_incomplete": {
+    "K15_vertex_deletions": 30,
+    "profiles_present": 10,
+    "profiles_absent": 20,
+    "K14_entries": 115,
+    "profile_absence_is_isomorphism_invariant": true
+  },
+  "case1100_catalogue_free_closure_unchanged": true,
+  "n15_exact_counts_known": false,
+  "unsat_transport_established": false,
+  "row_or_ramsey_claim": false,
+  "artifacts": {
+    "census": ".ultramath/smx2h1nhy/m5/work/census.jsonl",
+    "g16": ".ultramath/smx2h1nhy/m5/work/g16.g6",
+    "census_report": ".ultramath/smx2h1nhy/m5/REPORT.md"
+  }
+}

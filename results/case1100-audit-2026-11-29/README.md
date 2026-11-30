@@ -43,6 +43,12 @@ supplied trimmed certificate, reproduced byte-for-byte. See `verify-all-compleme
 This is the same single parent as below, not a second exclusion. Its significance is that the earlier
 catalogue-completeness premise is no longer needed.
 
+**Catalogue update.** The catalogue premise used by this earlier route has now been independently
+proved: exhaustive nauty enumeration finds 388 triangle-free 5-regular graphs, of which exactly one
+admits a triangle-free two-colouring of its complement, with 72 splits and exactly the two supplied
+$K_{16}$ isomorphism classes. See [the placement census audit](results/k58-placement-census-2026-11-30/README.md). This is a proof only
+for $K_{16}$: the separate $K_{15}$ (and $K_{14}$) catalogues are proved incomplete.
+
 ## Earlier independent check: 144-placement closure (catalogue premise)
 
 ### 1. Exhaustive placement set, replayed from the catalogue templates

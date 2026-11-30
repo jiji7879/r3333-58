@@ -1,0 +1,14 @@
+records checked 8128, failures 0
+  case    2047 555 pins=120 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    1887 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    1919 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    1951 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    1983 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    2015 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    2042 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    2043 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    2044 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    2045 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case    2046 555 pins=106 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+  case   15359 455 pins=105 direct_labelled=   1 direct_orbits=  1 census_orbits=  1 OK
+verification finished

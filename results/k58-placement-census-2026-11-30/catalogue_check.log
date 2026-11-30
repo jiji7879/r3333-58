@@ -1,0 +1,1 @@
+16 {"n": 16, "graphs_tested": 388, "graphs_admitting_a_split": 1, "splits_found": 72, "isomorphism_classes": 2, "truncated_graphs": [], "catalogue_size": 2, "catalogue_entries_good": [true, true], "every_catalogue_entry_found": [true, true], "seconds": 3.3}

@@ -1,0 +1,4 @@
+n=15 cases with >=40 pins: 6112 of 7104
+sample {'checked': 60, 'census_undercounts': 59, 'equal': 1}
+examples of undercount (case, census_orbits, direct_orbits): [(64985, 1, 12), (104814, 3, 36), (65103, 1, 12), (64981, 1, 12), (65456, 1, 2), (105043, 2, 4), (17267, 1, 2), (17224, 1, 6), (65489, 1, 2), (65189, 1, 48), (105391, 1, 6), (105261, 1, 6)]
+extra orbits outside K15 catalogue AND outside all K16 deletions: 1269 of 1269
