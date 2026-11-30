@@ -37,6 +37,98 @@
     14629,
     14785
   ],
+  "all_63_direct_closed_by_k": {
+    "2": 6,
+    "3": 39,
+    "4": 17,
+    "5": 1
+  },
+  "all_63_k2_ids": [
+    1059,
+    1089,
+    1090,
+    1092,
+    1093,
+    14501
+  ],
+  "k3_shape_555_cells": {
+    "0,3": [
+      0,
+      10
+    ],
+    "1,2": [
+      10,
+      50
+    ],
+    "2,1": [
+      11,
+      50
+    ],
+    "3,0": [
+      0,
+      10
+    ]
+  },
+  "k3_shape_455_cells": {
+    "0,3": [
+      2,
+      10
+    ],
+    "1,2": [
+      6,
+      50
+    ],
+    "2,1": [
+      5,
+      47
+    ],
+    "3,0": [
+      0,
+      0
+    ]
+  },
+  "k3_shape_comparison": {
+    "555_closed_attempted": [
+      21,
+      120
+    ],
+    "455_closed_attempted": [
+      13,
+      107
+    ],
+    "fisher_two_sided_p": 0.27124358341760235
+  },
+  "descriptive_fisher_p": {
+    "k2_vs_k3": 0.0006394860793897314,
+    "k2_vs_k4": 0.35700249508478066,
+    "k3_vs_k4": 0.0008329403955142573,
+    "k4_vs_k5": 0.001670414011965207,
+    "k5_vs_k6": 1.0,
+    "k5_vs_all_k_ge_6": 0.4444444444444444
+  },
+  "timeout_records_already_certified": [
+    1089,
+    1090,
+    1092,
+    1093,
+    1094,
+    1095,
+    1099,
+    1102,
+    1103,
+    1104,
+    1105,
+    1106,
+    1107,
+    1108,
+    1109
+  ],
+  "earlier_formula_hashes_rebuilt": 18,
+  "repeated_timeout_formula_hash_matches": 15,
+  "timeouts_on_not_already_certified_cases": 1053,
+  "hard_parents_never_attempted": 7012,
+  "k2_pinned_records": 0,
+  "k_ge_8_attempt_records": 0,
   "current_total_exclusions": 65786,
   "effective_cases_remaining": 28742,
   "hard_parents_remaining": 8065

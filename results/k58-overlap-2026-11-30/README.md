@@ -29,6 +29,17 @@ are not counted as new.
 
 Most `open` rows are at a 30 s cap; case 1500 supplies the separate 600 s pilot. These rates are attempt
 statistics, **not** universal closure probabilities or evidence that an open parent is satisfiable.
+The evaluated column deliberately counts the 45 new closures plus the 1,068 timeout records; it is not
+a success-rate table for all 63 direct closures.
+
+### Timeout records are not all currently open cases
+
+An independent formula-hash reconstruction found that **15 of the 1,068 timeout records repeat earlier
+proofs on byte-identical formulas**: 1089, 1090, 1092, 1093, 1094, 1095, 1099, 1102, 1103, 1104, 1105,
+1106, 1107, 1108 and 1109. Their split is four at $k=2$, five at $k=3$ and six at $k=4$. Thus this run
+has 1,053 timeouts on cases not already certified, not 1,068 newly established open cases. Together
+with **7,012 hard parents never attempted**, this gives the exact decomposition
+$1{,}053+7{,}012=8{,}065$ open hard parents. It does not change the certified totals.
 
 ## Does the UPDATE_4 rule hold?
 
@@ -53,6 +64,39 @@ statistics, **not** universal closure probabilities or evidence that an open par
 The 14 four-set closures are 13 at $k=3$ and 14501 at $k=2$:
 14356, 14359, 14382, 14408, 14446, 14503, 14505, 14510, 14593, 14597, 14625, 14629, 14785 at $k=3$;
 and 14501 at $k=2$.
+
+Across **all 63 direct hard-parent closures** (the earlier 18 plus the new 45), exactly **six** have
+$k=2$: 1059, 1089, 1090, 1092, 1093 and 14501. The full histogram is
+$k=2:6$, $k=3:39$, $k=4:17$, $k=5:1$; the other 57 closures therefore lie at $k=3,4,5$.
+
+### Finer cells at fixed $k=3$
+
+Writing $j_C=|C_{17}\cap\{30..34\}|$ and $j_D=|D_{17}\cap\{44..48\}|$, the sum $k=j_C+j_D$ hides
+substantial cell variation. These counts include every distinct unit-formula UNSAT case in the m6
+attempt series, including the three previously certified cases rerun there:
+
+| $(j_C,j_D)$ | shape 555, $A_{17}=\{1,3,6,7,12\}$ | shape 455, $A_{17}=\{1,3,6,7\}$ |
+|---|---:|---:|
+| $(0,3)$ | 0/10 | 2/10 |
+| $(1,2)$ | 10/50 | 6/50 |
+| $(2,1)$ | 11/50 | 5/47 |
+| $(3,0)$ | **0/10** | 0/0, not attempted |
+
+In particular, the correct shape-555 $(3,0)$ value is **0/10**, and the four cells sum to the exact
+21/120 stratum total. The block comparison is 21/120 in shape 555 versus 13/107 in shape 455; Fisher's
+two-sided test gives $p=0.2712435834$. These are descriptive, uncorrected comparisons on selected
+strata, not evidence of a universal shape effect.
+
+### Cap-dependence and untested parts of the rule
+
+The apparent band depends on the solver cap as well as $k$. Both new $k=2$ proofs needed 23.07 s and
+28.93 s under a 30 s cap, so shorter-cap tables place them outside the band. Conversely, the single
+$k=5$ closure gives no supported sharp transition between $k=5$ and $k\ge6$.
+
+No $k\ge8$ parent was attempted in this series. **No $k=2$ parent was placement-pinned at all.** At
+$k\ge6$, the only placement-pinned test was case 1500 at $k=6$, whose unit, positive and negative runs
+all timed out at 600 s. Thus the logs do not test the prediction that pinning closes low-$k$ parents,
+and they do not establish any general $k\ge6$ impossibility statement.
 
 ## One-sided and two-sided records
 
