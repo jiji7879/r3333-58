@@ -1,5 +1,11 @@
 # Shared-special overlap audit for K58 row `00457a253b04`
 
+> **Later direct row closure:** case 1634, previously one of the 199 shape-555/$k=4$ timeout cases below,
+> is now certified directly on `row.cnf + 47 units`. The current totals are **65,787 exclusions**,
+> **28,741 effective cases**, and **8,064 open hard parents**. The attempt tables and the 65,786-case
+> bookkeeping below are preserved as the pre-1634 audit. See
+> `results/k58-case1634-row-closure-2026-11-30/README.md`.
+
 Count $k$ **only from class 2 and class 3**:
 
 $$k=|C_{17}\cap\{30..34\}|+|D_{17}\cap\{44..48\}|.$$

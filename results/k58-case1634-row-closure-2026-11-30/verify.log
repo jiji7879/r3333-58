@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "case": 1634,
+  "formula_rebuilt_byte_identical": true,
+  "cnf_sha256": "e87fde003e2789ce356011f11cbf4478186d55b55543adf951d5824f5c746966",
+  "proof_sha256": "0fa945f56174af130caddb586fa34064d851ca0081231984bbacb35823a4d4bd",
+  "gzip_sha256": "70762a153e010e8413e5b811fd1bbef00c34ad8e0d5ab8c31bfd27f303b42feb",
+  "case_absent_from_previous_union": true,
+  "new_total_exclusions": 65787,
+  "effective_cases_remaining": 28741,
+  "hard_parents_remaining": 8064,
+  "retained_independent_check": "s VERIFIED"
+}
