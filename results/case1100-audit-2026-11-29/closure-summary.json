@@ -40,9 +40,9 @@
   },
   "case1100_previously_in_58754_RUP_set": false,
   "case1100_previously_in_40425_AC_set": false,
-  "combined_listed_exclusions_including_this_case": 62349,
-  "effective_cases_left_including_this_case": 62899,
-  "hard_parents_left": 8127,
+  "combined_listed_exclusions_including_this_case": 62366,
+  "effective_cases_left_including_this_case": 62882,
+  "hard_parents_left": 8110,
   "whole_row_or_ramsey_claim": false,
   "records": ".ultramath/smx2h1nhy/m2/results/placement_refutations.json",
   "rerun_command": "cd .ultramath/smx2h1nhy/m2 && python3 verify_case1100.py --rerun",
@@ -65,5 +65,33 @@
     "complement_proofs": 2,
     "all_verified": true,
     "artifact": ".ultramath/smx2h1nhy/m4/out/two1100/manifest.json"
+  },
+  "total_listed_exclusions_including_row_census": 62366,
+  "effective_cases_left_including_row_census": 62882,
+  "row_census_follow_up": {
+    "closed_ids": [
+      1089,
+      1090,
+      1092,
+      1093,
+      1094,
+      1095,
+      1096,
+      1097,
+      1099,
+      1100,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107,
+      1108,
+      1109
+    ],
+    "direct_row_proofs": 18,
+    "additional_new_exclusions": 17,
+    "all_hashes_recomputed": true,
+    "verify_all_checks_passed": 18
   }
 }

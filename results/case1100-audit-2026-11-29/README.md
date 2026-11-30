@@ -105,9 +105,11 @@ cover; the current catalogue-free route uses the two complementary refutations a
 
 ## Consequence and remaining work
 
-Combining the earlier certified layers with this new parent gives 62,349 distinct listed exclusions,
-leaving 62,899 effective cases, and reduces the hard-parent set from 8,128 to **8,127 open parents**.
-This is a semantic combination of proof layers, not one combined DRAT file.
+Combining the earlier certified layers, this parent, and 17 subsequent direct row-level closures
+now gives **62,366** distinct listed exclusions, leaving **62,882 effective cases** and **8,110 open
+hard parents**. This is a semantic combination of proof layers, not one combined DRAT file. See
+[the 18-case row-level audit](results/k58-row-level-closures-2026-11-30/README.md).
 
-The nearest open problems are the other hard parents and any general mechanism that transports this
-placement/guard argument to them. Nothing here closes another parent or moves a Ramsey bound.
+The nearest open problems are the other hard parents, rebuilding an exact $K_{15}$ catalogue for the
+n=15 shapes, and any general mechanism that transports this placement/guard argument to them. No
+row, profile, cover, Lemma L, or Ramsey-bound conclusion follows.
