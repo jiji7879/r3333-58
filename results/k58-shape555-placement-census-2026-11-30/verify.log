@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "placement_cases": 1024,
+  "placements": 251444,
+  "exact_twin_orbits": 1120,
+  "catalogue_free_agreements": 132,
+  "copy_split": [
+    960,
+    64,
+    0
+  ],
+  "original_cases_and_units_compared": 125248
+}

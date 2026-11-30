@@ -1,0 +1,4 @@
+{"case": 1100, "dfs_nodes": 36560, "expected_full_orbit": 144, "free": true, "orbit_sizes": {"144": 1}, "orbits": 1, "placements": 144, "twins": [4, 3]}
+{"case": 1034, "dfs_nodes": 104560, "expected_full_orbit": 720, "free": true, "orbit_sizes": {"720": 2}, "orbits": 2, "placements": 1440, "twins": [5, 3]}
+{"case": 1057, "dfs_nodes": 84462, "expected_full_orbit": 576, "free": true, "orbit_sizes": {"576": 1}, "orbits": 1, "placements": 576, "twins": [4, 4]}
+{"case": 1026, "dfs_nodes": 1636963, "expected_full_orbit": 2880, "free": true, "orbit_sizes": {"2880": 4}, "orbits": 4, "placements": 11520, "twins": [5, 4]}

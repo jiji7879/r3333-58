@@ -1,0 +1,34 @@
+{
+ "summary": {
+  "entry0": {
+   "aut_order": 160,
+   "nonidentity_supports": [
+    12,
+    15,
+    16
+   ],
+   "histogram": {
+    "0": 1,
+    "12": 20,
+    "15": 64,
+    "16": 75
+   },
+   "min_nonidentity_support": 12
+  },
+  "entry1": {
+   "aut_order": 32,
+   "nonidentity_supports": [
+    12,
+    16
+   ],
+   "histogram": {
+    "0": 1,
+    "12": 4,
+    "16": 27
+   },
+   "min_nonidentity_support": 12
+  }
+ },
+ "twin_support_max": 10,
+ "free_action": true
+}

@@ -1,0 +1,24 @@
+{
+  "row": "00457a253b04",
+  "shape": "555",
+  "case_indices_zero_based": [1024, 2047],
+  "cases": 1024,
+  "placements": 251444,
+  "twin_orbits_exact": 1120,
+  "orbit_histogram": {"1": 960, "2": 41, "3": 16, "4": 6, "6": 1},
+  "zero_placement_cases": 0,
+  "literally_unique_placement_cases": 36,
+  "copy_class_only_cases": 960,
+  "mixed_K16_class_cases": 64,
+  "only_noncopy_class_cases": 0,
+  "K16_catalogue_complete_required": true,
+  "K14_or_K15_used": false,
+  "catalogue_free_crosschecks": {"agree": 132, "mismatch": 0, "node_cap_not_compared": 4},
+  "K16_colour_preserving_automorphisms": {
+    "entry0": {"order": 160, "nonidentity_supports": [12, 15, 16]},
+    "entry1": {"order": 32, "nonidentity_supports": [12, 16]}
+  },
+  "new_exclusions": 0,
+  "UNSAT_claim": false,
+  "row_or_Ramsey_claim": false
+}

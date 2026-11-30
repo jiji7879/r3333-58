@@ -34,8 +34,10 @@
         "4": 6,
         "6": 1
       },
-      "exact": false,
-      "interpretation": "1,120 valid orbit representatives; not an exact total because the canonical pruning code dropped valid placements"
+      "exact": true,
+      "placements": 251444,
+      "interpretation": "Exactly 1,120 twin orbits, established by the separate certified-K16 embedding count and exhaustive automorphism-support proof; the legacy pruning code alone had not established this",
+      "proof_artifact": "results/k58-shape555-placement-census-2026-11-30/README.md"
     },
     "other_shapes": {
       "cases": 7104,
@@ -45,7 +47,7 @@
     },
     "total_orbits_reported": 12560,
     "fully_pinned_inner_cases": 16,
-    "interpretation": "12,560 valid orbit representatives, not an exact census"
+    "interpretation": "1,120 shape-555 orbits are exact by the separate audit; 11,440 representatives in the other shapes remain lower bounds, so 12,560 is not an exact all-shape census"
   },
   "case1100_catalogue_free_closure_unchanged": true,
   "unsat_transport_established": false,

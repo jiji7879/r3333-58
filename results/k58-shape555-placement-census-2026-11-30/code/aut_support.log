@@ -1,0 +1,12 @@
+K16 entries decoded from /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/research/k58-row-00457a253b04/K58-row-handoff/catalogue/r333_16.mc vertices=16 colours={0,1,2}
+entry 0: |Aut| = 160; support sizes of non-identity elements = [12, 15, 16]
+entry 0: support histogram {0: 1, 12: 20, 15: 64, 16: 75}
+entry 0: min non-identity support = 12
+entry 1: |Aut| = 32; support sizes of non-identity elements = [12, 16]
+entry 1: support histogram {0: 1, 12: 4, 16: 27}
+entry 1: min non-identity support = 12
+
+twin permutations permute class-2 twins among themselves and class-3 twins among themselves,
+so support(tau) <= 5 + 5 = 10 for every twin permutation of N1(17).
+min non-identity support of either K16 class = 12 > 10.
+therefore no non-identity twin permutation fixes a placement: free action = True

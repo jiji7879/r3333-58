@@ -1,0 +1,28 @@
+{"entry": 0, "automorphisms": 160, "support_histogram": {"0": 1, "12": 20, "15": 64, "16": 75}, "case1024_stabilizer_witnesses": []}
+{"entry": 1, "automorphisms": 32, "support_histogram": {"0": 1, "12": 4, "16": 27}, "case1024_stabilizer_witnesses": []}
+{
+  "free": true,
+  "entries": [
+    {
+      "entry": 0,
+      "automorphisms": 160,
+      "support_histogram": {
+        "0": 1,
+        "12": 20,
+        "15": 64,
+        "16": 75
+      },
+      "case1024_stabilizer_witnesses": []
+    },
+    {
+      "entry": 1,
+      "automorphisms": 32,
+      "support_histogram": {
+        "0": 1,
+        "12": 4,
+        "16": 27
+      },
+      "case1024_stabilizer_witnesses": []
+    }
+  ]
+}

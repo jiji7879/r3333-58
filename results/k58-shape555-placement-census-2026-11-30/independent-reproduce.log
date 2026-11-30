@@ -1,0 +1,61 @@
+== 0. catalogue decode sanity (j-major nauty edge order) ==
+r333_16.mc entries 2 mono triangles 0 degree patterns {(5, 5, 5): 32}
+r333_15.mc entries 2 mono triangles 0 degree patterns {(4, 5, 5): 30}
+r333_14.mc entries 115 mono triangles 0 degree patterns {(4, 4, 5): 1550, (3, 5, 5): 60}
+
+== 1. spot checks: supplied placements, raw DFS count, counting identity ==
+case 1500: raw DFS 6 (nodes 195, aborted False), counting identity 6, agree True, |Aut_joint| [960, 192]
+case 1531: raw DFS 6 (nodes 235, aborted False), counting identity 6, agree True, |Aut_joint| [960, 192]
+case 1900: raw DFS 6 (nodes 203, aborted False), counting identity 6, agree True, |Aut_joint| [960, 192]
+case 1100: raw DFS 144 (nodes 36560, aborted False), counting identity 144, agree True, |Aut_joint| [960, 192]
+case 2047: raw DFS 1 (nodes 1, aborted False), counting identity 1, agree True, |Aut_joint| [960, 192]
+
+== 2. exact placement census of the 1,024 shape-555 hard cases (3.5 min) ==
+entries aut_joint [960, 192]
+cases 1024 zeros 0 min 1 max 86400 sum 251444
+placement-count histogram (capped at 1e6): {1: 36, 2: 120, 4: 99, 6: 120, 8: 1, 12: 194, 24: 66, 36: 91, 48: 94, 72: 9, 96: 6, 120: 12, 144: 82, 240: 18, 288: 14, 432: 4, 480: 2, 576: 16, 720: 14, 1152: 1, 1440: 2, 1728: 8, 2160: 4, 2880: 4, 11520: 6, 86400: 1}
+cases with placements > 1: 988
+cases with >=2 twin-orbits guaranteed: 64
+sum of orbit lower bounds: 1120
+elapsed 150.5
+
+== 3. copy-class decomposition (3.5 min) ==
+N1(16) pattern embeddings into entry 0/1: [0, 32] aut [960, 192]
+cases whose placements are all copies of N1(16): 960
+cases mixing both K16 classes: 64
+cases with only the other class: 0
+mixed count from entry 0 (non-copy placements): 44944
+total copy placements: 206500
+
+== 4. cross-check counting identity against the catalogue-free DFS ==
+-- 36 no-twin cases (fast) --
+checked 36: agree 36, cap 0, mismatches 0, 3s
+[]
+-- a contiguous 100-case window (4 min; 96 agree, 4 hit the DFS node cap) --
+20 {'case': 1044, 'dfs': 240, 'exact': 240, 'status': 'agree', 'nodes': 14989} 127s
+40 {'case': 1064, 'dfs': 144, 'exact': 144, 'status': 'agree', 'nodes': 16558} 135s
+60 {'case': 1085, 'dfs': 24, 'exact': 24, 'status': 'agree', 'nodes': 1160} 140s
+80 {'case': 1106, 'dfs': 48, 'exact': 48, 'status': 'agree', 'nodes': 6155} 154s
+100 {'case': 1120, 'dfs': None, 'exact': None, 'status': 'cap', 'nodes': 4000001} 299s
+checked 100: agree 96, cap 4, mismatches 0
+
+== 5. agreement-lemma / unit-propagation measurement (Result D) ==
+case 2047: row pins 272; placement fixes 120 inside edges of which 0 were unpinned -> pins+placement 272; agreement fixpoint 272 (+0), rounds 2
+case 1500: row pins 272; placement fixes 120 inside edges of which 50 were unpinned -> pins+placement 322; agreement fixpoint 326 (+4), rounds 2
+case 1100: row pins 272; placement fixes 120 inside edges of which 77 were unpinned -> pins+placement 349; agreement fixpoint 356 (+7), rounds 2
+
+== 6. complete placement lists for selected cases ==
+{"case": 2047, "enumerated": 1, "count_identity": 1, "agree": true, "set_hash": "6dcba4e5dd190429"}
+{"case": 1500, "enumerated": 6, "count_identity": 6, "agree": true, "set_hash": "16399cc038f51dc7"}
+{"case": 1200, "enumerated": 48, "count_identity": 48, "agree": true, "set_hash": "051a8bd49efef112"}
+{"case": 1100, "enumerated": 144, "count_identity": 144, "agree": true, "set_hash": "21ebbf85d7f598db"}
+
+done
+
+== 7. complete placement lists for selected cases ==
+{"case": 2047, "enumerated": 1, "count_identity": 1, "agree": true, "set_hash": "6dcba4e5dd190429"}
+{"case": 1500, "enumerated": 6, "count_identity": 6, "agree": true, "set_hash": "16399cc038f51dc7"}
+{"case": 1200, "enumerated": 48, "count_identity": 48, "agree": true, "set_hash": "051a8bd49efef112"}
+{"case": 1100, "enumerated": 144, "count_identity": 144, "agree": true, "set_hash": "21ebbf85d7f598db"}
+
+done

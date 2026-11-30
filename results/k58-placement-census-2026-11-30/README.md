@@ -5,7 +5,7 @@
 - **$K_{16}$ is proved complete** by exhaustive graph and complement enumeration.
 - **$K_{15}$ and $K_{14}$ completeness are undetermined.** Both earlier incompleteness claims are
   withdrawn after independent counterexamples exposed defects in my audit code.
-- The placement records contain valid representatives but **not an exact orbit census**.
+- The legacy placement pipeline alone did **not establish an exact orbit census**. A later independent count now proves the shape-555 total exact; see the update below.
 - The 18 direct row-level case closures and the direct case-1100 closure are unaffected.
 
 ## What went wrong, and what replaces it
@@ -44,21 +44,24 @@ class occurs, and the two supplied entries are non-isomorphic. The corrected rec
 This independently establishes that `r333_16.mc` is complete, rather than relying on an assumption or
 on the defective prefilter.
 
-## Placement representatives are lower bounds only
+## Legacy placement representatives, and the later shape-555 repair
 
 `verify_census.py --sample 12` checked all **8,128 records with 0 failures** for representative
 validity: case identities, pins, every representative's triangles, unit hashes, record hashes, and
-pairwise orbit distinctness. That does not prove that the parent set contains no omitted placements.
+pairwise orbit distinctness. That did not prove that the parent set contained no omitted placements.
 
-Consequently:
+The legacy records therefore supplied only:
 
-- 1,120 valid orbit representatives are recorded for shape 555;
-- 11,440 valid orbit representatives are recorded for the other hard shapes;
-- 12,560 representatives are recorded in total.
+- 1,120 valid orbit representatives for shape 555;
+- 11,440 valid orbit representatives for the other hard shapes;
+- 12,560 representatives in total.
 
-These are lower bounds, not exact orbit totals. A fresh exact census must enumerate raw catalogue sets
-without the withdrawn pruning path. No UNSAT result or cross-placement proof transport follows from
-those counts.
+**Update:** a later independent counting identity based on the certified complete $K_{16}$ catalogue,
+with an exhaustive automorphism-support proof that the twin action is free, establishes the shape-555
+figures exactly: **251,444 placements and 1,120 orbits**. The full replay and corrected artifacts are in
+the [exact shape-555 audit](results/k58-shape555-placement-census-2026-11-30/README.md).
+The other shapes' 11,440 representatives remain lower bounds here. This census establishes no UNSAT
+result or cross-placement proof transport.
 
 ## Consequences for other work
 
@@ -69,5 +72,6 @@ supported by the independently proved $K_{16}$ catalogue.
 The [18-case direct row-level audit](results/k58-row-level-closures-2026-11-30/README.md) is likewise
 independent of the retracted claims.
 
-Do not cite either of the withdrawn assertions that $K_{14}$ or $K_{15}$ was incomplete, or cite the
-1,120-orbit count as exact. Their current status requires a fresh complete enumeration.
+Do not cite either of the withdrawn assertions that $K_{14}$ or $K_{15}$ was incomplete. The shape-555
+1,120-orbit count is now exact through the separate audit above; the other legacy orbit totals still
+require fresh complete enumerations.
