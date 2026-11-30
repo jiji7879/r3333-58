@@ -28,7 +28,7 @@
     "independently_repaired": true
   },
   "RUP_ledger": {"cases": 58754, "other_cases": 66494, "total": 125248, "all_24301_direct_proofs_included": true},
-  "current_totals": {"exclusions": 65741, "effective_remaining": 28787, "hard_parents": 8110},
+  "current_totals": {"exclusions": 65786, "effective_remaining": 28742, "hard_parents": 8065},
   "new_exclusions": 0,
   "row_or_Ramsey_claim": false
 }

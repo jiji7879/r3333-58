@@ -60,9 +60,11 @@ obtained from the same proof.
 ## Subsequent certified state
 
 A separate 81-node pin-node audit adds **3,168** further exclusions after exact subtraction of this
-audit and every earlier layer. The resulting current totals are **65,741 listed exclusions**,
-**28,787 effective cases remaining**, and **8,110 open hard parents**. See
-[the pin-node closure audit](results/k58-pin-node-closures-2026-11-30/README.md).
+audit and every earlier layer. At that point the totals were **65,741 listed exclusions**,
+**28,787 effective cases remaining**, and **8,110 open hard parents**. A final 45-case hard-parent
+audit adds **45** more, giving **65,786 listed exclusions**, **28,742 effective cases remaining**,
+and **8,065 open hard parents**. See [the pin-node closure audit](results/k58-pin-node-closures-2026-11-30/README.md)
+and [the 45-hard-parent audit](results/k58-new-hard-parents-2026-11-30/README.md).
 
 No row/profile/cover/Lemma L or Ramsey-bound conclusion follows: these are individual case refutations,
 not a proof that the whole row is UNSAT. The extra constraints in the complete `row.cnf` (including its

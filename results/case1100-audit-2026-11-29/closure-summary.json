@@ -40,9 +40,9 @@
   },
   "case1100_previously_in_58754_RUP_set": false,
   "case1100_previously_in_40425_AC_set": false,
-  "combined_listed_exclusions_including_this_case": 65741,
-  "effective_cases_left_including_this_case": 28787,
-  "hard_parents_left": 8110,
+  "combined_listed_exclusions_including_this_case": 65786,
+  "effective_cases_left_including_this_case": 28742,
+  "hard_parents_left": 8065,
   "whole_row_or_ramsey_claim": false,
   "records": ".ultramath/smx2h1nhy/m2/results/placement_refutations.json",
   "rerun_command": "cd .ultramath/smx2h1nhy/m2 && python3 verify_case1100.py --rerun",
@@ -66,8 +66,8 @@
     "all_verified": true,
     "artifact": ".ultramath/smx2h1nhy/m4/out/two1100/manifest.json"
   },
-  "total_listed_exclusions_including_row_census": 65741,
-  "effective_cases_left_including_row_census": 28787,
+  "total_listed_exclusions_including_row_census": 65786,
+  "effective_cases_left_including_row_census": 28742,
   "row_census_follow_up": {
     "closed_ids": [
       1089,
@@ -115,5 +115,12 @@
     "effective_cases_remaining": 28787,
     "hard_parents_remaining": 8110,
     "artifact": "results/k58-pin-node-closures-2026-11-30/README.md"
+  },
+  "hard45_follow_up": {
+    "new_hard_parent_exclusions": 45,
+    "total_exclusions": 65786,
+    "effective_cases_remaining": 28742,
+    "hard_parents_remaining": 8065,
+    "artifact": "results/k58-new-hard-parents-2026-11-30/README.md"
   }
 }

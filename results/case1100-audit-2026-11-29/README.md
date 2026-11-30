@@ -107,12 +107,13 @@ cover; the current catalogue-free route uses the two complementary refutations a
 ## Consequence and remaining work
 
 Combining the earlier certified layers, this parent, the 17 subsequent direct row-level closures,
-the completed bare-core audit, and the subsequent 81-node pin-node audit now gives **65,741** distinct
-listed exclusions, leaving **28,787** effective cases and **8,110** open hard parents. This is a
-semantic combination of proof layers, not one combined DRAT file. See [the 18-case row-level audit](results/k58-row-level-closures-2026-11-30/README.md),
-[the bare-core closure audit](results/k58-bare-core-closures-2026-11-30/README.md), and
-[the 81-node closure audit](results/k58-pin-node-closures-2026-11-30/README.md), whose 3,168 new
-exclusions were computed against the exact 62,573-case old union.
+the completed bare-core audit, the subsequent 81-node pin-node audit, and the final 45 new hard-parent
+closures now gives **65,786** distinct listed exclusions, leaving **28,742** effective cases and
+**8,065** open hard parents. This is a semantic combination of proof layers, not one combined DRAT file.
+See [the 18-case row-level audit](results/k58-row-level-closures-2026-11-30/README.md),
+[the bare-core closure audit](results/k58-bare-core-closures-2026-11-30/README.md),
+[the 81-node closure audit](results/k58-pin-node-closures-2026-11-30/README.md), and
+[the 45-hard-parent audit](results/k58-new-hard-parents-2026-11-30/README.md).
 
 The nearest open problems are the other hard parents and proofs that scale across cases. The
 $K_{14}$ and $K_{15}$ catalogues are now proved complete by the independent audit above. No row,

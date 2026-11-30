@@ -1,0 +1,61 @@
+ 1/49 case  1059 units VERIFIED
+ 2/49 case  1064 units VERIFIED
+ 3/49 case  1066 units VERIFIED
+ 4/49 case  1070 units VERIFIED
+ 5/49 case  1079 units VERIFIED
+ 6/49 case  1096 units VERIFIED
+ 7/49 case  1097 units VERIFIED
+ 8/49 case  1127 units VERIFIED
+ 9/49 case  1134 units VERIFIED
+10/49 case  1136 units VERIFIED
+11/49 case  1191 units VERIFIED
+12/49 case  1193 units VERIFIED
+13/49 case  1200 units VERIFIED
+14/49 case  1251 units VERIFIED
+15/49 case  1283 units VERIFIED
+16/49 case  1294 units VERIFIED
+17/49 case  1313 units VERIFIED
+18/49 case  1317 units VERIFIED
+19/49 case  1319 units VERIFIED
+20/49 case  1321 units VERIFIED
+21/49 case  1348 units VERIFIED
+22/49 case  1409 units VERIFIED
+23/49 case  1412 units VERIFIED
+24/49 case  1417 units VERIFIED
+25/49 case  1423 units VERIFIED
+26/49 case  1429 units VERIFIED
+27/49 case  1473 units VERIFIED
+28/49 case  1505 units VERIFIED
+29/49 case  1508 units VERIFIED
+30/49 case  1509 units VERIFIED
+31/49 case  1512 units VERIFIED
+32/49 case  1513 units VERIFIED
+33/49 case  1635 units VERIFIED
+34/49 case 14356 units VERIFIED
+35/49 case 14359 units VERIFIED
+36/49 case 14382 units VERIFIED
+37/49 case 14408 units VERIFIED
+38/49 case 14446 units VERIFIED
+39/49 case 14501 units VERIFIED
+40/49 case 14503 units VERIFIED
+41/49 case 14505 units VERIFIED
+42/49 case 14510 units VERIFIED
+43/49 case 14593 units VERIFIED
+44/49 case 14597 units VERIFIED
+45/49 case 14625 units VERIFIED
+46/49 case 14629 units VERIFIED
+47/49 case 14785 units VERIFIED
+48/49 case  1100 pos   VERIFIED
+49/49 case  1100 neg   VERIFIED
+{
+  "new_closures": 45,
+  "formula_and_drat_verified_records": 49,
+  "new_in_existing_union": 0,
+  "old_before_m6": 65741,
+  "new_total_exclusions": 65786,
+  "effective_cases_remaining": 28742,
+  "hard_previous": 8110,
+  "hard_now": 8065,
+  "new_555": 31,
+  "new_455": 14
+}

@@ -1,0 +1,26 @@
+{
+  "new_closures": 45,
+  "formula_and_drat_verified_records": 49,
+  "new_in_existing_union": 0,
+  "old_before_m6": 65741,
+  "new_total_exclusions": 65786,
+  "effective_cases_remaining": 28742,
+  "hard_previous": 8110,
+  "hard_now": 8065,
+  "new_555": 31,
+  "new_455": 14,
+  "before_exclusions": 65741,
+  "total_exclusions": 65786,
+  "hard_parents_remaining": 8065,
+  "new_in_previous_union": 0,
+  "previous_union_verified_exactly": 65741,
+  "proofs_are_retained_outside_git": true,
+  "timeouts_used_as_evidence": false,
+  "case1100_counted_once": true,
+  "row_or_Ramsey_claim": false,
+  "artifacts": {
+    "cases": "new-cases.json",
+    "proof_and_formula_hashes": "verified-records.json",
+    "replay": "independent-replay.log"
+  }
+}

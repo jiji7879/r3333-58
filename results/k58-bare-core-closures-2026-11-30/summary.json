@@ -54,5 +54,12 @@
     "hard_parents_remaining": 8110,
     "artifact": "results/k58-pin-node-closures-2026-11-30/README.md"
   },
+  "subsequent_hard_parent_closures": {
+    "new_exclusions": 45,
+    "total_exclusions": 65786,
+    "effective_cases_remaining": 28742,
+    "hard_parents_remaining": 8065,
+    "artifact": "results/k58-new-hard-parents-2026-11-30/README.md"
+  },
   "no_row_or_ramsey_claim": true
 }

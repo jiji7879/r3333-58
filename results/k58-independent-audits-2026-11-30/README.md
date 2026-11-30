@@ -3,8 +3,9 @@
 ## Scope and totals
 
 The two accepted reviews in this directory are verification work, **not new exclusions**. Current
-certified totals therefore remain **65,741 exclusions**, **28,787 effective cases**, and **8,110 open
-hard parents**, from the separate 81-node layer. No row/profile/cover/Lemma L/Ramsey-bound result follows.
+certified totals therefore remain **65,786 exclusions**, **28,742 effective cases**, and **8,065 open
+hard parents**, from the separate 81-node layer and the subsequent 45-case hard-parent audit
+([45-hard-parent audit](results/k58-new-hard-parents-2026-11-30/README.md)). No row/profile/cover/Lemma L/Ramsey-bound result follows.
 
 ## m2: positive closure and cap checks
 

@@ -19,6 +19,8 @@ Updated certified state:
 | effective cases remaining (94,528 minus exclusions) | 62,675 | **28,787** |
 | open hard parents | 8,110 | **8,110** |
 
+**Latest state after the subsequent hard-parent closure layer:** those 45 verified cases add 45 more exclusions with **0 overlap** with the 65,741-case union, giving **65,786 exclusions**, **28,742 effective cases remaining**, and **8,065 hard parents**. See [the 45-hard-parent audit](results/k58-new-hard-parents-2026-11-30/README.md).
+
 This is another semantic proof layer, not one combined DRAT certificate. It is not an UNSAT of the
 row, a closed profile/cover, Lemma L, a Ramsey-bound result, or a hard-case closure. As with the A/AC
 layer, transfer from `B` uses the earlier cap/second-sender semantics rather than a new syntactic
