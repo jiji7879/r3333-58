@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "owner_TSV_rows_checked": 8128,
+  "new_closed_by_k": {
+    "2": 2,
+    "3": 31,
+    "4": 11,
+    "5": 1
+  },
+  "open_by_k": {
+    "0": 2,
+    "1": 20,
+    "2": 88,
+    "3": 193,
+    "4": 199,
+    "5": 251,
+    "6": 210,
+    "7": 105
+  },
+  "k2_exceptions": [
+    1059,
+    14501
+  ],
+  "four_set_closures": [
+    14356,
+    14359,
+    14382,
+    14408,
+    14446,
+    14501,
+    14503,
+    14505,
+    14510,
+    14593,
+    14597,
+    14625,
+    14629,
+    14785
+  ],
+  "current_total_exclusions": 65786,
+  "effective_cases_remaining": 28742,
+  "hard_parents_remaining": 8065
+}
