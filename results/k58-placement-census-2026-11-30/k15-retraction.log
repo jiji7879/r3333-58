@@ -1,0 +1,4 @@
+sample 60 {'raw_catalogue_placement_sets_equal': 60}
+twin-census undercounts 59 first [(64985, 1, 12), (65189, 1, 48), (104814, 3, 36), (115371, 3, 144), (65103, 1, 12), (64981, 1, 12), (65456, 1, 2), (105043, 2, 4), (17267, 1, 2), (17224, 1, 6), (65489, 1, 2), (105391, 1, 6)]
+extra canonical orbits not isomorphic to either K15 entry: 0
+counterexample cases: []

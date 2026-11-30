@@ -47,7 +47,9 @@ catalogue-completeness premise is no longer needed.
 proved: exhaustive nauty enumeration finds 388 triangle-free 5-regular graphs, of which exactly one
 admits a triangle-free two-colouring of its complement, with 72 splits and exactly the two supplied
 $K_{16}$ isomorphism classes. See [the placement census audit](results/k58-placement-census-2026-11-30/README.md). This is a proof only
-for $K_{16}$: the separate $K_{15}$ (and $K_{14}$) catalogues are proved incomplete.
+for $K_{16}$: the separate $K_{14}$ catalogue is proved incomplete. An earlier claim of a $K_{15}$
+counterexample has been **retracted** after a palette-normalisation and twin-pruning audit; its
+completeness is now undetermined.
 
 ## Earlier independent check: 144-placement closure (catalogue premise)
 
