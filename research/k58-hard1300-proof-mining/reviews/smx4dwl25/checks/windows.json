@@ -1,0 +1,53 @@
+[
+  {
+    "file": "WU20.cnf",
+    "sha256": "1e84e82a44887c6ad62ad1ab4d808231f3f8d51d3eb0b558bddefeec14c6500e",
+    "native": "SAT",
+    "model_validation": {
+      "variables_asserted": 6612,
+      "variables_relevant": 1740,
+      "clauses_evaluated": 19390
+    },
+    "clauses": 19390
+  },
+  {
+    "file": "W12.cnf",
+    "sha256": "a9815dca85538cd681fac748ccc815eb65d2dc01fc6f0df348ba8d0c0913c523",
+    "native": "SAT",
+    "model_validation": {
+      "variables_asserted": 6612,
+      "variables_relevant": 1740,
+      "clauses_evaluated": 19495
+    },
+    "clauses": 19495
+  },
+  {
+    "file": "m2-valid-star-pair.cnf",
+    "sha256": "c99e5b52b123d947bf70a6b7f2748291a73e58e5f7f6876f92d2f8fd09a138a4",
+    "native": "UNSAT",
+    "model_validation": null,
+    "clauses": 19394
+  },
+  {
+    "file": "m2-wrong-template.cnf",
+    "sha256": "9e28705c5cff8b7fa01e7a91e30aa5da9aa23f992823e7a54e6cf1bdbae8817f",
+    "native": "SAT",
+    "model_validation": {
+      "variables_asserted": 6612,
+      "variables_relevant": 1740,
+      "clauses_evaluated": 19394
+    },
+    "clauses": 19394
+  },
+  {
+    "file": "m2-strengthened.cnf",
+    "sha256": "a6548e4b91c492d32ac4ce7b42c3f9b9563a36d900fdef551f67613872a02519",
+    "native": "SAT",
+    "model_validation": {
+      "variables_asserted": 6612,
+      "variables_relevant": 1740,
+      "clauses_evaluated": 19393
+    },
+    "clauses": 19393
+  }
+]

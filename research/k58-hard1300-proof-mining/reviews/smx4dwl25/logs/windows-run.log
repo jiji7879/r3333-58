@@ -1,0 +1,5 @@
+WU20.cnf SAT {'variables_asserted': 6612, 'variables_relevant': 1740, 'clauses_evaluated': 19390}
+W12.cnf SAT {'variables_asserted': 6612, 'variables_relevant': 1740, 'clauses_evaluated': 19495}
+m2-valid-star-pair.cnf UNSAT None
+m2-wrong-template.cnf SAT {'variables_asserted': 6612, 'variables_relevant': 1740, 'clauses_evaluated': 19394}
+m2-strengthened.cnf SAT {'variables_asserted': 6612, 'variables_relevant': 1740, 'clauses_evaluated': 19393}

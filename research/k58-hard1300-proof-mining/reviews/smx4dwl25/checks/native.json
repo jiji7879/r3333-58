@@ -1,0 +1,140 @@
+[
+  {
+    "tag": "m1-C1_UTmpl_b2",
+    "query": "q_C1_UTmpl_b2.cnf",
+    "proof": "p_C1_UTmpl_b2.drat",
+    "query_sha256": "0d334a7e2591f3b206458041c5bfd6d42e00e7c242d2d67bca6cb11f55d370f6",
+    "proof_sha256": "a58716dc6528da52cbdcec98550e35f74bd9ee3416bacaf90a05ee6bca95ee3f",
+    "query_bytes": 4024748,
+    "proof_bytes": 12238,
+    "exit": 0,
+    "verified": true,
+    "warnings": [],
+    "rat": [
+      "c 0 RAT lemmas in core; 0 redundant literals in core lemmas"
+    ],
+    "verdict_lines": [
+      "s VERIFIED"
+    ]
+  },
+  {
+    "tag": "m1-C2_Ttmpl_b1",
+    "query": "q_C2_Ttmpl_b1.cnf",
+    "proof": "p_C2_Ttmpl_b1.drat",
+    "query_sha256": "e319ba3064061b124096aee44f049b8125b932b1d66e5d3b35c0e9e760150635",
+    "proof_sha256": "5a52d241d0ed071b277cb829f8c1f4dabd6797e931b845bed9ffdff376e35138",
+    "query_bytes": 4024748,
+    "proof_bytes": 12031,
+    "exit": 0,
+    "verified": true,
+    "warnings": [],
+    "rat": [],
+    "verdict_lines": [
+      "s VERIFIED"
+    ]
+  },
+  {
+    "tag": "m4-cascade_rank1289",
+    "query": "q_cascade_rank1289.cnf",
+    "proof": "p_cascade_rank1289.drat",
+    "query_sha256": "111190f6bcee539beab5a8530b5f029232d30ccece6ef22096395737c603ba15",
+    "proof_sha256": "69fc1884ed810bca5a844bc00c7eab32841f3bd7219d21dcbc8dcd2734d27bac",
+    "query_bytes": 4061390,
+    "proof_bytes": 11838,
+    "exit": 0,
+    "verified": true,
+    "warnings": [],
+    "rat": [
+      "c 0 RAT lemmas in core; 0 redundant literals in core lemmas"
+    ],
+    "verdict_lines": [
+      "s VERIFIED"
+    ]
+  },
+  {
+    "tag": "m4-ctl_altered_colour_1289",
+    "query": "q_ctl_altered_colour_1289.cnf",
+    "proof": "p_ctl_altered_colour_1289.drat",
+    "query_sha256": "003686d5fe5b6469a5f7520a3f7d12128bce9c52c543b12a39c27a543b825830",
+    "proof_sha256": "69fc1884ed810bca5a844bc00c7eab32841f3bd7219d21dcbc8dcd2734d27bac",
+    "query_bytes": 4061390,
+    "proof_bytes": 11838,
+    "exit": 1,
+    "verified": false,
+    "warnings": [],
+    "rat": [],
+    "verdict_lines": [
+      "s NOT VERIFIED"
+    ]
+  },
+  {
+    "tag": "m4-ctl_dropped_literal_1289",
+    "query": "q_ctl_dropped_literal_1289.cnf",
+    "proof": "p_ctl_dropped_literal_1289.drat",
+    "query_sha256": "7f0df0cf4c57cb111b3f22dabc92f272c192d6f26ac22ef2bf31af6290f595ea",
+    "proof_sha256": "69fc1884ed810bca5a844bc00c7eab32841f3bd7219d21dcbc8dcd2734d27bac",
+    "query_bytes": 4061382,
+    "proof_bytes": 11838,
+    "exit": 1,
+    "verified": false,
+    "warnings": [],
+    "rat": [],
+    "verdict_lines": [
+      "s NOT VERIFIED"
+    ]
+  },
+  {
+    "tag": "m3-cap6-rank1298",
+    "query": "m3-cap6-rank1298.cnf",
+    "proof": "m3-cap6-rank1298.drat",
+    "query_sha256": "d3f24565bb21e62489208c4b45de8404a186716bb5f4e2cae521e661441546e3",
+    "proof_sha256": "740123d5a00360f166ee1d993a2cd1fe0a388d7ae76da6a5352d841a98dae5d9",
+    "query_bytes": 4024764,
+    "proof_bytes": 6841,
+    "exit": 0,
+    "verified": true,
+    "warnings": [],
+    "rat": [
+      "c 0 RAT lemmas in core; 0 redundant literals in core lemmas"
+    ],
+    "verdict_lines": [
+      "s VERIFIED"
+    ]
+  },
+  {
+    "tag": "m3-cap6-rank1297-transfer",
+    "query": "m3-cap6-rank1297-transfer.cnf",
+    "proof": "m3-cap6-rank1297-transfer.drat",
+    "query_sha256": "5d5fa6489d97b9fc27dfd47852c4760a7b8df55b49ddda8024705e8924d3cbe0",
+    "proof_sha256": "905d6b561f4195a836c7bdaac22429f7ac35a3fe4ee4ab6d4d9a74c9793d1e9a",
+    "query_bytes": 4058510,
+    "proof_bytes": 6841,
+    "exit": 0,
+    "verified": true,
+    "warnings": [],
+    "rat": [
+      "c 0 RAT lemmas in core; 0 redundant literals in core lemmas"
+    ],
+    "verdict_lines": [
+      "s VERIFIED"
+    ]
+  },
+  {
+    "tag": "m2-U-star-pair",
+    "query": "m2-U-star-pair.cnf",
+    "proof": "m2-U-star-pair.drat",
+    "query_sha256": "5e045d287caab5227b4dc4f4db19e894fbf3148f88fe74ccb123c00b724e521e",
+    "proof_sha256": "43bdeb7b31e3452131c940c4f9b532a5660a991066de1dfa9945e6bdbfffeddf",
+    "query_bytes": 4024748,
+    "proof_bytes": 15570,
+    "exit": 0,
+    "verified": true,
+    "warnings": [],
+    "rat": [
+      "c 0 RAT lemmas in core; 0 redundant literals in core lemmas"
+    ],
+    "verdict_lines": [
+      "s VERIFIED"
+    ]
+  }
+]

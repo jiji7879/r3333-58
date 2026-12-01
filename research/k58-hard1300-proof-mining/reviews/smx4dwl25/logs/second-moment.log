@@ -1,0 +1,66 @@
+{
+  "small_count_vectors_enumerated": 19530,
+  "small_set_systems_enumerated": 5050,
+  "rows": [
+    {
+      "n": 42,
+      "m": 4,
+      "T": 56,
+      "Q_minimum": 14,
+      "two_Q_Cauchy_lower": "56/3",
+      "all_pairs_at_most": 2,
+      "allowed_Q_at_bound": 12,
+      "outside_common_at_least": 3,
+      "total_including_root_at_least": 4
+    },
+    {
+      "n": 42,
+      "m": 7,
+      "T": 98,
+      "Q_minimum": 70,
+      "two_Q_Cauchy_lower": "392/3",
+      "all_pairs_at_most": 3,
+      "allowed_Q_at_bound": 63,
+      "outside_common_at_least": 4,
+      "total_including_root_at_least": 5
+    },
+    {
+      "n": 42,
+      "m": 16,
+      "T": 224,
+      "Q_minimum": 490,
+      "two_Q_Cauchy_lower": "2912/3",
+      "all_pairs_at_most": 4,
+      "allowed_Q_at_bound": 480,
+      "outside_common_at_least": 5,
+      "total_including_root_at_least": 6
+    },
+    {
+      "n": 45,
+      "m": 5,
+      "T": 70,
+      "Q_minimum": 25,
+      "two_Q_Cauchy_lower": "350/9",
+      "all_pairs_at_most": 2,
+      "allowed_Q_at_bound": 20,
+      "outside_common_at_least": 3,
+      "total_including_root_at_least": 4
+    },
+    {
+      "n": 45,
+      "m": 8,
+      "T": 112,
+      "Q_minimum": 89,
+      "two_Q_Cauchy_lower": "7504/45",
+      "all_pairs_at_most": 3,
+      "allowed_Q_at_bound": 84,
+      "outside_common_at_least": 4,
+      "total_including_root_at_least": 5
+    }
+  ],
+  "sharpness": {
+    "n42,m=3,Qmin": 0,
+    "n45,m=4,Qmin": 11
+  },
+  "scope": "Exact finite arithmetic for five stated sender thresholds; no coloring counterexample or direct RUP shadow constructed."
+}

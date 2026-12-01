@@ -1,0 +1,26 @@
+'K58.sum_card_le_biUnion_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.exists_pair_large_inter_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.local_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.local_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.local_six_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+@K58.local_six : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : K58.EdgeCol V 4),
+  Fintype.card V = 58 →
+    ∀ (c : Fin 4) (S : Finset V),
+      S.card = 6 → (∀ v ∈ S, 15 ≤ K58.deg G v c) → ∃ u ∈ S, ∃ v ∈ S, u ≠ v ∧ 3 ≤ (K58.nbrs G u c ∩ K58.nbrs G v c).card
+@K58.local_five : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : K58.EdgeCol V 4),
+  Fintype.card V = 58 →
+    ∀ (c : Fin 4) (S : Finset V),
+      S.card = 5 → (∀ v ∈ S, 16 ≤ K58.deg G v c) → ∃ u ∈ S, ∃ v ∈ S, u ≠ v ∧ 3 ≤ (K58.nbrs G u c ∩ K58.nbrs G v c).card
+@K58.local_six_mixed : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V] (G : K58.EdgeCol V 4),
+  Fintype.card V = 58 →
+    ∀ (c : Fin 4) (S : Finset V),
+      ∀ w ∈ S,
+        S.card = 6 →
+          (∀ v ∈ S.erase w, 15 ≤ K58.deg G v c) →
+            14 ≤ K58.deg G w c → ∃ u ∈ S, ∃ v ∈ S, u ≠ v ∧ 3 ≤ (K58.nbrs G u c ∩ K58.nbrs G v c).card
+@K58.exists_pair_large_inter_of_sum : ∀ {V : Type u_1} [inst : Fintype V] [inst_1 : DecidableEq V]
+  (G : K58.EdgeCol V 4),
+  Fintype.card V = 58 →
+    ∀ (c : Fin 4) (S : Finset V) (k : ℕ),
+      58 + k * S.card.choose 2 < ∑ v ∈ S, K58.deg G v c →
+        ∃ u ∈ S, ∃ v ∈ S, u ≠ v ∧ k + 1 ≤ (K58.nbrs G u c ∩ K58.nbrs G v c).card

@@ -1,0 +1,125 @@
+EXCEPTION {'rank': 1297, 'C': [-4176, -4165, 4146, 4147], 'block': []}
+EXCEPTION {'rank': 1300, 'C': [-5145, -5108, -3711, 5131], 'block': []}
+{
+  "valid_star_lemma_instances": 567,
+  "exceptions": [
+    {
+      "rank": 1297,
+      "C": [
+        -4176,
+        -4165,
+        4146,
+        4147
+      ],
+      "block": []
+    },
+    {
+      "rank": 1300,
+      "C": [
+        -5145,
+        -5108,
+        -3711,
+        5131
+      ],
+      "block": []
+    }
+  ],
+  "families": {
+    "TTT-": {
+      "combos_per_block": {
+        "0": 720,
+        "1": 720,
+        "2": 720
+      },
+      "role_occurrences": 92880,
+      "distinct_clauses": 46440
+    },
+    "TTU-": {
+      "combos_per_block": {
+        "0": 720,
+        "1": 720,
+        "2": 720
+      },
+      "role_occurrences": 92880,
+      "distinct_clauses": 46440
+    }
+  },
+  "role_tests": [
+    {
+      "clause": [
+        -345,
+        -350,
+        387,
+        395
+      ],
+      "block": 2,
+      "kind": "U",
+      "x": 1,
+      "valid": true
+    },
+    {
+      "clause": [
+        -285,
+        -292,
+        318,
+        334
+      ],
+      "block": 1,
+      "kind": "T",
+      "x": 1,
+      "valid": true
+    }
+  ],
+  "parents": {
+    "1297": {
+      "case": "29fa65a26d50c595ef314f1ba16884756ced217aa9a70c74a7e8ad14653f1e4e",
+      "kinds": "TTT-",
+      "sha256": "d75196e6a5445f2035b84777720e99a0c10482fe591f4bb17139b12f744c61a6",
+      "bytes": 4058468
+    },
+    "1298": {
+      "case": "ba5425f0a319b01fc7c8b1a0dbbe50b349b4d5d36210f8b19207ce3962f347d4",
+      "kinds": "TTU-",
+      "sha256": "7af7ba5d5a329fb232bc3b00cd56327728c6a9f71f0c4ff2196d1c68cd8e628d",
+      "bytes": 4024722
+    },
+    "1289": {
+      "case": "8183f3c814ee7540a371d24f3e8c95bbbb612c27242f027e3e53ced3237eebed",
+      "kinds": "TTT-",
+      "sha256": "669910a518534c1504ac42dfb8328acf1814156142615fda975847c822fb51d9",
+      "bytes": 4061360
+    }
+  },
+  "queries": [
+    {
+      "file": "q_C1_UTmpl_b2.cnf",
+      "parent_rank": 1298,
+      "false_cube_units": 4,
+      "correct": true
+    },
+    {
+      "file": "q_C2_Ttmpl_b1.cnf",
+      "parent_rank": 1298,
+      "false_cube_units": 4,
+      "correct": true
+    },
+    {
+      "file": "q_cascade_rank1289.cnf",
+      "parent_rank": 1289,
+      "false_cube_units": 4,
+      "correct": true
+    },
+    {
+      "file": "q_ctl_altered_colour_1289.cnf",
+      "parent_rank": 1289,
+      "false_cube_units": 4,
+      "correct": true
+    },
+    {
+      "file": "q_ctl_dropped_literal_1289.cnf",
+      "parent_rank": 1289,
+      "false_cube_units": 3,
+      "correct": true
+    }
+  ]
+}
