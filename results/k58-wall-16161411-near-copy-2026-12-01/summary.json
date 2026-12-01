@@ -1,0 +1,22 @@
+{
+  "row": "06861a3df60c08e409dd61965819af321f109e9b82bfd3bc5d05b2645362ec06",
+  "profile": [16, 16, 14, 11],
+  "parent_sha256": "90d06e3254f64986032a66f619ba6e7ae273d89850a7d245b7992e0b860f56ae",
+  "M_size": 15,
+  "new_theorem_scoping": "no two distinct vertices contain M in colour-1 neighbourhood at K58",
+  "single_clause_reduction": "C_x = NOT(M subset N_1(x)); UNSAT(C_x) implies a second containments via order-10 stabilizer",
+  "orbit_of_18": [18, 25, 27, 29, 32],
+  "dual_containment_cnf_sha256": "d7248165324f6f4ef4299d6b16102c0e8bcf0ca3b0f14653cb727c5caa06c595",
+  "dual_containment_drat_sha256": "db53340aabea508fb8bbe951d765eef591bb06c9e01ed738cc1ff273eb289557",
+  "B3_cnf_sha256": "deb7398f0ed5aef40dd36268f179c0ba7bcda70c3cb4af82406dfa3e61341de4",
+  "B3_drat_sha256": "2b7ab992b758abadf251777083beeb4dcc1d3010e343f7d945cf536e24f9d48b",
+  "dual_containment_result": "s VERIFIED (independent)",
+  "B3_result": "s VERIFIED (independent)",
+  "bare_parent_result": "OPEN at exactly 600 s",
+  "near_copy_family_result": "OPEN at exactly 600 s",
+  "row_result": "OPEN",
+  "global_cover_certified": 101594,
+  "global_cover_open": 11585,
+  "new_row_exclusions": 0,
+  "row_profile_cover_lemmaL_or_Ramsey_claim": false
+}

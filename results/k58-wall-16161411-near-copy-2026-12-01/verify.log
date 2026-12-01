@@ -1,0 +1,3 @@
+parent_contain18_25.cnf: independent drat-trim s VERIFIED PASS
+PF-subcase-B3.cnf: independent drat-trim s VERIFIED PASS
+All scoped containment-unit identities and proof replays PASS; row remains OPEN.

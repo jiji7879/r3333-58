@@ -1,0 +1,8 @@
+BARE_PARENT.md: OK
+NEAR_COPY_ENCODING.md: OK
+README.md: OK
+STRUCTURE.md: OK
+certificates/trim_contain18_25.log: OK
+summary.json: OK
+verify.log: OK
+verify_subcases.py: OK
