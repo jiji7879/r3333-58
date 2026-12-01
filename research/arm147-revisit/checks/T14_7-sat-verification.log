@@ -1,0 +1,3 @@
+DIMACS header 8993 33597 clauses read 33597 model variables 8993 falsified clauses 0
+independent definition audit failures 0 []
+PASS: exact CNF model and definition-level (14,7)+XT witness

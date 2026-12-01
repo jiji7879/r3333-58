@@ -1,0 +1,8 @@
+BS_U CNF missing
+RE_T_14_7 vars/model 38976 38976 clauses 89481 falsified 0
+R_T_14_7 vars/model 8993 8993 clauses 29607 falsified 0
+R_U_14_7 vars/model 8993 8993 clauses 29607 falsified 0
+S1T_T_14_7 vars/model 8993 8993 clauses 30804 falsified 0
+S1T_U_14_7 vars/model 8993 8993 clauses 30804 falsified 0
+S2T_T_14_7 vars/model 8993 8993 clauses 32400 falsified 0
+S2T_U_14_7 vars/model 8993 8993 clauses 32400 falsified 0

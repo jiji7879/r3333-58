@@ -1,0 +1,3 @@
+base clauses 866 lex clauses 254
+sample categories {'equal': 16, 'increasing': 106, 'decreasing': 118, 'mixed': 0}
+mismatches 0 []
