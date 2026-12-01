@@ -65,6 +65,7 @@ def evaluate(tag,cnf,conflicts=1000000):
  json.dump(r,open(f'{OUT}/{tag}.json','w'),indent=1);print(json.dumps(r),flush=True);return r
 rs=[]
 for tag in ('base','hall','sets'):
- rs.append(evaluate(tag,build(tag)))
+ # The selector needs 1,012,054 conflicts: a 1M cap is not a verdict.
+ rs.append(evaluate(tag,build(tag),4000000))
 print('DONE',[(r['tag'],r['rc'],r.get('drat_verified')) for r in rs],flush=True)
 assert all(r['rc']==20 and r.get('drat_verified') for r in rs)
