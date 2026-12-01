@@ -85,14 +85,14 @@ The right successor is therefore a physical incidence/common-neighbour decomposi
 
 ## Evidence locations
 
-The source reports are under `.ultramath/smx55p9gc/{m1,m3,m4,m5}/`. They include full CNF/JSON/command receipts. Coordinator replay scratch remains under `.scratch/review-smx55p9gc/`. This small commit includes only the checked helper Lean module/native micro-artifacts, K5 receipt and coordinator repeat-check script; large parent formulas and incomplete search traces stay out of Git.
+The source reports are under `.ultramath/smx55p9gc/{m1,m3,m4,m5}/`. They include full CNF/JSON/command receipts. Coordinator replay scratch remains under `.scratch/review-smx55p9gc/`. This commit includes the helper Lean module, native micro **log**, K5 receipt and coordinator repeat-check script. The tiny micro CNF and DRAT themselves remain in the source swarm directory rather than violating the repository ignore rules; large parent formulas and incomplete search traces stay out of Git.
 
 For the micro host only:
 
 ```sh
 tools/color-resolved-wallcc/bin/drat-trim \
-  research/k58-solver-ideas-smx55p9gc/checks/m5-micro.cnf \
-  research/k58-solver-ideas-smx55p9gc/checks/m5-micro.drat -p -U -W -I
+  .ultramath/smx55p9gc/m5/out/micro-n5-negated-aggregate.cnf \
+  .ultramath/smx55p9gc/m5/out/micro-n5.drat -p -U -W -I
 ```
 
 `m4-coordinator.py` can recompute m4's small semantics, target identity and hashes (its duplicate bookkeeping in the receipt filenames does not double-count physical files). No native parent run is needed or implied by these commands.
