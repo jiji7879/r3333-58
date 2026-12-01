@@ -1,0 +1,8 @@
+case 1825: formula + proof/gzip identities + retained verdict PASS
+case 1828: formula + proof/gzip identities + retained verdict PASS
+{
+  "status": "PASS",
+  "total_exclusions": 65790,
+  "effective_cases_remaining": 28738,
+  "hard_parents_remaining": 8061
+}
