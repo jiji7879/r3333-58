@@ -54,11 +54,16 @@ Because the positive branch is UNSAT, every parent model must satisfy the
 every surviving model. Conversely, this residual contains the original parent.
 Therefore **the original parent and this negative-plus-D residual are
 equisatisfiable**. An independently replayed UNSAT on that residual would
-close case 1500 exactly once. At this record's time, no residual solver run
-has occurred. The unrestricted D parent pilot returned UNKNOWN at 600 seconds.
+close case 1500 exactly once. Following earlier cap refusals, I subsequently
+completed an exact residual solver attempt: **Kissat 4.0.4 returned `s UNKNOWN`
+after a full 600-second wall limit**, with no retained proof. Its exact receipt
+is `logs/case1500-neg-D2-union-ge3.run.receipt`. It is not a verdict of SAT or
+UNSAT and does not close the parent. The unrestricted D parent pilot was also
+UNKNOWN at 600 seconds.
 
-Those UNKNOWNs and the unrun residual are not reports of SAT or UNSAT.
-Second-sender accounting remains **65,790 / 28,738 / 8,061**; the distinct
+This case contributes zero hard-parent exclusions. After the separate six-parent
+certificate update accepted below, the second-sender state is **65,796 / 28,732 /
+8,055**, not an increment from case 1500. The distinct
 frozen cover remains **101,594 / 11,585**. Case 1500 is not in the existing
 65,790-case exclusion union.
 

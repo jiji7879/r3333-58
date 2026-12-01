@@ -1,6 +1,7 @@
 D2Outside.lean: OK
 README.md: OK
 REPORT.md: OK
+RESIDUAL_OUTCOME.md: OK
 SEMANTICS.md: OK
 branches-build.log: OK
 branches-manifest.json: OK
@@ -19,6 +20,9 @@ lean-check.log: OK
 logs/case1500-D2-union-ge3.kissat.log: OK
 logs/case1500-D2-union-ge3.run.receipt: OK
 logs/case1500-D2-union-ge3.time: OK
+logs/case1500-neg-D2-union-ge3.kissat.log: OK
+logs/case1500-neg-D2-union-ge3.run.receipt: OK
+logs/case1500-neg-D2-union-ge3.time: OK
 logs/case1500-pos-D2-union-ge3.drat-trim.log: OK
 logs/case1500-pos-D2-union-ge3.drat-trim.time: OK
 logs/case1500-pos-D2-union-ge3.kissat.log: OK

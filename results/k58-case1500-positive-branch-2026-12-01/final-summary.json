@@ -7,7 +7,7 @@
   "checker": "drat-trim s VERIFIED; rc=0; zero RAT core",
   "unrestricted_D2_pilot": "UNKNOWN at 600 s; no certificate",
   "negative_residual_sha256": "222ffa59fb7def72ca792a469ad803b560520f8d73dc35380e142d3bfb7c86e9",
-  "negative_residual_solver_run": "NOT RUN; launch refused because active solver cap was already reached",
+  "negative_residual_solver_run": "COMPLETED: s UNKNOWN at full 600-second wall limit; rc=0; NO PROOF retained; no full-parent exclusion",
   "parent_equisatisfiable_with_negative_residual": true,
   "new_hard_parent_exclusions": 0,
   "certified_new_exact_branch_exclusions": 1,
@@ -22,5 +22,10 @@
     "checker": "drat-trim s VERIFIED; rc=0; zero RAT core",
     "verification_seconds": 275.355,
     "log": "logs/independent-positive-drat-trim.log"
-  }
+  },
+  "negative_residual_receipt": "logs/case1500-neg-D2-union-ge3.run.receipt",
+  "negative_residual_evidence": "UNKNOWN only; no DRAT and no SAT verdict; do not infer SAT or UNSAT",
+  "current_second_sender_exclusions_after_separate_six_parent_increment": 65796,
+  "current_second_sender_effective_open_after_separate_six_parent_increment": 28732,
+  "current_second_sender_hard_parents_open_after_separate_six_parent_increment": 8055
 }

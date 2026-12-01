@@ -90,9 +90,10 @@ exact 50-literal positive placement branch plus full D outside-union≥3 has an
 independently rebuilt CNF returned `s VERIFIED`, 0 RAT core, 275.355 s. The
 positive branch and exact negated-placement+D residual rebuild byte-for-byte.
 The parent is equisatisfiable with that residual, so an independently verified
-UNSAT would close case 1500 exactly once. No residual run has happened (other
-solver/checker jobs occupied the cap); no ledger increment. See
-[case 1500 certificate](results/k58-case1500-positive-branch-2026-12-01/README.md).
+UNSAT would close case 1500 exactly once. A later exact residual attempt ran
+and returned UNKNOWN at 600 seconds; no proof was retained and the parent is
+still OPEN. See
+[case 1500 certificate and residual record](results/k58-case1500-positive-branch-2026-12-01/README.md).
 
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.

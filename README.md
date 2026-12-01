@@ -185,8 +185,9 @@ The [case 1500 branch certificate](results/k58-case1500-positive-branch-2026-12-
 is the first new exclusion in this round, but only of the exact 50-literal
 positive placement branch. An independently replayed 845 MB DRAT proves the
 full-D outside-union constraint. The original parent is equisatisfiable with the
-exact complementary residual; no residual run has occurred. **Case 1500 itself
-remains open and does not itself change the counts.**
+exact complementary residual. A later residual attempt returned UNKNOWN at
+600 seconds, with no retained proof. **Case 1500 itself remains open and does
+not change the counts.**
 
 **Six new full second-sender parent exclusions** are now independently
 certified: **1044, 1047, 1189, 1198, 1281 and 1285**. They advance that
