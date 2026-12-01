@@ -1,0 +1,8 @@
+1044: exact normalized archive, independent replay receipt, strict flags PASS
+1047: exact normalized archive, independent replay receipt, strict flags PASS
+1189: exact normalized archive, independent replay receipt, strict flags PASS
+1198: exact normalized archive, independent replay receipt, strict flags PASS
+1281: exact normalized archive, independent replay receipt, strict flags PASS
+1285: exact normalized archive, independent replay receipt, strict flags PASS
+PASS: exact disjoint six-ID delta, 65,796 / 28,732 / 8,055 / 73 closures
+PASS: frozen cover unchanged. No semantic donor-transfer theorem used for acceptance.

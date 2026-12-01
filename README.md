@@ -186,7 +186,17 @@ is the first new exclusion in this round, but only of the exact 50-literal
 positive placement branch. An independently replayed 845 MB DRAT proves the
 full-D outside-union constraint. The original parent is equisatisfiable with the
 exact complementary residual; no residual run has occurred. **Case 1500 itself
-remains open and all counts stay unchanged.**
+remains open and does not itself change the counts.**
+
+**Six new full second-sender parent exclusions** are now independently
+certified: **1044, 1047, 1189, 1198, 1281 and 1285**. They advance that
+campaign to **65,796 exclusions / 28,732 effective cases remaining / 8,055 open
+hard parents (73 direct full closures)**. Each has an exact
+`row.cnf + 47 case units` formula and an addition-only RUP proof replayed again
+by the coordinator with no warnings/errors/RAT. Raw donor replay is explicitly
+rejected as transfer evidence; final direct-target proofs do the work.
+The separate frozen cover is still 101,594 / 11,585. Package, exact delta and
+replay scripts: [six parent exclusions](results/k58-six-parent-exclusions-2026-12-01/README.md).
 
 ## 2. Lower bound: previous work
 

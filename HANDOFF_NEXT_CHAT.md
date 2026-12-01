@@ -21,10 +21,14 @@ there is no `sorry` or `native_decide`. Read the
 [proof and reproduction package](results/k58-lemma-d-2026-12-01/README.md).
 This is structural progress, not a row closure. A separate audit rebuilt six exact $F_{18}/F_{19}$ formulas for parents 1166, 1825 and 1828, and all six replayed as VERIFIED with zero RAT core. One was independently replayed again here. The D/triple corollary makes $F_{20}$ unnecessary for this alternate route. These parents were already excluded by direct bare-parent proofs, so there are no new exclusions. See the [instance package](results/k58-lemma-d-instances-2026-12-01/README.md).
 The frozen cover remains **101,594 CERTIFIED / 11,585 OPEN**. The separate
-second-sender state remains **65,790 exclusions / 28,738 effective cases
-remaining / 8,061 open hard parents**. Direct parent closures 1092, 1166,
-1634, 1825 and 1828 must not be counted a second time; 1092 belongs to the
-older direct 18.
+second-sender state is now **65,796 exclusions / 28,732 effective cases
+remaining / 8,055 open hard parents**, from 73 direct full-parent closures.
+The six new exclusions are 1044, 1047, 1189, 1198, 1281 and 1285, with
+direct-target RUP-only proofs validated independently against exact row+47-unit
+formulas. Their delta and archives are in
+[the six-parent package](results/k58-six-parent-exclusions-2026-12-01/README.md).
+Earlier direct parent closures 1092, 1166, 1634, 1825 and 1828 must not be
+counted a second time; 1092 belongs to the older direct 18.
 
 The decisive `06861 + C18` formula was also rerun for a full 1,200 s: `c UNKNOWN`,
 exit 0, no SAT or UNSAT verdict. The incomplete 1.407 GB trace was discarded,

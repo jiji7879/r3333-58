@@ -1,0 +1,43 @@
+{
+  "status": "ALL SIX FINAL CERTIFICATES INDEPENDENTLY REPLAYED",
+  "results": [
+    {
+      "target": 1044,
+      "verdict": "s VERIFIED",
+      "seconds": 26.88490096386522
+    },
+    {
+      "target": 1047,
+      "verdict": "s VERIFIED",
+      "seconds": 32.137579903006554
+    },
+    {
+      "target": 1189,
+      "verdict": "s VERIFIED",
+      "seconds": 39.29156826902181
+    },
+    {
+      "target": 1198,
+      "verdict": "s VERIFIED",
+      "seconds": 8.411895991303027
+    },
+    {
+      "target": 1281,
+      "verdict": "s VERIFIED",
+      "seconds": 19.89234088221565
+    },
+    {
+      "target": 1285,
+      "verdict": "s VERIFIED",
+      "seconds": 27.156678741797805
+    }
+  ],
+  "checker_options": [
+    "-p",
+    "-U",
+    "-W",
+    "-I",
+    "-t",
+    "1200"
+  ]
+}

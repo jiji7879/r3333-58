@@ -1,0 +1,27 @@
+FINAL INDEPENDENT REPLAY target=1047
+cnf_sha256=beb09d6b57829282cd25c33b8121e0c766df4e4be1f68c78617891f0e3c24e1f
+proof_gzip_sha256=437ee2b579427a86c7cc7e70d8a5d5d852736123639f80dabf10a9673ff8128a
+raw_proof_sha256=b89ecfce5fbc6ce345ac38504f56f433cf6f537ce4bf907dc2d3b318d945b71f
+command=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim rebuilt-target raw -p -U -W -I -t 1200
+returncode=0
+wall_seconds=29.967
+--- stdout ---
+
+c parsing input formula with 17847 variables and 169386 clauses
+
+c finished parsing
+
+c detected empty clause; start verification via backward checking
+
+c 8496 of 169386 clauses in core                            
+
+c 167215 of 281056 lemmas in core using 15052747 resolution steps
+
+c 0 RAT lemmas in core; 133660 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 29.754 seconds
+
+--- stderr ---
+

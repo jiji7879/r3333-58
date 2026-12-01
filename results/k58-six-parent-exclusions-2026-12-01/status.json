@@ -1,0 +1,29 @@
+{
+  "case_1500_positive_branch_counted_as_parent_exclusion": false,
+  "current_direct_hard_parent_closures": 73,
+  "current_second_sender_exclusions": 65796,
+  "dan_or_semantic_transfer_used_as_justification": false,
+  "date": "2026-12-01",
+  "effective_cases_remaining": 28732,
+  "effective_population": 94528,
+  "frozen_cover": {
+    "CERTIFIED": 101594,
+    "OPEN": 11585,
+    "unchanged": true
+  },
+  "hard_parent_population": 8128,
+  "independent_replays_directory": "independent-replays",
+  "new_distinct_parent_ids": [
+    1044,
+    1047,
+    1189,
+    1198,
+    1281,
+    1285
+  ],
+  "open_hard_parents": 8055,
+  "previous_direct_hard_parent_closures": 67,
+  "previous_second_sender_union": 65790,
+  "scope": "Second-sender parents only; no global cover, Lemma-L, Ramsey, production-ledger or wall-row claim change.",
+  "status": "SIX_NEW_INDEPENDENTLY_VERIFIED_PARENT_EXCLUSIONS"
+}

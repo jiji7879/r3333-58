@@ -1,0 +1,27 @@
+{
+  "status": "ALL SIX EXACT TARGET CNFS HAVE NORMALIZED DRAT CERTIFICATES",
+  "new_exclusions": [
+    1044,
+    1047,
+    1189,
+    1198,
+    1281,
+    1285
+  ],
+  "count": 6,
+  "donors": {
+    "1044": 14356,
+    "1047": 14359,
+    "1189": 14501,
+    "1198": 14510,
+    "1281": 14593,
+    "1285": 14597
+  },
+  "preexisting_union_size": 65790,
+  "projected_exclusions_if_accepted": 65796,
+  "projected_effective_cases_remaining": 28732,
+  "projected_open_hard_parents": 8055,
+  "global_frozen_cover": "UNCHANGED 101594 CERTIFIED / 11585 OPEN",
+  "scope": "Only six labelled parents in the second-sender split. No production ledger, wall row, profile, Lemma L, or Ramsey-bound change.",
+  "reproduce": "python3 certify_transport.py --replay-final-only"
+}
