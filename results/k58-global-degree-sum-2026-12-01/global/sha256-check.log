@@ -1,0 +1,7 @@
+GlobalDegreeSum.lean: OK
+verify.py: OK
+small-models.json: OK
+verify.sh: OK
+README.md: OK
+REPORT.md: OK
+integrated-build.log: OK

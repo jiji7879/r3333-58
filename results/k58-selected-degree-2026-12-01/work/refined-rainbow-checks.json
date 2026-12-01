@@ -1,0 +1,1898 @@
+{
+  "small_models": {
+    "model_40p.json": {
+      "n": 40,
+      "checked_each_of_three_forms": {
+        "1": 4680,
+        "2": 44748,
+        "3": 140556
+      },
+      "minimum_outside_slack": {
+        "1": 0,
+        "2": 5,
+        "3": 9
+      },
+      "minimum_full_slack": {
+        "1": 0,
+        "2": 5,
+        "3": 9
+      },
+      "minimum_overlap_slack": {
+        "1": 0,
+        "2": 5,
+        "3": 10
+      },
+      "maximum_gain_over_coarse_lower_bound": {
+        "1": 18,
+        "2": 10,
+        "3": 0
+      },
+      "first_strict_gain_example": {
+        "1": {
+          "x": 0,
+          "c": 0,
+          "colours": [
+            1
+          ],
+          "partners": [
+            16
+          ],
+          "base_size": 9,
+          "selected_degrees": [
+            13
+          ],
+          "outside_union": 8,
+          "gain": 15
+        },
+        "2": {
+          "x": 0,
+          "c": 0,
+          "colours": [
+            1,
+            2
+          ],
+          "partners": [
+            16,
+            1
+          ],
+          "base_size": 9,
+          "selected_degrees": [
+            13,
+            9
+          ],
+          "outside_union": 12,
+          "gain": 8
+        },
+        "3": null
+      }
+    },
+    "model_41d.json": {
+      "n": 41,
+      "checked_each_of_three_forms": {
+        "1": 4920,
+        "2": 48414,
+        "3": 156782
+      },
+      "minimum_outside_slack": {
+        "1": 0,
+        "2": 5,
+        "3": 9
+      },
+      "minimum_full_slack": {
+        "1": 0,
+        "2": 5,
+        "3": 9
+      },
+      "minimum_overlap_slack": {
+        "1": 0,
+        "2": 5,
+        "3": 9
+      },
+      "maximum_gain_over_coarse_lower_bound": {
+        "1": 18,
+        "2": 10,
+        "3": 0
+      },
+      "first_strict_gain_example": {
+        "1": {
+          "x": 0,
+          "c": 0,
+          "colours": [
+            1
+          ],
+          "partners": [
+            16
+          ],
+          "base_size": 7,
+          "selected_degrees": [
+            15
+          ],
+          "outside_union": 7,
+          "gain": 14
+        },
+        "2": {
+          "x": 0,
+          "c": 0,
+          "colours": [
+            1,
+            2
+          ],
+          "partners": [
+            16,
+            1
+          ],
+          "base_size": 7,
+          "selected_degrees": [
+            15,
+            9
+          ],
+          "outside_union": 12,
+          "gain": 7
+        },
+        "3": null
+      }
+    }
+  },
+  "K58_profile_arithmetic": [
+    {
+      "profile": [
+        15,
+        14,
+        14,
+        14
+      ],
+      "weak": true,
+      "best_refined_D2_full_lower": 21,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 7
+        }
+      ]
+    },
+    {
+      "profile": [
+        15,
+        15,
+        14,
+        13
+      ],
+      "weak": true,
+      "best_refined_D2_full_lower": 22,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 8
+        }
+      ]
+    },
+    {
+      "profile": [
+        15,
+        15,
+        15,
+        12
+      ],
+      "weak": false,
+      "best_refined_D2_full_lower": 23,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 8
+        }
+      ]
+    },
+    {
+      "profile": [
+        16,
+        14,
+        14,
+        13
+      ],
+      "weak": true,
+      "best_refined_D2_full_lower": 22,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 8
+        }
+      ]
+    },
+    {
+      "profile": [
+        16,
+        15,
+        13,
+        13
+      ],
+      "weak": true,
+      "best_refined_D2_full_lower": 22,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 9
+        }
+      ]
+    },
+    {
+      "profile": [
+        16,
+        15,
+        14,
+        12
+      ],
+      "weak": true,
+      "best_refined_D2_full_lower": 23,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 9
+        }
+      ]
+    },
+    {
+      "profile": [
+        16,
+        15,
+        15,
+        11
+      ],
+      "weak": false,
+      "best_refined_D2_full_lower": 24,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 24,
+          "old_D2_full_lower": 19,
+          "gain": 5,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 24,
+          "old_D2_full_lower": 19,
+          "gain": 5,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 24,
+          "old_D2_full_lower": 19,
+          "gain": 5,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 9
+        }
+      ]
+    },
+    {
+      "profile": [
+        16,
+        16,
+        13,
+        12
+      ],
+      "weak": true,
+      "best_refined_D2_full_lower": 23,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 6
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 23,
+          "old_D2_full_lower": 19,
+          "gain": 4,
+          "outside_lower_at_this_base": 10
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 7
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 22,
+          "old_D2_full_lower": 19,
+          "gain": 3,
+          "outside_lower_at_this_base": 10
+        }
+      ]
+    },
+    {
+      "profile": [
+        16,
+        16,
+        14,
+        11
+      ],
+      "weak": true,
+      "best_refined_D2_full_lower": 24,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 24,
+          "old_D2_full_lower": 19,
+          "gain": 5,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 24,
+          "old_D2_full_lower": 19,
+          "gain": 5,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 5
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 24,
+          "old_D2_full_lower": 19,
+          "gain": 5,
+          "outside_lower_at_this_base": 10
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 8
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 21,
+          "old_D2_full_lower": 19,
+          "gain": 2,
+          "outside_lower_at_this_base": 10
+        }
+      ]
+    },
+    {
+      "profile": [
+        16,
+        16,
+        15,
+        10
+      ],
+      "weak": false,
+      "best_refined_D2_full_lower": 25,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 25,
+          "old_D2_full_lower": 19,
+          "gain": 6,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 25,
+          "old_D2_full_lower": 19,
+          "gain": 6,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 4
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 25,
+          "old_D2_full_lower": 19,
+          "gain": 6,
+          "outside_lower_at_this_base": 10
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 9
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 20,
+          "old_D2_full_lower": 19,
+          "gain": 1,
+          "outside_lower_at_this_base": 10
+        }
+      ]
+    },
+    {
+      "profile": [
+        16,
+        16,
+        16,
+        9
+      ],
+      "weak": false,
+      "best_refined_D2_full_lower": 26,
+      "old_D2_full_lower": 19,
+      "choices": [
+        {
+          "base_index": 0,
+          "passive_index": 1,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 0,
+          "passive_index": 2,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 0,
+          "passive_index": 3,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 26,
+          "old_D2_full_lower": 19,
+          "gain": 7,
+          "outside_lower_at_this_base": 10
+        },
+        {
+          "base_index": 1,
+          "passive_index": 0,
+          "active_indices": [
+            2,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 1,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 1,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 26,
+          "old_D2_full_lower": 19,
+          "gain": 7,
+          "outside_lower_at_this_base": 10
+        },
+        {
+          "base_index": 2,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 2,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            3
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 3
+        },
+        {
+          "base_index": 2,
+          "passive_index": 3,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 26,
+          "old_D2_full_lower": 19,
+          "gain": 7,
+          "outside_lower_at_this_base": 10
+        },
+        {
+          "base_index": 3,
+          "passive_index": 0,
+          "active_indices": [
+            1,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 10
+        },
+        {
+          "base_index": 3,
+          "passive_index": 1,
+          "active_indices": [
+            0,
+            2
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 10
+        },
+        {
+          "base_index": 3,
+          "passive_index": 2,
+          "active_indices": [
+            0,
+            1
+          ],
+          "refined_full_lower": 19,
+          "old_D2_full_lower": 19,
+          "gain": 0,
+          "outside_lower_at_this_base": 10
+        }
+      ]
+    }
+  ],
+  "abstract_set_boundaries_NOT_colourings": {
+    "selected14_14_base15": {
+      "base": 15,
+      "partner_sizes": [
+        16,
+        16
+      ],
+      "overlaps": [
+        13,
+        13
+      ],
+      "outside_union": 6,
+      "full_union": 21,
+      "old_D2_lower": 19,
+      "refined_full_lower_with_passive14": 21
+    },
+    "two_low_base14_passive14": {
+      "base": 14,
+      "partner_sizes": [
+        16,
+        16
+      ],
+      "overlaps": [
+        12,
+        13
+      ],
+      "outside_union": 7,
+      "full_union": 21,
+      "old_D2_lower": 19,
+      "refined_full_lower": 21,
+      "outside_six_is_excluded_by_arithmetic": true
+    }
+  }
+}

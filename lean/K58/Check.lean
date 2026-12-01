@@ -1,6 +1,8 @@
 import K58.Arm
 import K58.Attachment
 import K58.LemmaD
+import K58.RefinedRainbow
+import K58.GlobalDegreeSum
 import K58.OverlapAggregate
 import K58.LemmaDSingleSender
 import K58.TheoremC
@@ -498,6 +500,29 @@ import K58.TicketPremises
 #print axioms K58.no_two_partners_outside_two
 #print axioms K58.no_two_overlap_fifteen
 #print axioms K58.no_two_overlap_fifteen_pairwise
+
+-- Selected degrees, passive slack, and overlap-sensitive pair refinements.
+#print axioms K58.lemmaD_refined_outside
+#print axioms K58.lemmaD_refined
+#print axioms K58.lemmaD_refined_overlap
+#print axioms K58.lemmaD_refined_two_outside
+#print axioms K58.lemmaD_refined_pair_slack_58
+#print axioms K58.lemmaD_refined_pair_low_passive_58
+#print axioms K58.lemmaD_refined_pair_two_low_58
+#print axioms K58.no_pair_two_low_outside_six_58
+#print axioms K58.no_pair_low_passive_overlap_fourteen_58
+
+-- Degree/intersection sums, including the whole non-c neighbourhood.
+#print axioms K58.nonc_neighbour_intersection_degree_sum_58
+#print axioms K58.card_nonc_add_deg_58
+#print axioms K58.nonc_neighbour_degree_sum_58
+#print axioms K58.lemmaD_degree_sum
+#print axioms K58.lemmaD_degree_sum_58
+#print axioms K58.nonc_degree_sum_fourteen
+#print axioms K58.nonc_union_fourteen
+#print axioms K58.nonc_intersection_add_card_le_degree_sum
+#print axioms K58.nonc_intersection_add_fourteen_le_degree_sum
+#print axioms K58.nonc_disjoint_of_degree_sum_eq_fourteen
 
 -- Aggregate central overlaps; low-base exclusions and forced degree 16.
 #print axioms K58.lemmaD_overlap_sum

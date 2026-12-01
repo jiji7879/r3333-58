@@ -1,0 +1,33 @@
+{
+  "models": {
+    "model_40p.json": {
+      "family_minimum_rhs_minus_lhs_by_k": {
+        "1": 16,
+        "2": 18,
+        "3": 21
+      },
+      "n": 40,
+      "nonc_intersection_minimum_rhs_minus_lhs": 14,
+      "nonc_intersection_pairs_checked": 2340,
+      "rainbow_family_degree_sums_checked": 189984,
+      "sha256": "9efccb9efa79a432af194af4682c9c4efb1395aa707fa344ccea8086cc3ba5c0",
+      "triangle_free_check": "PASS on every unordered triple"
+    },
+    "model_41d.json": {
+      "family_minimum_rhs_minus_lhs_by_k": {
+        "1": 16,
+        "2": 19,
+        "3": 22
+      },
+      "n": 41,
+      "nonc_intersection_minimum_rhs_minus_lhs": 14,
+      "nonc_intersection_pairs_checked": 2460,
+      "rainbow_family_degree_sums_checked": 210116,
+      "sha256": "3eaedbbb1637873786c6c3629ff0ed1c4f09f5e797f7c056c33326118fc8eb05",
+      "triangle_free_check": "PASS on every unordered triple"
+    }
+  },
+  "scope": "Finite regressions only; no K58 model, Lemma-L proof or parent exclusion.",
+  "source_axiom_audit": "PASS: 10 declarations, permitted axioms only",
+  "total_rainbow_family_degree_sums_checked": 400100
+}

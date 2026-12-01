@@ -158,6 +158,15 @@ forcing every outside point into the refined active endpoint part. Seven more
 axiom-clean declarations are integrated, with 9,600 exact endpoint regressions.
 No parent closure follows.
 
+The [selected-degree refinement](results/k58-selected-degree-2026-12-01/README.md)
+retains actual active degrees and yields exact passive-colour slack. Two low
+colours give at least seven outside points; a low passive colour excludes two
+overlap-14 partners. Nine axiom-checked declarations cover all seven weak
+profiles' improved bounds. A separate [global degree-sum module](results/k58-global-degree-sum-2026-12-01/global/README.md)
+gives ten degree/intersection statements around the whole non-$c$
+neighbourhood. None of these establishes constellation existence or a row
+closure.
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

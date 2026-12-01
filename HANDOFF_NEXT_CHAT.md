@@ -49,6 +49,18 @@ Validated on 9,600 exact endpoint instances and integrated with only the
 permitted foundational axioms. See the
 [single-sender package](results/k58-lemma-d-single-sender-2026-12-01/README.md).
 
+**Selected degrees and global intersections.** `RefinedRainbow` retains actual
+selected colour degrees: $\sum_D\deg_d(x)\le11|D|+|O|$. At $K_{58}$, two active
+colours and passive colour $f$ give $35\le|Z_x|+\deg_f(x)+|O|$, improving old D2
+by $16-\deg_f$. Two low colours force $|O|\ge7$ and a low passive colour rules
+out two overlap-14 partners even at base 16. Seven weak profiles gain at least
+two. `GlobalDegreeSum` adds the degree/intersection inequalities and their sum
+over every non-$c$ neighbour. All 19 declarations are axiom-clean; see
+[selected-degree proof](results/k58-selected-degree-2026-12-01/README.md) and
+[global sums](results/k58-global-degree-sum-2026-12-01/global/README.md).
+These are stronger hypotheses/constraints for future use, not Lemma L or a new
+exclusion.
+
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.
 The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh

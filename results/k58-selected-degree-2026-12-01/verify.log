@@ -1,0 +1,151 @@
+'K58.lemmaD_refined_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_refined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_refined_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_refined_two_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_refined_pair_slack_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_refined_pair_low_passive_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_refined_pair_two_low_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_pair_two_low_outside_six_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_pair_low_passive_overlap_fourteen_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+model_40p.json {
+  "n": 40,
+  "checked_each_of_three_forms": {
+    "1": 4680,
+    "2": 44748,
+    "3": 140556
+  },
+  "minimum_outside_slack": {
+    "1": 0,
+    "2": 5,
+    "3": 9
+  },
+  "minimum_full_slack": {
+    "1": 0,
+    "2": 5,
+    "3": 9
+  },
+  "minimum_overlap_slack": {
+    "1": 0,
+    "2": 5,
+    "3": 10
+  },
+  "maximum_gain_over_coarse_lower_bound": {
+    "1": 18,
+    "2": 10,
+    "3": 0
+  },
+  "first_strict_gain_example": {
+    "1": {
+      "x": 0,
+      "c": 0,
+      "colours": [
+        1
+      ],
+      "partners": [
+        16
+      ],
+      "base_size": 9,
+      "selected_degrees": [
+        13
+      ],
+      "outside_union": 8,
+      "gain": 15
+    },
+    "2": {
+      "x": 0,
+      "c": 0,
+      "colours": [
+        1,
+        2
+      ],
+      "partners": [
+        16,
+        1
+      ],
+      "base_size": 9,
+      "selected_degrees": [
+        13,
+        9
+      ],
+      "outside_union": 12,
+      "gain": 8
+    },
+    "3": null
+  }
+}
+model_41d.json {
+  "n": 41,
+  "checked_each_of_three_forms": {
+    "1": 4920,
+    "2": 48414,
+    "3": 156782
+  },
+  "minimum_outside_slack": {
+    "1": 0,
+    "2": 5,
+    "3": 9
+  },
+  "minimum_full_slack": {
+    "1": 0,
+    "2": 5,
+    "3": 9
+  },
+  "minimum_overlap_slack": {
+    "1": 0,
+    "2": 5,
+    "3": 9
+  },
+  "maximum_gain_over_coarse_lower_bound": {
+    "1": 18,
+    "2": 10,
+    "3": 0
+  },
+  "first_strict_gain_example": {
+    "1": {
+      "x": 0,
+      "c": 0,
+      "colours": [
+        1
+      ],
+      "partners": [
+        16
+      ],
+      "base_size": 7,
+      "selected_degrees": [
+        15
+      ],
+      "outside_union": 7,
+      "gain": 14
+    },
+    "2": {
+      "x": 0,
+      "c": 0,
+      "colours": [
+        1,
+        2
+      ],
+      "partners": [
+        16,
+        1
+      ],
+      "base_size": 7,
+      "selected_degrees": [
+        15,
+        9
+      ],
+      "outside_union": 12,
+      "gain": 7
+    },
+    "3": null
+  }
+}
+PASS: 400100 rainbow instances, each in outside/full/overlap form
+PASS: all 11 K58 profile tables, seven weak-profile gains >= 2
+Wrote /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-selected-degree-2026-12-01/work/refined-rainbow-checks.json
+Selected-degree D: nine foundational-axiom reports and finite checks PASS
+README.md: OK
+REPORT.md: OK
+work/RefinedRainbow.lean: OK
+work/check_refined_rainbow.py: OK
+work/refined-rainbow-checks.json: OK
+work/verify.sh: OK

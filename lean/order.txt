@@ -6,6 +6,8 @@ DegreeCap
 CAT58
 Attachment
 LemmaD
+RefinedRainbow
+GlobalDegreeSum
 OverlapAggregate
 LemmaDSingleSender
 TheoremC

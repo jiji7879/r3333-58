@@ -1,0 +1,28 @@
+model_40p.json {
+  "n": 40,
+  "sha256": "9efccb9efa79a432af194af4682c9c4efb1395aa707fa344ccea8086cc3ba5c0",
+  "triangle_free_check": "PASS on every unordered triple",
+  "nonc_intersection_pairs_checked": 2340,
+  "nonc_intersection_minimum_rhs_minus_lhs": 14,
+  "rainbow_family_degree_sums_checked": 189984,
+  "family_minimum_rhs_minus_lhs_by_k": {
+    "1": 16,
+    "2": 18,
+    "3": 21
+  }
+}
+model_41d.json {
+  "n": 41,
+  "sha256": "3eaedbbb1637873786c6c3629ff0ed1c4f09f5e797f7c056c33326118fc8eb05",
+  "triangle_free_check": "PASS on every unordered triple",
+  "nonc_intersection_pairs_checked": 2460,
+  "nonc_intersection_minimum_rhs_minus_lhs": 14,
+  "rainbow_family_degree_sums_checked": 210116,
+  "family_minimum_rhs_minus_lhs_by_k": {
+    "1": 16,
+    "2": 19,
+    "3": 22
+  }
+}
+PASS: 400100 rainbow family inequalities and 4800 non-c intersection pairs
+PASS: 10 declarations, permitted axioms only

@@ -38,6 +38,15 @@ identities follow, including $Z_p\setminus Z_x=N_d(x)\cap Z_p$ at the coarse
 boundary. Seven declarations are integrated and axiom-checked; see
 [the residual proof package](../results/k58-lemma-d-single-sender-2026-12-01/README.md).
 
+`RefinedRainbow` preserves actual selected colour degrees rather than the cap
+16: $\sum_D\deg_d(x)\le11|D|+|O|$. Its two-partner passive-slack formula at
+order 58 yields $\deg_f(x)\le14$ obstacles and seven outside points with two
+low colours. Nine declarations are checked in
+[its package](../results/k58-selected-degree-2026-12-01/README.md).
+`GlobalDegreeSum` supplies non-$c$ degree/intersection bounds and the full
+non-$c$-neighbour sum, with ten axiom-clean declarations in
+[its package](../results/k58-global-degree-sum-2026-12-01/global/README.md).
+
 ## The reduction
 
 | file | theorem | statement |
