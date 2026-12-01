@@ -1,0 +1,7 @@
+1. OPEN [goal]: Distinguish structural neutrality from measured overhead on closing counterparts of the SBVA, independent-set, Hall-cut and degree-cap interventions, and delimit RoundingSat/maximal-colour work not yet decision-tested — problem.md
+2. PROVED [case]: SBVA applies no reduction to the closing UUU control: its output has exactly the same variables and clause multiset as the 135,498-clause input — notes.md#3
+3. CHECK #2 [compute]: PASS coordinator independently regenerated SBVA output and compared every clause as a multiset — notes.md#3
+4. PROVED [case]: On eight completed UUU pairs, compact degree caps give mixed conflicts ranging 0.588x to 1.735x but overall overhead: geo 1.139 conflicts, 1.581 decisions, 1.625 propagations, 1.389 DRAT bytes; all capped proofs replayed here — notes.md#4
+5. CHECK #4 [compute]: PASS cardinality controls plus all eight fresh capped CNF solves and strict DRAT replays — notes.md#4
+6. PROVED [case]: On the same closing 42-slot cube, the 116-cell Hall cut raises conflicts 1.045x and decisions 1.103x while reducing propagations 0.948x, and independent-set selectors raise all three to 1.630x, 1.496x and 1.573x plus a 1.697x proof; all three exact formulas are DRAT-verified — notes.md#5
+7. CHECK #6 [compute]: PASS coordinator reconstructed the correctly labelled base pin and independently replayed all three certificates, discarding a 1M-capped SELECTOR UNKNOWN instead of judging it — notes.md#5

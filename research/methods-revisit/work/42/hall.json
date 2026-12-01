@@ -1,0 +1,19 @@
+{
+ "tag": "hall",
+ "rc": 20,
+ "vars": 122321,
+ "clauses": 400440,
+ "cnf_sha256": "e7953358e2d49f0ea458bb3eb3a1b29092d20d2dbfa753a87c50fd3ef9d05ab1",
+ "wall": 10.891,
+ "conflicts": 648934,
+ "decisions": 2293500,
+ "propagations": 41175917,
+ "drat_verified": true,
+ "notes": [
+  "c 6056 of 400440 clauses in core",
+  "c 1607 RAT lemmas in core; 61468 redundant literals in core lemmas",
+  "s VERIFIED"
+ ],
+ "proof_sha256": "b87907b7eed69e6bc734939dedd07746b7b5f52ba7e1213850761176dfb548c5",
+ "proof_bytes": 54100247
+}

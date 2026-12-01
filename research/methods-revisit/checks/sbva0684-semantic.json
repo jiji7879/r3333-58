@@ -1,0 +1,11 @@
+{
+  "input": ".ultramath/smx54v3b8/m1/work/cnf/0684ba380d0659cb.bare.cnf",
+  "input_sha256": "b4c5ff12d34f7674f67fb613473169aca5153df41e49ef20fa556f09bf59d07a",
+  "output_sha256": "69b39d071325b294c2678dc58a1f0a25d13af07064ebeb317a37cfb3b0d64f77",
+  "variables_input": 6612,
+  "variables_output": 6612,
+  "clauses_input": 135498,
+  "clauses_output": 135498,
+  "identical_clause_multiset": true,
+  "note": "Different file hash is metadata/order only; an independent multiset comparison succeeded."
+}

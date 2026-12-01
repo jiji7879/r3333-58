@@ -1,0 +1,19 @@
+{
+ "tag": "sets",
+ "rc": 20,
+ "vars": 85197,
+ "clauses": 340304,
+ "cnf_sha256": "79a784d264a4a8f1616b0c0ed80660ab4ee79ca3a89effc7cc1061cf47dcb21e",
+ "wall": 16.801,
+ "conflicts": 1012054,
+ "decisions": 3112309,
+ "propagations": 68389788,
+ "drat_verified": true,
+ "notes": [
+  "c 11096 of 340304 clauses in core",
+  "c 3257 RAT lemmas in core; 52545 redundant literals in core lemmas",
+  "s VERIFIED"
+ ],
+ "proof_sha256": "7ab1ed878c11e68abf5fb9def859ff9ade70e2e181b17b0c812d887b8b274e92",
+ "proof_bytes": 88472861
+}
