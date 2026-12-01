@@ -1,0 +1,93 @@
+{
+  "status": "STRUCTURAL PROOF AND EXACT ENCODING PASS; ALL SOLVER PILOTS OPEN",
+  "parent_case": 1149,
+  "new_exclusions": 0,
+  "total_exclusions_unchanged": 65790,
+  "effective_cases_remaining_unchanged": 28738,
+  "open_hard_parents_unchanged": 8061,
+  "frozen_cover_certified_unchanged": 101594,
+  "frozen_cover_open_unchanged": 11585,
+  "lean_theorems": [
+    "K58.lemmaD_three_outside_eight",
+    "K58.lemmaD_three_restricted_outside_eight",
+    "K58.outside_sender_family_incidence_twenty_five",
+    "K58.sum_cards_twenty_five_of_pairwise_union_three",
+    "K58.triple_outside_three",
+    "K58.triple_restricted_outside_three"
+  ],
+  "lean_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "aggregate_incidence_lower_bound": 25,
+  "aggregate_incidence_bound_sharp_abstractly": true,
+  "main_formula": {
+    "cnf": "out/case1149-D23-rainbow-full.cnf",
+    "sha256": "687e7eb935cb89252a0c51ce08cdd5cd5b587f93f7b12caa322dac86d0b57758",
+    "variables": 81651,
+    "clauses": 314908,
+    "pair_constraints": 78,
+    "guarded_rainbow_triples": 286
+  },
+  "independent_encoding_audit": "outside-verify.json",
+  "runs": {
+    "case1149-x18-atmost14": {
+      "cnf_sha256": "eb5335d50af838914ff3379255973d7f5dd2d67eacae8a0affc5f673934c4516",
+      "solver": "CaDiCaL 2.1.2",
+      "cap_seconds": 600,
+      "exit_code": 0,
+      "status": "OPEN / UNKNOWN, no verdict line",
+      "trace": "incomplete; deleted; not a certificate",
+      "receipt": "logs/case1149-x18-run.receipt",
+      "log": "logs/case1149-x18-cadical.log"
+    },
+    "case1149-x19-atmost14": {
+      "cnf_sha256": "87bfb214a3f171ad84daa305c450f8274fc62cbc5358140c69da0e7ad7554263",
+      "solver": "CaDiCaL 2.1.2",
+      "cap_seconds": 600,
+      "exit_code": 0,
+      "status": "OPEN / UNKNOWN, no verdict line",
+      "trace": "incomplete; deleted; not a certificate",
+      "receipt": "logs/case1149-x19-run.receipt",
+      "log": "logs/case1149-x19-cadical.log"
+    },
+    "case1149-D2-clique13": {
+      "cnf_sha256": "a898122831dc8480e835c078489d6997bb875cad84b71c39b7c64ee980133fc1",
+      "solver": "CaDiCaL 2.1.2",
+      "cap_seconds": 600,
+      "exit_code": 0,
+      "status": "OPEN / UNKNOWN, no verdict line",
+      "trace": "incomplete; deleted; not a certificate",
+      "receipt": "logs/case1149-D2-clique13-run.receipt",
+      "log": "logs/case1149-D2-clique13-cadical.log"
+    },
+    "case1149-D2-outside3": {
+      "cnf_sha256": "1ea6cf986a5a46743b55f96054016ff1eb23233ae8a23d31f934548621d8cfac",
+      "solver": "CaDiCaL 2.1.2",
+      "cap_seconds": 600,
+      "exit_code": 0,
+      "status": "OPEN / UNKNOWN, no verdict line",
+      "trace": "incomplete; deleted; not a certificate",
+      "receipt": "logs/case1149-D2-outside3-run.receipt",
+      "log": "logs/case1149-D2-outside3-cadical.log"
+    },
+    "case1149-D23-rainbow-full": {
+      "cnf_sha256": "687e7eb935cb89252a0c51ce08cdd5cd5b587f93f7b12caa322dac86d0b57758",
+      "solver": "CaDiCaL 2.1.2",
+      "cap_seconds": 600,
+      "exit_code": 0,
+      "status": "OPEN / UNKNOWN, no verdict line",
+      "trace": "incomplete; deleted; not a certificate",
+      "receipt": "logs/case1149-D23-rainbow-full-run.receipt",
+      "log": "logs/case1149-D23-rainbow-full-cadical.log"
+    }
+  },
+  "unrun_built_formulas": [
+    "case1149-D2-unsplit.cnf"
+  ],
+  "perfect_balance_used": false,
+  "timeout_used_as_evidence": false,
+  "lemmaL_row_profile_cover_or_Ramsey_claim": false,
+  "scope": "Exact D2/D3 structural strengthening of open parent 1149; no closure because every solver verdict is UNKNOWN."
+}

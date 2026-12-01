@@ -167,6 +167,13 @@ gives ten degree/intersection statements around the whole non-$c$
 neighbourhood. None of these establishes constellation existence or a row
 closure.
 
+For parent 1149, an [exact outside-incidence package](results/k58-parent1149-outside-2026-12-01/README.md)
+formalizes pair/rainbow-triple witness bounds and proves a sharp 25-incidence
+aggregate lemma. Its pair and guarded-triple CNFs are satisfiability-preserving
+strengthenings, checked through explicit semantics and compressed formula
+archives. Five distinct 600-second attempts were all UNKNOWN; incomplete traces
+were discarded. **This adds zero exclusions.**
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

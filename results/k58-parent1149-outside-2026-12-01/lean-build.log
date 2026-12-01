@@ -1,0 +1,13 @@
+Parent1149D.lean:131:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'K58.triple_outside_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.triple_restricted_outside_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_three_outside_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_three_restricted_outside_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.sum_cards_twenty_five_of_pairwise_union_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.outside_sender_family_incidence_twenty_five' depends on axioms: [propext, Classical.choice, Quot.sound]

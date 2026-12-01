@@ -47,6 +47,12 @@ low colours. Nine declarations are checked in
 non-$c$-neighbour sum, with ten axiom-clean declarations in
 [its package](../results/k58-global-degree-sum-2026-12-01/global/README.md).
 
+`OutsideFamily` gives restricted pair/triple witness counts used by the parent
+1149 encoding. Its thirteen-family incidence lemma has total size at least 25,
+with a sharp abstract singleton-and-twelve-pairs witness. Six declarations are
+integrated; the exact CNFs and their five inconclusive solver records are in
+[the instance package](../results/k58-parent1149-outside-2026-12-01/README.md).
+
 ## The reduction
 
 | file | theorem | statement |

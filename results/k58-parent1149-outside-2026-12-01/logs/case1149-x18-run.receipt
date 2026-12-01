@@ -1,0 +1,8 @@
+case=1149 x=18
+cnf=out/case1149-x18-atmost14.cnf
+cnf_sha256=eb5335d50af838914ff3379255973d7f5dd2d67eacae8a0affc5f673934c4516
+solver=/opt/lean/bin/cadical 2.1.2
+limit_seconds=600
+wall_seconds=601
+returncode=0
+-rw-r----- 1 np1879048199 projects 1173969190 Dec  1 14:14 work/case1149-x18.drat

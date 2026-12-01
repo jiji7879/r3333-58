@@ -1,6 +1,7 @@
 import K58.Arm
 import K58.Attachment
 import K58.LemmaD
+import K58.OutsideFamily
 import K58.RefinedRainbow
 import K58.GlobalDegreeSum
 import K58.OverlapAggregate
@@ -500,6 +501,14 @@ import K58.TicketPremises
 #print axioms K58.no_two_partners_outside_two
 #print axioms K58.no_two_overlap_fifteen
 #print axioms K58.no_two_overlap_fifteen_pairwise
+
+-- Restricted outside unions and a sharp finite-set incidence bound.
+#print axioms K58.triple_outside_three
+#print axioms K58.triple_restricted_outside_three
+#print axioms K58.lemmaD_three_outside_eight
+#print axioms K58.lemmaD_three_restricted_outside_eight
+#print axioms K58.sum_cards_twenty_five_of_pairwise_union_three
+#print axioms K58.outside_sender_family_incidence_twenty_five
 
 -- Selected degrees, passive slack, and overlap-sensitive pair refinements.
 #print axioms K58.lemmaD_refined_outside

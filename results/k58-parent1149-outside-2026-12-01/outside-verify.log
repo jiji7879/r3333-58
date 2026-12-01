@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "source_sha256": "b521d40df62c80ed6437892b27ef763f8dd66ec4851dc408c27f387263a5ee17",
+  "pair_sha256": "1ea6cf986a5a46743b55f96054016ff1eb23233ae8a23d31f934548621d8cfac",
+  "full_sha256": "687e7eb935cb89252a0c51ce08cdd5cd5b587f93f7b12caa322dac86d0b57758",
+  "source_prefix_clauses": 169386,
+  "edge_map_pairs_cross_checked": 1653,
+  "pair_or_definitions": 2184,
+  "pair_counter_networks_isomorphic": 78,
+  "pair_counter_fresh_aux_per_block": 75,
+  "pair_semantic_q_assignments_checked": 3964,
+  "pair_complete_low_boundary": "all C(28,0)+...+C(28,3)=3683 assignments",
+  "triple_product_indicators": 1716,
+  "triple_or_definitions": 8008,
+  "triple_counter_networks_isomorphic": 286,
+  "triple_counter_fresh_aux_per_block": 160,
+  "rainbow_and_colour_pattern_semantic_checks": 270,
+  "triple_active_boundary_checks": 25075,
+  "triple_complete_checked_low_boundary": "all assignments of weights 0 through 4; weights 5--7 randomized, never claimed exhaustive",
+  "fresh_variables_d3": 55770,
+  "scope": "Finite encoding verification only; no SAT/UNSAT verdict for either K58 formula and no exclusion."
+}

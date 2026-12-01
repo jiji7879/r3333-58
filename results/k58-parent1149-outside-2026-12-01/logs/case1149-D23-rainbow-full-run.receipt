@@ -1,0 +1,8 @@
+case=1149 formula=case1149-D23-rainbow-full
+cnf=out/case1149-D23-rainbow-full.cnf
+cnf_sha256=687e7eb935cb89252a0c51ce08cdd5cd5b587f93f7b12caa322dac86d0b57758
+solver=/opt/lean/bin/cadical 2.1.2
+limit_seconds=600
+wall_seconds=600
+returncode=0
+-rw-r----- 1 np1879048199 projects 746921037 Dec  1 14:42 work/case1149-D23-rainbow-full.drat

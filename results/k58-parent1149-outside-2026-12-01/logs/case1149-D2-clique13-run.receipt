@@ -1,0 +1,8 @@
+case=1149 formula=D2-clique13
+cnf=out/case1149-D2-clique13.cnf
+cnf_sha256=a898122831dc8480e835c078489d6997bb875cad84b71c39b7c64ee980133fc1
+solver=/opt/lean/bin/cadical 2.1.2
+limit_seconds=600
+wall_seconds=600
+returncode=0
+-rw-r----- 1 np1879048199 projects 953042723 Dec  1 14:27 work/case1149-D2-clique13.drat

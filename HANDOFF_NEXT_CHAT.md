@@ -61,6 +61,15 @@ over every non-$c$ neighbour. All 19 declarations are axiom-clean; see
 These are stronger hypotheses/constraints for future use, not Lemma L or a new
 exclusion.
 
+**Parent 1149 outside incidence, no closure.** Six further Lean declarations
+prove restricted pair union≥3 and guarded rainbow-triple union≥8, plus a sharp
+finite-set theorem: thirteen pairwise-union≥3 families have total cardinality
+sum≥25. The exact pair CNF and pair+guarded-rainbow CNF preserve the incumbent
+parent; 3,964 pair and 25,075 triple semantic checks passed. Five distinct
+600 s CaDiCaL attempts all returned UNKNOWN, with incomplete traces deleted.
+These are satisfiability-preserving strengthenings, not DRAT derivations or an
+exclusion. See [the 1149 package](results/k58-parent1149-outside-2026-12-01/README.md).
+
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.
 The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh

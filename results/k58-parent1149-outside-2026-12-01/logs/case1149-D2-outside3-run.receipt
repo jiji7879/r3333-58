@@ -1,0 +1,8 @@
+case=1149 formula=case1149-D2-outside3
+cnf=out/case1149-D2-outside3.cnf
+cnf_sha256=1ea6cf986a5a46743b55f96054016ff1eb23233ae8a23d31f934548621d8cfac
+solver=/opt/lean/bin/cadical 2.1.2
+limit_seconds=600
+wall_seconds=600
+returncode=0
+-rw-r----- 1 np1879048199 projects 857252455 Dec  1 14:42 work/case1149-D2-outside3.drat
