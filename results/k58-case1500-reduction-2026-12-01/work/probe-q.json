@@ -1,0 +1,197 @@
+{
+  "2": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "4": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "5": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "8": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "9": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "10": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "11": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "13": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "14": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "15": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "16": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "20": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "21": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "22": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "23": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "24": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "25": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "26": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "27": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "28": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "29": {
+    "left_impossible": true,
+    "right_impossible": true,
+    "q_forced_false": true
+  },
+  "30": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "31": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "33": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "38": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "39": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "40": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "41": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "42": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "43": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "46": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "50": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "51": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "52": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "53": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "54": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "55": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "56": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  },
+  "57": {
+    "left_impossible": false,
+    "right_impossible": false,
+    "q_forced_false": false
+  }
+}

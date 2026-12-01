@@ -1,0 +1,56 @@
+{
+  "residual": {
+    "path": "case1500-neg-D2-union-ge3.cnf",
+    "sha256": "222ffa59fb7def72ca792a469ad803b560520f8d73dc35380e142d3bfb7c86e9",
+    "variables": 19254,
+    "clauses": 172207
+  },
+  "rup_forced_placement_literals": [
+    6267,
+    6315,
+    6397,
+    6433
+  ],
+  "up_certificates": {
+    "6267": {
+      "assigned_before_conflict": 1830,
+      "rup": true
+    },
+    "6315": {
+      "assigned_before_conflict": 1830,
+      "rup": true
+    },
+    "6397": {
+      "assigned_before_conflict": 1830,
+      "rup": true
+    },
+    "6433": {
+      "assigned_before_conflict": 1830,
+      "rup": true
+    }
+  },
+  "not_p_width": {
+    "before": 50,
+    "after": 46
+  },
+  "residual46": {
+    "path": "case1500-neg46.cnf",
+    "sha256": "97349e1bf8b53639b061f9b16d9ba45c84b5400a6b009fd7b07a6fd67f0db30b",
+    "variables": 19254,
+    "clauses": 172211,
+    "added_unit_clauses": 4,
+    "changed_clause_index": 169386
+  },
+  "lemma_file": {
+    "path": "case1500-neg46-lemmas.drat",
+    "sha256": "6ac2c9505e2e6f38bdeec6957f7f3713db80f6db32ae1dd0847d979e227e0d75",
+    "lemmas": 5
+  },
+  "drat_trim": {
+    "flags": "-U -W -I",
+    "returncode": 1,
+    "log": "drat-trim-neg46-lemmas.log"
+  },
+  "equisatisfiability": "residual46 implies residual because the only changed clause was shortened (a shortened clause implies the longer one) and units were added; residual implies residual46 because the four units are RUP and the shortened clause is RUP once they are present.",
+  "scope": "case 1500 negative branch only; no new exclusion"
+}

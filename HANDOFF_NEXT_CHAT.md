@@ -21,14 +21,31 @@ there is no `sorry` or `native_decide`. Read the
 [proof and reproduction package](results/k58-lemma-d-2026-12-01/README.md).
 This is structural progress, not a row closure. A separate audit rebuilt six exact $F_{18}/F_{19}$ formulas for parents 1166, 1825 and 1828, and all six replayed as VERIFIED with zero RAT core. One was independently replayed again here. The D/triple corollary makes $F_{20}$ unnecessary for this alternate route. These parents were already excluded by direct bare-parent proofs, so there are no new exclusions. See the [instance package](results/k58-lemma-d-instances-2026-12-01/README.md).
 The frozen cover remains **101,594 CERTIFIED / 11,585 OPEN**. The separate
-second-sender state is now **65,796 exclusions / 28,732 effective cases
-remaining / 8,055 open hard parents**, from 73 direct full-parent closures.
-The six new exclusions are 1044, 1047, 1189, 1198, 1281 and 1285, with
-direct-target RUP-only proofs validated independently against exact row+47-unit
-formulas. Their delta and archives are in
+second-sender accumulated list is now **66,750 exclusions**, after **954 new
+non-hard-parent exclusions**; **8,055 hard parents remain OPEN**, with the same
+73 direct full-parent closures. Each of the 954 was independently rebuilt and
+strictly replayed in
+[the bare-core expansion package](results/k58-bare-core-expansion-2026-12-01/README.md).
+The 28,732 effective-case figure below is the *earlier* campaign subset count:
+the new 954-ID union is disjoint from the old 65,796-ID union, but this package
+does **not** determine which IDs belong to that effective subset, so do not
+replace 28,732 by 27,778 by subtraction alone.
+The six new full-parent exclusions are 1044, 1047, 1189, 1198, 1281 and 1285,
+with direct-target RUP-only proofs validated independently against exact
+row+47-unit formulas. Their delta and archives are in
 [the six-parent package](results/k58-six-parent-exclusions-2026-12-01/README.md).
 Earlier direct parent closures 1092, 1166, 1634, 1825 and 1828 must not be
 counted a second time; 1092 belongs to the older direct 18.
+
+**Case-1500 certified preprocessing, not a closure.** A separate reduction
+package has 262 unit lemmas and two placement-clause shortenings, with all 264
+obligations independently RUP-checked twice. The placement clause drops from
+width 50 to 46 to **40**, and 11 of the 39 D candidates are propagation-forced
+false, permitting an exact 28-support dual-Sinz layer. Both the reduced negative
+residual and reduced positive control stayed UNKNOWN at 600 s; no further
+parent exclusion or solver-speed result follows. The compressed archive and
+both fast and full verifiers are checked at commit time. Read
+[the case-1500 reduction](results/k58-case1500-reduction-2026-12-01/README.md).
 
 The decisive `06861 + C18` formula was also rerun for a full 1,200 s: `c UNKNOWN`,
 exit 0, no SAT or UNSAT verdict. The incomplete 1.407 GB trace was discarded,

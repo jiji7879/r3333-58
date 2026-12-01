@@ -1,0 +1,51 @@
+{
+  "formula": "case1500-pos-reduced.cnf",
+  "sha256": "a38a59b307eeeaca139156dc575ff123d54f143acca469960ced132e8d468eaf",
+  "variables": 18550,
+  "clauses": 170844,
+  "composition": {
+    "base": 169386,
+    "placement_units": 46,
+    "or_definitions": 84,
+    "counter_clauses": 1328
+  },
+  "dropped_placement_units_RUP": [
+    6267,
+    6315,
+    6397,
+    6433
+  ],
+  "dropped_D_candidates_forced_false": [
+    16,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "D_support": {
+    "full": 39,
+    "reduced": 28
+  },
+  "counter": {
+    "scheme": "dual Sinz at-most-k on the negated q's",
+    "k": 25,
+    "state_variables": 675
+  },
+  "equisatisfiable_with": {
+    "formula": "case1500-pos-D2-union-ge3.cnf",
+    "sha256": "4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441",
+    "clauses": 172256
+  },
+  "size_change": {
+    "clauses": -1412,
+    "variables": -704
+  },
+  "solver_verdict": "none asserted by this script; see the pilot record",
+  "scope": "positive control only, not an exclusion"
+}

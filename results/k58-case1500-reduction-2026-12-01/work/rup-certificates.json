@@ -1,0 +1,154 @@
+{
+  "residual": {
+    "path": "case1500-neg-D2-union-ge3.cnf",
+    "sha256": "222ffa59fb7def72ca792a469ad803b560520f8d73dc35380e142d3bfb7c86e9",
+    "variables": 19254,
+    "clauses": 172207
+  },
+  "method": "lemma L is RUP w.r.t. the current formula iff the formula plus the negation of L (as units) is unit-refutable; the raw proof checked is the single empty clause",
+  "drat_trim_flags": "-U -W -I",
+  "lemmas": [
+    {
+      "lemma": "unit 6267",
+      "falsifier_units": [
+        -6267
+      ],
+      "cnf": "rup-checks/rup-unit-6267.cnf",
+      "cnf_sha256": "6f82bcd9ce1df02ed4b5146c91ac5d565e4a0c653d40a6017c570b21bc4f05cf",
+      "cnf_clauses": 172208,
+      "own_propagator": {
+        "up_conflict": true,
+        "assigned": 1830
+      },
+      "drat_trim": {
+        "returncode": 0,
+        "verified": true,
+        "log": "drat-trim-rup-unit-6267.log"
+      },
+      "RUP": true
+    },
+    {
+      "lemma": "unit 6315",
+      "falsifier_units": [
+        -6315
+      ],
+      "cnf": "rup-checks/rup-unit-6315.cnf",
+      "cnf_sha256": "2c44e13d96ebb01b558fb18d8b8de085de67a59cef2348d0437864837a234351",
+      "cnf_clauses": 172208,
+      "own_propagator": {
+        "up_conflict": true,
+        "assigned": 1830
+      },
+      "drat_trim": {
+        "returncode": 0,
+        "verified": true,
+        "log": "drat-trim-rup-unit-6315.log"
+      },
+      "RUP": true
+    },
+    {
+      "lemma": "unit 6397",
+      "falsifier_units": [
+        -6397
+      ],
+      "cnf": "rup-checks/rup-unit-6397.cnf",
+      "cnf_sha256": "7b560f2024f0a28edf2014e67fa37dce154887c49b40d18368a0f2ca75515348",
+      "cnf_clauses": 172208,
+      "own_propagator": {
+        "up_conflict": true,
+        "assigned": 1830
+      },
+      "drat_trim": {
+        "returncode": 0,
+        "verified": true,
+        "log": "drat-trim-rup-unit-6397.log"
+      },
+      "RUP": true
+    },
+    {
+      "lemma": "unit 6433",
+      "falsifier_units": [
+        -6433
+      ],
+      "cnf": "rup-checks/rup-unit-6433.cnf",
+      "cnf_sha256": "8e8525e1650c2e31f9c4c2a2f86130f81b323429351c2eb97f868af94999e6e5",
+      "cnf_clauses": 172208,
+      "own_propagator": {
+        "up_conflict": true,
+        "assigned": 1830
+      },
+      "drat_trim": {
+        "returncode": 0,
+        "verified": true,
+        "log": "drat-trim-rup-unit-6433.log"
+      },
+      "RUP": true
+    },
+    {
+      "lemma": "shortened not-P",
+      "falsifier_units": [
+        363,
+        367,
+        369,
+        420,
+        800,
+        801,
+        807,
+        856,
+        1423,
+        1425,
+        1432,
+        1477,
+        1621,
+        1627,
+        1631,
+        1679,
+        2561,
+        2568,
+        2569,
+        2617,
+        5324,
+        5328,
+        5329,
+        5377,
+        5509,
+        5516,
+        5520,
+        5567,
+        5601,
+        5608,
+        5636,
+        5640,
+        5647,
+        5649,
+        5655,
+        5689,
+        5719,
+        5724,
+        5729,
+        5735,
+        5740,
+        5797,
+        5803,
+        5811,
+        5816,
+        5820
+      ],
+      "cnf": "rup-checks/rup-shortened-not-P.cnf",
+      "cnf_sha256": "e44f84dec06d54cb3bf865aa157021a7ebe8662631ae7ec4dff7206b3e9cd9cb",
+      "cnf_clauses": 172253,
+      "own_propagator": {
+        "up_conflict": true,
+        "assigned": 1940
+      },
+      "drat_trim": {
+        "returncode": 0,
+        "verified": true,
+        "log": "drat-trim-rup-shortened-not-P.log"
+      },
+      "RUP": true
+    }
+  ],
+  "all_RUP": true,
+  "consequence": "residual |- unit 6267, 6315, 6397, 6433 and, with them, residual |- (-p : p in KEEP of width 46). Adding those four units and replacing the width-50 clause by its width-46 shortening therefore yields residual46 with residual46 |- residual (shortened clause + extra units) and residual |- residual46, i.e. equisatisfiability."
+}

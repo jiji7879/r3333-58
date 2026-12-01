@@ -205,6 +205,21 @@ archives passed independent forward RUP checking. Tautologies with fresh
 variables can be RUP; there is no blanket auxiliary-variable prohibition.
 Full-row 1-WL also rules out exact-isomorphism transfer between distinct parents.
 
+The [bare-core expansion](results/k58-bare-core-expansion-2026-12-01/README.md) adds **954 new listed second-sender
+case exclusions**, taking the old union from **65,796 to 66,750**. Each was
+independently replayed on its rebuilt 47-unit target, with zero overlap. They
+are **not hard-parent exclusions**: 8,055 of those remain open, and neither the
+effective-case subset count nor the separate frozen cover changes. The useful
+mechanism is transfer of addition-only cores from the weaker 135,308-clause bare
+base to supersets of their positive pins; row-level cores were found to use all
+positive pins, so this is not claimed as a general parent-closure mechanism.
+
+The [case-1500 reduction package](results/k58-case1500-reduction-2026-12-01/README.md)
+contains 264 independently checked RUP obligations: the width-50 placement
+clause reduces successively to widths 46 and 40, and propagation halves the
+D-candidate support. Both 600-second reduced-formula pilots stayed UNKNOWN.
+**Case 1500 remains OPEN**, with no speedup or Ramsey-bound claim.
+
 The [D3 encoding pilot](results/k58-d3-pack-2026-12-01/RESULTS.md) has exact
 rainbow-only outside-union constraints, a 276-variable counter and exhaustive
 small-semantics tests. All six matched cap-180 runs were UNKNOWN and root

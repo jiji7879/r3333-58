@@ -1,0 +1,42 @@
+{
+  "start": {
+    "path": "case1500-neg46.cnf",
+    "sha256": "97349e1bf8b53639b061f9b16d9ba45c84b5400a6b009fd7b07a6fd67f0db30b",
+    "clauses": 172211
+  },
+  "rounds": [
+    {
+      "round": 0,
+      "probe_targets": 6651,
+      "new_units": 24,
+      "clauses_before": 172211,
+      "seconds": 1.2,
+      "keep_before": 46,
+      "keep_after": 46
+    },
+    {
+      "round": 1,
+      "probe_targets": 6651,
+      "new_units": 6,
+      "clauses_before": 172235,
+      "seconds": 1.6,
+      "keep_before": 46,
+      "keep_after": 46
+    },
+    {
+      "round": 2,
+      "probe_targets": 6651,
+      "new_units": 0,
+      "clauses_before": 172241,
+      "seconds": 1.6,
+      "keep_before": 46,
+      "keep_after": 46
+    }
+  ],
+  "final_clauses": 172241,
+  "final_keep": 46,
+  "start_keep": 46,
+  "final_formula_unit_refutable": false,
+  "seconds": 14.5,
+  "scope": "no exclusion claimed unless final_formula_unit_refutable"
+}

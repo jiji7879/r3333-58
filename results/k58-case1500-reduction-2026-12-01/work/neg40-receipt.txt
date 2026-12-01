@@ -1,0 +1,20 @@
+case=1500
+branch=neg
+constraint=full-D2-outside-union-at-least-3, plus the certified RUP chain of REPORT.md section 2
+cnf=work/case1500-neg40.cnf
+cnf_sha256=32ae94fd5d50bbcbb0490adf7e691ac38873701afe0121ab767109a387c51b2d
+cnf_variables=19254
+cnf_clauses=172469
+solver=.ultramath/smx51s2by/m7/bin/kissat
+solver_version=4.0.4
+solver_sha256=b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f
+flags=-q --unsat --factor=false --time=600
+returncode=0
+result=UNKNOWN
+wall_seconds=600.00
+peak_rss_kb=35580
+proof_retained=no
+proof_note=the 721742049-byte proof stream produced by an interrupted run is not a refutation and was deleted; no verdict is inferred from it
+load_at_launch=11.44 (six foreign solver processes on the shared VM)
+baseline_comparison=recorded residual run, same binary and flags, s UNKNOWN at 600 s; see REPORT.md section 5 for why no speed claim is made
+scope=no exclusion; case 1500 remains OPEN

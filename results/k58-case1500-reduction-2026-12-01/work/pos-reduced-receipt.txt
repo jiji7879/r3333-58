@@ -1,0 +1,23 @@
+case=1500
+branch=pos (reduced)
+role=positive control only; NOT an exclusion
+constraint=base + 46 placement units (four RUP units dropped) + D layer on the 28 surviving candidates, dual Sinz at-most-25 over the 28 negated q's
+cnf=work/case1500-pos-reduced.cnf
+cnf_sha256=a38a59b307eeeaca139156dc575ff123d54f143acca469960ced132e8d468eaf
+cnf_variables=18550
+cnf_clauses=170844
+equisatisfiable_with=case1500-pos-D2-union-ge3.cnf sha256 4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441 (172256 clauses, 19254 variables)
+equisatisfiability_basis=dropped units 6267,6315,6397,6433 are RUP from base (work/rup-certificates.json); dropped candidates 16,20,21,22,23,24,25,26,27,28,29 have both colour-1 literals refuted by unit propagation from base (work/probe-q.json); counter exactness at (28,25) in work/d28-semantics.json
+solver=.ultramath/smx51s2by/m7/bin/kissat
+solver_version=4.0.4
+solver_sha256=b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f
+flags=-q --unsat --factor=false --time=600
+returncode=0
+result=UNKNOWN
+wall_seconds=600.00
+peak_rss_kb=34600
+proof_retained=no
+proof_note=the 696083752-byte proof stream is not a refutation and was deleted
+load_at_launch=9.07 (six foreign solver processes on the shared VM)
+baseline=shipped positive branch, same binary and flags, s UNSAT at 504 s on an uncontended machine (results/k58-case1500-positive-branch-2026-12-01)
+verdict=NOT a speed comparison; contention differs. Establishes only that shrinking the D layer by 50% does not bring this search inside 600 s under load.

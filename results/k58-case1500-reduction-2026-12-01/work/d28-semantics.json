@@ -1,0 +1,18 @@
+{
+  "encoder": "dual Sinz at-most-k over the negated q variables (same code as the shipped full-D layer)",
+  "parameters": {
+    "n": 28,
+    "k": 25,
+    "clauses": 1328,
+    "state_variables": 675
+  },
+  "A_exhaustive_small": {
+    "pairs": 15,
+    "n_max": 6,
+    "k_max": 3
+  },
+  "B_extension_checked": 4776,
+  "C_refutation_checked": 407,
+  "all_pass": true,
+  "support_claim": "on the exact residual unit propagation fixes the 11 candidates 16,20,21,22,23,24,25,26,27,28,29 false (two independent propagators agree), so at least 3 of 39 is at least 3 of the remaining 28"
+}

@@ -1,0 +1,62 @@
+case1500-base unique archive bytes and expected SHA PASS
+case1500-neg-D2-union-ge3 unique archive bytes and expected SHA PASS
+case1500-pos-D2-union-ge3 unique archive bytes and expected SHA PASS
+case1500-neg46 unique archive bytes and expected SHA PASS
+case1500-neg40 unique archive bytes and expected SHA PASS
+case1500-pos-reduced unique archive bytes and expected SHA PASS
+All 264 obligations and 264 independent verdicts verified exactly
+== 1. exact identities ==
+OK   base
+OK   residual
+OK   positive
+OK   neg46
+OK   neg40
+OK   kissat
+OK   drat-trim
+== 2. header counts ==
+OK   neg40-header
+OK   neg46-header
+OK   residual-lines
+== 3. stage-A RUP certificates (section 1) ==
+OK   rup-all
+== 4. certificate ledger (section 2b) ==
+OK   ledger.py
+OK   obligations
+OK   unit-lemmas
+OK   shortenings
+OK   duplicates
+OK   stageA-logs
+OK   stageB-logs
+OK   logs-verified
+OK   one-log-per
+OK   rechecks
+OK   noncert-named
+OK   rup-logs-verified
+OK   chain-all-verified
+OK   chain-exact-count
+OK   neg40-width
+OK   neg40-refuted
+== 5. decomposition measurements (section 4) ==
+OK   cube-count
+OK   cubes-dead
+OK   cubes-alive
+== 6. D-support semantics at the exact parameters (section 3) ==
+OK   d28-pass
+OK   d28-clauses
+OK   d28-refutation
+== 7. recorded pilot verdicts ==
+OK   pilot-result
+OK   pilot-wall
+OK   pos-reduced-sha
+OK   pos-reduced-header
+OK   pos-reduced-pilot
+OK   pos-reduced-role
+== 8. full regeneration ==
+OK   up_analyze
+OK   probe validate
+OK   certify_rup
+OK   build_reduction
+OK   pipeline
+OK   d28_semantics
+OK   neg40-rebuilt
+ALL CHECKS PASSED

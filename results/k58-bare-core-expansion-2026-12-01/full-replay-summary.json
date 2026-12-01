@@ -1,0 +1,14 @@
+{
+ "checked": 954,
+ "verified": 954,
+ "by_shape_verified": {
+  "455": 518,
+  "545": 209,
+  "554": 88,
+  "555": 139
+ },
+ "rejected": [],
+ "base_union": 65796,
+ "combined_exclusions": 66750,
+ "seconds": 198.844
+}

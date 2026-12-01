@@ -1,0 +1,76 @@
+{
+  "stages": {
+    "A_residual_to_neg46": {
+      "builder": "build_reduction.py",
+      "checker": "certify_rup.py",
+      "unit_lemmas": 4,
+      "unit_literals": [
+        6267,
+        6315,
+        6397,
+        6433
+      ],
+      "shortening_lemmas": 1,
+      "shortening": {
+        "from_width": 50,
+        "to_width": 46
+      },
+      "logs": 5,
+      "verified": 5
+    },
+    "B_neg46_to_neg40": {
+      "builder": "pipeline.py",
+      "checker": "pipeline.py",
+      "unit_lemmas": 258,
+      "units_per_round": [
+        78,
+        42,
+        33,
+        30,
+        27,
+        24,
+        21,
+        3
+      ],
+      "shortening_lemmas": 1,
+      "shortening": {
+        "from_width": 46,
+        "to_width": 40,
+        "round": 0
+      },
+      "logs": 259,
+      "verified": 259
+    }
+  },
+  "distinct_obligations": {
+    "unit_lemmas": 262,
+    "shortening_lemmas": 2,
+    "total": 264,
+    "duplicate_unit_variables": 0
+  },
+  "certificate_logs": {
+    "expected": 264,
+    "on_disk": 264,
+    "verified": 264,
+    "one_log_per_obligation": true
+  },
+  "independent_rechecks": {
+    "per_obligation": 2,
+    "checkers": [
+      "own propagator (up_analyze.UP / probe.Theory)",
+      "drat-trim -U -W -I"
+    ],
+    "total_checks": 528,
+    "note": "two checks of the same obligation are not two obligations"
+  },
+  "non_certificate_runs": [
+    {
+      "log": "drat-trim-neg46-lemmas.log",
+      "exists": true,
+      "content": "c parsing input formula with 19254 variables and 172207 clauses\n\nc finished parsing\n\nc ERROR: no conflict\n\ns NOT VERIFIED\n\nc verification time: 0.121 seconds",
+      "why_not_a_certificate": "this run feeds one whole file of five lemmas to drat-trim against the residual; a lemma file with no empty clause is not a refutation, so drat-trim reports 'ERROR: no conflict' and 's NOT VERIFIED' (rc=1). It certifies nothing. It is superseded by the five ground-formula refutations in certify_rup.py, each of which does end in the empty clause."
+    }
+  ],
+  "arithmetic_that_is_not_true": "'259/259' counts only stage B. The correct figure is 264 distinct obligations (262 units + 2 shortenings) with 264 certificates, plus the superseded stage-A lemma-file run which certifies nothing.",
+  "all_obligations_certified": true
+}

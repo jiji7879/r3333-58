@@ -1,0 +1,23 @@
+100/954; 17.5 s; rejected=[]
+200/954; 37.4 s; rejected=[]
+300/954; 60.3 s; rejected=[]
+400/954; 84.7 s; rejected=[]
+500/954; 107.1 s; rejected=[]
+600/954; 127.1 s; rejected=[]
+700/954; 146.4 s; rejected=[]
+800/954; 166.0 s; rejected=[]
+900/954; 186.5 s; rejected=[]
+{
+ "checked": 954,
+ "verified": 954,
+ "by_shape_verified": {
+  "455": 518,
+  "545": 209,
+  "554": 88,
+  "555": 139
+ },
+ "rejected": [],
+ "base_union": 65796,
+ "combined_exclusions": 66750,
+ "seconds": 198.844
+}

@@ -1,0 +1,236 @@
+{
+  "base_closure": 2499,
+  "cubes": {
+    "363": {
+      "up_conflict": false
+    },
+    "367": {
+      "up_conflict": false
+    },
+    "369": {
+      "up_conflict": false
+    },
+    "420": {
+      "up_conflict": true
+    },
+    "800": {
+      "up_conflict": false
+    },
+    "801": {
+      "up_conflict": false
+    },
+    "807": {
+      "up_conflict": false
+    },
+    "856": {
+      "up_conflict": true
+    },
+    "1423": {
+      "up_conflict": false
+    },
+    "1425": {
+      "up_conflict": false
+    },
+    "1432": {
+      "up_conflict": false
+    },
+    "1477": {
+      "up_conflict": true
+    },
+    "1621": {
+      "up_conflict": false
+    },
+    "1627": {
+      "up_conflict": false
+    },
+    "1631": {
+      "up_conflict": false
+    },
+    "1679": {
+      "up_conflict": true
+    },
+    "2561": {
+      "up_conflict": false
+    },
+    "2568": {
+      "up_conflict": false
+    },
+    "2569": {
+      "up_conflict": false
+    },
+    "2617": {
+      "up_conflict": true
+    },
+    "5324": {
+      "up_conflict": false
+    },
+    "5328": {
+      "up_conflict": false
+    },
+    "5329": {
+      "up_conflict": false
+    },
+    "5377": {
+      "up_conflict": true
+    },
+    "5509": {
+      "up_conflict": false
+    },
+    "5516": {
+      "up_conflict": false
+    },
+    "5520": {
+      "up_conflict": false
+    },
+    "5567": {
+      "up_conflict": false
+    },
+    "5601": {
+      "up_conflict": false
+    },
+    "5608": {
+      "up_conflict": false
+    },
+    "5636": {
+      "up_conflict": false
+    },
+    "5640": {
+      "up_conflict": false
+    },
+    "5647": {
+      "up_conflict": false
+    },
+    "5649": {
+      "up_conflict": false
+    },
+    "5655": {
+      "up_conflict": false
+    },
+    "5689": {
+      "up_conflict": false
+    },
+    "5719": {
+      "up_conflict": false
+    },
+    "5724": {
+      "up_conflict": false
+    },
+    "5729": {
+      "up_conflict": false
+    },
+    "5735": {
+      "up_conflict": false
+    },
+    "5740": {
+      "up_conflict": false
+    },
+    "5797": {
+      "up_conflict": false
+    },
+    "5803": {
+      "up_conflict": false
+    },
+    "5811": {
+      "up_conflict": false
+    },
+    "5816": {
+      "up_conflict": false
+    },
+    "5820": {
+      "up_conflict": false
+    }
+  },
+  "n_cubes": 46,
+  "cubes_dying_by_unit_propagation": 6,
+  "cubes_alive": [
+    363,
+    367,
+    369,
+    800,
+    801,
+    807,
+    1423,
+    1425,
+    1432,
+    1621,
+    1627,
+    1631,
+    2561,
+    2568,
+    2569,
+    5324,
+    5328,
+    5329,
+    5509,
+    5516,
+    5520,
+    5567,
+    5601,
+    5608,
+    5636,
+    5640,
+    5647,
+    5649,
+    5655,
+    5689,
+    5719,
+    5724,
+    5729,
+    5735,
+    5740,
+    5797,
+    5803,
+    5811,
+    5816,
+    5820
+  ],
+  "probe_implied_literals_per_cube": {
+    "363": 11,
+    "367": 11,
+    "369": 11,
+    "800": 11,
+    "801": 9,
+    "807": 9,
+    "1423": 9,
+    "1425": 9,
+    "1432": 11,
+    "1621": 11,
+    "1627": 11,
+    "1631": 11,
+    "2561": 12,
+    "2568": 6,
+    "2569": 12,
+    "5324": 24,
+    "5328": 24,
+    "5329": 11,
+    "5509": 11,
+    "5516": 23,
+    "5520": 23,
+    "5567": 15,
+    "5601": 8,
+    "5608": 6,
+    "5636": 10,
+    "5640": 11,
+    "5647": 11,
+    "5649": 10,
+    "5655": 11,
+    "5689": 8,
+    "5719": 9,
+    "5724": 12,
+    "5729": 10,
+    "5735": 9,
+    "5740": 12,
+    "5797": 10,
+    "5803": 11,
+    "5811": 11,
+    "5816": 10,
+    "5820": 11
+  },
+  "cubes_with_a_probed_literal": 40,
+  "cost_model": {
+    "minimum_number_of_cubes": 46,
+    "reason": "the 46 assignments 'only p_i false' are models of the placement clause and any cube containing one sets p_i false and the other 45 true",
+    "measured": "all 40 cubes survive unit propagation; 40 of them expose an extra probed literal",
+    "conclusion": "closing case 1500 by placement decomposition needs at least 46 separate refutations and no propagation shortcut removes any of them"
+  }
+}
