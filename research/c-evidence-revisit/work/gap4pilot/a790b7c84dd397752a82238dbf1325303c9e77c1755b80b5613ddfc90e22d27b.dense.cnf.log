@@ -1,0 +1,2 @@
+row a790b7c84dd3  profile (15, 15, 15, 12)  units 503  base 134995  threshold 66536  balance constraints 0  vars 25086 clauses 202034
+wrote research/c-evidence-revisit/work/gap4pilot/a790b7c84dd397752a82238dbf1325303c9e77c1755b80b5613ddfc90e22d27b.dense.cnf no-balance control with the row threshold

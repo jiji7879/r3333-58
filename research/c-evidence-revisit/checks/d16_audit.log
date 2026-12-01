@@ -1,0 +1,32 @@
+== 1. gadget polarity, read off the clause list ==
+0b1dd92  (used by sweep_all16.py) clauses [(-3, 2), (-3, 1), (3, -2, -1)]
+   satisfying (y,l,d16): [(False, False, False), (False, False, True), (False, True, False), (True, True, True)]
+   relation encoded: y <-> (l AND d16)
+   consistent with the clause list: True
+1d34469  (repaired) clauses [(-3, 2), (-3, -1), (3, -2, 1)]
+   satisfying (y,l,d16): [(False, False, False), (False, False, True), (False, True, True), (True, True, False)]
+   relation encoded: y <-> (l AND NOT d16)
+   consistent with the clause list: True
+
+== 2. the 0b1dd92 all-16 CNF is UNSAT from (L1) and the pins alone ==
+   (a) buggy, laws=(L1) only, --all16 --no-footprint
+   buggy_L1_all16                     UNSAT VERIFIED    clauses=52673    proof=734713 B 0.1s  sha=f3b43f7e1abad968
+   (b) same, --all16 off: control, must be SAT
+   buggy_L1_noall16                   SAT               clauses=11835    proof=3124 B 0.0s  sha=f730ab262fb00c0e
+
+== 3. polarity contrast: repaired encoder, degree laws + all-16 ==
+   (c) fixed, laws=(L1,L3), --all16 --no-footprint (tools/pb/selftest.py check 1)
+   fixed_L1L3_all16                   SAT               clauses=500957   proof=799476 B 0.7s  sha=e0ceb852a102342d
+
+== 4. provenance of a ledger row: UU_d02 t=1 strength=1 ==
+   ledger row: ['UU_d02', '1', '1', 'UNSAT', '1ea47e4a931adb6c6559bec6ca0bc24b71cda4257bef90c6266c98aa0e796cbb', '3461226', 'e01c3f6f1479cf8454478e17f2a21770a4450d1ffb1b25470502530d8a5d5ead', 'VERIFIED', '15.4']
+   rebuild took 1.7s, vars=1091754 clauses=2402681
+   rebuilt_UU_d02_t1_s1               UNSAT VERIFIED    clauses=2402681  proof=3461226 B 3.1s  sha=1ea47e4a931adb6c
+   rebuilt sha256 = 1ea47e4a931adb6c6559bec6ca0bc24b71cda4257bef90c6266c98aa0e796cbb
+   ledger  sha256 = 1ea47e4a931adb6c6559bec6ca0bc24b71cda4257bef90c6266c98aa0e796cbb
+   MATCH: True
+
+== 5. same formula with (L1) and the pins only ==
+   rebuilt_UU_d02_t1_pinsonly         UNSAT VERIFIED    clauses=52673    proof=734713 B 0.2s  sha=de1cbc78bb4d7894
+
+wrote d16_audit.out

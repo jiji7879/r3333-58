@@ -1,0 +1,26 @@
+ok   cases bytes                                  19206916
+ok   cases sha256                                 9224bed722575efd
+ok   ledger sha256                                d34e8b27689d9ecb
+ok   python-sat pin                               {'python-sat': '1.9.dev22'}
+ok   case ids are frozen-ledger rows              0 unknown
+ok   no duplicate case ids                        0
+ok   counts sum to the manifest total             113179 = 113179
+ok   status counts match the manifest             {'CERTIFIED': 101594, 'OPEN': 11585}
+
+profile         CERTIFIED     OPEN    OTHER
+15,15,15,12         83440        0        0
+16,15,15,11         16173        0        0
+15,15,14,13             0     7732        0
+16,15,14,12             0     2058        0
+16,16,15,10          1767        0        0
+16,15,13,13             0     1046        0
+15,14,14,14             0      381        0
+16,16,16,9            214        0        0
+16,16,14,11             0      140        0
+16,16,13,12             0      140        0
+16,14,14,13             0       88        0
+ok   generator hashes are the frozen encoders     differ: run_cover.py
+     run_cover.py is expected to differ: the shipped package patches the checker cap
+ok   sampled rows rebuild to their input hashes   12 of 12
+
+AUDIT PASSED

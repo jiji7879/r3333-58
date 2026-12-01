@@ -1,0 +1,9 @@
+INDEPENDENT COVER AUDIT PASSED
+all 5640 case ids unique; exact 16 semantic pins and 16 DIMACS units checked
+all 1128 distinct local branch graphs checked for fully pinned triangles
+all 29120 raw block/triple choices mapped; multiplicity=2*(triple orbit size)
+all private-stabilising template automorphisms independently reconstructed
+root exchange fixed pins and reversed cell-size classes checked
+cover_cases_sha256=93829e898de1a69339671f85c36a3f1ef0a583153bfdcc17d915e63188af972f
+cover_automorphisms_sha256=8a05f728caaae30d4edd0b7af39ce2c754fd95121678d91faccd820e6572a7a4
+NO CHILD IS DECLARED SAT OR UNSAT BY THIS ARTEFACT

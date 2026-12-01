@@ -1,0 +1,4 @@
+row 00457a253b04  profile (15, 14, 14, 14)  charge 5  pins 313
+handoff row.cnf: 17847 vars, 169339 clauses
+full_root=False  17847 vars  169339 clauses | multiset equal: True  missing 0 extra 0
+full_root=True   27971 vars  189113 clauses | multiset equal: False missing 67 extra 19841

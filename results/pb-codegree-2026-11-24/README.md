@@ -206,6 +206,12 @@ Four concrete routes, in the order I would take them.
    degree laws plus the nine footprints admit every single shared site at degree
    15 (14 of 14 SAT) and every sampled pair (6 of 6 SAT), so any such proof must
    use (L2) or (L4) essentially.
+*Correction (2026-12-01):* the 14/14 runs supporting item 3 force `d16`
+   false, so their footprint clauses are vacuous: they measure **degree laws alone**,
+   not the repaired footprint-strengthened formula. The weaker counting conclusion
+   survives, but “it cannot be arithmetic” is not thereby proved. Entry-by-entry
+   defect exposure and a complete re-derivation are in `research/c-evidence-revisit/notes.md`.
+
 4. **Look at the `GG` and `YY` cells first.** They are the largest (9 - t, up to
    8 vertices) and the least constrained: internally 3-coloured, so no cell
    size is forced the way it is for the four mixed cells. If any sound rigidity

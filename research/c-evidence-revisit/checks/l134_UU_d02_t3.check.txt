@@ -1,0 +1,6 @@
+FAIL mono triangle 0,1,23 colour 1
+FAIL mono triangle 0,1,27 colour 1
+FAIL mono triangle 0,1,28 colour 1
+FAIL mono triangle 0,1,37 colour 1
+FAIL mono triangle 0,2,39 colour 2
+mono triangles 1549, max red codegree 14, degree table of (u,v) [13, 14, 14, 16] [13, 14, 14, 16]

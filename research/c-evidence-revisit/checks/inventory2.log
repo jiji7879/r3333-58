@@ -1,0 +1,28 @@
+bundle sizes 113179 113179 113179
+11-25 statuses {'LEGACY_EVIDENCE_NEEDED': 2144, 'OPEN': 12893, 'CERTIFIED': 98142}
+11-27 statuses {'CERTIFIED': 101586, 'OPEN': 11593}
+11-28 statuses {'CERTIFIED': 101594, 'OPEN': 11585}
+open in 11-25: total 12893  of which in P(20,166) 1288
+open in 11-27: total 11593  of which in P 8
+open in 11-28: total 11585  of which in P 0
+the 8 rows closed on 11-28 (open on 11-27, certified on 11-28):
+   1766df71d12591b6  recipe {'full_root': True, 'tables': True, 'total_critical': True}  proof 527.7 MB  input 7f6f86f0bd83b41a
+   609181eddfb01483  recipe {'full_root': True, 'tables': True, 'total_critical': True}  proof 425.7 MB  input 7edece97c10fc3f3
+   89d88797c43c10e0  recipe {'full_root': True, 'tables': True, 'total_critical': True}  proof 586.5 MB  input 374263790708c30d
+   90d5efa42a0053a7  recipe {'full_root': True, 'tables': True, 'total_critical': True}  proof 463.0 MB  input 97528cbefa5aa444
+   94a6237f5ac59e0c  recipe {'full_root': True, 'tables': True, 'total_critical': True}  proof 339.7 MB  input 8a80e63298ca49b2
+   9861b7cba672875a  recipe {'full_root': True, 'tables': True, 'total_critical': True}  proof 614.7 MB  input c43cc7901ff619e3
+   b23834d468fad5f4  recipe {'full_root': True, 'tables': True, 'total_critical': True}  proof 337.7 MB  input 30ab522483d0ae0c
+   ba2d2e4a7a863d57  recipe {'full_root': True, 'tables': True, 'total_critical': True}  proof 448.1 MB  input b855f569b52c2d65
+open27 - P (rows outside the Nov-22 open list): 11585
+open25 - P: 11605
+open-ids.txt lines 1308 unique 1308 == open25 ∩ P ? False
+hard1300 in P 1280  | HP ∩ open25 1280
+HP - open25 (rows already closed by 11-25): 0
+hard1300 rows whose proof/input sha+bytes disagree with the 11-28 bundle: 0
+P rows certified in 11-28 bundle: 20166 of 20166
+proof bytes total for the 20,166: 780.3 GB
+  recipe {"full_root": true, "tables": true, "total_critical": true} n=20166  med 26.72 MB  q75 42.34  q95 103.74  max 614.7  total 780.3 GB
+Nov-27 tail (hard1300 in P) proof bytes: n=1280 total 188.4 GB med 126.2 MB p90 237.3 max 412.6
+   recipe of those rows in the 11-28 bundle: {'{"full_root": true, "tables": true, "total_critical": true}': 1280}
+profile rows in final bundle (all statuses): 113179

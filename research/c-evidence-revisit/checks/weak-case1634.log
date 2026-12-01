@@ -1,0 +1,35 @@
+{
+ "id": "00457a253b0423e4c17847f52dfed02f314b6182d7476b641e2ad9b3253d952d",
+ "family": {
+  "profile": [
+   15,
+   14,
+   14,
+   14
+  ],
+  "root_kinds": [
+   "U",
+   "-",
+   "-",
+   "-"
+  ],
+  "arm": 1,
+  "mark_position": 0,
+  "marked_size": 16,
+  "marked_kind": "T",
+  "root_position": 0
+ },
+ "placement": [
+  3,
+  0,
+  0
+ ],
+ "charge": 5,
+ "branch": 63,
+ "status": "OPEN"
+}
+pos 272 neg 41
+marked16 c1 nbrs [0, 1, 3, 6, 7, 12, 30, 31, 32, 33, 34, 44, 45, 46, 47, 48]
+|F4| 90 |F5| 11 case_count 122368
+case_list len 125248
+case 1634 is ('555', (1, 3, 6, 7, 12), (30, 32, 33, 35, 36), (45, 49, 50, 51, 52))

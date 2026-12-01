@@ -1,0 +1,24 @@
+66abf22a78e9 charge 3 TUU-  recipe {'full_root': True, 'tables': True, 'total_critical': True}
+   release rebuild sha 9fdf757e4dce1c97 MATCH (recorded 9fdf757e4dce1c97, 206476 clauses)
+   balance --dense      196946 clauses; not in certified: 826
+   filter(certified)=135498  filter(balance)=135498  host+units=135498  equal:True/True
+6a8c4c4e9b7a charge 3 TUU-  recipe {'full_root': True, 'tables': True, 'total_critical': True}
+   release rebuild sha 152cbf1bc273a72f MATCH (recorded 152cbf1bc273a72f, 206476 clauses)
+   balance --dense      196946 clauses; not in certified: 826
+   filter(certified)=135498  filter(balance)=135498  host+units=135498  equal:True/True
+e278e3b0b5f9 charge 9 TTU-  recipe {'full_root': True, 'tables': True, 'total_critical': True}
+   release rebuild sha 942e71d044864306 MATCH (recorded 942e71d044864306, 209056 clauses)
+   balance --dense      199526 clauses; not in certified: 886
+   filter(certified)=135498  filter(balance)=135498  host+units=135498  equal:True/True
+48a49750d03f charge 9 TTU-  recipe {'full_root': True, 'tables': True, 'total_critical': True}
+   release rebuild sha e81b050746ce66e9 MATCH (recorded e81b050746ce66e9, 209056 clauses)
+   balance --dense      199526 clauses; not in certified: 886
+   filter(certified)=135498  filter(balance)=135498  host+units=135498  equal:True/True
+0dacc343803a charge 11 TTT-  recipe {'full_root': True, 'tables': True, 'total_critical': True}
+   release rebuild sha 528669574f69cf9b MATCH (recorded 528669574f69cf9b, 211572 clauses)
+   balance --dense      201812 clauses; not in certified: 874
+   filter(certified)=135494  filter(balance)=135494  host+units=135494  equal:True/True
+3cdb4cbbdbc9 charge 11 TTT-  recipe {'full_root': True, 'tables': True, 'total_critical': True}
+   release rebuild sha 1fb80a39668176c5 MATCH (recorded 1fb80a39668176c5, 211564 clauses)
+   balance --dense      202034 clauses; not in certified: 874
+   filter(certified)=135498  filter(balance)=135498  host+units=135498  equal:True/True

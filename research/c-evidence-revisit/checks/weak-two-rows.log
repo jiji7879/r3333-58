@@ -1,0 +1,160 @@
+[
+ {
+  "id": "d5de51db6dc2579662668301d75cbc8593aa2a127fe301d65947cf63843507f8",
+  "family": {
+   "profile": [
+    15,
+    14,
+    14,
+    14
+   ],
+   "root_kinds": [
+    "T",
+    "-",
+    "-",
+    "-"
+   ],
+   "arm": 1,
+   "mark_position": 0,
+   "marked_size": 15,
+   "marked_kind": "T",
+   "root_position": 1,
+   "branch": 136,
+   "placement": [
+    15,
+    0,
+    0
+   ],
+   "charge": 1,
+   "status": "OPEN"
+  },
+  "base": 134995,
+  "fixed": 299,
+  "fp": {
+   "clauses": 171741,
+   "extra": 36447,
+   "maxvar": 18039,
+   "sha256": "9f6ee13e74b1384b9406e2dac576ce11a6949b056832de9875cd0fb43e67cc67",
+   "bytes": 3292679
+  },
+  "fr": {
+   "clauses": 192031,
+   "extra": 56737,
+   "maxvar": 28423,
+   "sha256": "65a4993f432d86c8e2e044bc7c54150958f2477625660bed0726ee3fd14c863b",
+   "bytes": 3780234
+  },
+  "pos_units": 257,
+  "neg_units": 42,
+  "marked16_colour1_neighbours": [
+   0,
+   2,
+   3,
+   6,
+   8,
+   13,
+   30,
+   31,
+   32,
+   33,
+   44,
+   45,
+   46,
+   47,
+   48
+  ],
+  "free": {
+   "555": [
+    90,
+    11
+   ],
+   "455": [
+    90,
+    11
+   ],
+   "545": [
+    90,
+    11
+   ],
+   "554": [
+    90,
+    11
+   ]
+  },
+  "case_count_est": 122368
+ },
+ {
+  "id": "0807b43e137cc484bdeef7440950fd9dbc610c9c2cb9870dc6194eb26a437669",
+  "family": {
+   "profile": [
+    16,
+    14,
+    14,
+    13
+   ],
+   "root_kinds": [
+    "T",
+    "-",
+    "-",
+    "-"
+   ],
+   "arm": 1,
+   "mark_position": 0,
+   "marked_size": 15,
+   "marked_kind": "T",
+   "root_position": 0,
+   "branch": 15,
+   "placement": [
+    5,
+    0,
+    0
+   ],
+   "charge": 2,
+   "status": "OPEN"
+  },
+  "base": 134995,
+  "fixed": 318,
+  "fp": {
+   "clauses": 179460,
+   "extra": 44147,
+   "maxvar": 18711,
+   "sha256": "95dbd353699efa20c43b6eff791648c71fd5268a389a91873e4462bcb3118454",
+   "bytes": 3413454
+  },
+  "fr": {
+   "clauses": 199102,
+   "extra": 63789,
+   "maxvar": 28767,
+   "sha256": "f02cea6f2714218238b235f0e9774e4625a5e1ba81a6d9bcecb7f5a2c6edb53c",
+   "bytes": 3884887
+  },
+  "pos_units": 276,
+  "neg_units": 42,
+  "marked16_colour1_neighbours": [
+   1,
+   4,
+   6,
+   8,
+   15
+  ],
+  "free": {
+   "555": [
+    90,
+    11
+   ],
+   "455": [
+    90,
+    11
+   ],
+   "545": [
+    90,
+    11
+   ],
+   "554": [
+    90,
+    11
+   ]
+  },
+  "case_count_est": 122368
+ }
+]

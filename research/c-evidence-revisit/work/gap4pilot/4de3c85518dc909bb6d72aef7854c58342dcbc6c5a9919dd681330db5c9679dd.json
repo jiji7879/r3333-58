@@ -1,0 +1,20 @@
+{
+ "row": "4de3c85518dc909bb6d72aef7854c58342dcbc6c5a9919dd681330db5c9679dd",
+ "vars": 25086,
+ "clauses": 135498,
+ "sha": "bdf3ea58eb39609f7fecb5e0315b1f82967aa9c52fb9524640a0261a630d1d1a",
+ "member_sha_match": true,
+ "recorded_sha_match": true,
+ "file_identical": true,
+ "solve_wall": 16.16,
+ "rc": 20,
+ "drat_verified": true,
+ "proof_bytes": 46423777,
+ "proof_sha_match": true,
+ "proof_bytes_match": true,
+ "notes": [
+  "c 5216 of 135498 clauses in core",
+  "c 76 RAT lemmas in core; 340692 redundant literals in core lemmas",
+  "s VERIFIED"
+ ]
+}

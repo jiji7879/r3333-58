@@ -1,0 +1,10 @@
+REPEATED PAIR COVER CHECK PASSED
+every entry has locally consistent pins (no fully pinned mono triangle)
+all four mixed cells and all C(14,3) triples mapped to an emitted branch
+template automorphisms tested on every fixed pin for t=1..5
+root exchange tested on fixed pins and every outside root-spoke cell
+all 12 triangle-free red C5 labellings x 5 diagonal choices normalised
+raw_block_triple_branches=29120
+emitted_representative_branches=5640
+cover_cases_sha256=93829e898de1a69339671f85c36a3f1ef0a583153bfdcc17d915e63188af972f
+cover_automorphisms_sha256=8a05f728caaae30d4edd0b7af39ce2c754fd95121678d91faccd820e6572a7a4
