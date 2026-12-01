@@ -142,3 +142,21 @@ Artifacts and reviews: `swarm smx0gue0b` (eight members, deepseek model, max
 reasoning; bounded Lean directions). The final axiom/statement gate is
 `ledger.md` plus `checks/17-*`. Logs are small text records only: no CNF, DRAT,
 LRAT, archive or `.olean` is part of this deliverable.
+
+## Follow-up: all emitted counter semantics now DRAT-certified
+
+A later direct (non-swarm) proof package,
+`results/k58-guard-counter-semantics-2026-12-01/`, resolves obligation 1 of the
+previous section for every guarded sender. It proves the guard-to-count
+implication at all **31** guarded steps, including both 30-of-10 and 41-of-14
+forms, and separately proves that the final native `AtLeast(15,6)` and
+`AtLeast(31,6)` formulas imply at least six true inputs. Positive controls at
+all 33 exact formulas return SAT with models validated per clause. The 33
+contradictions are UNSAT and replay to `s VERIFIED`, after byte-identical
+query reconstruction; a corrupted-query control is rejected.
+
+The remaining obligations are now exactly the physical/sequential composition:
+threshold witness-set and coded-set identification, later-valuation
+`ChainReady`, `expandKey` / `ColourUnit.ofEdge` and palette bookkeeping. There
+is no full parent, sequential-chain or Ramsey-bound closure from this
+counter-semantics package alone.
