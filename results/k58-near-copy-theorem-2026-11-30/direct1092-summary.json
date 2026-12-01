@@ -1,0 +1,34 @@
+{
+  "scope": "old direct row.cnf + case 1092's 47 units only",
+  "case": 1092,
+  "case_tuple": [
+    "555",
+    [
+      1,
+      3,
+      6,
+      7,
+      12
+    ],
+    [
+      31,
+      35,
+      36,
+      37,
+      38
+    ],
+    [
+      47,
+      49,
+      50,
+      51,
+      52
+    ]
+  ],
+  "cnf_sha256": "de50e4f19bc2a5ea5661182b4c7e1f12fd04148750709950a4170c759f1b9b9b",
+  "proof_sha256": "2e00f1061df9ee6619b3f3976675d97a7e3b2ee97f406f17aa1eb9dd7d22aee8",
+  "proof_bytes": 39558774,
+  "checker_returncode": 0,
+  "fresh_drat_verified": true,
+  "theorem_c_or_capped_formula_used": false
+}

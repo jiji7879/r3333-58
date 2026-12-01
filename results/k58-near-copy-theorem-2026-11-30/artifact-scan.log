@@ -1,0 +1,29 @@
+roots: attachments, research, results, .scratch, .ultramath
+zip_archives_scanned: 263
+zip_archives_unreadable: 0
+near_copy_file_matches: 0
+near_copy_zip_member_matches: 0
+case_named_cnf_proof_archive_matches: 22
+CASE_NAMED .ultramath/smwikrjou/m6/work/u01092.cnf
+CASE_NAMED .ultramath/smwikrjou/m6/work/u01166.cnf
+CASE_NAMED .ultramath/smx24rf10/m4/.scratch/case_c1092.drat
+CASE_NAMED .ultramath/smx24rf10/m4/.scratch/case_c1166.drat
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01012-01221-10122-12010_c1166_min_n14.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c1092_small_n13.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c1166_small_n13.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01010-01201-10122-12210_c1166_min_n14.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01001-10122-12210-21001_c1166_small_n13.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01010-01201-10122-12210_c1092_min_n14.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01012-01221-10122-12010_c1092_small_n13.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01010-01201-10122-12210_c1166_small_n13.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01001-10122-12210-21001_c1092_small_n13.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01012-01221-10122-12010_c1166_small_n13.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c1092_min_n14.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01012-01221-10122-12010_c1092_min_n14.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c1166_min_n14.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01010-01201-10122-12210_c1092_small_n13.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01001-10122-12210-21001_c1166_min_n14.cnf
+CASE_NAMED .ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01001-10122-12210-21001_c1092_min_n14.cnf
+CASE_NAMED .ultramath/smx2h1nhy/m6/data/rowcensus/proofs/p01092.drat.gz
+CASE_NAMED .ultramath/smx2h1nhy/m6/data/census/proofs/p01092.drat.gz
+classification_note: numeric basename matches are not the six advertised guard certificates. The smx24rf10 case_c* files belong to its earlier class-1 catalogue window scratch sweep; the smwikrjou u*.cnf files are 200-variable microbenchmarks; smwz941g3 names are pair-local experiments. Only the smx2h1nhy p01092 proof is the separate direct row-level case closure. No candidate is accepted without an exact parent-and-x guard formula identity check.

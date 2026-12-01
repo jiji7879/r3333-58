@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "current_union": 65787,
+  "case_1092": "already_certified_no_increment",
+  "case_1166": "open_absent",
+  "total_exclusions": 65787,
+  "effective_cases_remaining": 28741,
+  "hard_parents_remaining": 8064,
+  "theoremC_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
