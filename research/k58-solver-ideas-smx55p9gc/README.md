@@ -1,6 +1,6 @@
 # `smx55p9gc`: solver-improvement review
 
-**Status: four directions independently accepted; all bounded, none a parent/branch closure.** No new native UNSAT verdict, no measured improvement over a native baseline, no production encoding/solver change, no row/cohort or Ramsey-bound change. Two-arm design-control direction is still running. This document records only what was independently checked; it does not infer failure of a whole method, family or row.
+**Status: PROVED #2, settling bounded goal #1; five directions independently accepted.** m2 adds a genuine native 2,002-case design-neighbourhood certificate. See the [checked outcome](proof.md) and [`ledger.md`](ledger.md). The other four provide valid but root-invisible strengthening encodings. No full parent/branch closure, no measured improvement on a remaining row, no production encoding/solver change, no row/cohort or Ramsey-bound change. The full swarm `smx55p9gc` is finished; these are scoped results, not global impossibility claims.
 
 ## What is genuinely new and useful
 
@@ -71,6 +71,31 @@ Independent checks:
 
 The corrected inequality matters: at degree total 57 the exact balanced minimum is 14, whereas at total 56 it is 13. m5 uses the exact degree sum, not a rounded result. No reviewer-side concern about that bound remains.
 
+## m2 — Certified radius-five repair obstruction around T(14,7)
+
+This is a genuine finite local design obstruction, rather than another ambiguous timeout. Retain all seven verified old short-arm words of the T(14,7)+XT witness. The new exact result is:
+
+> Every T(14,8)+XT model with that fixed short arm must differ from the incumbent B-arm multiset by **at least six word replacements**.
+
+For each of the $\binom{14}{5}=2002$ choices of five B slots to vary, the exact T(14,8) base is augmented by **240 positive cell units**, pinning the other nine B words and all seven old short words. The new short slot is left free.
+
+**Why it is a complete cover.** The encoder's B-slot permutations are automorphisms of the base constraints (its `sort=False` is important because no symmetry is assumed away). Align the unchanged B words with the incumbent. Put the set of changed positions in a five-set. The putative model satisfies the corresponding cube. Refuting all cubes closes every replacement distance at most five, including smaller ones by padding. Slot relabelling for the definition of multiset replacement does not require a separate zero/one-change case.
+
+**Independent native audit.** From a freshly rebuilt base (`p cnf 9770 36860`), the coordinator read all 2,002 cases and verified the exact base prefix, **all 240 literal-to-(slot,position,colour) assignments per case**, and both CNF and core hashes. It then replayed **all 2,002 retained binary cores**, each to `s VERIFIED`, with **zero warning lines**. The retained cores total **202,216,423 bytes**. Fresh base identities again matched:
+
+- T(14,7): `6b7cdcd602e3c050e2a53da83bb20abeb84a7f85c4836ceebc0bcef2667b3a0d`;
+- T(14,8): `07faa31dc347e3b167f8ee4e5a2543df6260afa5ffd5e8988653a9084f216977`.
+
+As a representative, cube `swapB0_1_2_3_4_T_14_8` has CNF SHA `d8004fb4380d1c9b3f0ed07ccc379f6420b5e955f369033e1b026e07f4ece6ba` and core SHA `18583a7100e3c4d927a5e7114bfcc66ce740e2ea7e09ca7836408c47bf31cb51` (93,497 B). The destination control places the next cube's core against this CNF and correctly returns `RUP check failed`, followed by `s NOT VERIFIED`. Coordinator elapsed for all 2,002 native replays and physical audits: 189.095 s.
+
+The full audit receipt is `790,536 B`, SHA `da92368d3597f41c6bf9f1a867aefd2c996afa4ef661911d7b783c6fc3d0c4e4`, and lives in `.scratch/review-smx55p9gc/m2/radius5/COOR_AUDIT.json` alongside the independent logs. Its compact committed form is [the summary receipt](checks/m2-radius5-coordinator.json); the exact repeat-check script is [m2_radius5_audit.py](checks/m2_radius5_audit.py), and [the negative-control output](checks/m2-cross-core-control.log) is also retained.
+
+**Limits that matter.** No model with distance six is claimed, no sufficiency conclusion follows, and **T(14,8) itself remains undecided**. Radius six stopped at 1,989 of 3,003 cubes and is not used in the cover. The full free-B branch stayed UNKNOWN, with its incomplete trace deleted. This says nothing about U, any actual emitted row, the ledger or the Ramsey bound. Even a future exact T(14,8) decision has only the separately recorded limited projection reach; it is not an instant row closure.
+
+### Independent case-1500 counter portfolio (concurrent report)
+
+A separate package from another session gives a real encoding-performance measurement on an **already-certified positive branch**: 8.44% fewer conflicts and 9.08% fewer proof bytes, with a fresh whole-proof replay. See [its report](results/k58-case1500-counter-portfolio-2026-12-01/README.md). It does not close case 1500 either; alternate remaining negative/residual attempts stay OPEN, and the present coordinator has not replayed that larger 768,673,216-byte proof. This is a potentially useful technique to combine with a future physical incidence split, not contradictory to the negative root-propagation findings here.
+
 ## Coordinator’s K5 delimitation
 
 m1's pivotless K4 cases cannot simply be repaired by moving to K5. An independent exhaustive pass finds **17,136** 3-coloured K5 assignments with no monochromatic triangle, and **36 without any rainbow pivot**. The explicit first counterexample and all counts are in [K5 receipt](checks/k5-orientation.json). No larger orientation search was launched, and this is not a claim that no wider orientation strategy exists.
@@ -85,7 +110,7 @@ The right successor is therefore a physical incidence/common-neighbour decomposi
 
 ## Evidence locations
 
-The source reports are under `.ultramath/smx55p9gc/{m1,m3,m4,m5}/`. They include full CNF/JSON/command receipts. Coordinator replay scratch remains under `.scratch/review-smx55p9gc/`. This commit includes the helper Lean module, native micro **log**, K5 receipt and coordinator repeat-check script. The tiny micro CNF and DRAT themselves remain in the source swarm directory rather than violating the repository ignore rules; large parent formulas and incomplete search traces stay out of Git.
+The source reports are under `.ultramath/smx55p9gc/{m1,m2,m3,m4,m5}/`. They include full CNF/JSON/command receipts. Coordinator replay scratch remains under `.scratch/review-smx55p9gc/`. This commit includes the helper Lean module, native micro **log**, K5 receipt and coordinator repeat-check script. The tiny micro CNF and DRAT themselves remain in the source swarm directory rather than violating the repository ignore rules; large parent formulas and incomplete search traces stay out of Git.
 
 For the micro host only:
 

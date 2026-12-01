@@ -1,0 +1,41 @@
+{
+  "status": "PASS: independent T(14,8) radius-five cover",
+  "cases_verified": 2002,
+  "exact_base_prefixes_and_physical_units_checked": 2002,
+  "all_seven_short_words_retained": true,
+  "new_short_slot_free": true,
+  "total_core_bytes": 202216423,
+  "cases_with_warning_lines": 0,
+  "cross_core_rejected": true,
+  "coordinator_elapsed_seconds": 189.09495726414025,
+  "representatives": [
+    {
+      "tag": "swapB0_1_2_3_4_T_14_8",
+      "cnf_sha256": "d8004fb4380d1c9b3f0ed07ccc379f6420b5e955f369033e1b026e07f4ece6ba",
+      "core_sha256": "18583a7100e3c4d927a5e7114bfcc66ce740e2ea7e09ca7836408c47bf31cb51",
+      "core_bytes": 93497,
+      "units": 240,
+      "native_exit": 0,
+      "verified": true,
+      "warning_lines": 0,
+      "native_seconds": 0.08070978196337819
+    },
+    {
+      "tag": "swapB9_10_11_12_13_T_14_8",
+      "cnf_sha256": "f54b65aa33b0a71c05d5dfb2558ed7eb3411f159d360110b1faf4adbfb974938",
+      "core_sha256": "50c9d93f1a34e971e3491947611bb2d2ef473224f7f134f7404c2548b7d0285a",
+      "core_bytes": 113512,
+      "units": 240,
+      "native_exit": 0,
+      "verified": true,
+      "warning_lines": 0,
+      "native_seconds": 0.09042150899767876
+    }
+  ],
+  "full_audit_receipt": {
+    "path": ".scratch/review-smx55p9gc/m2/radius5/COOR_AUDIT.json",
+    "sha256": "da92368d3597f41c6bf9f1a867aefd2c996afa4ef661911d7b783c6fc3d0c4e4",
+    "bytes": 790536
+  },
+  "scope": "Only B multisets obtained by replacing at most five words from the verified witness, while retaining all seven old short words. T(14,8) is not decided, nor are U, rows, ledger counts or Ramsey bounds."
+}

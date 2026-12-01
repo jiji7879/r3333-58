@@ -1,0 +1,9 @@
+c turning on binary mode checking
+c parsing input formula with 9770 variables and 37100 clauses
+c finished parsing, read 59728 bytes from proof file
+c detected empty clause; start verification via backward checking
+c RUP check failed
+c failed at proof line 1289 (modulo deletion errors)
+
+s NOT VERIFIED
+c verification time: 0.053 seconds
