@@ -1,0 +1,13 @@
+{
+ "npin": 10,
+ "sha_matches": true,
+ "cnf_sha256": "6688d896521993bf14e109c54a590772cdf22901ee731ec114c8464046a6f97a",
+ "member_cnf_identical": true,
+ "drat_seconds": 8.8,
+ "verified": true,
+ "notes": [
+  "c 7090 of 36033 clauses in core",
+  "c 0 RAT lemmas in core; 63870 redundant literals in core lemmas",
+  "s VERIFIED"
+ ]
+}

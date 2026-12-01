@@ -11,3 +11,10 @@
 11. CHECK #10 [compute]: PASS coordinator independently evaluated the raw DIMACS model against every clause and checked the witness definitionally, plus the original pair-stage solver — notes.md#9
 12. PROVED: Cross-cap family E7 is sound and genuine: every cross-f set has only two remaining same-arm colours, hence at most five vertices by R(3,3)=6; no violation occurs on the new T k=7 model (maximum exactly five) or any of the 12 prior witnesses — notes.md#11
 - checkpoint after #12: progress
+13. PROVED [case]: Template transfer is absent on all 13 checked objects (failures only in template-dependent part independence); arm-internal slot sorting preserves the new T k=7 model and deleting one short word gives a valid k=6 model, experimentally confirming the general sound orbit and heredity arguments — notes.md#13
+14. CHECK #13 [compute]: PASS coordinator rechecked all objects under both templates and repeated the sorted and dropped-word pair-stage checks — notes.md#13
+15. PROVED [case]: The verified U(14,6) model has no one-word extension (254,088 valid words reduce to 5,674 candidates and every candidate's exact 21-word pair stage is UNSAT), and no U model at k>=7 carries its first seven B-words, independently certified by seven replayed DRAT proofs — notes.md#14
+16. CHECK #15 [compute]: PASS coordinator reran the complete extension scan and all seven CNF rebuilds plus strict DRAT replays — notes.md#14
+17. PROVED [case]: No T(14,8) model retains the seven short words of the verified T(14,7) model and changes at most one B word: all fifteen corresponding local CNFs were rebuilt and all fifteen DRAT proofs replayed to s VERIFIED with 0 RAT lemmas; the full T(14,8) rung remains undecided — notes.md#15
+18. CHECK #17 [compute]: PASS all fifteen independent CNF reconstructions and strict DRAT replays — notes.md#15
+- checkpoint after #18: stalled 1

@@ -1,0 +1,18 @@
+# certificate inventory  2026-12-01T19:13:21Z
+plain U (14,7) CNF  b259eadb6fc8e41f970d68da1b847603d55fbfe16f701136c6ed255529f55897  cnf/plain_U_14_7.cnf
+plain T (14,7) ref  6b7cdcd602e3c050e2a53da83bb20abeb84a7f85c4836ceebc0bcef2667b3a0d  ../../smx4ztpw5/m3/cnf/rebuild_T_14_7.cnf
+cnf/pinB_sort_U_14_7_from_U6.cnf a27238e35ddaf7f52350cc694482f6ca86408726b405af554f93eebc8ffadedd
+cnf/pin12_sort_ladder1.cnf ffb5c95fb03e99cff43a3b3bb75a9a654c3e746d0833e51a793a60b632470132
+cnf/pin11_sort_ladder1.cnf 3bce442d72dc9b66eba288ab5d205fac44f59aa5f14ff4c948f639abca784d54
+cnf/pin10_sort_ladder1.cnf 6688d896521993bf14e109c54a590772cdf22901ee731ec114c8464046a6f97a
+cnf/pin9_sort_ladder2.cnf 6c2b6e47f083bf4d89e82ebc150a13dfb60d88b75848462b49f4fae7726509a4
+cnf/pin8_sort_ladder2.cnf fce2082365ded7636d1ecc16ee85c2fed283bfc19681f0a74a14ce48b40a281d
+cnf/ctl_U_14_6_sortblock.cnf 0d2e6ad1918d2b497a8b6181a8745344ceccf3243761c6cd3254b42bc04ccc0a
+
+# DRAT replays
+npin=12 s VERIFIED c verification time: 5.306 seconds 
+npin=11 s VERIFIED c verification time: 4.664 seconds 
+npin=10 s VERIFIED c verification time: 8.079 seconds 
+npin=9 c 8452 of 36272 clauses in core                             s VERIFIED c verification time: 10.915 seconds 
+npin=8 c 11844 of 36511 clauses in core                             s VERIFIED c verification time: 128.238 seconds 
+npin=14 B-pinned: s VERIFIED, 3.080 s, 6347/35331 clauses in core

@@ -2349,3 +2349,30 @@ Net: no case closed, no bound moved, nine routes closed with reasons, three
 objects reduced to their decisive size (the 42-slot instance, `(14,7)` at 21 slots,
 the 630-boolean word layer), and the kernel base went from 48 to 80 declarations
 with five member-written files integrated.
+
+## 52. The ladder does not turn at `(14,7)`: a verified SAT witness
+
+Follow-up (2026-12-01, swarms `smx4ztpw5` and `smx51xxba`), with the full record at
+`research/arm147-revisit/proof.md`. **The plain, unpinned `(14,7)+XT` instance on the `T`
+template is SAT.** Its CNF is the exact §51 baseline `p cnf 8993 33597`, sha256
+`6b7cdcd602e3c050e2a53da83bb20abeb84a7f85c4836ceebc0bcef2667b3a0d`.
+The retained model (`research/arm147-revisit/checks/sources/m3/`) assigns all 8,993
+variables and falsifies **0 of 33,597 clauses**. Independently of the encoder, its 21 words
+and 210 pair colours satisfy the five-zero and independence conditions, full-arm coverage,
+pair admissibility and every in-arm/cross-arm triple, plus E1/E2/E3/E5/E6. The original
+independent pair-stage solver also returns a valid colouring. So the §51 phrase “decisive
+rung” is wrong, and **no complete UNSAT cover of this rung can exist on T**. The old pinned
+19-of-19 exclusions are local to that arm sample.
+
+The new arm has the same deficiency set `{0,10,12,13,14}` as the non-extending sampled
+`T_5` arm but different ordinary letters. The complete profile partition has 1,527 T
+classes and 327 U classes (Aut orders 2 and 10), and the profile does not capture the
+obstruction. Dropping either T or XT leaves SAT on both templates.
+
+*Monotonicity still matters:* SAT at `k=7` gives every lower rung, not higher ones.
+`(14,8)` on T and `(14,7)` on U remain undecided after the recorded capped runs. Fifteen
+fresh DRATs prove that the new T7 witness does not extend by one short word, even allowing
+one B-word replacement while preserving the short arm. On U, the known `(14,6)` witness's
+254,088-word one-word extension scan has 5,674 candidates and 0 completions; seven further
+replayed proofs exclude its first seven B-words from every U model with `k >= 7`. All of
+these are restrictions, not UNSAT of a full rung. No row closed, no bound moved.

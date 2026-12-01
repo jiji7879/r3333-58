@@ -1,0 +1,5 @@
+witness wit/Uminus_14_6.json: base sizes=[14, 6] nwords=20 -> test sizes [14, 7]
+witness pair stage SAT; words enumerated: 254088 (0.0s)
+n1 column-legal 254088   n2 pair-compatible-with-all 5674
+n3 pair rule + T + XT: 0   (24.2s)
+n4 also E5: 0

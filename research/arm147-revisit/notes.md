@@ -97,3 +97,39 @@
     UNSAT at that rung only; monotonicity (SAT at k implies SAT at every smaller k) does not
     imply SAT at higher k. The next open targets are T at k=8 and U at k=7, now being run in
     `smx51xxba`. An UNSAT at a higher rung would still close the corresponding projection.
+13. Swarm `smx51xxba` m2/d4 structural checks, independently repeated:
+   all prior T witnesses including the new k=7 model pass on T and fail on U ONLY in
+   ordinary-part independence; all prior U witnesses pass on U and fail on T the same way.
+   This confirms no direct template transfer, not any independence of the two SAT questions.
+   T k=7 with both arms' words lex-sorted passes the original from-scratch pair-stage checker;
+   dropping its last short word gives a valid T k=6 object. This directly validates heredity
+   and the soundness of arm-internal slot orbits. No speedup follows from that soundness and
+   earlier measurements sometimes show a slowdown. The plain and sorted T k=9 runs are only
+   UNKNOWN at cap, correctly not offered as evidence; by monotonicity SAT at k=9 would imply
+   SAT at k=8, while UNSAT at k=9 would not answer k=8.
+14. Swarm `smx51xxba` m1/d2 (U at k=7), verified independently:
+   - full plain U CNF `p cnf 8993 33597`, sha256 `b259eadb…f55897`, remains UNDECIDED.
+   - rerun complete extension scan (`work/u7extend/out/recheck.log`): 254,088 valid U words,
+     5,674 pair-compatible with all 20 words of the verified U(14,6) model, and 0 with a
+     satisfiable 21-word pair stage (24.2 s). The scan's pair-stage routine returns SAT on
+     both that base U model and the verified T k=7 control. Hence that particular U model
+     has no one-word extension, algorithmically decided rather than a CDCL timeout.
+   - all seven pin runs rebuilt independently with `enc.build` and compared to the member's
+     CNFs and hashes; all seven stored DRAT files replayed by the coordinator: npin
+     {14,12,11,10,9,8,7} all `s VERIFIED`, all 0 RAT lemmas. Core counts respectively
+     6,347; 6,768; 7,069; 7,090; 8,452; 11,844; 13,202. The strongest 7-pin CNF hash is
+     `3929f07f…e6b326`; replay 143.1 s here. Logs in `work/u7check/`.
+     The sound free-block lex action gives: no U(14,k) model, k>=7, has the first seven
+     B-words of that witnessed U(14,6) arm among its B-arm words. Higher pins are subsumed.
+     This is a pin exclusion, NOT UNSAT of U(14,7): some different B-arm may still work.
+15. Swarm `smx51xxba` m3/d1 (T at k=8): the exact full instance is
+   `p cnf 9770 36860`, sha256 `07faa31dc347e3b167f8ee4e5a2543df6260afa5ffd5e8988653a9084f216977`,
+   still UNDECIDED after plain CaDiCaL 600 s, plain Kissat 1200 s and C'-sorted 400 s.
+   Independently rebuilt all 15 local cubes with exact free-slot indexing and replayed all 15
+   stored DRATs (`work/verify_t8_local.py`, `work/t8check/`): pin21 and swapB[j], j=0..13,
+   every CNF identical to the member's, every replay `s VERIFIED`, all 0 RAT lemmas. pin21's
+   expected hash also matches; all took under 0.2 s per replay here.
+   Certified consequence: no k=8 model retains the 7 short words of the verified T7 model
+   and changes at most one B word. Extending that exact witness is impossible; repairing it
+   requires changing at least two B words or rebuilding the short arm. This says nothing
+   globally about T(14,8), and in particular is not evidence of higher-rung UNSAT.

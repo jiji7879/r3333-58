@@ -97,10 +97,19 @@ optional strengthening, not evidence against the witness.
 ## 6. Remaining gap
 
 * SAT at `k=7` implies SAT at smaller rungs by deletion; it does **not** imply SAT at `k=8`.
-  The next open questions are hence T at `(14,8)` and U at `(14,7)`, attacked in `smx51xxba`.
-* An UNSAT at any higher rung would still close the corresponding two-arm projection by
-  heredity. The accurate conclusion is that the old “decisive `k=7`” claim is false, not that
-  all higher two-arm projections are SAT.
+  The accurate conclusion is that the old “decisive `k=7`” claim is false, not that all higher
+  two-arm projections are SAT. An UNSAT at any higher rung would still close the projection.
+* **T at `(14,8)` is undecided** after exact plain CaDiCaL 600 s, Kissat 1200 s and C'-sorted
+  400 s (`p cnf 9770 36860`, sha256 `07faa31d…216977`). Separately, all 15 local extensions
+  around the T7 witness were rebuilt and DRAT-replayed here: direct addition of an eighth
+  short word is impossible, as is changing only one B word while keeping the seven short
+  words. Any repair needs at least two B changes or a rebuilt short arm.
+* **U at `(14,7)` is undecided.** The verified U6 model has no one-word extension: a rerun
+  enumerated 254,088 valid words, reduced them to 5,674 candidates and found 0 whose exact
+  21-word pair stage is satisfiable. Seven pin proofs, covering 14,12,11,10,9,8,7 pinned
+  B words, were all rebuilt and replayed to `s VERIFIED`, 0 RAT lemmas. Strongest reading:
+  no U model with `k >= 7` carries the first seven B words of that known arm. Other B arms
+  remain entirely possible.
 * A1's scope remains: even a future higher-rung UNSAT on T would reach only the uniform
   children of rows 0–6, with all `some_six` children open; U has no emitted-row reach.
 
@@ -111,6 +120,8 @@ optional strengthening, not evidence against the witness.
   contains a stale “no model found” statement finalised concurrently with the accepted T
   witness; it is preserved only as an audit trail and is superseded here.
 * Solver logs, raw witness evaluation, definition audits, domain tests and two small DRATs
-  are in `checks/` and `work/`. Large incomplete CDCL proofs were deleted and never used as
-  evidence. No Lean result was developed in this revisit, and no marking-lemma or `some_six`
-  argument was attempted.
+  are in `checks/` and `work/`. The complete U extension scan is `work/u7extend/out/recheck.log`;
+  the seven U pin replays are `work/u7check/`; the fifteen T8 local replays are
+  `work/t8check/`. Member reports from both swarms are mirrored under `checks/sources/`.
+  Large incomplete CDCL proofs were deleted and never used as evidence. No Lean result was
+  developed in this revisit, and no marking-lemma or `some_six` argument was attempted.
