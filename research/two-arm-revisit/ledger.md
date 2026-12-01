@@ -1,0 +1,14 @@
+1. OPEN [goal]: Decide the exact two-arm instance L6 at 14+14 on the T^- and U^- templates, or delimit the remaining open sub-instances with certified evidence — problem.md
+2. PROVED [case]: The pinned cube fixB_m1 (L6 + 301 units pinning arm B to one one-arm model) is UNSAT: CNF rebuilt clause-identical from the encoder and drat-trim replays a fresh CaDiCal proof to s VERIFIED with 0 RAT lemmas — notes.md#5
+3. CHECK #2 [compute]: PASS coordinator independently re-ran encoder selftest, CNF rebuild, CaDiCaL solve and drat-trim replay at HEAD 8040e78 — notes.md#5
+4. PROVED: L6 at 14+14 on T^- is a genuine relaxation of the uniform fully-sending branch: an independent from-the-definitions encoder agrees clause-for-clause and all seven cardinality gadgets are exact in both directions; its UNSAT closes exactly the uniform children of rows 0-6 of the 381, and on U^- it closes none — notes.md#6
+5. CHECK #4 [model]: PASS coordinator re-ran diffenc.py, cardaudit.py and covlaw.py, read enc.py's C1 emission and the obligations.md reach proof — notes.md#6
+6. PROVED [case]: None of 441 distinct legal two-arm designs (361 from sampled L2 models, the verified L3 witness design, 4 random, 75 margin-preserving perturbations) admits an L6 model: coordinator regenerated every cube and replayed 441 fresh DRAT proofs to s VERIFIED with 0 RAT lemmas — notes.md#7
+7. CHECK #6 [compute]: PASS independent regeneration and refutation of all 441 cubes, hashes matching the member logs — notes.md#7
+8. PROVED [case]: On U^- the two-arm port is exact and L3 is SAT with a cross-checked witness; L6@U^- stays undecided after 25.3M conflicts, while the certified cube fixB_U (one pinned U^- arm-B model) is UNSAT by a drat-trim replay performed independently here — notes.md#8
+9. CHECK #8 [compute]: PASS coordinator checked template differential, witness through two checkers, pin-unit reconstruction and the retained DRAT to s VERIFIED with 0 RAT lemmas — notes.md#8
+10. PROVED [case]: Eighteen of nineteen deterministic isolated one-arm-B models, including all nine left open at 45 seconds in the old record, admit no two-arm L6 completion; coordinator rebuilt every CNF and independently obtained and replayed every DRAT proof to s VERIFIED with 0 RAT lemmas, with all proof hashes matching — notes.md#9
+11. CHECK #10 [compute]: PASS all 18 independent CNF rebuilds, 8 retained-proof replays and 10 fresh solve/proof/replay cycles — notes.md#9
+12. PROVED [case]: All nineteen deterministic isolated one-arm-B models have independently replayed refutations: the coordinator closed the remaining idx 3 at 3,031,205 conflicts, giving 5,727 core clauses and 0 RAT lemmas, supplementing #10 to 19 of 19 certified non-extensions — notes.md#10
+13. CHECK #12 [compute]: PASS coordinator's fresh CaDiCaL exit-20 run and strict drat-trim replay on idx 3; no proof retained but the complete verdict log is preserved — notes.md#10
+- checkpoint after #13: progress

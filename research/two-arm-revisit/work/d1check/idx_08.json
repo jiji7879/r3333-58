@@ -1,0 +1,19 @@
+{
+ "idx": 8,
+ "cnf_sha_matches_log": true,
+ "cnf_matches_member_file": true,
+ "cnf_sha256": "ebb70bdf199b02b5999dacfd65ef2b740b48ffcd218c086f3c7428e2ef660a28",
+ "rc": 20,
+ "fresh_seconds": 43.0,
+ "fresh_conflicts": 841522,
+ "proof_origin": "fresh-cadical",
+ "proof_sha256": "c577cb401fb84362fb64b950db8a97c7df6798485cd8826ee4a1f39716569324",
+ "proof_sha_matches_log": true,
+ "drat_seconds": 54.4,
+ "drat_verified": true,
+ "notes": [
+  "c 6300 of 114686 clauses in core",
+  "c 0 RAT lemmas in core; 453623 redundant literals in core lemmas",
+  "s VERIFIED"
+ ]
+}

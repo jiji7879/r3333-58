@@ -142,3 +142,26 @@ returned UNSAT for the wrong reason and the result was withdrawn.
 structure (positions, colours, template) and checked at clause level, as was done
 for the twin-code lex order after that produced 381 void refutations. Sorting
 words or slots across a pin is not such an action.
+
+## The per-arm lower coverage bound does not survive arm truncation
+
+Found and independently checked in revisit A1 (`research/two-arm-revisit/proof.md`,
+2026-12-01). The two-arm encoder `.ultramath/smwrmwgf7/m8/tools/enc.py` emits
+`G4_C1_atleast4` on every modelled arm of size at least four. That is implied for a full
+14-slot arm, but it is not implied after truncation. With full arm `B` and a `k`-subset
+`C'` of `C`, a genuine object satisfies only
+
+```
+s_B + s_C' >= k - 5,     s_C' >= k - 10.
+```
+
+For `k < 14`, `s_C' >= 4` is stronger than the truth. Hence **any run of that encoder at
+`(nB,nC) != (14,14)` is over-constrained**: an UNSAT verdict there cannot close a branch.
+A SAT model is still a model of the true weaker projection. The separately emitted
+`C1sum` bound is guarded to 14+14 and is correct. The accepted 14+14 certificates in
+`results/two-arm-interface/` and the A1 revisit are unaffected.
+
+**Fix:** when truncating an arm, emit the bounds above (or omit the invalid lower bound),
+and audit any distinct `(14,k)` ladder encoder for the same mistake before using an UNSAT
+verdict. This is the same failure class as the global mixture cap: a formula can be hard
+or UNSAT for a reason that has nothing to do with the intended branch.

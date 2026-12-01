@@ -1,0 +1,350 @@
+
+c turning on binary mode checking
+
+c parsing input formula with 34846 variables and 114686 clauses
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 46 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 111 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 115 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 118 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 154 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 168 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 175 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 178 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 209 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 223 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 226 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 234 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 240 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 278 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 283 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 286 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 290 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 296 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 299 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 314 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 354 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 403 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 410 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 413 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 450 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 459 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 465 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 469 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 473 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 477 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 517 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 537 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 557 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 562 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 565 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 571 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 577 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 584 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 586 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 590 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 595 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 598 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 630 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 633 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 641 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 648 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 651 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 653 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 657 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 676 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 681 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 687 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 696 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 698 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 701 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 705 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 709 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 713 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 719 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 741 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 746 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 751 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 755 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 761 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 775 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 780 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 791 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 794 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 798 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 801 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 806 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 811 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 815 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 817 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 821 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 828 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 829 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 837 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 28982 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 28986 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 28989 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 28991 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 28993 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 28998 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 28999 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29002 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29006 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29010 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29012 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29016 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29018 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29078 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29080 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29084 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29086 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29089 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29092 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29094 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29097 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29100 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29105 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29108 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29109 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29169 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29172 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29175 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29178 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29185 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29188 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29189 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29195 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29198 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29259 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29262 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29263 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29266 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29271 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29273 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29275 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29278 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29282 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29285 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29343 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29348 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29349 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29353 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29357 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29359 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29361 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29364 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29367 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29426 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29431 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29433 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29437 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29438 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29443 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29445 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29448 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29508 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29511 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29513 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29516 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29521 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29524 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29584 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29586 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29591 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29593 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29597 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29599 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29658 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29662 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29663 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29666 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29671 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29730 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29731 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29734 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29739 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29798 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29800 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29803 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29862 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29866 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 29925 0
+
+c finished parsing, read 25231529 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 4403 of 114686 clauses in core                            
+
+c 122287 of 357178 lemmas in core using 4793240 resolution steps
+
+c 0 RAT lemmas in core; 83199 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 6.894 seconds
