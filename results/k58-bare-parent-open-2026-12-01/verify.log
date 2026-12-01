@@ -1,0 +1,10 @@
+case 1149: bare formula + controlled OPEN record PASS
+case 1529: bare formula + controlled OPEN record PASS
+case 1553: bare formula + controlled OPEN record PASS
+{
+  "status": "PASS",
+  "new_exclusions": 0,
+  "total_exclusions": 65790,
+  "effective_cases_remaining": 28738,
+  "hard_parents_remaining": 8061
+}

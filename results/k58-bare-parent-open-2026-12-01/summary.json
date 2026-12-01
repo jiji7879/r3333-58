@@ -1,0 +1,15 @@
+{
+  "cases": [
+    {"case": 1149, "tuple": ["555", [1,3,6,7,12], [32,35,36,37,38], [44,46,47,48,49]], "cnf_sha256": "b521d40df62c80ed6437892b27ef763f8dd66ec4851dc408c27f387263a5ee17", "solver_real_seconds": 600.00, "exit_code": 0, "status": "OPEN", "trace_control": "s NOT VERIFIED, c ERROR: no conflict"},
+    {"case": 1529, "tuple": ["555", [1,3,6,7,12], [33,34,35,36,37], [46,47,48,49,50]], "cnf_sha256": "cfd0f5740a17994b17b2a11cb486f262b44c1e517726e768c1b389872a38871a", "solver_real_seconds": 600.00, "exit_code": 0, "status": "OPEN", "trace_control": "incomplete trace, never submitted for DRAT verification"},
+    {"case": 1553, "tuple": ["555", [1,3,6,7,12], [30,31,32,35,36], [44,45,47,49,50]], "cnf_sha256": "faac1b7ff2a7d4b3fa87d9e7701b6517c4a4e3fea6e53ae14364f9a05f38721d", "solver_real_seconds": 600.014, "exit_code": 0, "status": "OPEN", "trace_control": "s NOT VERIFIED, c ERROR: no conflict"}
+  ],
+  "cap_seconds": 600,
+  "total_exclusions": 65790,
+  "effective_cases_remaining": 28738,
+  "hard_parents_remaining": 8061,
+  "new_exclusions": 0,
+  "timeouts_used_as_evidence": false,
+  "row_profile_cover_lemmaL_or_Ramsey_claim": false,
+  "large_truncated_traces_committed": false
+}
