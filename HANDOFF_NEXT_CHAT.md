@@ -10,6 +10,22 @@ dated block at its top says which numbers to ignore.
 
 `R(3,3,3,3) ∈ [51, 62]` (Radziszowski DS1.18). **Nothing has moved the bound.**
 
+**Latest 2026-12-01: Lemma D is proved and integrated in Lean.** For distinct
+non-$c$ partner colours at $x$, `K58.lemmaD` gives
+$n+5k\le49+|Z_x\cup\bigcup_iZ_{p_i}|$, using the refined disjoint parts
+$Z_{p_i}\cap N_{d_i}(x)$, not the overcounting coarse differences. The general,
+integer, Nat, $K_{58}$, triple, no-two-near-copy and three-partner overlap-14
+forms are in [LemmaD.lean](lean/K58/LemmaD.lean). The integrated build and the
+18 new axiom declarations use only `propext`, `Classical.choice`, `Quot.sound`;
+there is no `sorry` or `native_decide`. Read the
+[proof and reproduction package](results/k58-lemma-d-2026-12-01/README.md).
+This is structural progress, not a new F18/F19 artifact or a row closure.
+The frozen cover remains **101,594 CERTIFIED / 11,585 OPEN**. The separate
+second-sender state remains **65,790 exclusions / 28,738 effective cases
+remaining / 8,061 open hard parents**. Direct parent closures 1092, 1166,
+1634, 1825 and 1828 must not be counted a second time; 1092 belongs to the
+older direct 18.
+
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.
 The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh
