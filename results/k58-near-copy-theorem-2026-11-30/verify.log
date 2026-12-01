@@ -1,11 +1,12 @@
 {
   "status": "PASS",
-  "current_union": 65787,
+  "pre1166_union": 65787,
+  "current_union": 65788,
   "case_1092": "already_certified_no_increment",
-  "case_1166": "open_absent",
-  "total_exclusions": 65787,
-  "effective_cases_remaining": 28741,
-  "hard_parents_remaining": 8064,
+  "case_1166": "closed_by_separate_direct_row_proof",
+  "total_exclusions": 65788,
+  "effective_cases_remaining": 28740,
+  "hard_parents_remaining": 8063,
   "theoremC_axioms": [
     "propext",
     "Classical.choice",

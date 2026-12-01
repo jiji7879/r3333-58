@@ -1,5 +1,11 @@
 # Theorem C and the two conditional parents: final scope (30 November 2026)
 
+> **Update (1 December 2026):** parent 1166 is now closed by an independent direct
+> `row.cnf + 47 units` DRAT proof, so Theorem C was not needed to close that parent. The current totals
+> are **65,788 exclusions / 28,741 − 1 = 28,740 effective cases / 8,063 open hard parents**. See
+> `results/k58-case1166-row-closure-2026-12-01/README.md`. The scoped analysis below is preserved as
+> the pre-closure audit and does not change 1092's earlier certification.
+
 ## Accepted: Theorem C
 
 Theorem C is proved: in a good 4-colouring of $K_{58}$, four distinct vertices pairwise not joined in

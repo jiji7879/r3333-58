@@ -1,0 +1,9 @@
+README.md: OK
+base-drat.log: OK
+new-cases.json: OK
+summary.json: OK
+verify.log: OK
+verify.py: OK
+x18-drat.log: OK
+x19-drat.log: OK
+x20-drat.log: OK

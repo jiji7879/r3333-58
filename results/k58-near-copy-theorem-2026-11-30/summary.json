@@ -7,10 +7,14 @@
   "guard_DRATs_verified": 0,
   "capped_to_row_bridge_verified": false,
   "case_1092": "already certified by older direct row proof; no increment",
-  "case_1166": "open; absent from current union",
-  "total_exclusions": 65787,
-  "effective_cases_remaining": 28741,
-  "hard_parents_remaining": 8064,
+  "case_1166": "closed on 2026-12-01 by a separate direct row + 47 units proof; this package's audit was pre-closure",
+  "subsequent_case1166_closure": "results/k58-case1166-row-closure-2026-12-01/README.md",
+  "total_exclusions": 65788,
+  "effective_cases_remaining": 28740,
+  "hard_parents_remaining": 8063,
+  "audit_baseline_exclusions": 65787,
+  "audit_baseline_effective_cases_remaining": 28741,
+  "audit_baseline_hard_parents_remaining": 8064,
   "new_exclusions_from_this_package": 0,
   "row_profile_cover_lemmaL_or_Ramsey_claim": false
 }
