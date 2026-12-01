@@ -1,0 +1,35 @@
+[
+ {
+  "module": "GapFamilies",
+  "cmd": [
+   "lean",
+   "-j1",
+   "K58/GapFamilies.lean"
+  ],
+  "rc": 0,
+  "seconds": 3.135,
+  "log": "research/hygiene-revisit/checks/lean-orphan-GapFamilies.log"
+ },
+ {
+  "module": "TicketBudget",
+  "cmd": [
+   "lean",
+   "-j1",
+   "K58/TicketBudget.lean"
+  ],
+  "rc": 0,
+  "seconds": 2.73,
+  "log": "research/hygiene-revisit/checks/lean-orphan-TicketBudget.log"
+ },
+ {
+  "module": "WallDelimitation",
+  "cmd": [
+   "lean",
+   "-j1",
+   "K58/WallDelimitation.lean"
+  ],
+  "rc": 0,
+  "seconds": 10.269,
+  "log": "research/hygiene-revisit/checks/lean-orphan-WallDelimitation.log"
+ }
+]

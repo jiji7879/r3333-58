@@ -1,0 +1,134 @@
+{
+ "fixture": "PHP(4,3)",
+ "rows": [
+  {
+   "label": "drat valid PHP(4,3)",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "php43.cnf",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof": "php43.drat",
+   "proof_bytes": 80,
+   "exit": 0,
+   "verdict_lines": [
+    "s VERIFIED"
+   ]
+  },
+  {
+   "label": "drat truncated proof",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "php43.cnf",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof": "php43-truncated.drat",
+   "proof_bytes": 40,
+   "exit": 1,
+   "verdict_lines": [
+    "c ERROR: no conflict",
+    "s NOT VERIFIED"
+   ]
+  },
+  {
+   "label": "drat empty proof",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "php43.cnf",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof": "empty.drat",
+   "proof_bytes": 0,
+   "exit": 1,
+   "verdict_lines": [
+    "c ERROR: no conflict",
+    "s NOT VERIFIED"
+   ]
+  },
+  {
+   "label": "drat garbage proof",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "php43.cnf",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof": "garbage.drat",
+   "proof_bytes": 4,
+   "exit": 1,
+   "verdict_lines": [
+    "c ERROR: no conflict",
+    "s NOT VERIFIED"
+   ]
+  },
+  {
+   "label": "drat proof for other formula",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "php43-mutated.cnf",
+   "cnf_sha256": "774b412f12904fa553b647ec7702e9484088b038b6d7751790bd5f25e768e873",
+   "proof": "php43.drat",
+   "proof_bytes": 80,
+   "exit": 0,
+   "verdict_lines": [
+    "s VERIFIED"
+   ]
+  },
+  {
+   "label": "drat SAT formula + unsat proof",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "sat.cnf",
+   "cnf_sha256": "c723087c6c5f7c739aa6f938795f888f96ddff55f6ff620953f14fb726660296",
+   "proof": "php43.drat",
+   "proof_bytes": 80,
+   "exit": 1,
+   "verdict_lines": [
+    "s NOT VERIFIED"
+   ]
+  },
+  {
+   "label": "drat missing proof file",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "php43.cnf",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof": "absent.drat",
+   "proof_bytes": null,
+   "exit": 255,
+   "verdict_lines": []
+  },
+  {
+   "label": "drat TRIVIAL-unsat + empty proof",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "trivial-unsat.cnf",
+   "cnf_sha256": "ae8a60b8e3fd19c99cb52456f7d12cc81c03fd32b64587482939c671399a7df7",
+   "proof": "empty.drat",
+   "proof_bytes": 0,
+   "exit": 0,
+   "verdict_lines": [
+    "s VERIFIED"
+   ]
+  },
+  {
+   "label": "drat TRIVIAL-unsat + garbage proof",
+   "checker": "drat-trim",
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf": "trivial-unsat.cnf",
+   "cnf_sha256": "ae8a60b8e3fd19c99cb52456f7d12cc81c03fd32b64587482939c671399a7df7",
+   "proof": "garbage.drat",
+   "proof_bytes": 4,
+   "exit": 0,
+   "verdict_lines": [
+    "s VERIFIED"
+   ]
+  },
+  {
+   "label": "lrat on a DRAT file",
+   "checker": "lrat-trim",
+   "checker_sha256": "f1eb1a4486274c35f4accf7bc13b595cfdbcf2d7c9aa6b46fb281f19d0d52895",
+   "cnf": "php43.cnf",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof": "php43.drat",
+   "proof_bytes": 80,
+   "exit": 1,
+   "verdict_lines": []
+  }
+ ]
+}

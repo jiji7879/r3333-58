@@ -1,0 +1,10 @@
+c LRAT-TRIM Version 0.2.1-rc3 trims LRAT proofs
+c Copyright (c) 2023-2026 A. Biere, F. Pollitt, Univ. Freiburg
+c reading CNF and LRAT files
+c backward checking trimmed clauses after trimming proof
+c reading CNF from '.ultramath/smx06hpp8/m5/.scratch/runs/H7/input.cnf'
+c found 'p cnf 19425 184188' header
+c parsed CNF with 184188 added clauses
+c parsing original CNF took 0.01 seconds and needed 10 MB memory
+c reading proof from '.ultramath/smx06hpp8/m5/.scratch/runs/H7/a-elab-trimmed.lrat'
+lrat-trim: parse error in '.ultramath/smx06hpp8/m5/.scratch/runs/H7/a-elab-trimmed.lrat' after reading 533276 bytes: deleted clause '184189' at byte 2 is neither an original clause nor has been added (use '--relax' to ignore such deletions)

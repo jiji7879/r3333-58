@@ -1,0 +1,32 @@
+{
+ "status": "CERTIFIED",
+ "proof": {
+  "bytes": 0,
+  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "path": "empty.drat"
+ },
+ "input": {
+  "sha256": "a3e46c0ba80e51fd15c49db332471449d8a371aa5976b61c7426939b24e9b302",
+  "bytes": 4142944
+ },
+ "recipe": {
+  "tables": true,
+  "total_critical": true,
+  "full_root": false
+ },
+ "receipt": {
+  "path": "94/944f4a5583e16a177498240d7799ec98a0f8b3c1785c5c712e205c4c1380af63/verified.json",
+  "bytes": 816,
+  "sha256": "59fc3ce3643b9d973f7a8bd948d7593b8c49a8262f956daae30dd9a019424f68"
+ },
+ "provenance": "imported-drat",
+ "cadical": {
+  "path": "94/944f4a5583e16a177498240d7799ec98a0f8b3c1785c5c712e205c4c1380af63/cadical.json",
+  "bytes": 547,
+  "sha256": "0e4ffc1a78830f2a6a769f590617fb8d0d143a6fa59fd55e155cf74cb32ab2c1"
+ },
+ "cadical_unsat": true
+}
+EXPOSURE_CONFIRMED: status=CADICAL_UNSAT while secondary executable exists = False
+proof_raw_bytes = 0; no DRAT verifier or secondary solver was invoked
+EXPLICIT_CHECKER_BEHAVIOR: FileNotFoundError [Errno 2] No such file or directory: '/nonexistent/bin/drat-trim'

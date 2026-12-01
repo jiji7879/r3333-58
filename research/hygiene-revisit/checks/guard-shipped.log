@@ -1,0 +1,7 @@
+controller under test: /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/wall983774/base/K58_wall_campaign/conquer.py 61b4d7a2f91951f4
+FAIL  unrecognised-status-cache-hit      expect='REFUSED'                  got=('returned', 'VERIFIED_UNSAT_BY_COVER', ['backend', 'base_sha', 'color', 'query', 'seconds', 'status'])
+PASS  open-cache-hit                     expect='OPEN'                     got=('returned', 'OPEN', ['backend', 'base_sha', 'color', 'query', 'seconds', 'status'])
+PASS  open-under-budget                  expect='VERIFIED_SAT'             got=('returned', 'VERIFIED_SAT', ['backend', 'base_sha', 'color', 'conflicts', 'elapsed', 'model', 'query', 'seconds', 'status'])
+PASS  terminal-without-proof             expect='REFUSED'                  got=('raised', 'FileNotFoundError', "[Errno 2] No such file or directory: 'work/terminal-without-proof/4ebde5db3a196b52dfebb2b39bb0bc8e32caafc2275c13aceee290")
+
+3/4 cases behaved as required

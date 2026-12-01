@@ -1,0 +1,8 @@
+c turning on binary mode checking
+c parsing input formula with 2 variables and 4 clauses
+c WARNING: wrong binary prefix, stop reading proof
+c finished parsing
+c ERROR: no conflict
+
+s NOT VERIFIED
+c verification time: 0.037 seconds

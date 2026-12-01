@@ -1,0 +1,22 @@
+c LRAT-TRIM Version 0.2.1-rc3 trims LRAT proofs
+c Copyright (c) 2023-2026 A. Biere, F. Pollitt, Univ. Freiburg
+c reading CNF and LRAT files
+c backward checking trimmed clauses after trimming proof
+c reading CNF from '.ultramath/smx06hpp8/m5/.scratch/runs/H7/input.cnf'
+c found 'p cnf 19425 184188' header
+c parsed CNF with 184188 added clauses
+c parsing original CNF took 0.01 seconds and needed 10 MB memory
+c reading proof from '.ultramath/smx59ueb4/m4/fixtures/exit-codes/empty.drat'
+c WARNING no empty clause added in input CNF nor input proof
+c parsed original proof with 0 added and 0 deleted clauses
+c parsing original proof took 0.00 seconds and needed 10 MB memory
+c trimmed 184188 original clauses in CNF to 0 clauses 0%
+c trimmed 0 added clauses in original proof to 0 clauses 0%
+c trimming proof took 0.00 seconds
+c no empty clause found and checked
+c checked 0 clauses 0 per second
+c resolved 0 clauses 0.00 per checked clause
+c assigned 0 literals 0.00 per checked clause
+c maximum-resident-set-size of 10 MB
+c process-time of 0.01 seconds (103.28 %)
+c wall-clock-time of 0.01 seconds

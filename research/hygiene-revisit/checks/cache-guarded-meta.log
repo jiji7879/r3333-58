@@ -1,0 +1,21 @@
+seeded receipt (with real identity): {"backend": "cadical", "base_sha": "ae90931dc6cd482105153dd720209e602bbfc7cc0915e18c6e87023ee2659931", "color": null, "query": "d69970e19ddadfad5057ffaf8ffbd1354f957a4003852dc2b6b8aeff63cb3004", "seconds": 0.025, "status": "VERIFIED_UNSAT_BY_COVER"}
+controller: /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m2/repro/fixed-controller/conquer.py
+seeded receipt: {"backend": "cadical", "base_sha": "ae90931dc6cd482105153dd720209e602bbfc7cc0915e18c6e87023ee2659931", "color": null, "query": "d69970e19ddadfad5057ffaf8ffbd1354f957a4003852dc2b6b8aeff63cb3004", "seconds": 0.025, "status": "VERIFIED_UNSAT_BY_COVER"}
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m2/repro/d2_repro.py", line 47, in <module>
+    answer = conquer.conquer(0, seconds, work, "parent")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m2/repro/fixed-controller/conquer.py", line 153, in conquer
+    root=obtain(rooted,meta,seconds/2 if allow else seconds,out/'parent')
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m2/repro/fixed-controller/conquer.py", line 143, in obtain
+    result = cached(raw,meta,work) if verify_only else run(raw,meta,budget,work,backend)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m2/repro/fixed-controller/conquer.py", line 61, in run
+    old = cached(raw, meta, work)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m2/repro/fixed-controller/conquer.py", line 33, in cached
+    require(status in DIRECT, 'unsupported direct receipt status')
+  File "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/wall983774/base/K58_wall_campaign/engine/problem.py", line 21, in require
+    raise ValueError(message)
+ValueError: unsupported direct receipt status

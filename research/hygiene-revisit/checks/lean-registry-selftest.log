@@ -1,0 +1,3 @@
+SELFTEST 1 ok: clean mini-tree passes
+SELFTEST 2 ok: new unregistered theorem fails the gate
+SELFTEST 3 ok: root-namespace registration invisible to a K58.*-prefix filter

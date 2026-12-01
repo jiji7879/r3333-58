@@ -1,0 +1,6 @@
+c parsing input formula with 1 variables and 3 clauses
+c WARNING: wrong binary prefix, stop reading proof
+c finished parsing
+c found complementary unit clauses: -1
+s VERIFIED
+c verification time: 0.045 seconds

@@ -1,0 +1,13 @@
+['lean', '-j1', 'K58/GapFamilies.lean']
+K58/GapFamilies.lean:59:40: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'K58.five_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.card_nb_le_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.familyB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.familyC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.dual_five_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.exact_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]

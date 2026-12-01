@@ -1,0 +1,13 @@
+ok  drat: valid PHP(4,3) proof                       exit=   0 VERIFIED       drat-trim exit 0 with `s VERIFIED` and a non-vacuous
+ok  drat: truncated proof                            exit=   1 REJECTED       s NOT VERIFIED
+ok  drat: empty proof                                exit=   1 REJECTED       s NOT VERIFIED
+ok  drat: garbage proof                              exit=   1 REJECTED       s NOT VERIFIED
+ok  drat: proof checked against a SAT formula        exit=   1 REJECTED       s NOT VERIFIED
+ok  drat: trivial-UNSAT CNF, empty proof             exit=   0 VACUOUS_INPUT  verified with an empty proof too: the CNF is the cer
+ok  drat: UP-refutable CNF, empty proof              exit=   0 VACUOUS_INPUT  verified with an empty proof too: the CNF is the cer
+ok  drat: explicit empty clause in CNF               exit=   1 VACUOUS_INPUT  checker reports c trivial UNSAT: the formula was alr
+ok  lrat: real H7 trimmed native LRAT                exit=  20 VERIFIED       lrat-trim exit 20 with `s VERIFIED` and a non-vacuou
+ok  lrat: real H7 drat-trim-elaborated LRAT          exit=   1 REJECTED       exit 1 without `s VERIFIED`
+ok  lrat: real H7 CNF, empty proof (rc 0, no verdict) exit=   0 REJECTED       checker reports 'no empty clause added': nothing was
+
+11/11 guard cases as expected -> /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m4/checks/guard-selftest.json

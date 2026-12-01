@@ -1,0 +1,374 @@
+{
+ "hashes": {
+  "adapters.py": "d9e9d6a082ebc4917bb796b91a968a7ba1e751573a6b93f493c4d2b355ee420f",
+  "gate.py": "eb6081d91bbca2b132079e0d6eeb481c7e9f32b870b47f64f645980a174c0b73",
+  "raw_receipt": "1312217b20861ea06c311c0d06541065a018cc0a0cd35873d1f3b9cba79b7600",
+  "shipped_record": "c356d839e8daaf1956471e44666c7bc8943e0365d937f0d5f88cf2fc09522d7e"
+ },
+ "probe": "admission exit-code accounting",
+ "variants": {
+  "V0_adapter_shipped": {
+   "adapter": {
+    "exit": 0,
+    "record": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m4/fixtures/gate/v0-record.json",
+    "record_sha256": "c1864bf723c87d65a3f692ca61e0b5d6e293a498558c57c7404a32b8c156f27c",
+    "stderr": ""
+   },
+   "gate": {
+    "blocking": [],
+    "decision": "OPT_IN_EVIDENCE_BACKED",
+    "exit": 0,
+    "nonpass": [],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 20,
+    "runs": [
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ]
+   },
+   "record_sha256": "c1864bf723c87d65a3f692ca61e0b5d6e293a498558c57c7404a32b8c156f27c"
+  },
+  "V1_drat_check_failed": {
+   "adapter": {
+    "exit": 0,
+    "record": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m4/fixtures/gate/v1-record.json",
+    "record_sha256": "36ca5ad8632362c6c07348da32a9e6efc4714e8bcdbe586e7c6d6cd494a0f62f",
+    "stderr": ""
+   },
+   "gate": {
+    "blocking": [],
+    "decision": "OPT_IN_EVIDENCE_BACKED",
+    "exit": 0,
+    "nonpass": [],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 20,
+    "runs": [
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ]
+   },
+   "record_sha256": "36ca5ad8632362c6c07348da32a9e6efc4714e8bcdbe586e7c6d6cd494a0f62f"
+  },
+  "V2_checker_exit_zero_drattrim_success": {
+   "gate": {
+    "blocking": [
+     "R2_pins"
+    ],
+    "decision": "INCOMPLETE",
+    "exit": 3,
+    "nonpass": [
+     "R2_pins:certificate.checker_exit 0 != 20"
+    ],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 0,
+    "runs": [
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ]
+   },
+   "record_sha256": "c7fa76abc2fabae24121db5bf379c9776e4a6072bb83eb00402d136a94069b09"
+  },
+  "V3_bare_solver_status_UNSAT": {
+   "gate": {
+    "blocking": [],
+    "decision": "OPT_IN_EVIDENCE_BACKED",
+    "exit": 0,
+    "nonpass": [],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "UNSAT",
+     "UNSAT",
+     "UNSAT",
+     "UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 20,
+    "runs": [
+     "UNSAT"
+    ],
+    "treatment_status": [
+     "UNSAT",
+     "UNSAT",
+     "UNSAT",
+     "UNSAT"
+    ]
+   },
+   "record_sha256": "a84343f923589df1f3de55f56c139d90130cba7c10a2219767f4d9e57d526deb"
+  },
+  "V4_checker_exit_none_timeout": {
+   "gate": {
+    "blocking": [
+     "R2_pins"
+    ],
+    "decision": "INCOMPLETE",
+    "exit": 3,
+    "nonpass": [
+     "R2_pins:certificate.checker_exit None != 20"
+    ],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": null,
+    "runs": [
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ]
+   },
+   "record_sha256": "1d0147a496bff5dde58ec1a4fa849c32d08883e9b9ba5341836278a199e36453"
+  },
+  "V5_checker_exit_137_sigkill": {
+   "gate": {
+    "blocking": [
+     "R2_pins"
+    ],
+    "decision": "INCOMPLETE",
+    "exit": 3,
+    "nonpass": [
+     "R2_pins:certificate.checker_exit 137 != 20"
+    ],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 137,
+    "runs": [
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ]
+   },
+   "record_sha256": "cc1605f5900d7b97e29ca01498fce5654ec7b9855fa18d3ea4764c242c35db2e"
+  },
+  "V6_treatment_replay_rejected": {
+   "gate": {
+    "blocking": [
+     "R5_status"
+    ],
+    "decision": "REJECT",
+    "exit": 2,
+    "nonpass": [
+     "R5_status:closure claimed but 4 run(s) are ['CHECK_FAILED']; a run reported CHECK_FAILED"
+    ],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 20,
+    "runs": [
+     "CHECK_FAILED",
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "CHECK_FAILED",
+     "CHECK_FAILED",
+     "CHECK_FAILED",
+     "CHECK_FAILED"
+    ]
+   },
+   "record_sha256": "8d9bea4ee994fa2b214aef2a73c54163d3aaec7ad2f5e133d77e6286d7eb3e6e"
+  },
+  "V7_treatment_and_cert_rejected": {
+   "gate": {
+    "blocking": [
+     "R5_status",
+     "R2_pins"
+    ],
+    "decision": "REJECT",
+    "exit": 2,
+    "nonpass": [
+     "R2_pins:certificate.status 'CHECK_FAILED' is not a closed refutation",
+     "R5_status:closure claimed but 4 run(s) are ['CHECK_FAILED']; a run reported CHECK_FAILED"
+    ],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "CHECK_FAILED",
+    "checker_exit": 20,
+    "runs": [
+     "CHECK_FAILED",
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "CHECK_FAILED",
+     "CHECK_FAILED",
+     "CHECK_FAILED",
+     "CHECK_FAILED"
+    ]
+   },
+   "record_sha256": "aba9f8db1a4dd95927ef7bd47fd5c98190259887956f64caa2c9ac31f37796b3"
+  },
+  "V8_drattrim_checker_with_exit20": {
+   "gate": {
+    "blocking": [],
+    "decision": "OPT_IN_EVIDENCE_BACKED",
+    "exit": 0,
+    "nonpass": [],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 20,
+    "runs": [
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ]
+   },
+   "record_sha256": "80ea0c0333d4743cf3c58026c87f34dc5bda84ae2b3d69fcd64b50c3777fe087"
+  },
+  "cross_checked_v0-record.json": {
+   "gate": {
+    "blocking": [
+     "R2_pins"
+    ],
+    "decision": "INCOMPLETE",
+    "exit": 3,
+    "nonpass": [
+     "R2_pins:certificate.cost_basis 'single_checker' != required 'cross_checked'"
+    ],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 20,
+    "runs": [
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ]
+   },
+   "record_sha256": "c1864bf723c87d65a3f692ca61e0b5d6e293a498558c57c7404a32b8c156f27c"
+  },
+  "cross_checked_v1-record.json": {
+   "gate": {
+    "blocking": [
+     "R2_pins"
+    ],
+    "decision": "INCOMPLETE",
+    "exit": 3,
+    "nonpass": [
+     "R2_pins:certificate.cost_basis 'single_checker' != required 'cross_checked'"
+    ],
+    "stderr": ""
+   },
+   "record": {
+    "baseline_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ],
+    "cert_status": "VERIFIED_UNSAT",
+    "checker_exit": 20,
+    "runs": [
+     "VERIFIED_UNSAT"
+    ],
+    "treatment_status": [
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT",
+     "VERIFIED_UNSAT"
+    ]
+   },
+   "record_sha256": "36ca5ad8632362c6c07348da32a9e6efc4714e8bcdbe586e7c6d6cd494a0f62f"
+  }
+ }
+}

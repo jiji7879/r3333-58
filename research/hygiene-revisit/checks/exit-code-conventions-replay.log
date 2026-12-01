@@ -1,0 +1,13 @@
+drat valid PHP(4,3)                exit=   0       80B  s VERIFIED
+drat truncated proof               exit=   1       40B  c ERROR: no conflict | s NOT VERIFIED
+drat empty proof                   exit=   1        0B  c ERROR: no conflict | s NOT VERIFIED
+drat garbage proof                 exit=   1        4B  c ERROR: no conflict | s NOT VERIFIED
+drat proof for other formula       exit=   0       80B  s VERIFIED
+drat SAT formula + unsat proof     exit=   1       80B  s NOT VERIFIED
+drat missing proof file            exit= 255     NoneB  
+drat TRIVIAL-unsat + empty proof   exit=   0        0B  s VERIFIED
+drat TRIVIAL-unsat + garbage proof exit=   0        4B  s VERIFIED
+lrat on a DRAT file                exit=   1       80B  
+
+fixtures: /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m4/fixtures/exit-codes
+sha256 php43.cnf 8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4 php43.drat 8cca7116728308576faf2a0883c52f0ed6f6ceae074c6d5cde0abd2a84b9001d

@@ -1,0 +1,7 @@
+controller under test: /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m2/repro/fixed-controller/conquer.py f3f47cc8edd05c4c
+PASS  unrecognised-status-cache-hit      expect='REFUSED'                  got=('raised', 'ValueError', 'unsupported direct receipt status')
+PASS  open-cache-hit                     expect='OPEN'                     got=('returned', 'OPEN', ['backend', 'base_sha', 'color', 'query', 'seconds', 'status'])
+PASS  open-under-budget                  expect='VERIFIED_SAT'             got=('returned', 'VERIFIED_SAT', ['backend', 'base_sha', 'color', 'conflicts', 'elapsed', 'model', 'query', 'seconds', 'status'])
+PASS  terminal-without-proof             expect='REFUSED'                  got=('raised', 'FileNotFoundError', "[Errno 2] No such file or directory: 'work/terminal-without-proof/4ebde5db3a196b52dfebb2b39bb0bc8e32caafc2275c13aceee290")
+
+4/4 cases behaved as required

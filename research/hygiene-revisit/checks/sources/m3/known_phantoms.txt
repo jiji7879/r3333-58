@@ -1,0 +1,5 @@
+# Cited declarations absent from the current lean/ tree and from every
+# recorded build/Check.lean entry (a name can be a historical artefact; this
+# list is about current absence, not about whether it once existed).
+K58.uniform_child
+K58.branch_of_balanced_no_small_arm_sender

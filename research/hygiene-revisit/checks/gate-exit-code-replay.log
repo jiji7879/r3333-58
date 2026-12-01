@@ -1,0 +1,13 @@
+V0_adapter_shipped                         cert_exit=20    runs=VERIFIED_UNSAT               decision=OPT_IN_EVIDENCE_BACKED exit=0 blocking=
+V1_drat_check_failed                       cert_exit=20    runs=VERIFIED_UNSAT               decision=OPT_IN_EVIDENCE_BACKED exit=0 blocking=
+V2_checker_exit_zero_drattrim_success      cert_exit=0     runs=VERIFIED_UNSAT               decision=INCOMPLETE exit=3 blocking=R2_pins
+V3_bare_solver_status_UNSAT                cert_exit=20    runs=UNSAT                        decision=OPT_IN_EVIDENCE_BACKED exit=0 blocking=
+V4_checker_exit_none_timeout               cert_exit=None  runs=VERIFIED_UNSAT               decision=INCOMPLETE exit=3 blocking=R2_pins
+V5_checker_exit_137_sigkill                cert_exit=137   runs=VERIFIED_UNSAT               decision=INCOMPLETE exit=3 blocking=R2_pins
+V6_treatment_replay_rejected               cert_exit=20    runs=CHECK_FAILED,VERIFIED_UNSAT  decision=REJECT exit=2 blocking=R5_status
+V7_treatment_and_cert_rejected             cert_exit=20    runs=CHECK_FAILED,VERIFIED_UNSAT  decision=REJECT exit=2 blocking=R5_status,R2_pins
+V8_drattrim_checker_with_exit20            cert_exit=20    runs=VERIFIED_UNSAT               decision=OPT_IN_EVIDENCE_BACKED exit=0 blocking=
+cross_checked_v0-record.json               cert_exit=20    runs=VERIFIED_UNSAT               decision=INCOMPLETE exit=3 blocking=R2_pins
+cross_checked_v1-record.json               cert_exit=20    runs=VERIFIED_UNSAT               decision=INCOMPLETE exit=3 blocking=R2_pins
+
+wrote /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m4/checks/gate-exit-code-probe.json

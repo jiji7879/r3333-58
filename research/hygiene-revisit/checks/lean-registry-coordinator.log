@@ -1,0 +1,66 @@
+{
+ "build": "110/110 clean K58 modules, Check.lean included, all rc 0; replay tree excluded",
+ "source_identity": "all 110 sources are byte-identical to the member clean copy",
+ "live_axiom_prints": 811,
+ "unique_printed_names": 562,
+ "Check_exports": 511,
+ "unresolved_Check_declarations": 0,
+ "axiom_symbols": [
+  "Classical.choice",
+  "Quot.sound",
+  "choice",
+  "propext"
+ ],
+ "sorry_lines": 0,
+ "semantic_replacements": {
+  "K58.TwoArm.two_arm_restriction": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.TwoArm.exact_degree": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.uniform_branch_zero_critical": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.armFar_le_five": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.interface": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.arm0_reaches_of_arm_senders_zero": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.blocked_set_le_five": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.some_six_excess": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ },
+ "historical_cited_names_absent": [
+  "K58.branch_of_balanced_no_small_arm_sender",
+  "K58.uniform_child"
+ ],
+ "check_olean": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+ "informational_shorthand": "choice above is a contextual spelling of Classical.choice, not an extra axiom",
+ "not_checked": "build.sh --replay / ReplayGen.Complete, generated replay tree, independent upstream catalogue rebuild",
+ "all_compile_warnings": 26,
+ "ordinary_scrutiny": "the scanner counts declarations and axioms, but is not by itself proof that every historic citation is now semantically correct"
+}

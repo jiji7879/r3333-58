@@ -1,0 +1,84 @@
+{
+ "summary": {
+  "names": 16,
+  "only_standard_axioms": true,
+  "six_cited_present": true
+ },
+ "all_axioms": {
+  "K58.five_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.card_nb_le_sixteen": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.familyB": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.familyC": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.dual_five_bound": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.exact_pattern": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.strict_or_balanced": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.exists_ticket_root": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.canonical_strict_big_floor": [
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.canonical_big_floor": [
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.canonical_balanced_exact": [
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.at_most_one_small_sorted": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.no_two_small_iff_third_critical": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.squareG_triangleFree": [
+   "propext"
+  ],
+  "K58.squareG_degrees": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ],
+  "K58.squareG_has_no_critical_degree": [
+   "Classical.choice",
+   "Quot.sound",
+   "propext"
+  ]
+ }
+}

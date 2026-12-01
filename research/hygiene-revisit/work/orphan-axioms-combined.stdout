@@ -1,0 +1,32 @@
+MODULE GapFamilies
+K58/GapFamilies.lean:59:40: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'K58.five_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.card_nb_le_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.familyB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.familyC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.dual_five_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.exact_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+MODULE TicketBudget
+K58/TicketBudget.lean:28:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'K58.strict_or_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.exists_ticket_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.canonical_strict_big_floor' depends on axioms: [propext, Quot.sound]
+'K58.canonical_big_floor' depends on axioms: [propext, Quot.sound]
+'K58.canonical_balanced_exact' depends on axioms: [propext, Quot.sound]
+MODULE WallDelimitation
+'K58.at_most_one_small_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_two_small_iff_third_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.squareG_triangleFree' depends on axioms: [propext]
+'K58.squareG_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.squareG_has_no_critical_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

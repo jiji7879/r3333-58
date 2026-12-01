@@ -1,0 +1,5 @@
+'K58.at_most_one_small_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_two_small_iff_third_critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.squareG_triangleFree' depends on axioms: [propext]
+'K58.squareG_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.squareG_has_no_critical_degree' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,25 @@
+c488_021-008   m6-recorded  -i       rc=  0 accepted=True warnings=0 1.246s
+c488_021-008   m6-recorded  -i -w    rc=  0 accepted=True warnings=0 1.248s
+c488_021-008   m6-recorded  (auto)   rc=  0 accepted=True warnings=0 1.314s
+c488_021-008   pinned-k58   -i       rc=  0 accepted=True warnings=0 1.314s
+c488_021-008   pinned-k58   -i -w    rc=  0 accepted=True warnings=0 1.292s
+c488_021-008   pinned-k58   (auto)   rc=  0 accepted=True warnings=0 1.376s
+c488_021-016   m6-recorded  -i       rc=  0 accepted=True warnings=0 1.303s
+c488_021-016   m6-recorded  -i -w    rc=  0 accepted=True warnings=0 1.331s
+c488_021-016   m6-recorded  (auto)   rc=  0 accepted=True warnings=0 1.319s
+c488_021-016   pinned-k58   -i       rc=  0 accepted=True warnings=0 1.314s
+c488_021-016   pinned-k58   -i -w    rc=  0 accepted=True warnings=0 1.262s
+c488_021-016   pinned-k58   (auto)   rc=  0 accepted=True warnings=0 1.312s
+c488_021-010   m6-recorded  -i       rc=  0 accepted=True warnings=0 11.289s
+c488_021-010   m6-recorded  -i -w    rc=  0 accepted=True warnings=0 11.048s
+c488_021-010   m6-recorded  (auto)   rc=  0 accepted=True warnings=0 9.807s
+c488_021-010   pinned-k58   -i       rc=  0 accepted=True warnings=0 8.935s
+c488_021-010   pinned-k58   -i -w    rc=  0 accepted=True warnings=0 8.901s
+c488_021-010   pinned-k58   (auto)   rc=  0 accepted=True warnings=0 8.851s
+c488_021-022   m6-recorded  -i       rc=  0 accepted=True warnings=0 15.31s
+c488_021-022   m6-recorded  -i -w    rc=  0 accepted=True warnings=0 15.858s
+c488_021-022   m6-recorded  (auto)   rc=  0 accepted=True warnings=0 15.479s
+c488_021-022   pinned-k58   -i       rc=  0 accepted=True warnings=0 16.151s
+c488_021-022   pinned-k58   -i -w    rc=  0 accepted=True warnings=0 15.155s
+c488_021-022   pinned-k58   (auto)   rc=  0 accepted=True warnings=0 15.738s
+artifacts_match_record: True

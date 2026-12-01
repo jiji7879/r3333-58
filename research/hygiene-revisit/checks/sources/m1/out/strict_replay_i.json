@@ -1,0 +1,152 @@
+{
+ "summary": {
+  "mode": "i",
+  "flags": [
+   "-i"
+  ],
+  "cases": 6,
+  "failed": 0,
+  "accepted": 6,
+  "warned": 0
+ },
+ "records": [
+  {
+   "id": "aef2edcc5a61a9aed6e3beb0ea774e93e1027a8c7019177a23b5908261b4b6de",
+   "case": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/k58/work/evidence/ae/aef2edcc5a61a9aed6e3beb0ea774e93e1027a8c7019177a23b5908261b4b6de",
+   "flags": [
+    "-i"
+   ],
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "receipt_sha256": "c40d108cdad944fc26846d3946a42bb4b84bf35b0b9dd41a338341fed68908fa",
+   "regenerated_input_sha256": "bf315e1f3711cd7c78cfd48cc4569f50246a88767f9abd4428d6934e2c644ac5",
+   "decompressed_proof_sha256": "f3647443609f0c86fee3af9da0cc718af3d7cd8721362c20087e1662e74176d7",
+   "decompressed_proof_bytes": 394644,
+   "command": [
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/satcheck/bin/drat-trim",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-8xnu6496/f.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-8xnu6496/p.drat",
+    "-i"
+   ],
+   "rc": 0,
+   "verdict": "s VERIFIED",
+   "warnings": [],
+   "accepted": true,
+   "status": "ok"
+  },
+  {
+   "id": "4e6b20f15b89ce40a1c45f76f4b070b34a331b1f63f5b98baea27776c27f2c78",
+   "case": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/k58/work/evidence/4e/4e6b20f15b89ce40a1c45f76f4b070b34a331b1f63f5b98baea27776c27f2c78",
+   "flags": [
+    "-i"
+   ],
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "receipt_sha256": "43c3a315adb9b9b025621e1e18d7c198c2ed2df6751e3596a7b6e16662e5a283",
+   "regenerated_input_sha256": "d47ba8d0d97818544db2db5f15402a0e189f2a8e8f3a24b4884523d513680cd8",
+   "decompressed_proof_sha256": "db2e297f66233cf4fa92df7eedb169f72f51171245a8eb30950fab92cfed6621",
+   "decompressed_proof_bytes": 552872,
+   "command": [
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/satcheck/bin/drat-trim",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-rx9fv258/f.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-rx9fv258/p.drat",
+    "-i"
+   ],
+   "rc": 0,
+   "verdict": "s VERIFIED",
+   "warnings": [],
+   "accepted": true,
+   "status": "ok"
+  },
+  {
+   "id": "49921268ceb9f6d9a031c370e589516db503881ec0c39ba7ad17d7312d336303",
+   "case": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/k58/work/evidence/49/49921268ceb9f6d9a031c370e589516db503881ec0c39ba7ad17d7312d336303",
+   "flags": [
+    "-i"
+   ],
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "receipt_sha256": "5cdd284cd36398e8f57b747f2904fdb2c76f9de6a7d40f42c2ee69a42f93cea5",
+   "regenerated_input_sha256": "94fe16432195be9147451a6bfc9c5bdb6e01bde687a825fa8b694cad24fb809e",
+   "decompressed_proof_sha256": "80ac9d36ab43215f6b5b5815f28ce3060fba3863c94402b611b55478e17b340b",
+   "decompressed_proof_bytes": 566518,
+   "command": [
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/satcheck/bin/drat-trim",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-c1pam3wf/f.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-c1pam3wf/p.drat",
+    "-i"
+   ],
+   "rc": 0,
+   "verdict": "s VERIFIED",
+   "warnings": [],
+   "accepted": true,
+   "status": "ok"
+  },
+  {
+   "id": "3f7385fdb1d6c031d0a072186fcf9ee7b60b3a2661d6c4736a209db44afa0ec0",
+   "case": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/k58/work/evidence/3f/3f7385fdb1d6c031d0a072186fcf9ee7b60b3a2661d6c4736a209db44afa0ec0",
+   "flags": [
+    "-i"
+   ],
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "receipt_sha256": "f7b6defd95e4af2c46d287f6fdc028d331a0a13c77995906830b096ddcb076e5",
+   "regenerated_input_sha256": "1fb85893f5c021d8ab5e2267e35ec5e3a2bd5f11c8830d1505213a54363b0f20",
+   "decompressed_proof_sha256": "4ab927a9e15e7fd40e301cf95565d12dbc5fc5cc398808948e7243d30cd1b652",
+   "decompressed_proof_bytes": 608382,
+   "command": [
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/satcheck/bin/drat-trim",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-vujpr6sj/f.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-vujpr6sj/p.drat",
+    "-i"
+   ],
+   "rc": 0,
+   "verdict": "s VERIFIED",
+   "warnings": [],
+   "accepted": true,
+   "status": "ok"
+  },
+  {
+   "id": "3d9dfc8695cd2219d49b77ea964233875b2c27eaf38d68d626b38b785200a887",
+   "case": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/k58/work/evidence/3d/3d9dfc8695cd2219d49b77ea964233875b2c27eaf38d68d626b38b785200a887",
+   "flags": [
+    "-i"
+   ],
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "receipt_sha256": "62315a1f4c7a6bd65f639c5772a8f311d8f4afd3098e0c0c6f782cf2a6f75d1c",
+   "regenerated_input_sha256": "a61236af814f35ba98c2d8dbdb5f7243c9d46fb098d57c06634efcd6bcb49459",
+   "decompressed_proof_sha256": "c949d001de7d561ee791b5c47fe1671a2d89318d022d9fcf1d26ecea51b38745",
+   "decompressed_proof_bytes": 682220,
+   "command": [
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/satcheck/bin/drat-trim",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-o7xzpkoe/f.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-o7xzpkoe/p.drat",
+    "-i"
+   ],
+   "rc": 0,
+   "verdict": "s VERIFIED",
+   "warnings": [],
+   "accepted": true,
+   "status": "ok"
+  },
+  {
+   "id": "b56e55a8ff586fe792d3f26c59735e71ce90d05227749d36a9eb1e40aa9eaefe",
+   "case": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/k58/work/evidence/b5/b56e55a8ff586fe792d3f26c59735e71ce90d05227749d36a9eb1e40aa9eaefe",
+   "flags": [
+    "-i"
+   ],
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "receipt_sha256": "c2834eab209b0de5297d6078618ae6ed02bdc8adc9cd3b29d20f6dc85a3db92c",
+   "regenerated_input_sha256": "5a6871c0c52cd313bf9eb3e2e6d39c97565c2a0283ced601f7fede5424d3c55d",
+   "decompressed_proof_sha256": "fe72eb6890b052c13b043a000216a7ba77d2610a4e9ff237a6eb0db60ee64501",
+   "decompressed_proof_bytes": 805101,
+   "command": [
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/satcheck/bin/drat-trim",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-0u0sdkk2/f.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx59ueb4/m1/.scratch/tmp/strict-replay-0u0sdkk2/p.drat",
+    "-i"
+   ],
+   "rc": 0,
+   "verdict": "s VERIFIED",
+   "warnings": [],
+   "accepted": true,
+   "status": "ok"
+  }
+ ]
+}

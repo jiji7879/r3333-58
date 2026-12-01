@@ -1,0 +1,118 @@
+xor.cnf              xor-tagtamper.bin          (none)       rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-tagtamper.bin          -i           rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-tagtamper.bin          -i -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-tagtamper.bin          -w           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-tagtamper.bin          -I           rc=None accepted=False verdict=None warnings=0 TIMEOUT
+xor.cnf              xor-tagtamper.bin          -I -w        rc=None accepted=False verdict=None warnings=0 TIMEOUT
+xor.cnf              xor-tagtamper.bin          -i -W        rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-tagtamper.bin          -i -U        rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-tagtamper.bin          -i -w -U     rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-trailer.bin            (none)       rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-trailer.bin            -i           rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-trailer.bin            -i -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-trailer.bin            -w           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-trailer.bin            -I           rc=None accepted=False verdict=None warnings=0 TIMEOUT
+xor.cnf              xor-trailer.bin            -I -w        rc=None accepted=False verdict=None warnings=0 TIMEOUT
+xor.cnf              xor-trailer.bin            -i -W        rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-trailer.bin            -i -U        rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-trailer.bin            -i -w -U     rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.bin              (none)       rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.bin              -i           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.bin              -i -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.bin              -w           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.bin              -I           rc=None accepted=False verdict=None warnings=0 TIMEOUT
+xor.cnf              xor-valid.bin              -I -w        rc=None accepted=False verdict=None warnings=0 TIMEOUT
+xor.cnf              xor-valid.bin              -i -W        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.bin              -i -U        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.bin              -i -w -U     rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-bogus.drat             (none)       rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-bogus.drat             -i           rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-bogus.drat             -i -w        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-bogus.drat             -w           rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-bogus.drat             -I           rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-bogus.drat             -I -w        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-bogus.drat             -i -W        rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-bogus.drat             -i -U        rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-bogus.drat             -i -w -U     rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-delnonexistent.drat    (none)       rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 1 0
+xor.cnf              xor-delnonexistent.drat    -i           rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-delnonexistent.drat    -i -w        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-delnonexistent.drat    -w           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-delnonexistent.drat    -I           rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] 1 0
+xor.cnf              xor-delnonexistent.drat    -I -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-delnonexistent.drat    -i -W        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-delnonexistent.drat    -i -U        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-delnonexistent.drat    -i -w -U     rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-valid.drat             (none)       rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.drat             -i           rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-valid.drat             -i -w        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor-valid.drat             -w           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.drat             -I           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.drat             -I -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor-valid.drat             -i -W        rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-valid.drat             -i -U        rc=1 accepted=False verdict=s NOT VERIFIED warnings=1
+    warning[0]: c WARNING: wrong binary prefix, stop reading proof
+xor.cnf              xor-valid.drat             -i -w -U     rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor3-delnonexistent.drat   (none)       rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: deleted clause on proof line 5 does not occur: [0] 1 2 3 0
+xor.cnf              xor3-delnonexistent.drat   -i           rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor3-delnonexistent.drat   -i -w        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor3-delnonexistent.drat   -w           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor3-delnonexistent.drat   -I           rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: deleted clause on proof line 5 does not occur: [0] 1 2 3 0
+xor.cnf              xor3-delnonexistent.drat   -I -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor.cnf              xor3-delnonexistent.drat   -i -W        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor3-delnonexistent.drat   -i -U        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor.cnf              xor3-delnonexistent.drat   -i -w -U     rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor3.cnf             xor3-delnonexistent.drat   (none)       rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: deleted clause on proof line 6 does not occur: [0] 1 2 3 0
+xor3.cnf             xor3-delnonexistent.drat   -i           rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor3.cnf             xor3-delnonexistent.drat   -i -w        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor3.cnf             xor3-delnonexistent.drat   -w           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor3.cnf             xor3-delnonexistent.drat   -I           rc=0 accepted=True  verdict=s VERIFIED warnings=1
+    warning[0]: c WARNING: deleted clause on proof line 6 does not occur: [0] 1 2 3 0
+xor3.cnf             xor3-delnonexistent.drat   -I -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor3.cnf             xor3-delnonexistent.drat   -i -W        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor3.cnf             xor3-delnonexistent.drat   -i -U        rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor3.cnf             xor3-delnonexistent.drat   -i -w -U     rc=1 accepted=False verdict=s NOT VERIFIED warnings=0
+xor-truncated.cnf    xor-valid.drat             (none)       rc=0 accepted=True  verdict=s VERIFIED warnings=2
+    warning[0]: c WARNING: early EOF of the input formula
+xor-truncated.cnf    xor-valid.drat             -i           rc=0 accepted=True  verdict=s VERIFIED warnings=2
+    warning[0]: c WARNING: early EOF of the input formula
+xor-truncated.cnf    xor-valid.drat             -i -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor-truncated.cnf    xor-valid.drat             -w           rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor-truncated.cnf    xor-valid.drat             -I           rc=0 accepted=True  verdict=s VERIFIED warnings=2
+    warning[0]: c WARNING: early EOF of the input formula
+xor-truncated.cnf    xor-valid.drat             -I -w        rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor-truncated.cnf    xor-valid.drat             -i -W        rc=80 accepted=False verdict=None warnings=2
+    warning[0]: c WARNING: early EOF of the input formula
+xor-truncated.cnf    xor-valid.drat             -i -U        rc=0 accepted=True  verdict=s VERIFIED warnings=2
+    warning[0]: c WARNING: early EOF of the input formula
+xor-truncated.cnf    xor-valid.drat             -i -w -U     rc=0 accepted=True  verdict=s VERIFIED warnings=0
+xor-truncated.cnf    xor-valid.bin              (none)       rc=-11 accepted=False verdict=None warnings=0
+xor-truncated.cnf    xor-valid.bin              -i           rc=-11 accepted=False verdict=None warnings=0
+xor-truncated.cnf    xor-valid.bin              -i -w        rc=-11 accepted=False verdict=None warnings=0
+xor-truncated.cnf    xor-valid.bin              -w           rc=-11 accepted=False verdict=None warnings=0
+xor-truncated.cnf    xor-valid.bin              -I           rc=-11 accepted=False verdict=None warnings=0
+xor-truncated.cnf    xor-valid.bin              -I -w        rc=-11 accepted=False verdict=None warnings=0
+xor-truncated.cnf    xor-valid.bin              -i -W        rc=80 accepted=False verdict=None warnings=2
+    warning[0]: c WARNING: early EOF of the input formula
+xor-truncated.cnf    xor-valid.bin              -i -U        rc=-11 accepted=False verdict=None warnings=0
+xor-truncated.cnf    xor-valid.bin              -i -w -U     rc=-11 accepted=False verdict=None warnings=0
+
+wrote 90 records to out/matrix_satcheck.jsonl

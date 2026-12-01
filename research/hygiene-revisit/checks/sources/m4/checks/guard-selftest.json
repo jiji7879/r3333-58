@@ -1,0 +1,136 @@
+{
+ "rows": [
+  {
+   "case": "drat: valid PHP(4,3) proof",
+   "expected": "VERIFIED",
+   "got": "VERIFIED",
+   "pass": true,
+   "reason": "drat-trim exit 0 with `s VERIFIED` and a non-vacuous formula",
+   "exit": 0,
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof_sha256": "8cca7116728308576faf2a0883c52f0ed6f6ceae074c6d5cde0abd2a84b9001d",
+   "proof_bytes": 80
+  },
+  {
+   "case": "drat: truncated proof",
+   "expected": "REJECTED",
+   "got": "REJECTED",
+   "pass": true,
+   "reason": "s NOT VERIFIED",
+   "exit": 1,
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof_sha256": "226735c6e36d6a27184be4cd8424e39fd9a53633f5d5ca62ecfb2c56d07cc457",
+   "proof_bytes": 40
+  },
+  {
+   "case": "drat: empty proof",
+   "expected": "REJECTED",
+   "got": "REJECTED",
+   "pass": true,
+   "reason": "s NOT VERIFIED",
+   "exit": 1,
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "proof_bytes": 0
+  },
+  {
+   "case": "drat: garbage proof",
+   "expected": "REJECTED",
+   "got": "REJECTED",
+   "pass": true,
+   "reason": "s NOT VERIFIED",
+   "exit": 1,
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf_sha256": "8500d387f53eb4e57f524c2cd18c838c712e8fe4ca6c45474074a157aa39a1e4",
+   "proof_sha256": "13316410c3243a6b30a5a799aabf36a1e1a8f2aec49fd3af6869c33441dabea7",
+   "proof_bytes": 4
+  },
+  {
+   "case": "drat: proof checked against a SAT formula",
+   "expected": "REJECTED",
+   "got": "REJECTED",
+   "pass": true,
+   "reason": "s NOT VERIFIED",
+   "exit": 1,
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf_sha256": "c723087c6c5f7c739aa6f938795f888f96ddff55f6ff620953f14fb726660296",
+   "proof_sha256": "8cca7116728308576faf2a0883c52f0ed6f6ceae074c6d5cde0abd2a84b9001d",
+   "proof_bytes": 80
+  },
+  {
+   "case": "drat: trivial-UNSAT CNF, empty proof",
+   "expected": "VACUOUS_INPUT",
+   "got": "VACUOUS_INPUT",
+   "pass": true,
+   "reason": "verified with an empty proof too: the CNF is the certificate",
+   "exit": 0,
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf_sha256": "ae8a60b8e3fd19c99cb52456f7d12cc81c03fd32b64587482939c671399a7df7",
+   "proof_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "proof_bytes": 0
+  },
+  {
+   "case": "drat: UP-refutable CNF, empty proof",
+   "expected": "VACUOUS_INPUT",
+   "got": "VACUOUS_INPUT",
+   "pass": true,
+   "reason": "verified with an empty proof too: the CNF is the certificate",
+   "exit": 0,
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf_sha256": "230ad9c8503ad9cb51d7aacab0d3b599374853b13e22aa92e78ce036f9d22230",
+   "proof_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "proof_bytes": 0
+  },
+  {
+   "case": "drat: explicit empty clause in CNF",
+   "expected": "VACUOUS_INPUT",
+   "got": "VACUOUS_INPUT",
+   "pass": true,
+   "reason": "checker reports c trivial UNSAT: the formula was already inconsistent",
+   "exit": 1,
+   "checker_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+   "cnf_sha256": "388cafc8922117272fa015f150d318dc867a609149572183e0e80a2531af5b8c",
+   "proof_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "proof_bytes": 0
+  },
+  {
+   "case": "lrat: real H7 trimmed native LRAT",
+   "expected": "VERIFIED",
+   "got": "VERIFIED",
+   "pass": true,
+   "reason": "lrat-trim exit 20 with `s VERIFIED` and a non-vacuous formula",
+   "exit": 20,
+   "checker_sha256": "f1eb1a4486274c35f4accf7bc13b595cfdbcf2d7c9aa6b46fb281f19d0d52895",
+   "cnf_sha256": "2286ae68e1419cdbc751e1804ec9ca79b05874b759b75ed9c6cd3ebe1a31225f",
+   "proof_sha256": "224dc08dc43111075921313dfbaa31a9a2af436a750fc36336f201c12250fdfa",
+   "proof_bytes": 4056058
+  },
+  {
+   "case": "lrat: real H7 drat-trim-elaborated LRAT",
+   "expected": "REJECTED",
+   "got": "REJECTED",
+   "pass": true,
+   "reason": "exit 1 without `s VERIFIED`",
+   "exit": 1,
+   "checker_sha256": "f1eb1a4486274c35f4accf7bc13b595cfdbcf2d7c9aa6b46fb281f19d0d52895",
+   "cnf_sha256": "2286ae68e1419cdbc751e1804ec9ca79b05874b759b75ed9c6cd3ebe1a31225f",
+   "proof_sha256": "56169154e5185fd5df0b3fdac62fd1b18e9c3e11da7bc10d3341832ee22edd93",
+   "proof_bytes": 4078280
+  },
+  {
+   "case": "lrat: real H7 CNF, empty proof (rc 0, no verdict)",
+   "expected": "REJECTED",
+   "got": "REJECTED",
+   "pass": true,
+   "reason": "checker reports 'no empty clause added': nothing was checked",
+   "exit": 0,
+   "checker_sha256": "f1eb1a4486274c35f4accf7bc13b595cfdbcf2d7c9aa6b46fb281f19d0d52895",
+   "cnf_sha256": "2286ae68e1419cdbc751e1804ec9ca79b05874b759b75ed9c6cd3ebe1a31225f",
+   "proof_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "proof_bytes": 0
+  }
+ ]
+}

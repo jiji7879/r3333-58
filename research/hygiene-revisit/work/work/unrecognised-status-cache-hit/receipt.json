@@ -1,0 +1,1 @@
+{"backend": "cadical", "base_sha": "0000000000000000000000000000000000000000000000000000000000000000", "color": 0, "query": "4ebde5db3a196b52dfebb2b39bb0bc8e32caafc2275c13aceee290891d1f11a0", "seconds": 5.0, "status": "VERIFIED_UNSAT_BY_COVER"}
