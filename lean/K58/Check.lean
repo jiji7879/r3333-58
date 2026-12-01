@@ -1,5 +1,6 @@
 import K58.Arm
 import K58.Attachment
+import K58.TheoremC
 import K58.PhysicalBridge
 import K58.Corollaries
 import K58.ExchangeResidue
@@ -474,6 +475,7 @@ import K58.TicketPremises
 #print axioms K58.card_le_five_of_two_colours
 #print axioms K58.attachment_bound
 #print axioms K58.attachment_colour_ne
+#print axioms K58.theoremC
 
 -- Finite support catalogue, conditional physical transport, and exact emitted readiness.
 #print axioms K58.SupportCatalogue.catalogue_iff

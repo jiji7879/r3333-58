@@ -5,6 +5,7 @@ ThreeColour
 DegreeCap
 CAT58
 Attachment
+TheoremC
 Mixture
 Corollaries
 Arm
