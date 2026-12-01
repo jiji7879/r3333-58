@@ -40,6 +40,15 @@ integrated and axiom-clean. These are conditional restrictions for low colours,
 not a proof that the constellations occur and not Lemma L. Read
 [the aggregate package](results/k58-overlap-aggregate-2026-12-01/README.md).
 
+**Single-sender residual and tightness.** Seven further Lean declarations prove
+$\deg_d(x)+|I|+|R|\le11+|Z_p|\le27$, where $R$ consists of outside neighbours
+in a central colour other than the active partner colour. At critical degree,
+$|I|+|R|\le12$ (degree16:≤11). Coarse tightness forces the exact geometric
+identity $Z_p\setminus Z_x=N_d(x)\cap Z_p$; boundary 27 forces degree 16 as well.
+Validated on 9,600 exact endpoint instances and integrated with only the
+permitted foundational axioms. See the
+[single-sender package](results/k58-lemma-d-single-sender-2026-12-01/README.md).
+
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.
 The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh

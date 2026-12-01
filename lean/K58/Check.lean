@@ -2,6 +2,7 @@ import K58.Arm
 import K58.Attachment
 import K58.LemmaD
 import K58.OverlapAggregate
+import K58.LemmaDSingleSender
 import K58.TheoremC
 import K58.PhysicalBridge
 import K58.Corollaries
@@ -506,6 +507,15 @@ import K58.TicketPremises
 #print axioms K58.no_three_overlap_thirteen_of_base_le_fourteen
 #print axioms K58.exists_degree_sixteen_of_two_overlap_thirteen_of_base_le_fourteen
 #print axioms K58.exists_degree_sixteen_of_three_overlap_twelve_of_base_le_fourteen
+
+-- Single-sender residual and exact coarse-tightness consequences.
+#print axioms K58.cpart_subset_outside
+#print axioms K58.degree_add_overlap_add_residual_le
+#print axioms K58.degree_add_overlap_add_residual_le_twenty_seven
+#print axioms K58.critical_overlap_add_residual_le_twelve
+#print axioms K58.degree_sixteen_overlap_add_residual_le_eleven
+#print axioms K58.outside_eq_cpart_of_tight
+#print axioms K58.partner_sixteen_and_outside_eq_cpart_of_boundary
 
 #print axioms K58.theoremC
 

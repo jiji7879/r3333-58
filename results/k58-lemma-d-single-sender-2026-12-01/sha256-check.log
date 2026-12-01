@@ -1,0 +1,9 @@
+LemmaDSingleSender.lean: OK
+LemmaDSingleSender-build.log: OK
+check_single_sender.py: OK
+check-single-sender.log: OK
+verify.sh: OK
+README.md: OK
+proof.md: OK
+summary.json: OK
+integrated-build.log: OK

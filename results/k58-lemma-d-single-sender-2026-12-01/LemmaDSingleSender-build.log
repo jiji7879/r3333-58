@@ -1,0 +1,7 @@
+'K58.cpart_subset_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.degree_add_overlap_add_residual_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.degree_add_overlap_add_residual_le_twenty_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.critical_overlap_add_residual_le_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.degree_sixteen_overlap_add_residual_le_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.outside_eq_cpart_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.partner_sixteen_and_outside_eq_cpart_of_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

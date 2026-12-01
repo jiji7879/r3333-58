@@ -152,6 +152,12 @@ base of size at most 14. Seven more Lean declarations compile with the same
 axiom restrictions. This supplies conditional incidence constraints, not
 Lemma L or a new row exclusion.
 
+The [single-sender residual theorem](results/k58-lemma-d-single-sender-2026-12-01/README.md)
+further proves $\deg_d(x)+|I|+|R|\le11+|Z_p|\le27$, with coarse equality
+forcing every outside point into the refined active endpoint part. Seven more
+axiom-clean declarations are integrated, with 9,600 exact endpoint regressions.
+No parent closure follows.
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

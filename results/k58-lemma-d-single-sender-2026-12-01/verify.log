@@ -1,0 +1,90 @@
+[
+  {
+    "counts": {
+      "critical_15": 609,
+      "degree_16": 384,
+      "instances": 4680,
+      "residual_positive": 4490,
+      "strictly_beyond_coarse": 4490,
+      "tight": 30
+    },
+    "max_degree_overlap_residual": 25,
+    "minimum_slack": 0,
+    "model": "model_40p.json",
+    "n": 40,
+    "witnesses": {
+      "residual": {
+        "c": 0,
+        "cpart": 3,
+        "d": 2,
+        "degree": 9,
+        "outside": 5,
+        "overlap": 3,
+        "p": 1,
+        "partner_degree": 8,
+        "residual": 2,
+        "x": 0
+      },
+      "tight": {
+        "c": 3,
+        "cpart": 4,
+        "d": 1,
+        "degree": 15,
+        "outside": 4,
+        "overlap": 2,
+        "p": 18,
+        "partner_degree": 6,
+        "x": 1
+      }
+    }
+  },
+  {
+    "counts": {
+      "critical_15": 471,
+      "degree_16": 336,
+      "instances": 4920,
+      "residual_positive": 4802,
+      "strictly_beyond_coarse": 4802,
+      "tight": 13
+    },
+    "max_degree_overlap_residual": 25,
+    "minimum_slack": 0,
+    "model": "model_41d.json",
+    "n": 41,
+    "witnesses": {
+      "residual": {
+        "c": 0,
+        "cpart": 3,
+        "d": 2,
+        "degree": 9,
+        "outside": 6,
+        "overlap": 2,
+        "p": 1,
+        "partner_degree": 8,
+        "residual": 3,
+        "x": 0
+      },
+      "tight": {
+        "c": 3,
+        "cpart": 3,
+        "d": 1,
+        "degree": 14,
+        "outside": 3,
+        "overlap": 5,
+        "p": 27,
+        "partner_degree": 8,
+        "x": 1
+      }
+    }
+  }
+]
+ALL SINGLE-SENDER RESIDUAL AND TIGHTNESS CHECKS PASSED
+'K58.cpart_subset_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.degree_add_overlap_add_residual_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.degree_add_overlap_add_residual_le_twenty_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.critical_overlap_add_residual_le_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.degree_sixteen_overlap_add_residual_le_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.outside_eq_cpart_of_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.partner_sixteen_and_outside_eq_cpart_of_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+Source restrictions and all 7 foundational-axiom reports PASS
+SHA-256 artifacts written to /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-lemma-d-single-sender-2026-12-01/SHA256SUMS

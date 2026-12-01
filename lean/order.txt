@@ -7,6 +7,7 @@ CAT58
 Attachment
 LemmaD
 OverlapAggregate
+LemmaDSingleSender
 TheoremC
 Mixture
 Corollaries

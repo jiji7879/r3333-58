@@ -32,6 +32,12 @@ including forced degree-16 partners at overlap thresholds 13 and 12. They are
 conditional structural restrictions, not a proof of Lemma L. See
 [the checked package](../results/k58-overlap-aggregate-2026-12-01/README.md).
 
+`LemmaDSingleSender` retains the residual outside the active central colour:
+$\deg_d(x)+|I|+|R|\le11+|Z_p|\le27$. Critical-degree bounds and exact tightness
+identities follow, including $Z_p\setminus Z_x=N_d(x)\cap Z_p$ at the coarse
+boundary. Seven declarations are integrated and axiom-checked; see
+[the residual proof package](../results/k58-lemma-d-single-sender-2026-12-01/README.md).
+
 ## The reduction
 
 | file | theorem | statement |

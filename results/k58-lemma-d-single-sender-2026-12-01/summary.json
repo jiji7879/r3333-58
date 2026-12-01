@@ -1,0 +1,28 @@
+{
+  "axioms_for_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "date": "2026-12-01",
+  "declarations": 7,
+  "exact_endpoint_checks": 9600,
+  "formula": "degree_active + overlap + outside_residual <= 11 + partner_c_degree <= 27",
+  "fresh_package_verify": "PASS",
+  "frozen_cover": {
+    "CERTIFIED": 101594,
+    "OPEN": 11585
+  },
+  "integrated_build": "PASS",
+  "lean_module": "lean/K58/LemmaDSingleSender.lean",
+  "lean_sha256": "4f0ef4f685f181b2262bc8179da1b0fbfc81b3b29cff24b6ed8d71758a6740ed",
+  "positive_residual_examples": 9292,
+  "scope": "Structural overlap/residual and tightness identities, not Lemma L, a parent closure or a Ramsey result.",
+  "second_sender": {
+    "effective_remaining": 28738,
+    "exclusions": 65790,
+    "open_hard_parents": 8061
+  },
+  "status": "FORMALIZED_SINGLE_SENDER_RESIDUAL_NO_NEW_CASE_CLOSURE",
+  "tight_examples": 43
+}
