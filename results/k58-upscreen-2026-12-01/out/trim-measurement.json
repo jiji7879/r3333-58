@@ -1,0 +1,146 @@
+[
+ {
+  "case": 1044,
+  "cnf_sha256": "39edaa4a63c13aaeefeb751e141d9669fa00813f9ad653ee203972403cf7b0ce",
+  "baseline_ok": true,
+  "trim_ok": true,
+  "trimmed_ok": true,
+  "baseline_seconds": 80.9,
+  "trim_pass_seconds": 69.61,
+  "trimmed_seconds": 32.08,
+  "raw_bytes": 28020798,
+  "trimmed_bytes": 22446322,
+  "core_clauses_bytes": 153118,
+  "baseline_core": [
+   "c 8038 of 169386 clauses in core",
+   "c 149435 of 320547 lemmas in core using 12621033 resolution steps",
+   "c 0 RAT lemmas in core; 107754 redundant literals in core lemmas"
+  ],
+  "trimmed_core": [
+   "c 7973 of 169386 clauses in core",
+   "c 134531 of 149436 lemmas in core using 11424467 resolution steps",
+   "c 0 RAT lemmas in core; 87383 redundant literals in core lemmas"
+  ],
+  "trimmed_sha256": "36a6ccd1df4fafaf2fc4dec7321084e9018f7572f4b355b1b640b4ff14a2a61f"
+ },
+ {
+  "case": 1047,
+  "cnf_sha256": "beb09d6b57829282cd25c33b8121e0c766df4e4be1f68c78617891f0e3c24e1f",
+  "baseline_ok": true,
+  "trim_ok": true,
+  "trimmed_ok": true,
+  "baseline_seconds": 79.84,
+  "trim_pass_seconds": 71.13,
+  "trimmed_seconds": 39.91,
+  "raw_bytes": 26493174,
+  "trimmed_bytes": 28434061,
+  "core_clauses_bytes": 161806,
+  "baseline_core": [
+   "c 8496 of 169386 clauses in core",
+   "c 167215 of 281056 lemmas in core using 15052747 resolution steps",
+   "c 0 RAT lemmas in core; 133660 redundant literals in core lemmas"
+  ],
+  "trimmed_core": [
+   "c 8431 of 169386 clauses in core",
+   "c 152075 of 167216 lemmas in core using 13508416 resolution steps",
+   "c 0 RAT lemmas in core; 59732 redundant literals in core lemmas"
+  ],
+  "trimmed_sha256": "a117fc533cf037589fa2970b8d1d8ee4e7d35f404955fa11ec1e8aa0a8a2e0e2"
+ },
+ {
+  "case": 1189,
+  "cnf_sha256": "0e845c3c96cd85a7a9c9b60c5a101e5ec9e69f2463c2f171d9febdc44d54a77a",
+  "baseline_ok": true,
+  "trim_ok": true,
+  "trimmed_ok": true,
+  "baseline_seconds": 70.25,
+  "trim_pass_seconds": 70.29,
+  "trimmed_seconds": 28.21,
+  "raw_bytes": 28088646,
+  "trimmed_bytes": 23646023,
+  "core_clauses_bytes": 110117,
+  "baseline_core": [
+   "c 5849 of 169386 clauses in core",
+   "c 184029 of 376766 lemmas in core using 13802388 resolution steps",
+   "c 0 RAT lemmas in core; 123591 redundant literals in core lemmas"
+  ],
+  "trimmed_core": [
+   "c 5812 of 169386 clauses in core",
+   "c 159826 of 184030 lemmas in core using 11564644 resolution steps",
+   "c 0 RAT lemmas in core; 53129 redundant literals in core lemmas"
+  ],
+  "trimmed_sha256": "612446703a61b2022f7ad453fe7a94c4182e72c64de1927d41c1fbf243ff22cb"
+ },
+ {
+  "case": 1198,
+  "cnf_sha256": "5a9d87cced6bb1763acca7db4d3004592bdff7c8e3dd17831a22aa12fdb73aa6",
+  "baseline_ok": true,
+  "trim_ok": true,
+  "trimmed_ok": true,
+  "baseline_seconds": 13.14,
+  "trim_pass_seconds": 18.5,
+  "trimmed_seconds": 12.86,
+  "raw_bytes": 8696977,
+  "trimmed_bytes": 13409877,
+  "core_clauses_bytes": 180651,
+  "baseline_core": [
+   "c 9477 of 169386 clauses in core",
+   "c 109738 of 144392 lemmas in core using 7721765 resolution steps",
+   "c 0 RAT lemmas in core; 42050 redundant literals in core lemmas"
+  ],
+  "trimmed_core": [
+   "c 9368 of 169386 clauses in core",
+   "c 100673 of 109739 lemmas in core using 7267742 resolution steps",
+   "c 0 RAT lemmas in core; 20025 redundant literals in core lemmas"
+  ],
+  "trimmed_sha256": "03cf2ff723e1c35841e3876422a8ca5a08e7e27cf60548c8e759a6bc1e609d9e"
+ },
+ {
+  "case": 1281,
+  "cnf_sha256": "1a745a513875a8c7a7d11b3832b5c71d69e5226ee1350bb9f5e13a5368a5e7ec",
+  "baseline_ok": true,
+  "trim_ok": true,
+  "trimmed_ok": true,
+  "baseline_seconds": 26.93,
+  "trim_pass_seconds": 27.11,
+  "trimmed_seconds": 13.32,
+  "raw_bytes": 20997926,
+  "trimmed_bytes": 17594972,
+  "core_clauses_bytes": 178340,
+  "baseline_core": [
+   "c 9323 of 169386 clauses in core",
+   "c 131105 of 293680 lemmas in core using 9814576 resolution steps",
+   "c 0 RAT lemmas in core; 66639 redundant literals in core lemmas"
+  ],
+  "trimmed_core": [
+   "c 9193 of 169386 clauses in core",
+   "c 116060 of 131106 lemmas in core using 9040602 resolution steps",
+   "c 0 RAT lemmas in core; 46680 redundant literals in core lemmas"
+  ],
+  "trimmed_sha256": "a1b3c5acb8fa86bac2145275dd66e9f69d6f7479fbd02cae2e53faa47615ed7c"
+ },
+ {
+  "case": 1285,
+  "cnf_sha256": "bba42b7f32adef0e33a4c288c3c8b8f57983eece7e2152dbb47094862acfa6be",
+  "baseline_ok": true,
+  "trim_ok": true,
+  "trimmed_ok": true,
+  "baseline_seconds": 33.25,
+  "trim_pass_seconds": 59.72,
+  "trimmed_seconds": 30.44,
+  "raw_bytes": 24243090,
+  "trimmed_bytes": 19286837,
+  "core_clauses_bytes": 177966,
+  "baseline_core": [
+   "c 9339 of 169386 clauses in core",
+   "c 150377 of 347097 lemmas in core using 10693379 resolution steps",
+   "c 0 RAT lemmas in core; 89775 redundant literals in core lemmas"
+  ],
+  "trimmed_core": [
+   "c 9205 of 169386 clauses in core",
+   "c 124501 of 150378 lemmas in core using 8838938 resolution steps",
+   "c 0 RAT lemmas in core; 42476 redundant literals in core lemmas"
+  ],
+  "trimmed_sha256": "b04f002aa703db7448916e3e967fb8eb9845db2c5e12e878f14dee049ee1c8e5"
+ }
+]

@@ -1,0 +1,4 @@
+PASS: original parent prefix and OR definitions unchanged
+PASS: two-way prefix recurrence (423 clauses / 117 state variables) is exact at n=39
+PASS: all 741 length-37 clauses; conjunction is an exact at-least-three encoding
+PASS: original and target identities match the packaged and independently replayed formulas

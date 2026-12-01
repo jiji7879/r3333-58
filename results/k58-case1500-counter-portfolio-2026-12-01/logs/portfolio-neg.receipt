@@ -1,0 +1,16 @@
+name=portfolio-neg
+cnf=out/case1500-neg-portfolio-ge3.cnf
+cnf_sha256=3750669e49459c48d7d61e3dee2938ed81e7c5bc8fcd8e2675f72282928624de
+solver=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2gikpr/m7/bin/kissat
+solver_sha256=b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f
+flags=-s --unsat --factor=false --time=600 --conflicts=10022722
+started=2026-12-01T20:02:24Z
+kissat_before=0
+returncode=0
+finished=2026-12-01T20:08:21Z
+proof_bytes=1070029178
+s UNKNOWN
+c conflicts:                         10022723            31568.87 per second
+c decisions:                         48700975                4.86 per conflict
+c propagations:                     776034254          2444298    per second
+c process-time:                         5m 17s             317.49 seconds

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "exact_parent_prefix_clauses": 169436,
+  "identical_or_definitions": 117,
+  "counter_clauses": 423,
+  "counter_variables": 117,
+  "counter_variable_range": [
+    17887,
+    18003
+  ],
+  "q_range": [
+    17848,
+    17886
+  ],
+  "long_clauses": 741,
+  "portfolio_total_variables": 18003,
+  "portfolio_total_clauses": 170717,
+  "formula_sha256": "a730ff2dc2c06baefaeb6a2ce8b72056902c6e80d0cacee8d4bf606473bac21e",
+  "original_certified_sha256": "4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441",
+  "counter_equivalence": "Bidirectional local clauses establish T(i,j) iff the capped count of the first i q inputs is at least j, by induction for every input assignment; the required unit T(39,3) is exactly at-least-three.",
+  "combination_equivalence": "Exactly all choose(39,37) positive clauses: at most two true q permits a false 37-subset; at least three meet every such subset.",
+  "source_matches_packaged_original": true
+}

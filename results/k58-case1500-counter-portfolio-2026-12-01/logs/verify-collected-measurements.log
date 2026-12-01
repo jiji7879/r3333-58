@@ -1,0 +1,11 @@
+combo-pos                  UNKNOWN   conf=10022723 proof=905032866 user_s=323.80 cpu=93%
+compact-neg                UNKNOWN   conf=10022722 proof=1068114032 user_s=340.20 cpu=70%
+compact-plain              UNKNOWN   conf=9652937 proof=1063478469 user_s=317.89 cpu=53%
+compact-pos                UNSATISFIABLE conf=9275235 proof=None user_s=356.16 cpu=45%
+fullD-pos-baseline.drat-trim VERIFIED  conf=None proof=None user_s=240.21 cpu=74%
+fullD-pos-baseline         UNSATISFIABLE conf=9711181 proof=845474009 user_s=319.04 cpu=84%
+portfolio-neg              UNKNOWN   conf=10022723 proof=1070029178 user_s=317.06 cpu=89%
+portfolio-plain            UNKNOWN   conf=10022723 proof=1108226741 user_s=288.16 cpu=94%
+portfolio-pos.drat-trim    VERIFIED  conf=None proof=768673216 user_s=209.90 cpu=97%
+portfolio-pos              UNSATISFIABLE conf=8892084 proof=768673216 user_s=288.57 cpu=99%
+portfolio-pos.strict-replay None      conf=None proof=None user_s=17.68 cpu=99%

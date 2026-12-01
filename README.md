@@ -220,6 +220,24 @@ clause reduces successively to widths 46 and 40, and propagation halves the
 D-candidate support. Both 600-second reduced-formula pilots stayed UNKNOWN.
 **Case 1500 remains OPEN**, with no speedup or Ramsey-bound claim.
 
+An [exact counter portfolio](results/k58-case1500-counter-portfolio-2026-12-01/README.md)
+provides a smaller certificate for the already-closed positive branch:
+768,673,216 vs 845,474,009 DRAT bytes (−9.08%) and 8,892,084 vs 9,711,181
+conflicts (−8.44%). Both counter directions and all 741 long clauses were
+checked independently; a fresh drat-trim replay returned VERIFIED with zero RAT
+core. Positive-branch measurements give solver CPU 288.57 vs 319.04 s and
+checker CPU 209.90 vs 240.21 s, but are not a general deployment speedup.
+Residual/plain alternatives remain UNKNOWN, so **case 1500 is still open and
+this adds no exclusion**. The large certificate is retained outside Git.
+
+A separate [unit-propagation screen](results/k58-upscreen-2026-12-01/README.md)
+reproduces the exact 58,754-case UP partition over the 125,248-case frozen row,
+with real two-byte proof checks. It is valid only for the documented screening
+role; its whole-proof mode has known false rejections and is not an admission
+checker. Its residual 7,042 count refers to the older 65,796-ID union, not the
+new 66,750-ID union. Six proof-trim runs save 8.6% bytes in aggregate but grow
+in two cases; no new parent or cover status follows.
+
 The [D3 encoding pilot](results/k58-d3-pack-2026-12-01/RESULTS.md) has exact
 rainbow-only outside-union constraints, a 276-variable counter and exhaustive
 small-semantics tests. All six matched cap-180 runs were UNKNOWN and root

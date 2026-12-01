@@ -1,0 +1,10 @@
+checker=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim
+checker_sha256=dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454
+cnf=out/case1500-pos-portfolio-ge3.cnf
+cnf_sha256=a730ff2dc2c06baefaeb6a2ce8b72056902c6e80d0cacee8d4bf606473bac21e
+proof=.scratch/portfolio-pos.drat
+proof_sha256=9add8a1e9edd8a715b4f233aadedf9cc7b6b5bfe580bc5c8e708c1e4ba28c2dd
+proof_bytes=768673216
+started=2026-12-01T20:08:27Z
+checker_returncode=0
+finished=2026-12-01T20:12:04Z

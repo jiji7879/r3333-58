@@ -1,0 +1,1 @@
+1. OPEN [goal]: Find a validated physical solver strengthening or exact decomposition with a fresh native closure, or independently establish the measured propagation obstruction and its next necessary physical coupling, without wholesale media. — problem.md

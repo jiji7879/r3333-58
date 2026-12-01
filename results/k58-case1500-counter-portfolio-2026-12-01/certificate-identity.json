@@ -1,0 +1,21 @@
+{
+  "object": "positive 50-literal placement branch of second-sender case 1500, with the full (D2-out) condition encoded in the portfolio layer",
+  "cnf": "out/case1500-pos-portfolio-ge3.cnf",
+  "cnf_sha256": "a730ff2dc2c06baefaeb6a2ce8b72056902c6e80d0cacee8d4bf606473bac21e",
+  "cnf_variables": 18003,
+  "cnf_clauses": 170717,
+  "parent_prefix": "row.cnf + 47 case units, sha256 56a1b08f136cf5f8343a93a9b1489cdd4223c94cd1d068f727dcc3ddf0f6ef7e",
+  "solver": ".ultramath/smx2gikpr/m7/bin/kissat (sha256 b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f)",
+  "solver_flags": "-s --unsat --factor=false --time=1200 --conflicts=10022722",
+  "solver_result": "s UNSATISFIABLE, 8892084 conflicts, 289 s process time",
+  "drat_gzip": "case1500-pos-portfolio-ge3.drat.gz",
+  "retained_at": ".ultramath/smx51s2by/m3/proofs/case1500-pos-portfolio-ge3.drat.gz",
+  "retained_outside_git": true,
+  "drat_gzip_bytes": 459745648,
+  "drat_gzip_sha256": "7f8f84876150213ab26705464915bd227202457ea832842b2ddc2967937a4428",
+  "drat_raw_bytes": 768673216,
+  "drat_raw_sha256": "9add8a1e9edd8a715b4f233aadedf9cc7b6b5bfe580bc5c8e708c1e4ba28c2dd",
+  "checker": ".ultramath/smx2ohdb1/m6/bin/drat-trim (sha256 dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454)",
+  "checker_result": "s VERIFIED; 3029106 of 9203108 lemmas in core using 144835284 resolution steps; 0 RAT lemmas in core",
+  "scope": "Alternative certificate for the already-certified positive branch only. Zero new hard-parent exclusions; case 1500 stays open; counters and frozen cover unchanged."
+}

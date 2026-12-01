@@ -1,0 +1,3 @@
+Local placements and checker binaries present
+PASS: all generated semantic tests and independent recurrence check
+ALL ENCODING CHECKS PASSED; compressed targets match rebuilt CNFs

@@ -47,6 +47,34 @@ parent exclusion or solver-speed result follows. The compressed archive and
 both fast and full verifiers are checked at commit time. Read
 [the case-1500 reduction](results/k58-case1500-reduction-2026-12-01/README.md).
 
+**Exact counter portfolio on the already-certified positive branch only.** The
+new two-way prefix counter (423 clauses / 117 state variables) plus the exact
+741-clause 37-subset encoding gives a **768,673,216-byte** proof, independently
+replayed as VERIFIED with zero RAT core. Versus the identical solved baseline,
+this is **−9.08% proof bytes / −8.44% conflicts**, with measured solver CPU
+319.04→288.57 s and checker CPU 240.21→209.90 s. Both directions of the counter
+recurrence are checked at size 39, and the source formula/certificate identities
+are retained. Residual/plain alternatives all stay UNKNOWN; full case 1500 and
+all 8,055 hard parents remain OPEN. This is a measured positive-branch
+improvement, not a new exclusion or a general deployment speedup. The reported
+strict-RUP attempt was memory-killed, not a successful check. Read
+[the portfolio package](results/k58-case1500-counter-portfolio-2026-12-01/README.md).
+The gzip certificate (459,745,648 bytes) is retained outside Git.
+
+**Scoped fast UP-screen, with a known defective full-proof mode.** On the named
+frozen row, `rupcheck --upscreen` reproduces the 58,754-case propagation
+partition over all 125,248 listed cases (0.94 s in an independent run), set-equal
+to `rup58754.json`. Its 64 producer samples and 16 fresh disjoint coordinator
+samples agree under actual two-byte `0\n` drat-trim calls and an independent
+propagator. **Only the UP-screen is approved**; the whole-proof mode falsely
+rejects four valid retained proofs and must not be used for admission. The 7,042
+non-UP figure is relative to its old 65,796-ID union, while the later separate
+expansion has 66,750 listed exclusions. Six `-l` trim examples total −8.6% bytes,
+but two grow; no uniform speed or size rule follows. Read
+[the constrained screen package](results/k58-upscreen-2026-12-01/README.md).
+Ultramath `smx51s2by` is now finished with six accepted directions; these are
+local results, not progress on Lemma L or the frozen 11,585-row wall.
+
 The decisive `06861 + C18` formula was also rerun for a full 1,200 s: `c UNKNOWN`,
 exit 0, no SAT or UNSAT verdict. The incomplete 1.407 GB trace was discarded,
 not checked as proof. See [the exact-input record](results/k58-wall-16161411-near-copy-2026-12-01/C18_1200S.md).

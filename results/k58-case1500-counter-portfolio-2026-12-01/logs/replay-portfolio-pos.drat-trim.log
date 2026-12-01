@@ -1,0 +1,32 @@
+c turning on binary mode checking
+c parsing input formula with 18003 variables and 170717 clauses
+c finished parsing, read 768673216 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 7288 of 170717 clauses in core                            
+c 3029106 of 9203108 lemmas in core using 144835284 resolution steps
+c 0 RAT lemmas in core; 1733678 redundant literals in core lemmas
+s VERIFIED
+c verification time: 216.383 seconds
+	Command being timed: "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx51s2by/m3/out/case1500-pos-portfolio-ge3.cnf /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx51s2by/m3/.scratch/replay-portfolio-pos.drat"
+	User time (seconds): 211.35
+	System time (seconds): 0.48
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:36.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1104336
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 279670
+	Voluntary context switches: 6
+	Involuntary context switches: 12722
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

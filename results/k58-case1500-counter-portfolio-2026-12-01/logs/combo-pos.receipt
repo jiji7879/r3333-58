@@ -1,0 +1,16 @@
+name=combo-pos
+cnf=out/case1500-pos-combo-ge3.cnf
+cnf_sha256=2523acbc0a27d25e92479b21b4a19c027d2567089e4613ed0fdbc1124e63e5e2
+solver=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2gikpr/m7/bin/kissat
+solver_sha256=b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f
+flags=-s --unsat --factor=false --time=1200 --conflicts=10022722
+started=2026-12-01T19:45:47Z
+kissat_before=0
+returncode=0
+finished=2026-12-01T19:51:35Z
+proof_bytes=905032866
+s UNKNOWN
+c conflicts:                         10022723            30886.42 per second
+c decisions:                         41770335                4.17 per conflict
+c propagations:                     803910998          2477364    per second
+c process-time:                         5m 25s             324.50 seconds

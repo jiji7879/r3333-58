@@ -1,0 +1,13 @@
+cases_enumerated: 125248
+propagation_conflicts: 58754
+non_conflicts: 66494
+rup_ledger_size: 58754
+propagation_equals_rup_ledger: True
+propagation_minus_rup_ledger: (0, [])
+rup_ledger_minus_propagation: (0, [])
+union_size: 65796
+propagation_inside_union: True
+propagation_minus_union: (0, [])
+union_minus_propagation: 7042
+six_new_cases_are_non_UP: (0, [])
+screen_sha256: 9d6966516c137b6fe56c1ce1ddbe0cc0d989bfb2659c4e51650e4c938246cf2d

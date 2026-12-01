@@ -1,0 +1,24 @@
+/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf: OK
+bin/drat-trim: OK
+c cases=125248 propagation_conflicts=58754
+c cases=125248 propagation_conflicts=58754
+PASS row.cnf sha256
+PASS row size 17847/169339 :: (17847, 169339)
+PASS 125,248 listed cases :: 125248
+PASS case pins are 47 literals
+PASS six target CNFs rebuild to recorded sha256
+PASS accepted union is 65,796 :: 65796
+PASS propagation count = 58,754 :: 58754
+PASS propagation set equals rup58754.json :: (0, 0)
+PASS propagation inside the union
+PASS union minus propagation = 7,042 :: 7042
+PASS six new IDs are non-UP
+PASS 8 donors rescanned :: 8
+PASS every rescanned donor has 15 used pins, coverage 1, no open extension
+PASS 64/64 screen-vs-drat-trim agreement (4 shapes x 2 polarities)
+PASS six certificates, all verdicts preserved
+PASS baseline bytes total 136,540,611
+PASS trimmed bytes total 124,818,092
+
+ALL CHECKS PASSED
+ALL SCOPED UP-SCREEN CHECKS PASSED (whole-proof mode NOT approved)

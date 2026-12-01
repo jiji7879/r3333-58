@@ -1,0 +1,16 @@
+name=portfolio-pos
+cnf=out/case1500-pos-portfolio-ge3.cnf
+cnf_sha256=a730ff2dc2c06baefaeb6a2ce8b72056902c6e80d0cacee8d4bf606473bac21e
+solver=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2gikpr/m7/bin/kissat
+solver_sha256=b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f
+flags=-s --unsat --factor=false --time=1200 --conflicts=10022722
+started=2026-12-01T19:52:13Z
+kissat_before=0
+returncode=20
+finished=2026-12-01T19:57:05Z
+proof_bytes=768673216
+s UNSATISFIABLE
+c conflicts:                          8892084            30760.23 per second
+c decisions:                         34796256                3.91 per conflict
+c propagations:                     705518804          2440589    per second
+c process-time:                         4m 49s             289.08 seconds

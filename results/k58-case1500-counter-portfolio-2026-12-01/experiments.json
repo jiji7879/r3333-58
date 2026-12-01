@@ -1,0 +1,277 @@
+{
+  "runs": [
+    {
+      "run": "combo-pos",
+      "cnf": "out/case1500-pos-combo-ge3.cnf",
+      "cnf_sha256": "2523acbc0a27d25e92479b21b4a19c027d2567089e4613ed0fdbc1124e63e5e2",
+      "solver_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+      "flags": "-s --unsat --factor=false --time=1200 --conflicts=10022722",
+      "returncode": "0",
+      "proof_bytes": "905032866",
+      "proof_sha256": null,
+      "checker": null,
+      "checker_sha256": null,
+      "checker_returncode": null,
+      "timing": {
+        "wall_s": "5:48.02",
+        "user_s": "323.80",
+        "cpu_percent": "93%",
+        "max_rss_kb": "34772"
+      },
+      "conflicts": 10022723,
+      "decisions": 41770335,
+      "propagations": 803910998,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "run": "compact-neg",
+      "cnf": "out/case1500-neg-compact-ge3.cnf",
+      "cnf_sha256": "0ae2f72e015ab155d65315dca695d241a44068463c0c28d3c51eb93503d66730",
+      "solver_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+      "flags": "-s --unsat --factor=false --time=600 --conflicts=10022722",
+      "returncode": "0",
+      "proof_bytes": "1068114032",
+      "proof_sha256": null,
+      "checker": null,
+      "checker_sha256": null,
+      "checker_returncode": null,
+      "timing": {
+        "wall_s": "8:04.44",
+        "user_s": "340.20",
+        "cpu_percent": "70%",
+        "max_rss_kb": "39204"
+      },
+      "conflicts": 10022722,
+      "decisions": 47925805,
+      "propagations": 779584329,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "run": "compact-plain",
+      "cnf": "out/case1500-plain-compact-ge3.cnf",
+      "cnf_sha256": "1a134b89eafc70a8c9f2963898d36787c571ca10b288ad403b0e1226496151da",
+      "solver_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+      "flags": "-s --unsat --factor=false --time=600 --conflicts=10022722",
+      "returncode": "0",
+      "proof_bytes": "1063478469",
+      "proof_sha256": null,
+      "checker": null,
+      "checker_sha256": null,
+      "checker_returncode": null,
+      "timing": {
+        "wall_s": "10:00.00",
+        "user_s": "317.89",
+        "cpu_percent": "53%",
+        "max_rss_kb": "35680"
+      },
+      "conflicts": 9652937,
+      "decisions": 47432510,
+      "propagations": 746841986,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "run": "compact-pos",
+      "cnf": "out/case1500-pos-compact-ge3.cnf",
+      "cnf_sha256": "b0a78f55987a8e8c48436c084b49eeb4d81d62dac6a8f21699c219be64e2913f",
+      "solver_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+      "flags": "-s --unsat --factor=false --time=1200 --conflicts=10022722",
+      "returncode": null,
+      "proof_bytes": null,
+      "proof_sha256": null,
+      "checker": null,
+      "checker_sha256": null,
+      "checker_returncode": null,
+      "timing": {
+        "wall_s": "13:11.78",
+        "user_s": "356.16",
+        "cpu_percent": "45%",
+        "max_rss_kb": "34192"
+      },
+      "conflicts": 9275235,
+      "decisions": 36687493,
+      "propagations": 744745626,
+      "verdict": "UNSATISFIABLE",
+      "notes": {
+        "proof_bytes_measured_before_deletion": 813190964,
+        "note": "run finished UNSAT under a 45% CPU share; the DRAT was measured and then deleted, not replayed"
+      }
+    },
+    {
+      "run": "fullD-pos-baseline.drat-trim",
+      "cnf": "out/case1500-pos-D2-union-ge3.cnf",
+      "cnf_sha256": null,
+      "solver_sha256": null,
+      "flags": null,
+      "returncode": null,
+      "proof_bytes": null,
+      "proof_sha256": "445500bdbc903ee19f42549655576561486ebd9b3c0c049fb070adea219b61b6",
+      "checker": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim",
+      "checker_sha256": "dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454",
+      "checker_returncode": "0",
+      "timing": {
+        "wall_s": "5:23.50",
+        "user_s": "240.21",
+        "cpu_percent": "74%",
+        "max_rss_kb": "1205132"
+      },
+      "verdict": "VERIFIED"
+    },
+    {
+      "run": "fullD-pos-baseline",
+      "cnf": "out/case1500-pos-D2-union-ge3.cnf",
+      "cnf_sha256": "4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441",
+      "solver_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+      "flags": "-s --unsat --factor=false --time=1200 --conflicts=10022722",
+      "returncode": "20",
+      "proof_bytes": "845474009",
+      "proof_sha256": "445500bdbc903ee19f42549655576561486ebd9b3c0c049fb070adea219b61b6",
+      "checker": null,
+      "checker_sha256": null,
+      "checker_returncode": null,
+      "timing": {
+        "wall_s": "6:16.55",
+        "user_s": "319.04",
+        "cpu_percent": "84%",
+        "max_rss_kb": "34148"
+      },
+      "conflicts": 9711181,
+      "decisions": 38602010,
+      "propagations": 776484077,
+      "verdict": "UNSATISFIABLE",
+      "checker_log": {
+        "verified": true,
+        "core_clauses": "7302",
+        "core_lemmas": "3245821",
+        "lemmas": "10022721",
+        "resolution_steps": "157127015",
+        "verification_time_s": "323.445"
+      },
+      "notes": {
+        "note": "byte-identical to the certified DRAT 445500bd...aac2dd (845474009 bytes) and to the recorded drat-trim core (3245821 of 10022721 lemmas)"
+      }
+    },
+    {
+      "run": "portfolio-neg",
+      "cnf": "out/case1500-neg-portfolio-ge3.cnf",
+      "cnf_sha256": "3750669e49459c48d7d61e3dee2938ed81e7c5bc8fcd8e2675f72282928624de",
+      "solver_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+      "flags": "-s --unsat --factor=false --time=600 --conflicts=10022722",
+      "returncode": "0",
+      "proof_bytes": "1070029178",
+      "proof_sha256": null,
+      "checker": null,
+      "checker_sha256": null,
+      "checker_returncode": null,
+      "timing": {
+        "wall_s": "5:56.22",
+        "user_s": "317.06",
+        "cpu_percent": "89%",
+        "max_rss_kb": "35640"
+      },
+      "conflicts": 10022723,
+      "decisions": 48700975,
+      "propagations": 776034254,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "run": "portfolio-plain",
+      "cnf": "out/case1500-plain-portfolio-ge3.cnf",
+      "cnf_sha256": "ebd886d581ddcfc3143f71fda0746503776c444e9eb96e9bb460bc8924774eb8",
+      "solver_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+      "flags": "-s --unsat --factor=false --time=600 --conflicts=10022722",
+      "returncode": "0",
+      "proof_bytes": "1108226741",
+      "proof_sha256": null,
+      "checker": null,
+      "checker_sha256": null,
+      "checker_returncode": null,
+      "timing": {
+        "wall_s": "5:06.69",
+        "user_s": "288.16",
+        "cpu_percent": "94%",
+        "max_rss_kb": "36544"
+      },
+      "conflicts": 10022723,
+      "decisions": 49264364,
+      "propagations": 770224327,
+      "verdict": "UNKNOWN"
+    },
+    {
+      "run": "portfolio-pos.drat-trim",
+      "cnf": "out/case1500-pos-portfolio-ge3.cnf",
+      "cnf_sha256": "a730ff2dc2c06baefaeb6a2ce8b72056902c6e80d0cacee8d4bf606473bac21e",
+      "solver_sha256": null,
+      "flags": null,
+      "returncode": null,
+      "proof_bytes": "768673216",
+      "proof_sha256": "9add8a1e9edd8a715b4f233aadedf9cc7b6b5bfe580bc5c8e708c1e4ba28c2dd",
+      "checker": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim",
+      "checker_sha256": "dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454",
+      "checker_returncode": "0",
+      "timing": {
+        "wall_s": "3:36.55",
+        "user_s": "209.90",
+        "cpu_percent": "97%",
+        "max_rss_kb": "1104300"
+      },
+      "verdict": "VERIFIED"
+    },
+    {
+      "run": "portfolio-pos",
+      "cnf": "out/case1500-pos-portfolio-ge3.cnf",
+      "cnf_sha256": "a730ff2dc2c06baefaeb6a2ce8b72056902c6e80d0cacee8d4bf606473bac21e",
+      "solver_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+      "flags": "-s --unsat --factor=false --time=1200 --conflicts=10022722",
+      "returncode": "20",
+      "proof_bytes": "768673216",
+      "proof_sha256": null,
+      "checker": null,
+      "checker_sha256": null,
+      "checker_returncode": null,
+      "timing": {
+        "wall_s": "4:51.65",
+        "user_s": "288.57",
+        "cpu_percent": "99%",
+        "max_rss_kb": "34208"
+      },
+      "conflicts": 8892084,
+      "decisions": 34796256,
+      "propagations": 705518804,
+      "verdict": "UNSATISFIABLE",
+      "checker_log": {
+        "verified": true,
+        "core_clauses": "7288",
+        "core_lemmas": "3029106",
+        "lemmas": "9203108",
+        "resolution_steps": "144835284",
+        "verification_time_s": "216.508"
+      },
+      "notes": {
+        "note": "certificate retained as proofs/case1500-pos-portfolio-ge3.drat.gz"
+      }
+    },
+    {
+      "run": "portfolio-pos.strict-replay",
+      "cnf": null,
+      "cnf_sha256": "a730ff2dc2c06baefaeb6a2ce8b72056902c6e80d0cacee8d4bf606473bac21e",
+      "solver_sha256": null,
+      "flags": null,
+      "returncode": null,
+      "proof_bytes": null,
+      "proof_sha256": "9add8a1e9edd8a715b4f233aadedf9cc7b6b5bfe580bc5c8e708c1e4ba28c2dd",
+      "checker": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim",
+      "checker_sha256": null,
+      "checker_returncode": "137",
+      "timing": {
+        "wall_s": "0:19.90",
+        "user_s": "17.68",
+        "cpu_percent": "99%",
+        "max_rss_kb": "10402276"
+      },
+      "verdict": null,
+      "notes": {
+        "note": "addition-only-RUP flag set (-p -U -W -I / -U -W -I): checker process OOM-killed after 17.68 s CPU on the shared VM; resource limit, not a verification failure and not a verdict; see the plain replay in portfolio-pos.drat-trim.log"
+      }
+    }
+  ]
+}

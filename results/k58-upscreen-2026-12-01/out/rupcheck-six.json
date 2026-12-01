@@ -1,0 +1,44 @@
+[
+ {
+  "case": 1044,
+  "verified": true,
+  "seconds": 77.33,
+  "additions": 320546,
+  "tail": "c 0 RAT lemmas (RUP-only mode)\ns VERIFIED\nc verification time: 77.322 seconds"
+ },
+ {
+  "case": 1047,
+  "verified": true,
+  "seconds": 66.62,
+  "additions": 281055,
+  "tail": "c 0 RAT lemmas (RUP-only mode)\ns VERIFIED\nc verification time: 66.616 seconds"
+ },
+ {
+  "case": 1189,
+  "verified": false,
+  "seconds": 0.13,
+  "additions": 376765,
+  "tail": "c failed to verify clause 14788\ns NOT VERIFIED\nc verification time: 0.126 seconds"
+ },
+ {
+  "case": 1198,
+  "verified": false,
+  "seconds": 0.37,
+  "additions": 144391,
+  "tail": "c failed to verify clause 20760\ns NOT VERIFIED\nc verification time: 0.370 seconds"
+ },
+ {
+  "case": 1281,
+  "verified": false,
+  "seconds": 0.06,
+  "additions": 293679,
+  "tail": "c failed to verify clause 14345\ns NOT VERIFIED\nc verification time: 0.062 seconds"
+ },
+ {
+  "case": 1285,
+  "verified": false,
+  "seconds": 0.17,
+  "additions": 347096,
+  "tail": "c failed to verify clause 14728\ns NOT VERIFIED\nc verification time: 0.162 seconds"
+ }
+]

@@ -1,0 +1,176 @@
+{
+  "portfolio_D_layer": {
+    "encoding": "39 OR defs + compact counter + redundant combination clauses",
+    "aux_vars": 156,
+    "clauses": 1281,
+    "total_variables": 18003
+  },
+  "portfolio_formulas": {
+    "pos": {
+      "path": "case1500-pos-portfolio-ge3.cnf",
+      "sha256": "a730ff2dc2c06baefaeb6a2ce8b72056902c6e80d0cacee8d4bf606473bac21e",
+      "variables": 18003,
+      "clauses": 170717,
+      "base_clauses": 169436,
+      "layer_clauses": 1281
+    },
+    "neg": {
+      "path": "case1500-neg-portfolio-ge3.cnf",
+      "sha256": "3750669e49459c48d7d61e3dee2938ed81e7c5bc8fcd8e2675f72282928624de",
+      "variables": 18003,
+      "clauses": 170668,
+      "base_clauses": 169387,
+      "layer_clauses": 1281
+    },
+    "plain": {
+      "path": "case1500-plain-portfolio-ge3.cnf",
+      "sha256": "ebd886d581ddcfc3143f71fda0746503776c444e9eb96e9bb460bc8924774eb8",
+      "variables": 18003,
+      "clauses": 170667,
+      "base_clauses": 169386,
+      "layer_clauses": 1281
+    }
+  },
+  "combo_D_layer": {
+    "encoding": "39 OR defs + auxiliary-free propagation-complete combination encoding of at least 3 of 39",
+    "aux_vars": 39,
+    "clauses": 858,
+    "total_variables": 17886
+  },
+  "combo_formulas": {
+    "pos": {
+      "path": "case1500-pos-combo-ge3.cnf",
+      "sha256": "2523acbc0a27d25e92479b21b4a19c027d2567089e4613ed0fdbc1124e63e5e2",
+      "variables": 17886,
+      "clauses": 170294,
+      "base_clauses": 169436,
+      "layer_clauses": 858
+    },
+    "neg": {
+      "path": "case1500-neg-combo-ge3.cnf",
+      "sha256": "1537615c60b147125c49c19cc095fef147b136ff9e36ec245405531ec79e8db7",
+      "variables": 17886,
+      "clauses": 170245,
+      "base_clauses": 169387,
+      "layer_clauses": 858
+    },
+    "plain": {
+      "path": "case1500-plain-combo-ge3.cnf",
+      "sha256": "ad0bd3fbdb21a953a8917969295c0b7e7e9a52a00cdbed6cafa8c878eb2c845d",
+      "variables": 17886,
+      "clauses": 170244,
+      "base_clauses": 169386,
+      "layer_clauses": 858
+    }
+  },
+  "case": 1500,
+  "row": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf",
+  "row_sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+  "certified_full_objects_rebuilt_and_identity_checked": true,
+  "full_D_layer": {
+    "encoding": "39 OR defs + Sinz at-most-36 on 39 negated q; at least 3 true q",
+    "aux_vars": 1407,
+    "clauses": 2820,
+    "total_variables": 19254
+  },
+  "compact_D_layer": {
+    "encoding": "39 OR defs (identical clauses) + exact two-direction sequential counter for at least 3 true q",
+    "aux_vars": 156,
+    "clauses": 540,
+    "counter_aux_range": [
+      17887,
+      18003
+    ],
+    "total_variables": 18003,
+    "aux_vars_removed": 1251,
+    "counter_clauses_removed": 2280
+  },
+  "candidate_count": 39,
+  "placement_literals": [
+    363,
+    367,
+    369,
+    420,
+    800,
+    801,
+    807,
+    856,
+    1423,
+    1425,
+    1432,
+    1477,
+    1621,
+    1627,
+    1631,
+    1679,
+    2561,
+    2568,
+    2569,
+    2617,
+    5324,
+    5328,
+    5329,
+    5377,
+    5509,
+    5516,
+    5520,
+    5567,
+    5601,
+    5608,
+    5636,
+    5640,
+    5647,
+    5649,
+    5655,
+    5689,
+    5719,
+    5724,
+    5729,
+    5735,
+    5740,
+    5797,
+    5803,
+    5811,
+    5816,
+    5820,
+    6267,
+    6315,
+    6397,
+    6433
+  ],
+  "formulas": {
+    "pos": {
+      "path": "case1500-pos-compact-ge3.cnf",
+      "sha256": "b0a78f55987a8e8c48436c084b49eeb4d81d62dac6a8f21699c219be64e2913f",
+      "variables": 18003,
+      "clauses": 169976,
+      "base_clauses": 169436,
+      "layer_clauses": 540
+    },
+    "neg": {
+      "path": "case1500-neg-compact-ge3.cnf",
+      "sha256": "0ae2f72e015ab155d65315dca695d241a44068463c0c28d3c51eb93503d66730",
+      "variables": 18003,
+      "clauses": 169927,
+      "base_clauses": 169387,
+      "layer_clauses": 540
+    },
+    "plain": {
+      "path": "case1500-plain-compact-ge3.cnf",
+      "sha256": "1a134b89eafc70a8c9f2963898d36787c571ca10b288ad403b0e1226496151da",
+      "variables": 18003,
+      "clauses": 169926,
+      "base_clauses": 169386,
+      "layer_clauses": 540
+    }
+  },
+  "full_formula_identities_matched": {
+    "row_sha": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+    "base_sha": "56a1b08f136cf5f8343a93a9b1489cdd4223c94cd1d068f727dcc3ddf0f6ef7e",
+    "fullD_sha": "737ca07694afbfa1967300e56029ac5959e12464dd8cd9ee24dae616c6e7aca3",
+    "posbase_sha": "d3a930594cde4d4bb0d37eac75a7fc8508b15f99867d07f1b19e412be903c03f",
+    "negbase_sha": "cc30268cf02f9098e1a5ee80688a681868df1ae932ed8a21334689e6edccc37e",
+    "posD_sha": "4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441",
+    "negD_sha": "222ffa59fb7def72ca792a469ad803b560520f8d73dc35380e142d3bfb7c86e9"
+  }
+}

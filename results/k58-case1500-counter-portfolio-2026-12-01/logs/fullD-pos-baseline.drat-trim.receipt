@@ -1,0 +1,6 @@
+checker=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim
+checker_sha256=dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454
+cnf=out/case1500-pos-D2-union-ge3.cnf
+proof_sha256=445500bdbc903ee19f42549655576561486ebd9b3c0c049fb070adea219b61b6
+started=2026-12-01T20:18:39Z
+checker_returncode=0
