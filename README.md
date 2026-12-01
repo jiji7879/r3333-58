@@ -136,6 +136,15 @@ non-progress on the bound:
   pin with a replayed proof, the other 352 stay UNKNOWN at every budget and
   encoding tried, and no isomorphism reduction exists.
 
+**Lemma D formalization, 2026-12-01:** the refined endpoint partition gives a
+verified general union bound $n+5k\le49+|N_c(x)\cup\bigcup_iN_c(p_i)|$ for
+partners in $k$ distinct non-$c$ colours, plus its triple and near-copy
+consequences. The integrated module and all 18 new axiom declarations use only
+the permitted foundational axioms. This supplies no F18/F19 certificate and
+closes no row: the cover and second-sender counts are unchanged. Read
+[the proof package](results/k58-lemma-d-2026-12-01/README.md) and
+[the updated handoff](HANDOFF_NEXT_CHAT.md).
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound
