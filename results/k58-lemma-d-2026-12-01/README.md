@@ -70,6 +70,13 @@ the supplied good $K_{40}$ and $K_{41}$ colourings, and abstract outside-set
 examples. They are finite support and regression checks, **not** substitutes for
 the mathematical or Lean proofs.
 
+## Concrete instance audit
+
+The companion [F18/F19 package](../k58-lemma-d-instances-2026-12-01/README.md)
+rebuilds and replays six exact overlap-guard formulas for parents 1166, 1825
+and 1828. This makes the alternate Lemma-D/triple proof route concrete for
+those three already excluded parents; **it does not add exclusions.**
+
 ## Scope: no new case closure
 
 This result establishes structural theorems, not the existence or nonexistence

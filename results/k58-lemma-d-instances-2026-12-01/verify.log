@@ -1,0 +1,41 @@
+BUILD PASS case=1166 x=18 clauses=169402 sha=df7109caea4a48e2b652c278212ce61db8b77b05316426c48bb40bbc9c60ea3c
+BUILD PASS case=1166 x=19 clauses=169402 sha=693cf95fece46f88e1ed390105d433ed7cace5d66af222b956b778fc4e0b6fd2
+BUILD PASS case=1825 x=18 clauses=169402 sha=4d82bf5834a5735d0fb156daaf0441c6292aaba46976a71817c5bb20679c2fff
+BUILD PASS case=1825 x=19 clauses=169402 sha=7b34ef1dda9a217fdab1d689eb04d95444a52a7e1192a51e52bec1b03e51f4d9
+BUILD PASS case=1828 x=18 clauses=169402 sha=3cccc4aee55fd6de8a219e48e3a674a991c5bfc15d6c40ec335940799deba245
+BUILD PASS case=1828 x=19 clauses=169402 sha=c21d7ca5a55ff28c6d3a9b15b4480753a802d615a80cd1b7e001e6ddf46f96e6
+{
+  "status": "BUILD AND FINITE SEMANTICS PASS",
+  "guard_semantics": {
+    "assignments": 65536,
+    "satisfying_at_most_14": 65519,
+    "falsifying_overlap_at_least_15": 17,
+    "counts_by_overlap_size": {
+      "0": 1,
+      "1": 16,
+      "2": 120,
+      "3": 560,
+      "4": 1820,
+      "5": 4368,
+      "6": 8008,
+      "7": 11440,
+      "8": 12870,
+      "9": 11440,
+      "10": 8008,
+      "11": 4368,
+      "12": 1820,
+      "13": 560,
+      "14": 120,
+      "15": 16,
+      "16": 1
+    }
+  }
+}
+PASS case=1166 F_18 cnf=df7109caea4a core=9743 steps=111106456 verified=105.838s
+PASS case=1166 F_19 cnf=693cf95fece4 core=9748 steps=108397486 verified=104.032s
+PASS case=1825 F_18 cnf=4d82bf5834a5 core=8376 steps=245034185 verified=241.272s
+PASS case=1825 F_19 cnf=7b34ef1dda9a core=8376 steps=245034185 verified=237.091s
+PASS case=1828 F_18 cnf=3cccc4aee55f core=8371 steps=329882902 verified=381.760s
+PASS case=1828 F_19 cnf=c21d7ca5a55f core=8371 steps=329882902 verified=398.860s
+ALL SIX RETAINED RECEIPTS PASS; F20 not built or used; new exclusions = 0
+PASS: six exact compressed CNFs, six retained verdicts, independent 1166/F19 replay, no new exclusions

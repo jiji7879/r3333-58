@@ -1,0 +1,30 @@
+case=1828 x=18
+cnf=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx4d45qr/m7/out/case1828-x18-atmost14.cnf
+proof_gz=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx44pohy/m3/case1828/parent1828.drat.gz
+proof_raw_bytes=733290129
+proof_raw_sha256=0ca1a80f18d3a91cbd58fc94f7756f6a95b8328cdf036247be5ef7584de53b9b
+cnf_sha256=3cccc4aee55fd6de8a219e48e3a674a991c5bfc15d6c40ec335940799deba245
+checker=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim
+returncode=0
+wall_seconds=381.844
+fresh_extended_formula_verdict=PASS
+
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -2838 0
+
+c WARNING: backward mode ignores deletion of (pseudo) unit clause [0] -3006 0
+
+c finished parsing, read 733290129 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 8371 of 169402 clauses in core                            
+
+c 3275573 of 7007367 lemmas in core using 329882902 resolution steps
+
+c 0 RAT lemmas in core; 3535471 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 381.760 seconds
+REPLAY PASS case=1828 x=18; log=logs/case1828-x18-drat.log

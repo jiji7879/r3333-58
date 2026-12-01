@@ -19,7 +19,7 @@ forms are in [LemmaD.lean](lean/K58/LemmaD.lean). The integrated build and the
 18 new axiom declarations use only `propext`, `Classical.choice`, `Quot.sound`;
 there is no `sorry` or `native_decide`. Read the
 [proof and reproduction package](results/k58-lemma-d-2026-12-01/README.md).
-This is structural progress, not a new F18/F19 artifact or a row closure.
+This is structural progress, not a row closure. A separate audit rebuilt six exact $F_{18}/F_{19}$ formulas for parents 1166, 1825 and 1828, and all six replayed as VERIFIED with zero RAT core. One was independently replayed again here. The D/triple corollary makes $F_{20}$ unnecessary for this alternate route. These parents were already excluded by direct bare-parent proofs, so there are no new exclusions. See the [instance package](results/k58-lemma-d-instances-2026-12-01/README.md).
 The frozen cover remains **101,594 CERTIFIED / 11,585 OPEN**. The separate
 second-sender state remains **65,790 exclusions / 28,738 effective cases
 remaining / 8,061 open hard parents**. Direct parent closures 1092, 1166,

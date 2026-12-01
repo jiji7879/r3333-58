@@ -1,0 +1,7 @@
+PASS case=1166 F_18 cnf=df7109caea4a core=9743 steps=111106456 verified=105.838s
+PASS case=1166 F_19 cnf=693cf95fece4 core=9748 steps=108397486 verified=104.032s
+PASS case=1825 F_18 cnf=4d82bf5834a5 core=8376 steps=245034185 verified=241.272s
+PASS case=1825 F_19 cnf=7b34ef1dda9a core=8376 steps=245034185 verified=237.091s
+PASS case=1828 F_18 cnf=3cccc4aee55f core=8371 steps=329882902 verified=381.760s
+PASS case=1828 F_19 cnf=c21d7ca5a55f core=8371 steps=329882902 verified=398.860s
+ALL SIX RETAINED RECEIPTS PASS; F20 not built or used; new exclusions = 0

@@ -142,7 +142,8 @@ partners in $k$ distinct non-$c$ colours, plus its triple and near-copy
 consequences. The integrated module and all 18 new axiom declarations use only
 the permitted foundational axioms. This supplies no F18/F19 certificate and
 closes no row: the cover and second-sender counts are unchanged. Read
-[the proof package](results/k58-lemma-d-2026-12-01/README.md) and
+[the proof package](results/k58-lemma-d-2026-12-01/README.md), the exact
+[parent-instance audit](results/k58-lemma-d-instances-2026-12-01/README.md), and
 [the updated handoff](HANDOFF_NEXT_CHAT.md).
 
 ## 2. Lower bound: previous work
