@@ -26,6 +26,11 @@ remaining / 8,061 open hard parents**. Direct parent closures 1092, 1166,
 1634, 1825 and 1828 must not be counted a second time; 1092 belongs to the
 older direct 18.
 
+The decisive `06861 + C18` formula was also rerun for a full 1,200 s: `c UNKNOWN`,
+exit 0, no SAT or UNSAT verdict. The incomplete 1.407 GB trace was discarded,
+not checked as proof. See [the exact-input record](results/k58-wall-16161411-near-copy-2026-12-01/C18_1200S.md).
+Do not repeat this merely with a larger timeout; the row remains OPEN.
+
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.
 The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh

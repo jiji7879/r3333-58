@@ -65,8 +65,9 @@ lemmas. This is another scoped counterexample, not a global or row-wide result.
 - **Strengthened near-copy family:** its 600 s CaDiCaL run was also UNKNOWN. The large 15-point
   equivalence definition and at-most-two clause block is new data, not propagation-implied by the
   guard layer, and not a DRAT proof of the bare parent.
-- **Single $C_{18}$ target:** the satisfiability-preserving clause still timed out at 600 s in the
-  supplied experiment.
+- **Single $C_{18}$ target:** the first 600 s attempt timed out. A second exact-input run, recorded
+  in `C18_1200S.md`, again returned `c UNKNOWN` at exactly 1,200 s. Its 1,407,388,241-byte
+  incomplete trace was discarded without attempting positive DRAT admission.
 
 No bare-parent refutation, SAT witness, production ledger change or Ramsey-bound conclusion follows
 from those timeouts. Full instructions and all three independent scoped reports are provided here,

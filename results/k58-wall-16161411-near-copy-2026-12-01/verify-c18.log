@@ -1,0 +1,2 @@
+PASS: exact parent + C18 archive, 14-literal M clause, parent prefix, 1200 s records
+OUTCOME: c UNKNOWN, no SAT/UNSAT verdict, no DRAT verification, row OPEN, exclusions 0

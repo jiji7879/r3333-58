@@ -1,0 +1,5 @@
+parent_contain18_25.cnf: independent drat-trim s VERIFIED PASS
+PF-subcase-B3.cnf: independent drat-trim s VERIFIED PASS
+All scoped containment-unit identities and proof replays PASS; row remains OPEN.
+PASS: exact parent + C18 archive, 14-literal M clause, parent prefix, 1200 s records
+OUTCOME: c UNKNOWN, no SAT/UNSAT verdict, no DRAT verification, row OPEN, exclusions 0

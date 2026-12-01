@@ -1,11 +1,22 @@
 {
   "row": "06861a3df60c08e409dd61965819af321f109e9b82bfd3bc5d05b2645362ec06",
-  "profile": [16, 16, 14, 11],
+  "profile": [
+    16,
+    16,
+    14,
+    11
+  ],
   "parent_sha256": "90d06e3254f64986032a66f619ba6e7ae273d89850a7d245b7992e0b860f56ae",
   "M_size": 15,
   "new_theorem_scoping": "no two distinct vertices contain M in colour-1 neighbourhood at K58",
   "single_clause_reduction": "C_x = NOT(M subset N_1(x)); UNSAT(C_x) implies a second containments via order-10 stabilizer",
-  "orbit_of_18": [18, 25, 27, 29, 32],
+  "orbit_of_18": [
+    18,
+    25,
+    27,
+    29,
+    32
+  ],
   "dual_containment_cnf_sha256": "d7248165324f6f4ef4299d6b16102c0e8bcf0ca3b0f14653cb727c5caa06c595",
   "dual_containment_drat_sha256": "db53340aabea508fb8bbe951d765eef591bb06c9e01ed738cc1ff273eb289557",
   "B3_cnf_sha256": "deb7398f0ed5aef40dd36268f179c0ba7bcda70c3cb4af82406dfa3e61341de4",
@@ -18,5 +29,28 @@
   "global_cover_certified": 101594,
   "global_cover_open": 11585,
   "new_row_exclusions": 0,
-  "row_profile_cover_lemmaL_or_Ramsey_claim": false
+  "row_profile_cover_lemmaL_or_Ramsey_claim": false,
+  "single_C18_1200": {
+    "input_archive": "parent-plus-Clause18.cnf.gz",
+    "cnf_sha256": "e6943dd2e35b562348c3c67dc96a8dcea2819534a21876471a06f9e3bd471305",
+    "variables": 19533,
+    "clauses": 184336,
+    "engine": "CaDiCaL 2.1.2",
+    "seed": 0,
+    "wall_limit_seconds": 1200,
+    "actual_wall_seconds": 1200.01,
+    "process_solving_seconds": 1198.65,
+    "reported_real_seconds": 1200.0,
+    "solver_verdict": "c UNKNOWN",
+    "exit_code": 0,
+    "outcome": "OPEN_NO_VERDICT",
+    "incomplete_trace_bytes": 1407388241,
+    "incomplete_trace_sha256": "adccd37f8e8ff49b3a7dd878cb347961de72606c199850ac208d60f14d14c3dc",
+    "incomplete_trace_retained": false,
+    "drat_verified": false,
+    "new_row_exclusions": 0,
+    "solver_log": "parent-c18-second.cadical.log",
+    "resource_log": "parent-c18-second.time",
+    "scope": "Timeout only; neither satisfiability nor unsatisfiability established; no new global row increment."
+  }
 }
