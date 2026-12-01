@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "target_sha256": "be4d419509323419c4612a47ca78bd9c24fd1cfcf466b6ac2c6894813dd70883",
+  "source_prefix_clauses": 210913,
+  "triples": 455,
+  "fresh_variables": 89180,
+  "exact_product_rainbow_or_and_conditional_clauses": 206570,
+  "isomorphic_conditional_counters": 455,
+  "colour_pattern_semantic_checks": 270,
+  "active_rainbow_boundary_checks": 21385,
+  "scope": "encoding verification only; no target SAT/UNSAT verdict"
+}

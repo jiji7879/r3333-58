@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "target_sha256": "559ae7ea54b135778a30aa4e81e7641253f6155cf1dfc1172b5384131b9bf505",
+  "source_prefix_clauses": 184336,
+  "new_clauses": 26577,
+  "pairs": 105,
+  "or_definitions_per_pair": 27,
+  "counter_networks_isomorphic": 105,
+  "boundary_and_random_q_assignments": 21389,
+  "boundary_exact": "pair: all C(27,0)+...+C(27,4)=20854 assignments",
+  "global_or_definitions": 27,
+  "global_q_assignments_checked": 21906,
+  "global_bound": 9,
+  "scope": "encoding verification only; no SAT/UNSAT verdict for target"
+}

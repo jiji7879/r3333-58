@@ -1,0 +1,16 @@
+{
+  "status": "UNKNOWN",
+  "cnf": "work/06861-c18-dfull.cnf",
+  "cnf_sha256": "be4d419509323419c4612a47ca78bd9c24fd1cfcf466b6ac2c6894813dd70883",
+  "engine": "CaDiCaL 2.1.2",
+  "returncode": 0,
+  "wall_seconds": 600.06,
+  "process_seconds": 396.09,
+  "conflicts": 2850177,
+  "decisions": 6762048,
+  "incomplete_drat_bytes": 504766268,
+  "incomplete_drat_sha256": "055d683b514e5f6f721a40035baa3558feb78338cf0ff6673893da5a8b1391bf",
+  "drat_replayed": false,
+  "incomplete_drat_deleted": true,
+  "new_exclusions": 0
+}

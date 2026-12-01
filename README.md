@@ -174,6 +174,13 @@ strengthenings, checked through explicit semantics and compressed formula
 archives. Five distinct 600-second attempts were all UNKNOWN; incomplete traces
 were discarded. **This adds zero exclusions.**
 
+For 06861, [a separate local-D package](results/k58-wall06861-local-outside-2026-12-01/README.md)
+applies the 15-point base forms: pair outside-union at least 4 and guarded
+rainbow-triple union at least 9. The strengthened 121,397-variable /
+417,483-clause target and all counter semantics are independently checked.
+CaDiCaL and Kissat both returned UNKNOWN at 600 seconds; no exclusion, model,
+runtime-improvement or bypass of the C18/orbit bridge follows.
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

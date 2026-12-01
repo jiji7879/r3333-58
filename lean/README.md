@@ -53,6 +53,12 @@ with a sharp abstract singleton-and-twelve-pairs witness. Six declarations are
 integrated; the exact CNFs and their five inconclusive solver records are in
 [the instance package](../results/k58-parent1149-outside-2026-12-01/README.md).
 
+`OutsideFamilyFifteen` supplies the corresponding bounds at a 15-point base:
+pair restricted outside-union at least 4 and rainbow-triple union at least 9,
+including arbitrary-family enlargement. Three declarations are integrated; the
+exact strengthened 06861 input and its two inconclusive engine attempts are in
+[the local-D package](../results/k58-wall06861-local-outside-2026-12-01/README.md).
+
 ## The reduction
 
 | file | theorem | statement |

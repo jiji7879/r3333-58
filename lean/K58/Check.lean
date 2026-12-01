@@ -2,6 +2,7 @@ import K58.Arm
 import K58.Attachment
 import K58.LemmaD
 import K58.OutsideFamily
+import K58.OutsideFamilyFifteen
 import K58.RefinedRainbow
 import K58.GlobalDegreeSum
 import K58.OverlapAggregate
@@ -509,6 +510,11 @@ import K58.TicketPremises
 #print axioms K58.lemmaD_three_restricted_outside_eight
 #print axioms K58.sum_cards_twenty_five_of_pairwise_union_three
 #print axioms K58.outside_sender_family_incidence_twenty_five
+
+-- Fifteen-point base outside-union forms used by the 06861 target.
+#print axioms K58.triple_restricted_outside_four
+#print axioms K58.lemmaD_three_outside_nine
+#print axioms K58.lemmaD_three_family_restricted_nine
 
 -- Selected degrees, passive slack, and overlap-sensitive pair refinements.
 #print axioms K58.lemmaD_refined_outside

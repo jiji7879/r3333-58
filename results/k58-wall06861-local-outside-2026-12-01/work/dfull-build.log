@@ -1,0 +1,19 @@
+{
+  "target": "parent+C18 + complete local pairwise/rainbow D outside-union family at centre 17",
+  "source": "work/06861-c18-dpair-dglobal.cnf",
+  "source_sha256": "559ae7ea54b135778a30aa4e81e7641253f6155cf1dfc1172b5384131b9bf505",
+  "source_variables": 32217,
+  "source_clauses": 210913,
+  "triple_count": 455,
+  "orientations_per_triple": 6,
+  "added_clauses_per_triple": 454,
+  "added_clauses": 206570,
+  "variables": 121397,
+  "clauses": 417483,
+  "bytes": 8709332,
+  "sha256": "be4d419509323419c4612a47ca78bd9c24fd1cfcf466b6ac2c6894813dd70883",
+  "encoding": "t<->three edge literals; r<->OR six rainbow products; q<->OR three outside edge literals; every atleast9 counter clause guarded by -r",
+  "parent_sha256": "90d06e3254f64986032a66f619ba6e7ae273d89850a7d245b7992e0b860f56ae",
+  "c18_source_sha256": "e6943dd2e35b562348c3c67dc96a8dcea2819534a21876471a06f9e3bd471305",
+  "scope": "exact semantic strengthening only until complete solver and DRAT verdicts"
+}

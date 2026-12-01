@@ -1,0 +1,3 @@
+'K58.triple_restricted_outside_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_three_outside_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_three_family_restricted_nine' depends on axioms: [propext, Classical.choice, Quot.sound]

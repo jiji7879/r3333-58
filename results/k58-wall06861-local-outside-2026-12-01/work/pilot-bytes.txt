@@ -1,0 +1,3 @@
+504766268 work/pilot.drat
+  8709332 work/06861-c18-dfull.cnf
+513475600 total

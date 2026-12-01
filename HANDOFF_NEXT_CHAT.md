@@ -70,6 +70,16 @@ parent; 3,964 pair and 25,075 triple semantic checks passed. Five distinct
 These are satisfiability-preserving strengthenings, not DRAT derivations or an
 exclusion. See [the 1149 package](results/k58-parent1149-outside-2026-12-01/README.md).
 
+**Row 06861 local-D strengthening, also OPEN.** At the fixed 15-point base,
+pair-restricted outside-union≥4 and rainbow-triple outside-union≥9 are
+Lean-proved. Three further declarations handle exact restriction and family
+enlargement. The all-pairs plus global plus 455 guarded-rainbow formula is
+121,397 vars/417,483 clauses, SHA `be4d4195…d70883`. CaDiCaL and Kissat each
+returned UNKNOWN at 600 s. Two incomplete traces were hashed and deleted, not
+checked as proofs. No runtime-improvement or row claim is made; a future UNSAT
+still requires DRAT and the C18/orbit bridge. See
+[06861 local-D](results/k58-wall06861-local-outside-2026-12-01/README.md).
+
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.
 The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh

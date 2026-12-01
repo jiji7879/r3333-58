@@ -1,0 +1,4 @@
+Target: exact frozen 06861 parent + C18, strengthened by 105 pairwise D outside-union constraints.
+For x,y in 18..32 and U=(A\C? no) (V minus M minus block1), 27 vertices:
+q_(x,y,z) <-> col(x,z,1) OR col(y,z,1); atleast_{z in U} q >= 4.
+Proof: root triangles force 17,x,y pairwise non-1. Triple D gives |M union Zx union Zy|>=19. M has 15, so outside union >=4. Since block1 is non-1 internally, Zx and Zy have no outside-M vertices in block1; outside union is exactly covered by U.
