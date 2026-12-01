@@ -1,0 +1,26 @@
+{
+  "status": "CERTIFIED POSITIVE-BRANCH EXCLUSION; FULL PARENT STILL OPEN",
+  "case": 1500,
+  "positive_branch_unsat_verified": true,
+  "positive_cnf_sha256": "4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441",
+  "positive_raw_drat_sha256": "445500bdbc903ee19f42549655576561486ebd9b3c0c049fb070adea219b61b6",
+  "checker": "drat-trim s VERIFIED; rc=0; zero RAT core",
+  "unrestricted_D2_pilot": "UNKNOWN at 600 s; no certificate",
+  "negative_residual_sha256": "222ffa59fb7def72ca792a469ad803b560520f8d73dc35380e142d3bfb7c86e9",
+  "negative_residual_solver_run": "NOT RUN; launch refused because active solver cap was already reached",
+  "parent_equisatisfiable_with_negative_residual": true,
+  "new_hard_parent_exclusions": 0,
+  "certified_new_exact_branch_exclusions": 1,
+  "second_sender_exclusions": 65790,
+  "second_sender_effective_open": 28738,
+  "second_sender_hard_parents_open": 8061,
+  "frozen_cover_certified": 101594,
+  "frozen_cover_open": 11585,
+  "independent_coordinator_replay": {
+    "cnf_sha256": "4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441",
+    "raw_drat_sha256": "445500bdbc903ee19f42549655576561486ebd9b3c0c049fb070adea219b61b6",
+    "checker": "drat-trim s VERIFIED; rc=0; zero RAT core",
+    "verification_seconds": 275.355,
+    "log": "logs/independent-positive-drat-trim.log"
+  }
+}

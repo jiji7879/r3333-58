@@ -1,0 +1,7 @@
+{
+  "gzip_path": "proofs/case1500-pos-D2-union-ge3.drat.gz",
+  "gzip_bytes": 518834202,
+  "gzip_sha256": "5562cabde23f14706ee79469f8a7c17dec27815d931b43024ddbc1f5b131999d",
+  "raw_bytes": 845474009,
+  "raw_sha256": "445500bdbc903ee19f42549655576561486ebd9b3c0c049fb070adea219b61b6"
+}

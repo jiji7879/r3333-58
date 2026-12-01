@@ -59,6 +59,13 @@ including arbitrary-family enlargement. Three declarations are integrated; the
 exact strengthened 06861 input and its two inconclusive engine attempts are in
 [the local-D package](../results/k58-wall06861-local-outside-2026-12-01/README.md).
 
+The already integrated `triple_outside_three` is also used in the independently
+DRAT-verified exclusion of one exact placement branch of case 1500. The 50-unit
+branch and exact complementary residual are in
+[the branch certificate package](../results/k58-case1500-positive-branch-2026-12-01/README.md).
+That residual remains unrun, so the full parent is open and no exclusion counter
+changes. No new declaration is needed for this instance result.
+
 ## The reduction
 
 | file | theorem | statement |

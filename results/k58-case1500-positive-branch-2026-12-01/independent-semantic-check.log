@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "formula_sha256": "737ca07694afbfa1967300e56029ac5959e12464dd8cd9ee24dae616c6e7aca3",
+  "base_sha256": "56a1b08f136cf5f8343a93a9b1489cdd4223c94cd1d068f727dcc3ddf0f6ef7e",
+  "case": 1500,
+  "owner_case_enumerator": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/research/k58-row-00457a253b04/K58-row-update-2/sender_cases/sender_cases.py",
+  "base_clauses": 169386,
+  "formula_clauses": 172206,
+  "OR_prefix_exact": true,
+  "counter_actual_bytes_controls": [
+    {
+      "q_true": 0,
+      "expected_sat": false,
+      "actual_sat": false
+    },
+    {
+      "q_true": 1,
+      "expected_sat": false,
+      "actual_sat": false
+    },
+    {
+      "q_true": 2,
+      "expected_sat": false,
+      "actual_sat": false
+    },
+    {
+      "q_true": 3,
+      "expected_sat": true,
+      "actual_sat": true
+    },
+    {
+      "q_true": 4,
+      "expected_sat": true,
+      "actual_sat": true
+    },
+    {
+      "q_true": 5,
+      "expected_sat": true,
+      "actual_sat": true
+    },
+    {
+      "q_true": 1,
+      "expected_sat": false,
+      "actual_sat": false
+    },
+    {
+      "q_true": 2,
+      "expected_sat": false,
+      "actual_sat": false
+    },
+    {
+      "q_true": 3,
+      "expected_sat": true,
+      "actual_sat": true
+    },
+    {
+      "q_true": 4,
+      "expected_sat": true,
+      "actual_sat": true
+    },
+    {
+      "q_true": 3,
+      "expected_sat": true,
+      "actual_sat": true
+    },
+    {
+      "q_true": 3,
+      "expected_sat": true,
+      "actual_sat": true
+    },
+    {
+      "q_true": 4,
+      "expected_sat": true,
+      "actual_sat": true
+    },
+    {
+      "q_true": 39,
+      "expected_sat": true,
+      "actual_sat": true
+    }
+  ],
+  "scope": "identity/semantics only; no solver verdict"
+}

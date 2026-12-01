@@ -1,0 +1,502 @@
+{
+  "status": "BUILD AND FINITE SEMANTICS PASS; NO SOLVER VERDICT YET",
+  "case": 1500,
+  "case_tuple": [
+    "555",
+    [
+      1,
+      3,
+      6,
+      7,
+      12
+    ],
+    [
+      32,
+      34,
+      35,
+      36,
+      37
+    ],
+    [
+      44,
+      45,
+      47,
+      48,
+      49
+    ]
+  ],
+  "centre": 17,
+  "partners": [
+    18,
+    19
+  ],
+  "colour": 1,
+  "Z17": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    12,
+    32,
+    34,
+    35,
+    36,
+    37,
+    44,
+    45,
+    47,
+    48,
+    49
+  ],
+  "outside_difference_candidates": [
+    2,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    33,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    46,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "mathematical_condition": "3 <= card((Z18 \\ Z17) union (Z19 \\ Z17))",
+  "theorem": "K58.no_two_near_copy (contrapositive)",
+  "row": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf",
+  "row_sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+  "row_clauses": 169339,
+  "base": "out/case1500-base.cnf",
+  "base_sha256": "56a1b08f136cf5f8343a93a9b1489cdd4223c94cd1d068f727dcc3ddf0f6ef7e",
+  "base_matches_previously_open_exact_parent": true,
+  "base_is_plain_row_plus_47_units": true,
+  "parent_units": 47,
+  "pairwise_noncolour1_root_triangle_clauses_present": true,
+  "OR_semantics": "all 8 truth patterns per candidate enforce q <-> (a OR b)",
+  "OR_records": [
+    {
+      "vertex": 2,
+      "left_literal": 514,
+      "right_literal": 518,
+      "union_variable": 17848
+    },
+    {
+      "vertex": 4,
+      "left_literal": 942,
+      "right_literal": 946,
+      "union_variable": 17849
+    },
+    {
+      "vertex": 5,
+      "left_literal": 1150,
+      "right_literal": 1154,
+      "union_variable": 17850
+    },
+    {
+      "vertex": 8,
+      "left_literal": 1750,
+      "right_literal": 1754,
+      "union_variable": 17851
+    },
+    {
+      "vertex": 9,
+      "left_literal": 1942,
+      "right_literal": 1946,
+      "union_variable": 17852
+    },
+    {
+      "vertex": 10,
+      "left_literal": 2130,
+      "right_literal": 2134,
+      "union_variable": 17853
+    },
+    {
+      "vertex": 11,
+      "left_literal": 2314,
+      "right_literal": 2318,
+      "union_variable": 17854
+    },
+    {
+      "vertex": 13,
+      "left_literal": 2670,
+      "right_literal": 2674,
+      "union_variable": 17855
+    },
+    {
+      "vertex": 14,
+      "left_literal": 2842,
+      "right_literal": 2846,
+      "union_variable": 17856
+    },
+    {
+      "vertex": 15,
+      "left_literal": 3010,
+      "right_literal": 3014,
+      "union_variable": 17857
+    },
+    {
+      "vertex": 16,
+      "left_literal": 3174,
+      "right_literal": 3178,
+      "union_variable": 17858
+    },
+    {
+      "vertex": 20,
+      "left_literal": 3498,
+      "right_literal": 3650,
+      "union_variable": 17859
+    },
+    {
+      "vertex": 21,
+      "left_literal": 3502,
+      "right_literal": 3654,
+      "union_variable": 17860
+    },
+    {
+      "vertex": 22,
+      "left_literal": 3506,
+      "right_literal": 3658,
+      "union_variable": 17861
+    },
+    {
+      "vertex": 23,
+      "left_literal": 3510,
+      "right_literal": 3662,
+      "union_variable": 17862
+    },
+    {
+      "vertex": 24,
+      "left_literal": 3514,
+      "right_literal": 3666,
+      "union_variable": 17863
+    },
+    {
+      "vertex": 25,
+      "left_literal": 3518,
+      "right_literal": 3670,
+      "union_variable": 17864
+    },
+    {
+      "vertex": 26,
+      "left_literal": 3522,
+      "right_literal": 3674,
+      "union_variable": 17865
+    },
+    {
+      "vertex": 27,
+      "left_literal": 3526,
+      "right_literal": 3678,
+      "union_variable": 17866
+    },
+    {
+      "vertex": 28,
+      "left_literal": 3530,
+      "right_literal": 3682,
+      "union_variable": 17867
+    },
+    {
+      "vertex": 29,
+      "left_literal": 3534,
+      "right_literal": 3686,
+      "union_variable": 17868
+    },
+    {
+      "vertex": 30,
+      "left_literal": 3538,
+      "right_literal": 3690,
+      "union_variable": 17869
+    },
+    {
+      "vertex": 31,
+      "left_literal": 3542,
+      "right_literal": 3694,
+      "union_variable": 17870
+    },
+    {
+      "vertex": 33,
+      "left_literal": 3550,
+      "right_literal": 3702,
+      "union_variable": 17871
+    },
+    {
+      "vertex": 38,
+      "left_literal": 3570,
+      "right_literal": 3722,
+      "union_variable": 17872
+    },
+    {
+      "vertex": 39,
+      "left_literal": 3574,
+      "right_literal": 3726,
+      "union_variable": 17873
+    },
+    {
+      "vertex": 40,
+      "left_literal": 3578,
+      "right_literal": 3730,
+      "union_variable": 17874
+    },
+    {
+      "vertex": 41,
+      "left_literal": 3582,
+      "right_literal": 3734,
+      "union_variable": 17875
+    },
+    {
+      "vertex": 42,
+      "left_literal": 3586,
+      "right_literal": 3738,
+      "union_variable": 17876
+    },
+    {
+      "vertex": 43,
+      "left_literal": 3590,
+      "right_literal": 3742,
+      "union_variable": 17877
+    },
+    {
+      "vertex": 46,
+      "left_literal": 3602,
+      "right_literal": 3754,
+      "union_variable": 17878
+    },
+    {
+      "vertex": 50,
+      "left_literal": 3618,
+      "right_literal": 3770,
+      "union_variable": 17879
+    },
+    {
+      "vertex": 51,
+      "left_literal": 3622,
+      "right_literal": 3774,
+      "union_variable": 17880
+    },
+    {
+      "vertex": 52,
+      "left_literal": 3626,
+      "right_literal": 3778,
+      "union_variable": 17881
+    },
+    {
+      "vertex": 53,
+      "left_literal": 3630,
+      "right_literal": 3782,
+      "union_variable": 17882
+    },
+    {
+      "vertex": 54,
+      "left_literal": 3634,
+      "right_literal": 3786,
+      "union_variable": 17883
+    },
+    {
+      "vertex": 55,
+      "left_literal": 3638,
+      "right_literal": 3790,
+      "union_variable": 17884
+    },
+    {
+      "vertex": 56,
+      "left_literal": 3642,
+      "right_literal": 3794,
+      "union_variable": 17885
+    },
+    {
+      "vertex": 57,
+      "left_literal": 3646,
+      "right_literal": 3798,
+      "union_variable": 17886
+    }
+  ],
+  "counter": {
+    "encoding": "generalized Sinz at-most-36 on the 39 NEGATED q variables; exactly q-at-least-3",
+    "inputs": 39,
+    "state_variables": 1368,
+    "auxiliary_range": [
+      17887,
+      19254
+    ],
+    "finite_checks": [
+      {
+        "n": 1,
+        "k": 1,
+        "input_assignments": 2,
+        "state_variables": 0,
+        "clauses": 0,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 2,
+        "k": 1,
+        "input_assignments": 4,
+        "state_variables": 1,
+        "clauses": 2,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 2,
+        "k": 2,
+        "input_assignments": 4,
+        "state_variables": 0,
+        "clauses": 0,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 3,
+        "k": 1,
+        "input_assignments": 8,
+        "state_variables": 2,
+        "clauses": 5,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 3,
+        "k": 2,
+        "input_assignments": 8,
+        "state_variables": 4,
+        "clauses": 7,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 3,
+        "k": 3,
+        "input_assignments": 8,
+        "state_variables": 0,
+        "clauses": 0,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 4,
+        "k": 1,
+        "input_assignments": 16,
+        "state_variables": 3,
+        "clauses": 8,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 4,
+        "k": 2,
+        "input_assignments": 16,
+        "state_variables": 6,
+        "clauses": 12,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 4,
+        "k": 3,
+        "input_assignments": 16,
+        "state_variables": 9,
+        "clauses": 16,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 5,
+        "k": 1,
+        "input_assignments": 32,
+        "state_variables": 4,
+        "clauses": 11,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 5,
+        "k": 2,
+        "input_assignments": 32,
+        "state_variables": 8,
+        "clauses": 17,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 5,
+        "k": 3,
+        "input_assignments": 32,
+        "state_variables": 12,
+        "clauses": 23,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 6,
+        "k": 1,
+        "input_assignments": 64,
+        "state_variables": 5,
+        "clauses": 14,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 6,
+        "k": 2,
+        "input_assignments": 64,
+        "state_variables": 10,
+        "clauses": 22,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      },
+      {
+        "n": 6,
+        "k": 3,
+        "input_assignments": 64,
+        "state_variables": 15,
+        "clauses": 30,
+        "equivalence": "CNF satisfiable iff at most k inputs are true",
+        "tested_all_input_and_state_assignments": true
+      }
+    ],
+    "polarity": "at most 36 false q iff at least 3 true q"
+  },
+  "formula": "out/case1500-D2-union-ge3.cnf",
+  "formula_sha256": "737ca07694afbfa1967300e56029ac5959e12464dd8cd9ee24dae616c6e7aca3",
+  "formula_variables": 19254,
+  "formula_clauses": 172206,
+  "added_clauses": 2820,
+  "added_clause_length_histogram": {
+    "2": 1486,
+    "3": 1334
+  },
+  "scope": "One exact open hard parent. UNSAT plus DRAT replay would close only case 1500; no timeout, SAT or OPEN changes any count.",
+  "source_paths": {
+    "row": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf",
+    "encoder": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-pin-node-closures-2026-11-30/code/k58m7.py"
+  }
+}

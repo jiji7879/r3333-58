@@ -181,6 +181,13 @@ rainbow-triple union at least 9. The strengthened 121,397-variable /
 CaDiCaL and Kissat both returned UNKNOWN at 600 seconds; no exclusion, model,
 runtime-improvement or bypass of the C18/orbit bridge follows.
 
+The [case 1500 branch certificate](results/k58-case1500-positive-branch-2026-12-01/README.md)
+is the first new exclusion in this round, but only of the exact 50-literal
+positive placement branch. An independently replayed 845 MB DRAT proves the
+full-D outside-union constraint. The original parent is equisatisfiable with the
+exact complementary residual; no residual run has occurred. **Case 1500 itself
+remains open and all counts stay unchanged.**
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

@@ -1,0 +1,4 @@
+case1500-base rebuilt/identity PASS
+case1500-pos-D2-union-ge3 rebuilt/identity PASS
+case1500-neg-D2-union-ge3 rebuilt/identity PASS
+Positive branch and residual identities, independent replay receipt, and unchanged parent scope PASS

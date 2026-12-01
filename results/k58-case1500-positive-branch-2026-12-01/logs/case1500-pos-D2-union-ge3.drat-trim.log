@@ -1,0 +1,18 @@
+case=1500 branch=pos
+cnf=out/case1500-pos-D2-union-ge3.cnf
+cnf_sha256=4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441
+proof=work/case1500-pos-D2-union-ge3.drat
+proof_bytes=845474009
+proof_sha256=445500bdbc903ee19f42549655576561486ebd9b3c0c049fb070adea219b61b6
+checker=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim
+checker_sha256=dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454
+c turning on binary mode checking
+c parsing input formula with 19254 variables and 172256 clauses
+c finished parsing, read 845474009 bytes from proof file
+c detected empty clause; start verification via backward checking
+c 7302 of 172256 clauses in core                            
+c 3245821 of 10022721 lemmas in core using 157127015 resolution steps
+c 0 RAT lemmas in core; 1868504 redundant literals in core lemmas
+s VERIFIED
+c verification time: 451.750 seconds
+checker_returncode=0

@@ -1,0 +1,1 @@
+'K58.three_outside_of_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
