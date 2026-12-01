@@ -1,0 +1,12 @@
+R(3,3)<=6 exhaustive check: 32768 colourings, 0 triangle-free
+At-most-14 direct 16-clause encoding: 65536 assignments, 0 mismatches
+D_k(58) lower bounds: {1: 14, 2: 19, 3: 24}; triple=19; K40/K41 triple=1/2
+Set example exact + overlap-14: outside-union=2, total union=18
+Set example two overlap-14/shared additions: outside-union=2, total=18
+Set example D_3 overlap-14 partners: union=22, lower bound=24
+model_40p.json: good K_40; endpoint=4680, D_k={1: 4680, 2: 44748, 3: 140556}, triple=17146, all passed
+model_41d.json: good K_41; endpoint=4920, D_k={1: 4920, 2: 48414, 3: 156782}, triple=18433, all passed
+Parent fixed Z17 sets (all size 16):
+{"1166": [0, 1, 3, 6, 7, 12, 33, 35, 36, 37, 38, 46, 48, 49, 50, 51], "1825": [0, 1, 3, 6, 7, 12, 32, 33, 34, 35, 36, 44, 49, 50, 51, 52], "1828": [0, 1, 3, 6, 7, 12, 32, 33, 34, 35, 36, 47, 49, 50, 51, 52]}
+Only these case tuples/geometries were checked; no DRAT proof was rerun.
+ALL INDEPENDENT FINITE CHECKS PASSED

@@ -1,0 +1,39 @@
+R(3,3)<=6 exhaustive check: 32768 colourings, 0 triangle-free
+At-most-14 direct 16-clause encoding: 65536 assignments, 0 mismatches
+D_k(58) lower bounds: {1: 14, 2: 19, 3: 24}; triple=19; K40/K41 triple=1/2
+Set example exact + overlap-14: outside-union=2, total union=18
+Set example two overlap-14/shared additions: outside-union=2, total=18
+Set example D_3 overlap-14 partners: union=22, lower bound=24
+model_40p.json: good K_40; endpoint=4680, D_k={1: 4680, 2: 44748, 3: 140556}, triple=17146, all passed
+model_41d.json: good K_41; endpoint=4920, D_k={1: 4920, 2: 48414, 3: 156782}, triple=18433, all passed
+Parent fixed Z17 sets (all size 16):
+{"1166": [0, 1, 3, 6, 7, 12, 33, 35, 36, 37, 38, 46, 48, 49, 50, 51], "1825": [0, 1, 3, 6, 7, 12, 32, 33, 34, 35, 36, 44, 49, 50, 51, 52], "1828": [0, 1, 3, 6, 7, 12, 32, 33, 34, 35, 36, 47, 49, 50, 51, 52]}
+Only these case tuples/geometries were checked; no DRAT proof was rerun.
+ALL INDEPENDENT FINITE CHECKS PASSED
+PASS: all parametric D_k and outside-set finite checks
+D_k(58), k=0..3: [9, 14, 19, 24]; triple(58)=19
+ordered pair configurations with outside union<=2 checked: 16
+ordered cap-2 outside triples checked: 10648; max union 6; required 8
+of those, all pair lower bounds also hold in 4350; D3 still excludes all
+full-containment union sizes: m=16 -> 16; m=15 -> 17; lower bound 19
+fixed-U outside lower bounds for |U|=16,17,18: 3,2,1
+wrote parametric-check.json
+'K58.degree_le_eleven_add_cpart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_two_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_two_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.lemmaD_three_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.triple_union_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.triple_union_bound_58' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.card_union_two_partners_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.card_union_partner_family_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_two_near_copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_three_overlap_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_two_partners_outside_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_two_overlap_fifteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_two_overlap_fifteen_pairwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lemma D: exact checks and 18 foundational-axiom declarations PASS

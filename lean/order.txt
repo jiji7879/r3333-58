@@ -5,6 +5,7 @@ ThreeColour
 DegreeCap
 CAT58
 Attachment
+LemmaD
 TheoremC
 Mixture
 Corollaries

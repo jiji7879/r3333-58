@@ -1,0 +1,15 @@
+Axioms.lean: OK
+README.md: OK
+audit.log: OK
+audit.py: OK
+build.log: OK
+lean-verify.log: OK
+mathematical-proof.md: OK
+parametric-check.json: OK
+parametric-check.log: OK
+parametric-proof.md: OK
+parametric_check.py: OK
+specification-audit.md: OK
+summary.json: OK
+verify.log: OK
+verify.sh: OK

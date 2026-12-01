@@ -1,0 +1,37 @@
+{
+  "accepted_member_source_before_axiom_print_relocation_sha256": "c65095ff51eb51cedcfc2a263fcca44b03464624cbc0aed68897567ddde339ea",
+  "axiom_declaration_count": 18,
+  "axioms_for_each_new_declaration": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "date": "2026-12-01",
+  "forbidden_constructs": [],
+  "frozen_cover": {
+    "CERTIFIED": 101594,
+    "OPEN": 11585
+  },
+  "independent_package_verify": "PASS",
+  "integrated_build": "PASS",
+  "integrates_accepted_proof_verbatim_before_end_and_prints": true,
+  "k58_bounds": {
+    "D1": 14,
+    "D2": 19,
+    "D3": 24,
+    "triple": 19
+  },
+  "lean_module": "lean/K58/LemmaD.lean",
+  "lean_sha256": "353c885acb946e70b10daef69de7ffb04175e6d19b57986a29b3da25656093c3",
+  "new_frozen_cover_exclusions": 0,
+  "parent_F18_F19_artifacts_in_this_package": false,
+  "row_06861_status": "OPEN",
+  "scope": "General and K58-specialized structural theorems, not a row, cover or Ramsey-bound closure.",
+  "second_sender": {
+    "effective_remaining": 28738,
+    "exclusions": 65790,
+    "open_hard_parents": 8061
+  },
+  "statement": "n + 5*k <= 49 + |Z_x union union_i Z_p_i| for distinct non-c partner colours",
+  "status": "FORMALIZED_NO_NEW_CASE_CLOSURE"
+}

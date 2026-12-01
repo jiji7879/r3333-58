@@ -1,0 +1,8 @@
+PASS: all parametric D_k and outside-set finite checks
+D_k(58), k=0..3: [9, 14, 19, 24]; triple(58)=19
+ordered pair configurations with outside union<=2 checked: 16
+ordered cap-2 outside triples checked: 10648; max union 6; required 8
+of those, all pair lower bounds also hold in 4350; D3 still excludes all
+full-containment union sizes: m=16 -> 16; m=15 -> 17; lower bound 19
+fixed-U outside lower bounds for |U|=16,17,18: 3,2,1
+wrote parametric-check.json

@@ -1,0 +1,150 @@
+{
+  "F20_logic": {
+    "existing_direct_parent_proofs_changed": false,
+    "if_two_partners_have_overlap_at_least_15_then_each_outside_at_most": 1,
+    "required_outside_union": 3,
+    "their_outside_union_at_most": 2,
+    "third_guard_needed": false,
+    "two_guards_suffice_given_pairwise_non_c": true
+  },
+  "containment_examples": {
+    "15": {
+      "base": 15,
+      "contradiction": true,
+      "outside_each": 1,
+      "triple_lower": 19,
+      "union_size": 17
+    },
+    "16": {
+      "base": 16,
+      "contradiction": true,
+      "outside_each": 0,
+      "triple_lower": 19,
+      "union_size": 16
+    }
+  },
+  "d_bounds_at_58": {
+    "0": 9,
+    "1": 14,
+    "2": 19,
+    "3": 24
+  },
+  "fixed_16_17": {
+    "U": "Z16 union Z17",
+    "bounds": [
+      {
+        "card_U": 16,
+        "min_outside_U": 3
+      },
+      {
+        "card_U": 17,
+        "min_outside_U": 2
+      },
+      {
+        "card_U": 18,
+        "min_outside_U": 1
+      }
+    ],
+    "exact_18_needed_for_card_arithmetic": false,
+    "if_card_U_at_most_16_then_at_least_3_outside_Z17": true
+  },
+  "outside_thresholds_at_58": {
+    "15": {
+      "D_1": -1,
+      "D_2": 4,
+      "D_3": 9,
+      "pair_triple_corollary": 4
+    },
+    "16": {
+      "D_1": -2,
+      "D_2": 3,
+      "D_3": 8,
+      "pair_triple_corollary": 3
+    }
+  },
+  "pair_examples": {
+    "exact copy plus overlap-14": {
+      "A_union_Zx_Zy": 18,
+      "name": "exact copy plus overlap-14",
+      "outside_union": 2,
+      "outside_x": [],
+      "outside_y": [
+        16,
+        17
+      ],
+      "required_union": 19,
+      "set_cardinality_excludes": true
+    },
+    "outside_union_at_most_2": {
+      "all_contradict_required_3": true,
+      "ordered_pairs_enumerated": 16
+    },
+    "two overlap-14 with disjoint additions (not excluded by pair bound)": {
+      "A_union_Zx_Zy": 20,
+      "name": "two overlap-14 with disjoint additions (not excluded by pair bound)",
+      "outside_union": 4,
+      "outside_x": [
+        16,
+        17
+      ],
+      "outside_y": [
+        18,
+        19
+      ],
+      "required_union": 19,
+      "set_cardinality_excludes": false
+    },
+    "two overlap-14 with the same two additions": {
+      "A_union_Zx_Zy": 18,
+      "name": "two overlap-14 with the same two additions",
+      "outside_union": 2,
+      "outside_x": [
+        16,
+        17
+      ],
+      "outside_y": [
+        16,
+        17
+      ],
+      "required_union": 19,
+      "set_cardinality_excludes": true
+    },
+    "two overlap-15 (distinct one-point additions)": {
+      "A_union_Zx_Zy": 18,
+      "name": "two overlap-15 (distinct one-point additions)",
+      "outside_union": 2,
+      "outside_x": [
+        16
+      ],
+      "outside_y": [
+        17
+      ],
+      "required_union": 19,
+      "set_cardinality_excludes": true
+    }
+  },
+  "rainbow_triple_overlap_at_least_14": {
+    "D3_required_outside_union": 8,
+    "all_contradict_D3": true,
+    "also_satisfying_all_three_pair_lower_bounds": 4350,
+    "maximum_outside_union": 6,
+    "ordered_outside_set_triples_enumerated": 10648
+  },
+  "scope": "abstract finite sets only; no colouring/model/case-closure claim",
+  "small_n_thresholds": {
+    "40": {
+      "D2": 1,
+      "D3": 6,
+      "outside_union_2_is_contradictory_if_m16": false,
+      "pair_outside_required_if_m16": -15,
+      "triple": 1
+    },
+    "41": {
+      "D2": 2,
+      "D3": 7,
+      "outside_union_2_is_contradictory_if_m16": false,
+      "pair_outside_required_if_m16": -14,
+      "triple": 2
+    }
+  }
+}
