@@ -1,3 +1,12 @@
+> **Complete-run follow-up, 2026-12-01.** `research/symmetry-revisit/proof.md` replaces
+> the OPEN-versus-OPEN comparison with 32 completed seed-pairs on 16 closing UUU rows.
+> Corrected matching lex gives conflicts geo 0.984, decisions 1.017, propagations 1.032 and
+> DRAT core 1.013: no material benefit and a small consistent overhead. Every one of the 64
+> runs was independently rerun with exact counters and raw DRAT hashes, then replayed to
+> `s VERIFIED`. Dynamic orbital branching was locally unhelpful on two closing rows. On
+> shape 555, the physical formula is twin invariant but no action on the auxiliary variables
+> makes the cap formula symmetric. See that report for the exact scope and witnesses.
+
 # Hail mary 1: symmetry breaking on the hard cases — sound, and worth 3 %
 
 > **Withdrawn 2026-11-28 (Duggan method review, accepted `smwzxq4fl/m4`).**

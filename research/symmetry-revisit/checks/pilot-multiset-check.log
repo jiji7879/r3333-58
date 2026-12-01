@@ -1,0 +1,7 @@
+{
+  "pilot_clauses": 135498,
+  "mine": 135498,
+  "identical_multiset": true,
+  "pilot_vars": "15613",
+  "why": "host(58)+units filter"
+}

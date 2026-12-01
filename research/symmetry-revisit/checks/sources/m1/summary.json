@@ -1,0 +1,179 @@
+{
+  "seeds": [
+    0,
+    1
+  ],
+  "per_seed": {
+    "0": {
+      "wall": {
+        "n": 16,
+        "geo": 0.973,
+        "median": 1.008,
+        "min": 0.59,
+        "max": 1.49,
+        "lex_better": 8,
+        "lex_worse": 8
+      },
+      "cpu": {
+        "n": 15,
+        "geo": 0.988,
+        "median": 1.01,
+        "min": 0.596,
+        "max": 1.441,
+        "lex_better": 7,
+        "lex_worse": 8
+      },
+      "conflicts": {
+        "n": 16,
+        "geo": 0.993,
+        "median": 1.015,
+        "min": 0.55,
+        "max": 1.428,
+        "lex_better": 7,
+        "lex_worse": 9
+      },
+      "decisions": {
+        "n": 16,
+        "geo": 1.018,
+        "median": 1.059,
+        "min": 0.579,
+        "max": 1.407,
+        "lex_better": 5,
+        "lex_worse": 11
+      },
+      "propagations": {
+        "n": 16,
+        "geo": 1.034,
+        "median": 1.052,
+        "min": 0.714,
+        "max": 1.363,
+        "lex_better": 4,
+        "lex_worse": 12
+      },
+      "drat_core": {
+        "n": 16,
+        "bare_median": 5225.5,
+        "lex_median": 5211.5,
+        "lex_better": 7,
+        "lex_worse": 9,
+        "geo": 1.042
+      },
+      "verified": 16,
+      "pairs": 16
+    },
+    "1": {
+      "wall": {
+        "n": 16,
+        "geo": 1.005,
+        "median": 1.045,
+        "min": 0.529,
+        "max": 1.307,
+        "lex_better": 6,
+        "lex_worse": 10
+      },
+      "cpu": {
+        "n": 16,
+        "geo": 1.001,
+        "median": 1.029,
+        "min": 0.53,
+        "max": 1.306,
+        "lex_better": 6,
+        "lex_worse": 10
+      },
+      "conflicts": {
+        "n": 16,
+        "geo": 0.975,
+        "median": 1.009,
+        "min": 0.502,
+        "max": 1.198,
+        "lex_better": 5,
+        "lex_worse": 11
+      },
+      "decisions": {
+        "n": 16,
+        "geo": 1.017,
+        "median": 1.04,
+        "min": 0.556,
+        "max": 1.33,
+        "lex_better": 4,
+        "lex_worse": 12
+      },
+      "propagations": {
+        "n": 16,
+        "geo": 1.03,
+        "median": 1.049,
+        "min": 0.624,
+        "max": 1.276,
+        "lex_better": 4,
+        "lex_worse": 12
+      },
+      "drat_core": {
+        "n": 16,
+        "bare_median": 5189.5,
+        "lex_median": 5239.5,
+        "lex_better": 6,
+        "lex_worse": 10,
+        "geo": 0.984
+      },
+      "verified": 16,
+      "pairs": 16
+    }
+  },
+  "combined": {
+    "wall": {
+      "n": 32,
+      "geo": 0.989,
+      "median": 1.033,
+      "min": 0.529,
+      "max": 1.49,
+      "lex_better": 14,
+      "lex_worse": 18
+    },
+    "cpu": {
+      "n": 31,
+      "geo": 0.995,
+      "median": 1.017,
+      "min": 0.53,
+      "max": 1.441,
+      "lex_better": 13,
+      "lex_worse": 18
+    },
+    "conflicts": {
+      "n": 32,
+      "geo": 0.984,
+      "median": 1.009,
+      "min": 0.502,
+      "max": 1.428,
+      "lex_better": 12,
+      "lex_worse": 20
+    },
+    "decisions": {
+      "n": 32,
+      "geo": 1.017,
+      "median": 1.041,
+      "min": 0.556,
+      "max": 1.407,
+      "lex_better": 9,
+      "lex_worse": 23
+    },
+    "propagations": {
+      "n": 32,
+      "geo": 1.032,
+      "median": 1.049,
+      "min": 0.624,
+      "max": 1.363,
+      "lex_better": 8,
+      "lex_worse": 24
+    },
+    "drat_core": {
+      "n": 32,
+      "bare_median": 5204.0,
+      "lex_median": 5239.5,
+      "lex_better": 13,
+      "lex_worse": 19,
+      "geo": 1.013
+    },
+    "verified": 32,
+    "pairs": 32
+  }
+}

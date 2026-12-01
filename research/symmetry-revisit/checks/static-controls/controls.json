@@ -1,0 +1,38 @@
+{
+  "encoder_two_witness_pairs": 256,
+  "encoder_exact": true,
+  "k5_bare_sat": "SAT",
+  "k5_lex_sat": "SAT",
+  "k5_two_colourings": 12,
+  "k5_matching_models": 4,
+  "k5_orbits": 4,
+  "k5_orbits_with_model": 4,
+  "k5_matching_encoding": "3 disjoint-transposition pairs on a twin cell",
+  "k6_unsat_control": {
+    "solver": "UNSAT",
+    "verify": {
+      "verified": true,
+      "checker_exit": 0,
+      "core_clauses": null,
+      "input_clauses": null,
+      "core_lemmas": null,
+      "all_lemmas": null,
+      "resolution_steps": null,
+      "output": [
+        "c turning on binary mode checking",
+        "c parsing input formula with 240 variables and 2360 clauses",
+        "c finished parsing, read 31120 bytes from proof file",
+        "c detected empty clause; start verification via backward checking",
+        "c 132 of 2360 clauses in core                            ",
+        "c 130 of 1672 lemmas in core using 541 resolution steps",
+        "c 0 RAT lemmas in core; 15 redundant literals in core lemmas",
+        "s VERIFIED",
+        "c verification time: 0.075 seconds"
+      ]
+    },
+    "variables": 240,
+    "clauses": 2360,
+    "proof_bytes": 31120,
+    "proof_sha256": "276c88d142a18c9d54e5c43d44f20a1d02d30fb20054ea5205312f3d1e1f06f1"
+  }
+}

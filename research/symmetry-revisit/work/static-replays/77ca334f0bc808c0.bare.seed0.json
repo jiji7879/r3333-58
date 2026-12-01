@@ -1,0 +1,20 @@
+{
+ "key": "77ca334f0bc808c0.bare.seed0",
+ "cnf_sha_match": true,
+ "rc": 20,
+ "solve_wall": 11.15,
+ "counts": {
+  "conflicts": 380435,
+  "decisions": 987243,
+  "propagations": 46739842
+ },
+ "counter_match": true,
+ "proof_sha_match": true,
+ "drat_verified": true,
+ "trim_seconds": 11.0,
+ "notes": [
+  "c 5202 of 135498 clauses in core",
+  "c 57 RAT lemmas in core; 214113 redundant literals in core lemmas",
+  "s VERIFIED"
+ ]
+}

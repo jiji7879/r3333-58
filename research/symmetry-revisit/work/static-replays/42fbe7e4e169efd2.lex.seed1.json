@@ -1,0 +1,20 @@
+{
+ "key": "42fbe7e4e169efd2.lex.seed1",
+ "cnf_sha_match": true,
+ "rc": 20,
+ "solve_wall": 9.94,
+ "counts": {
+  "conflicts": 374730,
+  "decisions": 958541,
+  "propagations": 42871381
+ },
+ "counter_match": true,
+ "proof_sha_match": true,
+ "drat_verified": true,
+ "trim_seconds": 5.01,
+ "notes": [
+  "c 11513 of 141543 clauses in core",
+  "c 370 RAT lemmas in core; 100888 redundant literals in core lemmas",
+  "s VERIFIED"
+ ]
+}

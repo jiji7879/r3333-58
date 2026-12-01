@@ -1,0 +1,4 @@
+signed-unit-preserving transpositions 21 disjoint matching 3
+matching [(51, 52), (53, 54), (55, 56)]
+whole physical formula invariant under every chosen transposition [[51, 52, True], [53, 54, True], [55, 56, True]]
+cells [(51, 52, 53, 54, 55, 56, 57)]

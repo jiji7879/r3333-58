@@ -165,3 +165,21 @@ A SAT model is still a model of the true weaker projection. The separately emitt
 and audit any distinct `(14,k)` ladder encoder for the same mistake before using an UNSAT
 verdict. This is the same failure class as the global mixture cap: a formula can be hard
 or UNSAT for a reason that has nothing to do with the intended branch.
+
+## Auxiliary threshold clauses destroy the shape-555 twin symmetry
+
+Found and reproduced in revisit A3 (`research/symmetry-revisit/proof.md`, 2026-12-01).
+The physical part of `capped.cnf` is clause-multiset invariant under the shape-555 twin
+transpositions, and every case's own units are invariant. But the auxiliary cap/threshold
+clauses are not. A necessary profile condition for any auxiliary-variable permutation
+already fails (3,411 TC / 2,995 TD variables), so this is not fixed by merely renaming aux
+variables or assuming identity on them. Explicit witnesses and a synthetic symmetric control
+are retained in the report.
+
+**Consequence:** the placement quotient and stabilizer-lex constraints are sound on the
+physical formula only. They are not sound on `capped.cnf`/`color-final.cnf` as shipped, and
+any prior closure relying on those ordering clauses needs independent review. This finding
+does not by itself refute the underlying row or every certificate produced without that
+symmetry. To use the quotient on an augmented formula, generate auxiliary variables from
+canonical, isomorphism-invariant data and recheck the full clause multiset, including the
+auxiliary action.

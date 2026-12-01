@@ -1,0 +1,2 @@
+row 0684ba380d06  profile (15, 15, 15, 12)  units 503  base 134995  threshold 61496  balance constraints 0  vars 24750 clauses 196994
+wrote research/symmetry-revisit/work/row0684/row.cnf no-balance control with the row threshold

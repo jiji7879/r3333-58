@@ -1,0 +1,5 @@
+receipts=2  witnesses=23  distinct generators verified=6  problems=0
+leaf 2 cube=[6529, 201] solve=UNSAT conflicts=0 wall=0.01s drat=7163B verified=True
+leaf 3 cube=[6529, -201, -205] solve=UNSAT conflicts=121050 wall=3.44s drat=10567953B verified=True
+leaf 4 cube=[-6529, -6533, -6537, -6541, -6545, -6549, -6553, -6557, -6561, -6565, -6569, -6573, -6577, -6581, -6585, -6589, -6593, -6597, -6601, -6605, -6609] solve=UNSAT conflicts=21 wall=0.08s drat=817363B verified=True
+wrote .ultramath/smx54v3b8/m2/work/r6ff2487f.split_first.receipts.check.json

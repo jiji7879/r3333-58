@@ -1,0 +1,1170 @@
+[
+  {
+    "row": "6ff2487f754731fec72f215ac99f30493b77b11700e1df3453be9d1d4196e958",
+    "tag": "6ff2487f754731fe",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 4,
+    "placement": [
+      2,
+      5,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "2d3acd61f9acebad309502cf11bfc72ce329c7237f3fbd01c80173ad3535e36b",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "6ff2487f754731fe.bare.cnf",
+      "sha256": "d03cea33a0d4f665f7ee2f41d1c70ef810e6ed63e05a080f3a8aa220a9e21d79",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "6ff2487f754731fe.lex.cnf",
+      "sha256": "65a1b19a3a37a2b1ee4e6ed3ccf2f991ecc57e7bde082a4297fc18d721961b1f",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "f5bf4ebf9bd3c18d765a606b6498c407192cdd91f14e3d4dcdff99ec3b808076",
+    "tag": "f5bf4ebf9bd3c18d",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 4,
+    "placement": [
+      7,
+      11,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "c48b8d1d3001ff42916ce7a8810749311a5779c0066255ebf62461afda4dd7a7",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "f5bf4ebf9bd3c18d.bare.cnf",
+      "sha256": "d8c94a0d179e3e4571f223c09e6422f90328f56c88a5fbf4d4f8cd4c46e8da8d",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "f5bf4ebf9bd3c18d.lex.cnf",
+      "sha256": "84318f4b2f5c1f9e6812b43128bb87e997ff6e7bf64c5d6a704bf368535eec5c",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "a223f3eb99a2afeecd3d06a0c3aac49500436695edeae1a82dd52a379cec8e71",
+    "tag": "a223f3eb99a2afee",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "U",
+    "root_position": 0,
+    "placement": [
+      2,
+      3,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "bfdb3952044f14271ca77e11d16e4856c75e7f9fea46f4dd921db5ad8c45b00e",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "a223f3eb99a2afee.bare.cnf",
+      "sha256": "25b365c6168f94516c63eafed3bee9e086b3e6169cf52d669a3bbfdcd955094c",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "a223f3eb99a2afee.lex.cnf",
+      "sha256": "6c0e78c9b595165b273ceb15fa989825fa76a9b9139338b7bb1f3b12a24a90e0",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "d0c32fbe2a712f66a4aeef4e98174d080f25e312798c2e96dca6185053b1a090",
+    "tag": "d0c32fbe2a712f66",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 5,
+    "placement": [
+      4,
+      4,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "84da76affecf279d9662c1615b2142ac9d2bcf3e549e8290ec41b1c71c0389ac",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "d0c32fbe2a712f66.bare.cnf",
+      "sha256": "6bf98e67b643b74e3dd13629ce040dc523e012d0ca9e208d4e5203020ac41fc6",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "d0c32fbe2a712f66.lex.cnf",
+      "sha256": "803408dce55ba336cac18b24f8ceefb940d0a2dddf5235a37e15d9dbb94bb3f0",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "fcbc911974cabf8b2a4857dca555ec8c3800443ba664712edc2c1d7b25e69b6a",
+    "tag": "fcbc911974cabf8b",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 4,
+    "placement": [
+      0,
+      7,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "0ff660c68a02cb5f5549d020088bdcf94a4cc8a414ddd76f52466d2a219eaba9",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "fcbc911974cabf8b.bare.cnf",
+      "sha256": "8691d1fd7a0697bc38924480b5946b686df06e49d9aff93d751a3dd6be161f3e",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "fcbc911974cabf8b.lex.cnf",
+      "sha256": "b0aa1f642ca5ccfc770375fc06c4c59a51d5d496068ce43e9602928807beb1cf",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "62f448099f09e295568f0aef3f60943e362f090a7c36efe63d4a164ed4e309a0",
+    "tag": "62f448099f09e295",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 5,
+    "placement": [
+      0,
+      5,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "160a122ccc467a6bdcf772ee73c439b80adb8808427135cdb41cf69db304a8b8",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "62f448099f09e295.bare.cnf",
+      "sha256": "d05ef7d6c2b853d373cb71b7bc722bfc5b3cfb41b2757eea648af3b79ba72163",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "62f448099f09e295.lex.cnf",
+      "sha256": "4baca01de32d75a92438287c5f946989e69431f2fa1d324f2ef9e7c3cb204257",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "a5d302b2af1820aab22641daf259fdff44c809c6552652c882a59a507afdb927",
+    "tag": "a5d302b2af1820aa",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 5,
+    "placement": [
+      3,
+      3,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "cea8ae26e8cac14424d733ed9a18abfb2f3e2b7a56b7c3b4d1871305ae85caa7",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "a5d302b2af1820aa.bare.cnf",
+      "sha256": "1df4acdf0be8038f5b59b0594201f38d69d7eb299cec05875e4c02727261e4ba",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "a5d302b2af1820aa.lex.cnf",
+      "sha256": "f49d3d3b8c1fdc3864c9409e4f0fd76cc504f978f9774dfbad72ef352f6a7f91",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "e7c6474a019085f4cc5e6fb6c51f42b0c8093783ed30fd75ac9cd492f50175ee",
+    "tag": "e7c6474a019085f4",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 0,
+    "placement": [
+      9,
+      6,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "9b73c884d3fc1711a9cb63ee67e55a7db89a77157e450d432065dec5778b4a05",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "e7c6474a019085f4.bare.cnf",
+      "sha256": "118c5048ccb896abf2a439124c861c62d698d9d68f8b99e94772f4b17c11cd87",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "e7c6474a019085f4.lex.cnf",
+      "sha256": "31a2a91907f021aa04ac38c77e3acf33bf9373971624a1d2da2803a6f8862dc0",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "fe145e8e1d0b5e9230e3787224e4110fc68aca252425ffa9472bb44760acae87",
+    "tag": "fe145e8e1d0b5e92",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 0,
+    "placement": [
+      0,
+      8,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "bc6381d622e62d39aadea1116b68fe77af2d26914716fd56b2c3599fac3fe4b4",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "fe145e8e1d0b5e92.bare.cnf",
+      "sha256": "9ac6aff84ba036bf40d813a6b7fc1f316126af7afec7616ab482ba70218f13a5",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "fe145e8e1d0b5e92.lex.cnf",
+      "sha256": "8168221329f2fafd5dac7693a82300b290548a6ffedb2cb78758a199b7b7b600",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "099c4fec05d6d9486fe6392a7c8fa92e2c90a6342073a1712d5507b80078a251",
+    "tag": "099c4fec05d6d948",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 0,
+    "placement": [
+      4,
+      3,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "d96c3af699f069158aa5b81d3e525f57c8a9382fda858924bdaa2121e7c00c51",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "099c4fec05d6d948.bare.cnf",
+      "sha256": "697eaa265eaf677f702cc8b80519049141cf06dd7b8c5dabe586e47bb38f6745",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "099c4fec05d6d948.lex.cnf",
+      "sha256": "668b7d1353920e0629a53531eeabafc78d33989204c2a1dcbad3826197c7a8e3",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "42fbe7e4e169efd2def7e73897340fbb52a0a5ecc1a4dec3988811f27a7e850a",
+    "tag": "42fbe7e4e169efd2",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 5,
+    "placement": [
+      7,
+      4,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "0354cd3416d5d2fffa9cd09914462a2be69361f97f2a6162f50462f2bc8ddf7e",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "42fbe7e4e169efd2.bare.cnf",
+      "sha256": "4a9bde7620001666d128330a4824a532d862c22c5724d34c4229b22be6b5f512",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "42fbe7e4e169efd2.lex.cnf",
+      "sha256": "8ab4851fd6b72e344948b3c3ac021e0898928c3993bbbcd252ef5571448221ee",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "6e4f89b4a6d6b7eb5a3bbc9a1abbe5ac9e9cd23266e68fcc4c16c9eb0d17231e",
+    "tag": "6e4f89b4a6d6b7eb",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 4,
+    "placement": [
+      8,
+      11,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "33fbcf742fada2a3a6e860bfa36e28cfe7ef3d68dd6dacbc31bec5b1a4c7da68",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "6e4f89b4a6d6b7eb.bare.cnf",
+      "sha256": "88d0c6a8e71312528b4a14931f54bc2ea54eb476b6dad3fef1e0dccf1c329af4",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "6e4f89b4a6d6b7eb.lex.cnf",
+      "sha256": "36e1b89f2ce3f37f5b5dd3c7f9c71473d4506d7ddaa13ce529c8b8f22397735e",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "0684ba380d0659cb756d081bfd111a1a7be6882ede00458548288370f5048f01",
+    "tag": "0684ba380d0659cb",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 4,
+    "placement": [
+      6,
+      11,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "fbd360cb2aaadd5ee610c98a74b31ac61ab199e41af7eb417bdc84915c0f436d",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "0684ba380d0659cb.bare.cnf",
+      "sha256": "b4c5ff12d34f7674f67fb613473169aca5153df41e49ef20fa556f09bf59d07a",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "0684ba380d0659cb.lex.cnf",
+      "sha256": "f0cc6ba36d890e191881f2f3de690db4b7597d5f5252b762331f006e94149bd8",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "06d4e896f2917aad30fe8ace2501cda8f71be0761995f037665da1e0e5d2445f",
+    "tag": "06d4e896f2917aad",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 4,
+    "placement": [
+      10,
+      10,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "fc4a4746b809b909a4d237244406d49401756dd02d9dc23794516a2724ccfd70",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "06d4e896f2917aad.bare.cnf",
+      "sha256": "dba113770746714155c100ba6b87628d85cfb39efe0b241b9bdd70b8f3ba097a",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "06d4e896f2917aad.lex.cnf",
+      "sha256": "d49235546d094927fb977c6f03c3163675cbf135c46e47bbbff334977028793a",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "77ca334f0bc808c05d72f8da62ca4db6b98494bdd65fc3fc00b28be3f71369d2",
+    "tag": "77ca334f0bc808c0",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 4,
+    "placement": [
+      1,
+      0,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "8274c0988a81042b23dfa8ff4cd352f72c5d16ea22fec871d476c5094cd3fcd1",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "77ca334f0bc808c0.bare.cnf",
+      "sha256": "c164a4f1df8eaf30be9d0467a126e0c8791cf588b0f5a6d16a1a7531233e7c81",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "77ca334f0bc808c0.lex.cnf",
+      "sha256": "71568cc135e9ac40b562a8e1a3a1332cd5ac88de13975cd61c73decce4e33df8",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  },
+  {
+    "row": "b9a2b6311e21937dff8408ff16602445dc761ae415bba2ed5d5eae813307871b",
+    "tag": "b9a2b6311e21937d",
+    "profile": [
+      15,
+      15,
+      15,
+      12
+    ],
+    "root_kinds": [
+      "U",
+      "U",
+      "U",
+      "-"
+    ],
+    "arm": 0,
+    "mark_position": 1,
+    "marked_size": 15,
+    "marked_kind": "T",
+    "root_position": 5,
+    "placement": [
+      7,
+      8,
+      0
+    ],
+    "charge": 11,
+    "host_clauses": 134995,
+    "units": 503,
+    "negative_units": 42,
+    "units_sha256": "41db2ace0d9142269408d23400d04bec644062dba63266012aed9d77b97c7ffa",
+    "exact_transpositions": 21,
+    "cells": [
+      [
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57
+      ]
+    ],
+    "matching": [
+      [
+        51,
+        52
+      ],
+      [
+        53,
+        54
+      ],
+      [
+        55,
+        56
+      ]
+    ],
+    "matching_factor": 8,
+    "group_order": 8,
+    "bare": {
+      "path": "b9a2b6311e21937d.bare.cnf",
+      "sha256": "a373537437d0d8aeee370a5350e81aef58c58984f0d463a1063517c70fd845bc",
+      "variables": 6612,
+      "clauses": 135498
+    },
+    "lex": {
+      "path": "b9a2b6311e21937d.lex.cnf",
+      "sha256": "2282bbcbcb4ac3c46e2913dbbe6242a6485253f9c7fc7b30c428b59aeaa66203",
+      "variables": 7116,
+      "clauses": 141543,
+      "clause_overhead": 6045,
+      "variable_overhead": 504
+    }
+  }
+]

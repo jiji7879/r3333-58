@@ -1,0 +1,7 @@
+bare rc=20 seconds=26
+
+s VERIFIED
+
+c verification time: 21.919 seconds
+b4c5ff12d34f7674f67fb613473169aca5153df41e49ef20fa556f09bf59d07a  research/symmetry-revisit/work/row0684/physical.cnf
+a533e5d72ee6123f0e1bfb3f11668b8946de645b19b17baa255b4b6ba2229062  research/symmetry-revisit/work/row0684/bare.drat
