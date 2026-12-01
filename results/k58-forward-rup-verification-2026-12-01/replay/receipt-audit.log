@@ -1,0 +1,50 @@
+{
+  "status": "PASS: all six exact targets are file-wide forward-RUP verified",
+  "check_mode": "coordinators_independent_replay_audit",
+  "checker_options": [
+    "-f",
+    "-U",
+    "-W",
+    "-I",
+    "-t",
+    "1200"
+  ],
+  "cases": [
+    {
+      "target": 1044,
+      "cnf_sha256": "39edaa4a63c13aaeefeb751e141d9669fa00813f9ad653ee203972403cf7b0ce",
+      "raw_proof_sha256": "0bcb310ddf9d37cfefe23b9d8625e68ebc82ba457cb0b125bc596e5b862ec43b",
+      "log": "logs/coordinator/case1044-forward.log"
+    },
+    {
+      "target": 1047,
+      "cnf_sha256": "beb09d6b57829282cd25c33b8121e0c766df4e4be1f68c78617891f0e3c24e1f",
+      "raw_proof_sha256": "b89ecfce5fbc6ce345ac38504f56f433cf6f537ce4bf907dc2d3b318d945b71f",
+      "log": "logs/coordinator/case1047-forward.log"
+    },
+    {
+      "target": 1189,
+      "cnf_sha256": "0e845c3c96cd85a7a9c9b60c5a101e5ec9e69f2463c2f171d9febdc44d54a77a",
+      "raw_proof_sha256": "085e2376a3584be806168909d384d628e435559d9cb8de04128049d8691bfff9",
+      "log": "logs/coordinator/case1189-forward.log"
+    },
+    {
+      "target": 1198,
+      "cnf_sha256": "5a9d87cced6bb1763acca7db4d3004592bdff7c8e3dd17831a22aa12fdb73aa6",
+      "raw_proof_sha256": "912fef4aef0db6de6eb78d8b7bbd580a557d999c0ced518d8c28f5434b4a0c1b",
+      "log": "logs/coordinator/case1198-forward.log"
+    },
+    {
+      "target": 1281,
+      "cnf_sha256": "1a745a513875a8c7a7d11b3832b5c71d69e5226ee1350bb9f5e13a5368a5e7ec",
+      "raw_proof_sha256": "010ea6538e860b8cdbb53e1ed9c5022a20d4aa5b2165e9129d224153e78c40bd",
+      "log": "logs/coordinator/case1281-forward.log"
+    },
+    {
+      "target": 1285,
+      "cnf_sha256": "bba42b7f32adef0e33a4c288c3c8b8f57983eece7e2152dbb47094862acfa6be",
+      "raw_proof_sha256": "6dd91121033dd2692c1befb95a567207f46a60c35b43239b346294fb08666b7f",
+      "log": "logs/coordinator/case1285-forward.log"
+    }
+  ]
+}

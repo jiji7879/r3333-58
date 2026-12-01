@@ -1,0 +1,9 @@
+exhaustive small counter check (n <= 7, all k) ...
+  28 (n,k) families exhaustive OK
+branch 023: plain d84f77a47e31  d3 bfadbad5f9b1 (18161 vars, 170600 clauses)
+branch 032: plain 56a6b091713d  d3 12bc1f7efe95 (18161 vars, 170600 clauses)
+branch 203: plain 280810813e08  d3 f9e0f1edbbec (18161 vars, 170600 clauses)
+branch 230: plain 6e5321a7e190  d3 0802e2536e40 (18161 vars, 170600 clauses)
+branch 302: plain 28cbabd1fbba  d3 c4f6765bb57e (18161 vars, 170600 clauses)
+branch 320: plain 62847f952a82  d3 8bb7a95765fe (18161 vars, 170600 clauses)
+wrote /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-d3-pack-2026-12-01/manifest.json

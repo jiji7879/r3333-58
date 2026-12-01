@@ -95,6 +95,23 @@ and returned UNKNOWN at 600 seconds; no proof was retained and the parent is
 still OPEN. See
 [case 1500 certificate and residual record](results/k58-case1500-positive-branch-2026-12-01/README.md).
 
+**Admissibility correction and D3 measurement.** A fresh-literal clause need not
+be RUP merely because it is fresh; tautologies remain possible, with `4 -4 0`
+as the explicit counterexample. The relevant condition is RUP-droppability of
+fresh literals. Crucially, `-p -U` checks the backward core only. All six
+normalized parent archives nevertheless passed independent **full-file forward
+RUP** (`-f -U -W -I`) checks against freshly rebuilt targets. Retain the actual
+logs in [the verification package](results/k58-forward-rup-verification-2026-12-01/README.md).
+Full-row 1-WL is discrete and case pins rigid, so distinct exact parents have
+no exact-isomorphism reuse.
+
+A separate [D3 pack](results/k58-d3-pack-2026-12-01/RESULTS.md) correctly limits
+24-|Z17| outside-union to rainbow branches, verifies all 28 small suffix-counter
+families and uses 276 counter auxiliaries. Its six cap-180 s comparisons were
+UNKNOWN; root propagation rises only +11 literals and the conflict rate barely
+changes. The remaining 21 non-rainbow branches were not covered. This is an exact
+encoding plus a negative measurement, not a new exclusion or a speed claim.
+
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.
 The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh

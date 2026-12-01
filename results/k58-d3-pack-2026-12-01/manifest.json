@@ -1,0 +1,602 @@
+{
+  "status": "BUILD + SEMANTICS; no solver verdict",
+  "theorem": "K58.lemmaD_three_58 (lean/K58/LemmaD.lean)",
+  "constraint": "|(Z18 u Z19 u Z20) \\ Z17| >= 8 in every model whose chi(17,18), chi(17,19), chi(17,20) are pairwise distinct",
+  "colour_split": "6 permutations of (0,2,3) on the three partner edges",
+  "candidates": [
+    2,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    33,
+    34,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    46,
+    48,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "candidate_count": 38,
+  "audit": {
+    "case_id": 1553,
+    "case_tuple": [
+      "555",
+      [
+        1,
+        3,
+        6,
+        7,
+        12
+      ],
+      [
+        30,
+        31,
+        32,
+        35,
+        36
+      ],
+      [
+        44,
+        45,
+        47,
+        49,
+        50
+      ]
+    ],
+    "base_sha256": "faac1b7ff2a7d4b3fa87d9e7701b6517c4a4e3fea6e53ae14364f9a05f38721d",
+    "row_sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+    "base_variables": 17847,
+    "base_clauses": 169386,
+    "Z17": [
+      0,
+      1,
+      3,
+      6,
+      7,
+      12,
+      30,
+      31,
+      32,
+      35,
+      36,
+      44,
+      45,
+      47,
+      49,
+      50
+    ],
+    "Z17_size": 16,
+    "centre": 17,
+    "colour": 1,
+    "partners": [
+      18,
+      19,
+      20
+    ],
+    "units_chi_0_v_eq_1": [
+      66,
+      70,
+      74,
+      78
+    ],
+    "triangle_clauses": [
+      [
+        -66,
+        -70,
+        -3334
+      ],
+      [
+        -66,
+        -74,
+        -3338
+      ],
+      [
+        -66,
+        -78,
+        -3342
+      ],
+      [
+        -70,
+        -74,
+        -3494
+      ],
+      [
+        -70,
+        -78,
+        -3498
+      ],
+      [
+        -74,
+        -78,
+        -3650
+      ]
+    ],
+    "triangle_clauses_all_present": {
+      "checked": 123424,
+      "missing": 0,
+      "note": "4 * C(58,3) clauses; hG is literally in the CNF"
+    },
+    "conclusion": "units chi(0,u)=1 with the triangle clauses force chi(u,v)!=1 for every pair u,v in {17,18,19,20}; hence 18,19,20 are non-colour-1 neighbours of 17 in every model, and Z17 = {0} u A u C u D"
+  },
+  "branches": [
+    {
+      "permutation": [
+        0,
+        2,
+        3
+      ],
+      "pins": [
+        3333,
+        3339,
+        3344
+      ],
+      "plain_cnf": "out/case1553-rainbow023-plain.cnf",
+      "plain_sha256": "d84f77a47e318a0ee2c181527f2f67fec2205e5c92ef1e6a28041c88c078fe21",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1553-rainbow023-d3.cnf",
+      "d3_sha256": "bfadbad5f9b1110d1254f60229e2c5924fcf16442340bf9b8f202b850012ca75",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        3,
+        2
+      ],
+      "pins": [
+        3333,
+        3340,
+        3343
+      ],
+      "plain_cnf": "out/case1553-rainbow032-plain.cnf",
+      "plain_sha256": "56a6b091713d2d8c9e2ecf4a1b64cc0bfdcf53193051e57f4da59cf0be844520",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1553-rainbow032-d3.cnf",
+      "d3_sha256": "12bc1f7efe957777e0aa529e4fd288c914f5415f741e5c71e3d13c590dcc947b",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        3
+      ],
+      "pins": [
+        3335,
+        3337,
+        3344
+      ],
+      "plain_cnf": "out/case1553-rainbow203-plain.cnf",
+      "plain_sha256": "280810813e0864ccb22c556ba97eac9d640463fc6c1e74f24c748a31a0df6e26",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1553-rainbow203-d3.cnf",
+      "d3_sha256": "f9e0f1edbbec4cc3ab0f89d3d7398079d70f3f88d859530849c607c811ea1eb5",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        3,
+        0
+      ],
+      "pins": [
+        3335,
+        3340,
+        3341
+      ],
+      "plain_cnf": "out/case1553-rainbow230-plain.cnf",
+      "plain_sha256": "6e5321a7e1901a4b9cd526f00695ec66582b5453a544894d5cb2caf83ec3ec09",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1553-rainbow230-d3.cnf",
+      "d3_sha256": "0802e2536e40110f2d5ad95491b018f125249d17a9f4c497b2c0d19cbb83b620",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        0,
+        2
+      ],
+      "pins": [
+        3336,
+        3337,
+        3343
+      ],
+      "plain_cnf": "out/case1553-rainbow302-plain.cnf",
+      "plain_sha256": "28cbabd1fbba8c9811c3756f465f14ea8feddf2c58d54b1f6599e9e76d3f0765",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1553-rainbow302-d3.cnf",
+      "d3_sha256": "c4f6765bb57e8db8a4994859095e2f624e8a075575d5fe6dae4b2c00c6e3c90c",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        2,
+        0
+      ],
+      "pins": [
+        3336,
+        3339,
+        3341
+      ],
+      "plain_cnf": "out/case1553-rainbow320-plain.cnf",
+      "plain_sha256": "62847f952a82033e97b9c9ec6ee5bd53f9dfa11cbfafbb5b13d6684c91b8fb69",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1553-rainbow320-d3.cnf",
+      "d3_sha256": "8bb7a95765fe55123d18ec1c66d80f1f6a66fc52fa02286da5419cc0b8c51fde",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    }
+  ],
+  "counter_check": {
+    "inputs": 38,
+    "threshold": 8,
+    "encoder": "at-least-k suffix counter, both implications",
+    "aux_vars": 276,
+    "clauses": 1059,
+    "small_parameter_exhaustive": [
+      {
+        "n": 1,
+        "k": 1,
+        "aux_vars": 1,
+        "clauses": 3,
+        "input_assignments": 2,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 2,
+        "k": 1,
+        "aux_vars": 2,
+        "clauses": 6,
+        "input_assignments": 4,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 2,
+        "k": 2,
+        "aux_vars": 3,
+        "clauses": 9,
+        "input_assignments": 4,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 3,
+        "k": 1,
+        "aux_vars": 3,
+        "clauses": 9,
+        "input_assignments": 8,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 3,
+        "k": 2,
+        "aux_vars": 5,
+        "clauses": 16,
+        "input_assignments": 8,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 3,
+        "k": 3,
+        "aux_vars": 6,
+        "clauses": 19,
+        "input_assignments": 8,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 4,
+        "k": 1,
+        "aux_vars": 4,
+        "clauses": 12,
+        "input_assignments": 16,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 4,
+        "k": 2,
+        "aux_vars": 7,
+        "clauses": 23,
+        "input_assignments": 16,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 4,
+        "k": 3,
+        "aux_vars": 9,
+        "clauses": 30,
+        "input_assignments": 16,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 4,
+        "k": 4,
+        "aux_vars": 10,
+        "clauses": 33,
+        "input_assignments": 16,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 5,
+        "k": 1,
+        "aux_vars": 5,
+        "clauses": 15,
+        "input_assignments": 32,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 5,
+        "k": 2,
+        "aux_vars": 9,
+        "clauses": 30,
+        "input_assignments": 32,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 5,
+        "k": 3,
+        "aux_vars": 12,
+        "clauses": 41,
+        "input_assignments": 32,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 5,
+        "k": 4,
+        "aux_vars": 14,
+        "clauses": 48,
+        "input_assignments": 32,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 5,
+        "k": 5,
+        "aux_vars": 15,
+        "clauses": 51,
+        "input_assignments": 32,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 6,
+        "k": 1,
+        "aux_vars": 6,
+        "clauses": 18,
+        "input_assignments": 64,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 6,
+        "k": 2,
+        "aux_vars": 11,
+        "clauses": 37,
+        "input_assignments": 64,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 6,
+        "k": 3,
+        "aux_vars": 15,
+        "clauses": 52,
+        "input_assignments": 64,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 6,
+        "k": 4,
+        "aux_vars": 18,
+        "clauses": 63,
+        "input_assignments": 64,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 6,
+        "k": 5,
+        "aux_vars": 20,
+        "clauses": 70,
+        "input_assignments": 64,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 6,
+        "k": 6,
+        "aux_vars": 21,
+        "clauses": 73,
+        "input_assignments": 64,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 7,
+        "k": 1,
+        "aux_vars": 7,
+        "clauses": 21,
+        "input_assignments": 128,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 7,
+        "k": 2,
+        "aux_vars": 13,
+        "clauses": 44,
+        "input_assignments": 128,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 7,
+        "k": 3,
+        "aux_vars": 18,
+        "clauses": 63,
+        "input_assignments": 128,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 7,
+        "k": 4,
+        "aux_vars": 22,
+        "clauses": 78,
+        "input_assignments": 128,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 7,
+        "k": 5,
+        "aux_vars": 25,
+        "clauses": 89,
+        "input_assignments": 128,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 7,
+        "k": 6,
+        "aux_vars": 27,
+        "clauses": 96,
+        "input_assignments": 128,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      },
+      {
+        "n": 7,
+        "k": 7,
+        "aux_vars": 28,
+        "clauses": 99,
+        "input_assignments": 128,
+        "check": "DPLL over aux for every input assignment",
+        "projection": "satisfiable iff at least k inputs are true"
+      }
+    ],
+    "real_size_trials": {
+      "0": 1,
+      "1": 1,
+      "3": 1,
+      "7": 2,
+      "8": 2,
+      "9": 1,
+      "37": 1,
+      "38": 1
+    },
+    "outcome": "every tested input with >= 8 true q has an explicit satisfying state assignment; every tested input with <= 7 true q is refuted by unit propagation",
+    "dual_sinz_reference_aux_vars": 1110
+  },
+  "or_layer": {
+    "candidates": 38,
+    "clauses": 152,
+    "truth_patterns_checked_per_candidate": 16
+  }
+}

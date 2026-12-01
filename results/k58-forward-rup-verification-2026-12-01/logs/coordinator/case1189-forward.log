@@ -1,0 +1,18 @@
+
+c parsing input formula with 17847 variables and 169386 clauses
+
+c finished parsing
+
+c start forward verification
+
+c 6087 of 169386 clauses in core                            
+
+c 187961 of 376766 lemmas in core using 20862942 resolution steps
+
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+
+c optimized proofs are not supported for forward checking
+
+s VERIFIED
+
+c verification time: 216.581 seconds

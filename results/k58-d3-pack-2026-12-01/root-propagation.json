@@ -1,0 +1,119 @@
+[
+  {
+    "variant": "base",
+    "cnf": "out/case1553-base.cnf",
+    "variables": 17847,
+    "clauses": 169386,
+    "root_fixed_variables": 2025,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow023-plain",
+    "cnf": "out/case1553-rainbow023-plain.cnf",
+    "variables": 17847,
+    "clauses": 169389,
+    "root_fixed_variables": 2034,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow023-d3",
+    "cnf": "out/case1553-rainbow023-d3.cnf",
+    "variables": 18161,
+    "clauses": 170600,
+    "root_fixed_variables": 2045,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow032-plain",
+    "cnf": "out/case1553-rainbow032-plain.cnf",
+    "variables": 17847,
+    "clauses": 169389,
+    "root_fixed_variables": 2034,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow032-d3",
+    "cnf": "out/case1553-rainbow032-d3.cnf",
+    "variables": 18161,
+    "clauses": 170600,
+    "root_fixed_variables": 2045,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow203-plain",
+    "cnf": "out/case1553-rainbow203-plain.cnf",
+    "variables": 17847,
+    "clauses": 169389,
+    "root_fixed_variables": 2034,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow203-d3",
+    "cnf": "out/case1553-rainbow203-d3.cnf",
+    "variables": 18161,
+    "clauses": 170600,
+    "root_fixed_variables": 2045,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow230-plain",
+    "cnf": "out/case1553-rainbow230-plain.cnf",
+    "variables": 17847,
+    "clauses": 169389,
+    "root_fixed_variables": 2034,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow230-d3",
+    "cnf": "out/case1553-rainbow230-d3.cnf",
+    "variables": 18161,
+    "clauses": 170600,
+    "root_fixed_variables": 2045,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow302-plain",
+    "cnf": "out/case1553-rainbow302-plain.cnf",
+    "variables": 17847,
+    "clauses": 169389,
+    "root_fixed_variables": 2034,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow302-d3",
+    "cnf": "out/case1553-rainbow302-d3.cnf",
+    "variables": 18161,
+    "clauses": 170600,
+    "root_fixed_variables": 2045,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow320-plain",
+    "cnf": "out/case1553-rainbow320-plain.cnf",
+    "variables": 17847,
+    "clauses": 169389,
+    "root_fixed_variables": 2034,
+    "root_conflict": false,
+    "rounds": 41
+  },
+  {
+    "variant": "rainbow320-d3",
+    "cnf": "out/case1553-rainbow320-d3.cnf",
+    "variables": 18161,
+    "clauses": 170600,
+    "root_fixed_variables": 2045,
+    "root_conflict": false,
+    "rounds": 41
+  }
+]

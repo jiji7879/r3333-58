@@ -199,6 +199,18 @@ rejected as transfer evidence; final direct-target proofs do the work.
 The separate frozen cover is still 101,594 / 11,585. Package, exact delta and
 replay scripts: [six parent exclusions](results/k58-six-parent-exclusions-2026-12-01/README.md).
 
+For tool verification, see the [forward-RUP package](results/k58-forward-rup-verification-2026-12-01/README.md):
+backward core checks do not certify a whole proof file, but all six normalized
+archives passed independent forward RUP checking. Tautologies with fresh
+variables can be RUP; there is no blanket auxiliary-variable prohibition.
+Full-row 1-WL also rules out exact-isomorphism transfer between distinct parents.
+
+The [D3 encoding pilot](results/k58-d3-pack-2026-12-01/RESULTS.md) has exact
+rainbow-only outside-union constraints, a 276-variable counter and exhaustive
+small-semantics tests. All six matched cap-180 runs were UNKNOWN and root
+propagation increased by only 11 literals. It is an encoding/measurement
+result, not a new exclusion or speed improvement.
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

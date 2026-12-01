@@ -1,0 +1,344 @@
+{
+  "status": "BUILD + SEMANTICS; no solver verdict",
+  "theorem": "K58.lemmaD_three_58 (lean/K58/LemmaD.lean)",
+  "constraint": "|(Z18 u Z19 u Z20) \\ Z17| >= 8 in every model whose chi(17,18), chi(17,19), chi(17,20) are pairwise distinct",
+  "colour_split": "6 permutations of (0,2,3) on the three partner edges",
+  "candidates": [
+    2,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57
+  ],
+  "candidate_count": 38,
+  "audit": {
+    "case_id": 1529,
+    "case_tuple": [
+      "555",
+      [
+        1,
+        3,
+        6,
+        7,
+        12
+      ],
+      [
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        46,
+        47,
+        48,
+        49,
+        50
+      ]
+    ],
+    "base_sha256": "cfd0f5740a17994b17b2a11cb486f262b44c1e517726e768c1b389872a38871a",
+    "row_sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+    "base_variables": 17847,
+    "base_clauses": 169386,
+    "Z17": [
+      0,
+      1,
+      3,
+      6,
+      7,
+      12,
+      33,
+      34,
+      35,
+      36,
+      37,
+      46,
+      47,
+      48,
+      49,
+      50
+    ],
+    "Z17_size": 16,
+    "centre": 17,
+    "colour": 1,
+    "partners": [
+      18,
+      19,
+      20
+    ],
+    "units_chi_0_v_eq_1": [
+      66,
+      70,
+      74,
+      78
+    ],
+    "triangle_clauses": [
+      [
+        -66,
+        -70,
+        -3334
+      ],
+      [
+        -66,
+        -74,
+        -3338
+      ],
+      [
+        -66,
+        -78,
+        -3342
+      ],
+      [
+        -70,
+        -74,
+        -3494
+      ],
+      [
+        -70,
+        -78,
+        -3498
+      ],
+      [
+        -74,
+        -78,
+        -3650
+      ]
+    ],
+    "conclusion": "units chi(0,u)=1 with the triangle clauses force chi(u,v)!=1 for every pair u,v in {17,18,19,20}; hence 18,19,20 are non-colour-1 neighbours of 17 in every model, and Z17 = {0} u A u C u D"
+  },
+  "branches": [
+    {
+      "permutation": [
+        0,
+        2,
+        3
+      ],
+      "pins": [
+        3333,
+        3339,
+        3344
+      ],
+      "plain_cnf": "out/case1529-rainbow023-plain.cnf",
+      "plain_sha256": "9e7e1453dc47819da75f7d945a9175f923d320f9e86431d60870b24e20f69f95",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1529-rainbow023-d3.cnf",
+      "d3_sha256": "daff8f49aa02f458a26f25326d5ef88df2cb08bb0a4e6790fe7847d97c13532d",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        0,
+        3,
+        2
+      ],
+      "pins": [
+        3333,
+        3340,
+        3343
+      ],
+      "plain_cnf": "out/case1529-rainbow032-plain.cnf",
+      "plain_sha256": "0769da724ea1e99f860be2493cc57c458411bde5823773398dff0c57661f5ec7",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1529-rainbow032-d3.cnf",
+      "d3_sha256": "87c4f8c2710066e5d854969368fb3099fb335fb9f83a6ea2caa9228a4a0b0b9b",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        0,
+        3
+      ],
+      "pins": [
+        3335,
+        3337,
+        3344
+      ],
+      "plain_cnf": "out/case1529-rainbow203-plain.cnf",
+      "plain_sha256": "80c297ff4053688769c56d5e101f5dae60a2a239498cb976ab361ed1d636e533",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1529-rainbow203-d3.cnf",
+      "d3_sha256": "7ff01ebdf05c7bce2ce002b4ea0cf4c755c0e8d34368462446a065e713988f64",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        2,
+        3,
+        0
+      ],
+      "pins": [
+        3335,
+        3340,
+        3341
+      ],
+      "plain_cnf": "out/case1529-rainbow230-plain.cnf",
+      "plain_sha256": "aa49ad198ea855f908cc539fb74402ea2de117b83bfc37590bab4ecf28555788",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1529-rainbow230-d3.cnf",
+      "d3_sha256": "994813af5920f639c47d3ed49fcf5b14608a089a05e8215a4cf23d8d0742530a",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        0,
+        2
+      ],
+      "pins": [
+        3336,
+        3337,
+        3343
+      ],
+      "plain_cnf": "out/case1529-rainbow302-plain.cnf",
+      "plain_sha256": "0a63d28e1df30eb885a1178126dfbb423c6acad5a37860611b533f64f45e6ab2",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1529-rainbow302-d3.cnf",
+      "d3_sha256": "92f813abe23d570216642bf1dc474b5a8bbf36734cec86ebb1dfc4f42858ed65",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    },
+    {
+      "permutation": [
+        3,
+        2,
+        0
+      ],
+      "pins": [
+        3336,
+        3339,
+        3341
+      ],
+      "plain_cnf": "out/case1529-rainbow320-plain.cnf",
+      "plain_sha256": "7a3e81b61ff9d8c1cea9f772c3f8e876c7cc1d25b812a26a5d02a7279f1518fa",
+      "plain_variables": 17847,
+      "plain_clauses": 169389,
+      "d3_cnf": "out/case1529-rainbow320-d3.cnf",
+      "d3_sha256": "48d51c1ca13fbe0950e73781b8c073e587f007f05a99d146d3d4c82a4027b9e3",
+      "d3_variables": 18161,
+      "d3_clauses": 170600,
+      "d3_added_clauses": 1211,
+      "q_variables": [
+        17848,
+        17885
+      ],
+      "counter_variables": [
+        17886,
+        18161
+      ]
+    }
+  ],
+  "counter_check": {
+    "inputs": 38,
+    "threshold": 8,
+    "encoder": "at-least-k suffix counter, both implications",
+    "aux_vars": 276,
+    "clauses": 1059,
+    "small_parameter_exhaustive": [],
+    "real_size_trials": {
+      "0": 1,
+      "1": 1,
+      "3": 1,
+      "7": 2,
+      "8": 2,
+      "9": 1,
+      "37": 1,
+      "38": 1
+    },
+    "outcome": "every tested input with >= 8 true q has an explicit satisfying state assignment; every tested input with <= 7 true q is refuted by unit propagation",
+    "dual_sinz_reference_aux_vars": 1110
+  },
+  "or_layer": {
+    "candidates": 38,
+    "clauses": 152,
+    "truth_patterns_checked_per_candidate": 16
+  }
+}

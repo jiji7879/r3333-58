@@ -1,0 +1,13 @@
+base                 vars= 17847 clauses= 169386 root_fixed= 2025 conflict=False
+rainbow023-plain     vars= 17847 clauses= 169389 root_fixed= 2034 conflict=False
+rainbow023-d3        vars= 18161 clauses= 170600 root_fixed= 2045 conflict=False
+rainbow032-plain     vars= 17847 clauses= 169389 root_fixed= 2034 conflict=False
+rainbow032-d3        vars= 18161 clauses= 170600 root_fixed= 2045 conflict=False
+rainbow203-plain     vars= 17847 clauses= 169389 root_fixed= 2034 conflict=False
+rainbow203-d3        vars= 18161 clauses= 170600 root_fixed= 2045 conflict=False
+rainbow230-plain     vars= 17847 clauses= 169389 root_fixed= 2034 conflict=False
+rainbow230-d3        vars= 18161 clauses= 170600 root_fixed= 2045 conflict=False
+rainbow302-plain     vars= 17847 clauses= 169389 root_fixed= 2034 conflict=False
+rainbow302-d3        vars= 18161 clauses= 170600 root_fixed= 2045 conflict=False
+rainbow320-plain     vars= 17847 clauses= 169389 root_fixed= 2034 conflict=False
+rainbow320-d3        vars= 18161 clauses= 170600 root_fixed= 2045 conflict=False

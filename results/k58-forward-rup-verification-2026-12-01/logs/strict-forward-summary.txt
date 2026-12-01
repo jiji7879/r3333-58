@@ -1,0 +1,6 @@
+case1198 rc=0 wall=35.44s verdict=1 rat=0 RAT lemmas in core
+case1044 rc=0 wall=140.54s verdict=1 rat=0 RAT lemmas in core
+case1281 rc=0 wall=105.19s verdict=1 rat=0 RAT lemmas in core
+case1047 rc=0 wall=137.02s verdict=1 rat=0 RAT lemmas in core
+case1285 rc=0 wall=154.35s verdict=1 rat=0 RAT lemmas in core
+case1189 rc=0 wall=222.65s verdict=1 rat=0 RAT lemmas in core

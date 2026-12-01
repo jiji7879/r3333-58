@@ -1,0 +1,23 @@
+vars=17847 clauses=169339
+round 0: kinds = 2
+round 1: kinds = 52
+round 2: kinds = 1492
+round 3: kinds = 5495
+round 4: kinds = 63195
+round 5: kinds = 74019
+round 6: kinds = 121997
+round 7: kinds = 131285
+round 8: kinds = 138240
+round 9: kinds = 145972
+round 10: kinds = 153960
+round 11: kinds = 162019
+round 12: kinds = 170779
+round 13: kinds = 177456
+round 14: kinds = 182963
+round 15: kinds = 186401
+round 16: kinds = 187186
+round 17: STABLE, kinds = 187186
+pin variables: 43 distinct stable colours: 43
+guard vars (block vars, not edges): [(11598, 'guard', 11597), (12076, 'guard', 12075), (12554, 'guard', 12553), (13032, 'guard', 13031)]
+variable nodes: 17847, distinct colours: 17847, singleton classes: 17847
+max class size: 1

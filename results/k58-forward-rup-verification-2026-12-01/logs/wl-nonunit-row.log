@@ -1,0 +1,23 @@
+vars=17847 clauses=169339 units=313 nonunit=169026
+variables occurring in non-unit clauses: 17847
+round 1: kinds=49 nodes=186873
+round 2: kinds=1458 nodes=186873
+round 3: kinds=5111 nodes=186873
+round 4: kinds=51817 nodes=186873
+round 5: kinds=60291 nodes=186873
+round 6: kinds=85523 nodes=186873
+round 7: kinds=95188 nodes=186873
+round 8: kinds=101159 nodes=186873
+round 9: kinds=109668 nodes=186873
+round 10: kinds=119385 nodes=186873
+round 11: kinds=127950 nodes=186873
+round 12: kinds=137215 nodes=186873
+round 13: kinds=143163 nodes=186873
+round 14: kinds=147655 nodes=186873
+round 15: kinds=149791 nodes=186873
+round 16: kinds=151058 nodes=186873
+round 17: kinds=151058 nodes=186873
+NOT DISCRETE classes: 151058 nodes: 186873
+pins absent from non-unit part: 0
+case-pin variables in singleton non-unit classes: 43 of 43
+non-unit discrete: False | all pins rigid: True

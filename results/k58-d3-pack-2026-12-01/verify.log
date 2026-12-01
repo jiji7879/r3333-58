@@ -1,0 +1,8 @@
+branch [0, 2, 3] IDs and compressed exact formula PASS
+branch [0, 3, 2] IDs and compressed exact formula PASS
+branch [2, 0, 3] IDs and compressed exact formula PASS
+branch [2, 3, 0] IDs and compressed exact formula PASS
+branch [3, 0, 2] IDs and compressed exact formula PASS
+branch [3, 2, 0] IDs and compressed exact formula PASS
+Exactly six UNKNOWN pilots; all 28 small counter families reproduced; zero retained proof trace
+D3 pack is an exact encoding and a measured negative result, NOT an exclusion or a speed claim
