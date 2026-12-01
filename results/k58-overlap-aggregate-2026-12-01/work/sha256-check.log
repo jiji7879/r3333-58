@@ -1,0 +1,6 @@
+README.md: OK
+summary.json: OK
+verify.sh: OK
+work/OverlapAggregate.lean: OK
+work/check_overlap_aggregate.py: OK
+work/overlap-aggregate-small-models.json: OK

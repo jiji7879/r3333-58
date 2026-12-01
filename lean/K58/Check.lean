@@ -1,6 +1,7 @@
 import K58.Arm
 import K58.Attachment
 import K58.LemmaD
+import K58.OverlapAggregate
 import K58.TheoremC
 import K58.PhysicalBridge
 import K58.Corollaries
@@ -496,6 +497,15 @@ import K58.TicketPremises
 #print axioms K58.no_two_partners_outside_two
 #print axioms K58.no_two_overlap_fifteen
 #print axioms K58.no_two_overlap_fifteen_pairwise
+
+-- Aggregate central overlaps; low-base exclusions and forced degree 16.
+#print axioms K58.lemmaD_overlap_sum
+#print axioms K58.lemmaD_overlap_sum_58_exact
+#print axioms K58.lemmaD_overlap_sum_58
+#print axioms K58.no_two_overlap_fourteen_of_base_le_fourteen
+#print axioms K58.no_three_overlap_thirteen_of_base_le_fourteen
+#print axioms K58.exists_degree_sixteen_of_two_overlap_thirteen_of_base_le_fourteen
+#print axioms K58.exists_degree_sixteen_of_three_overlap_twelve_of_base_le_fourteen
 
 #print axioms K58.theoremC
 

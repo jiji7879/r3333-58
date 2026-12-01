@@ -146,6 +146,12 @@ closes no row: the cover and second-sender counts are unchanged. Read
 [parent-instance audit](results/k58-lemma-d-instances-2026-12-01/README.md), and
 [the updated handoff](HANDOFF_NEXT_CHAT.md).
 
+A further [aggregate-overlap refinement](results/k58-overlap-aggregate-2026-12-01/README.md)
+proves $n+5k+O\le49+m+B$, lowering high-overlap exclusion thresholds at a
+base of size at most 14. Seven more Lean declarations compile with the same
+axiom restrictions. This supplies conditional incidence constraints, not
+Lemma L or a new row exclusion.
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

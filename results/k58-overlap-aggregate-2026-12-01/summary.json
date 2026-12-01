@@ -1,0 +1,26 @@
+{
+  "axioms_for_each": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "date": "2026-12-01",
+  "declarations": 7,
+  "finite_rainbow_instances": 400100,
+  "formula": "n + 5*k + overlap_sum <= 49 + base_card + sum_partner_degrees",
+  "frozen_cover": {
+    "CERTIFIED": 101594,
+    "OPEN": 11585
+  },
+  "lean_module": "lean/K58/OverlapAggregate.lean",
+  "lean_sha256": "25839494a81fd0cd685b818721695c10564cccc7392e5d612316de5e508fa189",
+  "new_frozen_cover_exclusions": 0,
+  "scope": "Low-base overlap restrictions and forced degree 16. No proof of overlap availability, Lemma L, a parent or a Ramsey bound.",
+  "second_sender": {
+    "effective_remaining": 28738,
+    "exclusions": 65790,
+    "open_hard_parents": 8061
+  },
+  "status": "FORMALIZED_CONDITIONAL_STRUCTURE_NO_NEW_CASE_CLOSURE",
+  "verification": "integrated build and independent package verifier PASS"
+}

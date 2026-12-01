@@ -31,6 +31,15 @@ exit 0, no SAT or UNSAT verdict. The incomplete 1.407 GB trace was discarded,
 not checked as proof. See [the exact-input record](results/k58-wall-16161411-near-copy-2026-12-01/C18_1200S.md).
 Do not repeat this merely with a larger timeout; the row remains OPEN.
 
+**New aggregate-overlap refinement.** `K58.lemmaD_overlap_sum` proves
+$n+5k+O\le49+m+B$ for rainbow partners, where $O$ sums overlaps with the
+centre and $B$ sums their $c$-degrees. At $K_{58}$, $m\le14$ excludes two
+overlaps≥14 and three overlaps≥13 (in distinct active colours); overlaps 13/12
+respectively force a degree-16 active partner. All seven declarations are
+integrated and axiom-clean. These are conditional restrictions for low colours,
+not a proof that the constellations occur and not Lemma L. Read
+[the aggregate package](results/k58-overlap-aggregate-2026-12-01/README.md).
+
 **Latest 2026-11-29: `k58-nested-solver-2.zip` audited.** All four reports of
 `smx1dotch` were accepted after two narrow, independently replayed corrections.
 The actual cap producer yields 681 caps, 58,243 clauses and 27,590 fresh

@@ -6,6 +6,7 @@ DegreeCap
 CAT58
 Attachment
 LemmaD
+OverlapAggregate
 TheoremC
 Mixture
 Corollaries
