@@ -1,0 +1,206 @@
+{
+  "target": "3D Heisenberg CE cochains with trivial scalar coefficients",
+  "expected_betti_before_run": [
+    1,
+    2,
+    2,
+    1
+  ],
+  "scope": "Elementary CE calculation only; no cyclic homology or operad conclusion.",
+  "fields": {
+    "Q": {
+      "bracket": {
+        "antisymmetric": true,
+        "jacobi": true,
+        "bracket_z_central": true,
+        "nonzero_bracket_strength": "1"
+      },
+      "chain_dimensions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "differential_ranks": [
+        0,
+        1,
+        0
+      ],
+      "betti": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "d_squared": true,
+      "differential_matrices": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "F2": {
+      "bracket": {
+        "antisymmetric": true,
+        "jacobi": true,
+        "bracket_z_central": true,
+        "nonzero_bracket_strength": "1"
+      },
+      "chain_dimensions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "differential_ranks": [
+        0,
+        1,
+        0
+      ],
+      "betti": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "d_squared": true,
+      "differential_matrices": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    },
+    "F3": {
+      "bracket": {
+        "antisymmetric": true,
+        "jacobi": true,
+        "bracket_z_central": true,
+        "nonzero_bracket_strength": "1"
+      },
+      "chain_dimensions": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "differential_ranks": [
+        0,
+        1,
+        0
+      ],
+      "betti": [
+        1,
+        2,
+        2,
+        1
+      ],
+      "d_squared": true,
+      "differential_matrices": [
+        [
+          [
+            "0"
+          ],
+          [
+            "0"
+          ],
+          [
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "2"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      ]
+    }
+  },
+  "boundary_checks": {
+    "repeated_argument": 0,
+    "dz_xy": -1,
+    "dz_yx": 1
+  }
+}

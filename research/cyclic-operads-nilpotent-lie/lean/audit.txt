@@ -1,0 +1,9 @@
+'Paper.Heisenberg.bracketCoeff_jacobi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Heisenberg.bracketCoeff_central' depends on axioms: [propext, Quot.sound]
+'Paper.Heisenberg.bracketCoeff_antisymm' depends on axioms: [propext, Quot.sound]
+'Paper.Heisenberg.firstDifferential_mulVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Heisenberg.second_comp_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Heisenberg.image_firstDifferential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Paper.Heisenberg.exteriorDimensions' does not depend on any axioms
+'Paper.Boundary.no_identification_C0_C1' depends on axioms: [propext, Quot.sound]
+'Paper.Scope.nilpotentPremise_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

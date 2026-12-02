@@ -1,0 +1,71 @@
+{
+  "lie_algebra": "Q.e with zero bracket",
+  "expected": {
+    "CA": [
+      0,
+      1,
+      0
+    ],
+    "CC": [
+      1,
+      0,
+      0
+    ]
+  },
+  "fields": [
+    "Q"
+  ],
+  "degrees": [
+    0,
+    1,
+    2
+  ],
+  "checks": [
+    {
+      "n": 0,
+      "g_tensor_exterior_dimension": 1,
+      "next_exterior_dimension": 1,
+      "wedge_matrix": [
+        [
+          1
+        ]
+      ],
+      "kernel_dimension": 0,
+      "CA_dimension": 0,
+      "CC_dimension": 1,
+      "differentials_zero": true
+    },
+    {
+      "n": 1,
+      "g_tensor_exterior_dimension": 1,
+      "next_exterior_dimension": 0,
+      "wedge_matrix": [],
+      "kernel_dimension": 1,
+      "CA_dimension": 1,
+      "CC_dimension": 0,
+      "differentials_zero": true
+    },
+    {
+      "n": 2,
+      "g_tensor_exterior_dimension": 0,
+      "next_exterior_dimension": 0,
+      "wedge_matrix": [],
+      "kernel_dimension": 0,
+      "CA_dimension": 0,
+      "CC_dimension": 0,
+      "differentials_zero": true
+    }
+  ],
+  "observed": {
+    "CA": [
+      0,
+      1,
+      0
+    ],
+    "CC": [
+      1,
+      0,
+      0
+    ]
+  }
+}
