@@ -1,0 +1,8 @@
+ok   lrat-cpu-cross         REJECT                   metric=composite_cpu_s geomean=1.1803 worst=1.5270 blocking=R8_cost
+ok   lrat-cpu-single        OPT_IN_EVIDENCE_BACKED   metric=composite_cpu_s geomean=0.4974 worst=0.7042 blocking=-
+ok   lrat-bytes-cross       OPT_IN_SINGLE_CASE       metric=retained_bytes geomean=0.6237 worst=0.6824 blocking=-
+ok   kmt-100k               REJECT                   metric=composite_cpu_s geomean=1.2504 worst=1.3758 blocking=R8_cost,R2_pins,R6_control,R9_quality
+ok   kmt-1m                 REJECT                   metric=composite_cpu_s geomean=1.2339 worst=1.4579 blocking=R8_cost,R2_pins,R6_control,R9_quality
+ok   sms-one-colour-lex     REJECT                   metric=composite_cpu_s geomean=0.7949 worst=0.8006 blocking=R6_control,R7_semantics,R8_cost,R2_pins,R4_comparability
+
+6/6 decisions reproduced; summary in research/revision-closeout/checks/admission-receipts/audit-summary.json

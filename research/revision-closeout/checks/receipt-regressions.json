@@ -1,0 +1,78 @@
+[
+ [
+  "empty-proof inventory is not certificate",
+  true,
+  {
+   "status": "CERTIFIED_METADATA_ONLY",
+   "raw_proof_bytes": 0
+  }
+ ],
+ [
+  "empty proof cannot become semantic certificate",
+  true,
+  "strict replay rejected it before secondary processing"
+ ],
+ [
+  "nonexistent CaDiCaL binary",
+  true,
+  "FileNotFoundError"
+ ],
+ [
+  "binary identity mismatch",
+  true,
+  "CaDiCaL executable does not match receipt: /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/receipt-fixture-copies/94/944f4a5583e16a177498240d7799ec98a0f8b3c1785c5c712e205c4c1380af63/cadical.json"
+ ],
+ [
+  "verify requires --checker",
+  true,
+  {
+   "exit": 2,
+   "stderr": "plete]\n                                [--require-cadical]\n                                manifest\ncover_evidence.py verify: error: the following arguments are required: --checker"
+  }
+ ],
+ [
+  "genuine replay still certifies",
+  true,
+  "CERTIFIED"
+ ],
+ [
+  "same genuine proof needs checker for semantic status",
+  true,
+  {
+   "metadata_status": "CERTIFIED_METADATA_ONLY",
+   "proof_sha": "836579fbff8b3d7c9332719145449d26c164c6fcc7c31ace12146776afa29fdf"
+  }
+ ],
+ [
+  "input vacuity is not nontrivial proof reading",
+  true,
+  {
+   "classification": "VACUOUS_INPUT",
+   "rc": 0,
+   "provided_proof_bytes": 0,
+   "proof_reader_present": false
+  }
+ ],
+ [
+  "corrupt tag rejected without -w",
+  true,
+  {
+   "rc": 1
+  }
+ ],
+ [
+  "valid concise binary DRAT control",
+  true,
+  {
+   "rc": 0
+  }
+ ],
+ [
+  "unsafe flag remains only a rejected usage",
+  true,
+  {
+   "control_only": true,
+   "rc": 0
+  }
+ ]
+]

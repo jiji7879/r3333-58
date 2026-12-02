@@ -1,0 +1,10 @@
+{
+ "n": 14,
+ "witness_count": 651,
+ "witnesses_passed": 651,
+ "armtypes_records": 332,
+ "all_colour_quotient_reported": 115,
+ "full_enumeration_proof_replayed": false,
+ "verify14_replay_not_rerun_here": true,
+ "classes_sha256": "8ce5b0b52cbb86e14f92b6a99aeb19553cca7628e03ac18bf3b1879e936f2c0b"
+}

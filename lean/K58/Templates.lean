@@ -5,8 +5,9 @@ The bundle's `gluing.template` builds a three-colouring of `K_15`/`K_16` from th
 XOR difference classes of `Z_2^4` plus a 16-edge trade.  This file reproduces
 that definition and checks the two properties the cover relies on: the templates
 are triangle-free, and there are exactly two of them at each size.  The
-completeness statement is `Classified` at the bottom — the classification
-theorem the marking lemma needs, stated precisely, not yet proved.
+completeness statement is `Classified` at the bottom. `Classification.lean`
+imports the pinned K15/K16 critical catalogues and proves that statement at both
+orders. No K14 completeness theorem is asserted here.
 -/
 import K58.DegreeCap
 
@@ -65,8 +66,9 @@ vertices and the colours, to one of the two templates.
 
 This is the statement proved in the pinned repository as
 `R4333Lean.k16CriticalCatalogue_complete` / `k15CriticalCatalogue_complete`
-(Kalbfleisch–Stanton for 16, Heinrich for 15).  It is stated here so the marking
-lemma can be developed against a precise interface; it is not proved here. -/
+(Kalbfleisch–Stanton for 16, Heinrich for 15).  `Classified` states the interface
+used by the marking lemma; `Classification.lean` proves
+it at orders 15 and 16.  This file itself builds and checks the two templates. -/
 def Classified (n : ℕ) : Prop :=
   ∀ G : EdgeCol (Fin n) 3, TriangleFree G → ∃ t : Bool, IsoUpToColour G (template n t)
 

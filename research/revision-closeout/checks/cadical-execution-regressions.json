@@ -1,0 +1,37 @@
+[
+ {
+  "control": "unsat_unit_case",
+  "passed": true,
+  "detail": {
+   "stdout": "tal real time since initialization:            0.00    seconds\nc maximum resident set size of process:           27.15    MB\nc \nc --- [ shutting down ] ------------------------------------------------------\nc \nc exit 20\n"
+  }
+ },
+ {
+  "control": "nonexistent_binary",
+  "passed": true,
+  "detail": {
+   "error": "[Errno 2] No such file or directory: '/nonexistent/bin/cadical'"
+  }
+ },
+ {
+  "control": "SAT_not_accepted",
+  "passed": true,
+  "detail": {
+   "error": "CaDiCaL did not return UNSAT for /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/ca-controls/sat.cnf: exit 10"
+  }
+ },
+ {
+  "control": "timeout_not_UN,VERDICT",
+  "passed": true,
+  "detail": {
+   "error": "CaDiCaL reached 1e-06 seconds: no UNSAT verdict"
+  }
+ },
+ {
+  "control": "real_retained_case_replay",
+  "passed": true,
+  "detail": {
+   "input_sha256": "a57ef7af845a94cb48bb42550478ca656d88057cbbba70bcbaee398098073325"
+  }
+ }
+]

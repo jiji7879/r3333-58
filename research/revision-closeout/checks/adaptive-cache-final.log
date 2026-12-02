@@ -1,0 +1,22 @@
+test_artifact_basename_is_mandatory (__main__.CampaignCacheTests.test_artifact_basename_is_mandatory) ... ok
+test_corrupt_binary_tag_rejected_despite_warning_suppressed_control (__main__.CampaignCacheTests.test_corrupt_binary_tag_rejected_despite_warning_suppressed_control) ... ok
+test_incomplete_duplicate_and_wrong_models_are_invalid (__main__.CampaignCacheTests.test_incomplete_duplicate_and_wrong_models_are_invalid) ... ok
+test_malformed_json_and_unknown_status_are_invalid (__main__.CampaignCacheTests.test_malformed_json_and_unknown_status_are_invalid) ... ok
+test_missing_and_corrupt_models_are_invalid (__main__.CampaignCacheTests.test_missing_and_corrupt_models_are_invalid) ... ok
+test_missing_and_corrupt_proofs_are_invalid (__main__.CampaignCacheTests.test_missing_and_corrupt_proofs_are_invalid) ... ok
+test_model_hash_mismatch_is_invalid (__main__.CampaignCacheTests.test_model_hash_mismatch_is_invalid) ... ok
+test_model_validator_checks_cube_and_total_assignment (__main__.CampaignCacheTests.test_model_validator_checks_cube_and_total_assignment) ... ok
+test_pending_augmented_replays_query_but_stays_pending (__main__.CampaignCacheTests.test_pending_augmented_replays_query_but_stays_pending) ... ok
+test_performance_metrics_are_optional_but_validated_when_present (__main__.CampaignCacheTests.test_performance_metrics_are_optional_but_validated_when_present) ... ok
+test_proof_against_wrong_formula_is_invalid (__main__.CampaignCacheTests.test_proof_against_wrong_formula_is_invalid) ... ok
+test_proof_hash_match_does_not_override_semantic_replay (__main__.CampaignCacheTests.test_proof_hash_match_does_not_override_semantic_replay) ... ok
+test_rule_wave_mismatch_and_suffixed_identity (__main__.CampaignCacheTests.test_rule_wave_mismatch_and_suffixed_identity) ... ok
+test_under_cap_and_nonfinite_open_are_invalid (__main__.CampaignCacheTests.test_under_cap_and_nonfinite_open_are_invalid) ... ok
+test_valid_open_at_cap_is_reused_without_proof_checker (__main__.CampaignCacheTests.test_valid_open_at_cap_is_reused_without_proof_checker) ... ok
+test_valid_total_model_is_reused (__main__.CampaignCacheTests.test_valid_total_model_is_reused) ... ok
+test_valid_unsat_replays_against_plain (__main__.CampaignCacheTests.test_valid_unsat_replays_against_plain) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.720s
+
+OK

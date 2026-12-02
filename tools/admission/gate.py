@@ -5,7 +5,9 @@ The gate decides, from a *normalised evidence record* only, whether a claimed
 speedup or cost change is eligible to become an opt-in production override.
 It never runs a solver, never edits the tree, and never upgrades a status:
 a capped OPEN search stays OPEN, and a certificate is admissible only with a
-pinned checker, exit 20 and the checker's literal success line.
+pinned checker, its format-specific success exit and case-enumerated literal
+success logs. Successful DRAT checking uses 0; successful LRAT-trim uses 20.
+The baseline adapter reads the actual verification process, never the solver.
 
 Two modes:
 
@@ -44,7 +46,52 @@ CLASSES = {
     "policy",           # human-facing admission policy itself: not measurable
 }
 TRANSFORMS = {"none", "certificate_format", "encoding", "preprocessing", "engine", "options"}
-CLOSED_STATUS = {"VERIFIED_UNSAT", "CHECKED_UNSAT", "UNSAT"}
+CLOSED_STATUS = {"VERIFIED_UNSAT", "CHECKED_UNSAT"}
+CHECKER_SUCCESS_EXIT = {"drat-trim": 0, "lrat-trim": 20}
+
+
+def expected_checker_exit(pins, checker_sha256):
+    """Exit code associated with the *pinned checker identity*, never the solver."""
+    available = pins.get("checkers") if isinstance(pins.get("checkers"), list) else []
+    matches = [c for c in available if isinstance(c, dict)
+               and str(c.get("sha256", "")).lower() == str(checker_sha256).lower()]
+    if len(matches) != 1:
+        return None, "certificate checker is not pinned to exactly one identity"
+    kind = matches[0].get("id")
+    if kind not in CHECKER_SUCCESS_EXIT:
+        return None, f"unrecognised checker identity: {kind!r}"
+    return CHECKER_SUCCESS_EXIT[kind], None
+
+
+def validate_log_bindings(pins, entries, checker_sha256, cases, label):
+    """Check case coverage, checker identity, exit convention and log binding."""
+    bad = []
+    if not isinstance(entries, list) or not entries:
+        return [f"{label}: no per-case checker/log bindings"]
+    expected_rc, reason = expected_checker_exit(pins, checker_sha256)
+    if reason:
+        bad.append(f"{label}: {reason}")
+    seen = set()
+    for entry in entries:
+        if not isinstance(entry, dict) or not isinstance(entry.get("case"), str):
+            bad.append(f"{label}: malformed checker/log binding")
+            continue
+        case = entry["case"]
+        if case in seen:
+            bad.append(f"{label}: duplicate binding for {case}")
+        seen.add(case)
+        if str(entry.get("checker_sha256", "")).lower() != str(checker_sha256).lower():
+            bad.append(f"{label}/{case}: log is bound to the wrong checker")
+        if entry.get("checker_exit") != expected_rc or expected_rc is None:
+            bad.append(f"{label}/{case}: checker_exit {entry.get('checker_exit')!r} "
+                       f"does not match the named checker")
+        if entry.get("found") is not True:
+            bad.append(f"{label}/{case}: no literal checker success line")
+        if not is_hex64(entry.get("log_sha256")):
+            bad.append(f"{label}/{case}: log_sha256 missing")
+    if seen != set(cases):
+        bad.append(f"{label}: cases differ from prereg.cases")
+    return bad
 OPEN_STATUS = {
     "OPEN", "UNKNOWN", "TIMEOUT", "PROOF_PENDING", "COVER_READY", "MODEL_READY",
     "SAT", "CHECKED_SAT", "VERIFIED_SAT", "CHECK_FAILED", "PLACEHOLDER",
@@ -266,8 +313,13 @@ def evaluate(rec: dict, trust: str = "cross_checked", mode: str = "admission") -
         else:
             if not is_hex64(cert.get("checker_sha256")):
                 miss.append("certificate.checker_sha256 missing")
-            if cert.get("checker_exit") != 20:
-                miss.append(f"certificate.checker_exit {cert.get('checker_exit')!r} != 20")
+            expected_rc, checker_problem = expected_checker_exit(
+                pins, cert.get("checker_sha256"))
+            if checker_problem:
+                miss.append(checker_problem)
+            elif cert.get("checker_exit") != expected_rc:
+                miss.append(f"certificate.checker_exit {cert.get('checker_exit')!r} "
+                            f"!= expected {expected_rc} for the named checker")
             if cert.get("status") not in CLOSED_STATUS:
                 miss.append(f"certificate.status {cert.get('status')!r} is not a closed refutation")
             if cert.get("relax_used") is not False:
@@ -278,6 +330,17 @@ def evaluate(rec: dict, trust: str = "cross_checked", mode: str = "admission") -
             else:
                 if not is_hex64(vline.get("log_sha256")):
                     miss.append("certificate.verified_line.log_sha256 missing")
+            miss.extend(validate_log_bindings(
+                pins, cert.get("verified_line", {}).get("per_case")
+                if isinstance(cert.get("verified_line"), dict) else None,
+                cert.get("checker_sha256"), prereg.get("cases", []),
+                "primary_checker"))
+            baseline_checker = next((c.get("sha256") for c in pins.get("checkers", [])
+                                     if isinstance(c, dict) and c.get("id") == "drat-trim"), None)
+            if claim["class"] == "certificate":
+                miss.extend(validate_log_bindings(
+                    pins, cert.get("baseline_checks"), baseline_checker,
+                    prereg.get("cases", []), "baseline_checker"))
             if trust == "cross_checked":
                 cc = cert.get("cross_check")
                 if not isinstance(cc, dict) or cc.get("status") not in CLOSED_STATUS:

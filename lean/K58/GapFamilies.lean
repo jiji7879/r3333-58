@@ -119,9 +119,9 @@ open Finset
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 
-/-- `arm c a r γ` is the set of `γ`-neighbours of `r` that are also colour-0 neighbours
+/-- `gapArm c a r γ` is the set of `γ`-neighbours of `r` that are also colour-0 neighbours
 of `a`: in the campaign's notation, `N_0(a) ∩ A_γ`. -/
-def arm (c : V → V → Fin 4) (a r : V) (γ : Fin 4) : Finset V :=
+def gapArm (c : V → V → Fin 4) (a r : V) (γ : Fin 4) : Finset V :=
   (nb c a 0) ∩ (nb c r γ)
 
 /-- **Family B, machine-checked.**  Let `a` be a vertex with `c a r = 0` (so `a` lies in
@@ -133,10 +133,10 @@ The only inputs beyond `NoMono` are `R33` (R(3,3) = 6, through `five_bound`) and
 theorem familyB {c : V → V → Fin 4} (hc : ∀ x y, c x y = c y x) (hno : NoMono c)
     (hr33 : R33 c) (hr333 : R333 c) {a r : V} (hra : r ≠ a) (har : c a r = 0)
     (hcrit : 15 ≤ (nb c a 0).card) :
-    ∀ γ : Fin 4, γ ≠ 0 → 4 ≤ (arm c a r γ).card := by
+    ∀ γ : Fin 4, γ ≠ 0 → 4 ≤ (gapArm c a r γ).card := by
   have h16 := card_nb_le_sixteen hno hr333 a
   -- every non-root vertex of `nb c a 0` is a `γ`-neighbour of `r` for some `γ ≠ 0`
-  have hcover : ∀ x ∈ nb c a 0, x ≠ r → x ∈ ((arm c a r 1 ∪ arm c a r 2) ∪ arm c a r 3) := by
+  have hcover : ∀ x ∈ nb c a 0, x ≠ r → x ∈ ((gapArm c a r 1 ∪ gapArm c a r 2) ∪ gapArm c a r 3) := by
     intro x hx hxr
     have hx' : x ≠ a ∧ c a x = 0 := by simpa only [mem_nb] using hx
     have hcx : c r x ≠ 0 := by
@@ -149,35 +149,35 @@ theorem familyB {c : V → V → Fin 4} (hc : ∀ x y, c x y = c y x) (hno : NoM
       exact hk _ hcx
     rcases htri with h1 | h2 | h3
     · refine Finset.mem_union_left _ (Finset.mem_union_left _ ?_)
-      simp only [arm, Finset.mem_inter, mem_nb]
+      simp only [gapArm, Finset.mem_inter, mem_nb]
       exact ⟨hx', hxr, h1⟩
     · refine Finset.mem_union_left _ (Finset.mem_union_right _ ?_)
-      simp only [arm, Finset.mem_inter, mem_nb]
+      simp only [gapArm, Finset.mem_inter, mem_nb]
       exact ⟨hx', hxr, h2⟩
     · refine Finset.mem_union_right _ ?_
-      simp only [arm, Finset.mem_inter, mem_nb]
+      simp only [gapArm, Finset.mem_inter, mem_nb]
       exact ⟨hx', hxr, h3⟩
-  have hsub : (nb c a 0) ⊆ insert r ((arm c a r 1 ∪ arm c a r 2) ∪ arm c a r 3) := by
+  have hsub : (nb c a 0) ⊆ insert r ((gapArm c a r 1 ∪ gapArm c a r 2) ∪ gapArm c a r 3) := by
     intro x hx
     by_cases hxr : x = r
     · subst hxr; exact Finset.mem_insert_self _ _
     · exact Finset.mem_insert_of_mem (hcover x hx hxr)
-  have hcard1 : (nb c a 0).card ≤ (insert r ((arm c a r 1 ∪ arm c a r 2) ∪ arm c a r 3)).card :=
+  have hcard1 : (nb c a 0).card ≤ (insert r ((gapArm c a r 1 ∪ gapArm c a r 2) ∪ gapArm c a r 3)).card :=
     Finset.card_le_card hsub
-  have hcard2 : (insert r ((arm c a r 1 ∪ arm c a r 2) ∪ arm c a r 3)).card ≤
-      ((arm c a r 1 ∪ arm c a r 2) ∪ arm c a r 3).card + 1 := Finset.card_insert_le _ _
-  have hcard3 : ((arm c a r 1 ∪ arm c a r 2) ∪ arm c a r 3).card ≤
-      (arm c a r 1).card + (arm c a r 2).card + (arm c a r 3).card := by
-    have h := Finset.card_union_le (arm c a r 1 ∪ arm c a r 2) (arm c a r 3)
-    have h' := Finset.card_union_le (arm c a r 1) (arm c a r 2)
+  have hcard2 : (insert r ((gapArm c a r 1 ∪ gapArm c a r 2) ∪ gapArm c a r 3)).card ≤
+      ((gapArm c a r 1 ∪ gapArm c a r 2) ∪ gapArm c a r 3).card + 1 := Finset.card_insert_le _ _
+  have hcard3 : ((gapArm c a r 1 ∪ gapArm c a r 2) ∪ gapArm c a r 3).card ≤
+      (gapArm c a r 1).card + (gapArm c a r 2).card + (gapArm c a r 3).card := by
+    have h := Finset.card_union_le (gapArm c a r 1 ∪ gapArm c a r 2) (gapArm c a r 3)
+    have h' := Finset.card_union_le (gapArm c a r 1) (gapArm c a r 2)
     omega
-  have h5 : ∀ k : Fin 4, k ≠ 0 → (arm c a r k).card ≤ 5 := by
+  have h5 : ∀ k : Fin 4, k ≠ 0 → (gapArm c a r k).card ≤ 5 := by
     intro k hk
     exact five_bound hc hno hr33 (p := 0) (q := k) (Ne.symm hk) a r
   have h51 := h5 1 (by decide)
   have h52 := h5 2 (by decide)
   have h53 := h5 3 (by decide)
-  have key : 14 ≤ (arm c a r 1).card + (arm c a r 2).card + (arm c a r 3).card := by omega
+  have key : 14 ≤ (gapArm c a r 1).card + (gapArm c a r 2).card + (gapArm c a r 3).card := by omega
   intro γ hγ
   have hcases : γ = 1 ∨ γ = 2 ∨ γ = 3 := by
     have hk : ∀ k : Fin 4, k ≠ 0 → k = 1 ∨ k = 2 ∨ k = 3 := by decide

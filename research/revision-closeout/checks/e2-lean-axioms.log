@@ -1,0 +1,3 @@
+'K58.classified_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.classified_16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.deg_le_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]

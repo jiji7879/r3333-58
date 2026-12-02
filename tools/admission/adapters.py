@@ -99,18 +99,29 @@ def adapt_lrat(path: Path, trust: str) -> dict:
     runs, cases, exclusions = [], [], []
     cert_ok, exit_ok, cross_ok, vline_ok = True, True, True, True
     vline_sources = []
+    baseline_sources = []
     controls = {}
     for cid, d in rec["cases"].items():
         cases.append(cid)
         a, b = d["armA_drat"], d["armB_native_lrat"]
+        baseline_check = a.get("verify") or {}
+        baseline_probe = probe_verified_line(baseline_check.get("log"))
+        baseline_ok = baseline_check.get("rc") == 0 and baseline_probe.get("found") is True
+        if not baseline_ok:
+            cert_ok = False
+        baseline_sources.append({"case": cid, **baseline_probe,
+                                 "checker_exit": baseline_check.get("rc"),
+                                 "checker_sha256": pins["drat_trim"]["sha256"]})
         base_total = float(a["total_cpu_s"])
         treat_total = float(b["total_cpu_s_with_second_checker"] if trust == "cross_checked"
                             else b["total_cpu_s"])
         probe = probe_verified_line((b.get("check") or {}).get("replays", {}).get("replay", {}).get("log"))
-        vline_sources.append({"case": cid, **probe})
+        exit_code = (b.get("check") or {}).get("replays", {}).get("replay", {}).get("rc")
+        # Bind the logged exit to this checker, rather than to the solver's return.
+        vline_sources.append({"case": cid, **probe, "checker_exit": exit_code,
+                              "checker_sha256": lrat_sha})
         if not probe.get("found"):
             vline_ok = False
-        exit_code = (b.get("check") or {}).get("replays", {}).get("replay", {}).get("rc")
         if exit_code != 20:
             exit_ok = False
         if (b.get("second_checker") or {}).get("rc") != 20:
@@ -123,7 +134,7 @@ def adapt_lrat(path: Path, trust: str) -> dict:
         counters_a = a.get("stats") or shared
         counters_b = b.get("stats") or shared
         runs.append(_run(cid, "baseline", 0, "AB", cap,
-                         "VERIFIED_UNSAT" if a.get("rc") == 20 else "CHECK_FAILED",
+                         "VERIFIED_UNSAT" if baseline_ok else "CHECK_FAILED",
                          search=float(a["cpu_s"]), check=base_total - float(a["cpu_s"]),
                          proof_bytes=a["bytes"], retained_bytes=a["bytes"],
                          rss_kb=max(float(a.get("maxrss_kb") or 0), float((a.get("verify") or {}).get("maxrss_kb") or 0)),
@@ -198,6 +209,7 @@ def adapt_lrat(path: Path, trust: str) -> dict:
             "verified_line": {"found": vline_ok,
                               "per_case": vline_sources,
                               "log_sha256": (vline_sources[0].get("log_sha256") if vline_sources else None)},
+            "baseline_checks": baseline_sources,
             "relax_used": False,
             "cost_basis": "cross_checked" if trust == "cross_checked" else "single_checker",
             "cross_check": {"status": "VERIFIED_UNSAT" if cross_ok else "CHECK_FAILED",

@@ -66,6 +66,9 @@ import K58.ClassifiedBridge
 import K58.CountedSenderReady
 import K58.TargetUnits
 import K58.TicketPremises
+import K58.GapFamilies
+import K58.TicketBudget
+import K58.WallDelimitation
 
 #print axioms K58.sum_w_eq_sum_H
 #print axioms K58.exists_root
@@ -613,3 +616,22 @@ import K58.TicketPremises
 #print axioms K58.TargetUnits.targetUnitCNF_mem
 #print axioms K58.TargetUnits.hroot_of_unit_mem
 #print axioms K58.TargetUnits.root_edge_colour_of_unit_mem
+
+-- Standalone structural and ticket-budget statements, previously outside order.txt.
+#print axioms K58.mem_nb
+#print axioms K58.five_bound
+#print axioms K58.card_nb_le_sixteen
+#print axioms K58.familyB
+#print axioms K58.familyC
+#print axioms K58.dual_five_bound
+#print axioms K58.exact_pattern
+#print axioms K58.strict_or_balanced
+#print axioms K58.exists_ticket_root
+#print axioms K58.canonical_strict_big_floor
+#print axioms K58.canonical_big_floor
+#print axioms K58.canonical_balanced_exact
+#print axioms K58.at_most_one_small_sorted
+#print axioms K58.no_two_small_iff_third_critical
+#print axioms K58.squareG_triangleFree
+#print axioms K58.squareG_degrees
+#print axioms K58.squareG_has_no_critical_degree

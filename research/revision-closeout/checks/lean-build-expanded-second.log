@@ -1,0 +1,26 @@
+== K58/GapFamilies.lean
+K58/GapFamilies.lean:59:40: warning: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+K58/GapFamilies.lean:139:63: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:139:78: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:160:55: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:160:70: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:165:63: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:165:78: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:167:45: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:167:60: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:168:25: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:168:40: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:169:35: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:169:50: error(lean.unknownIdentifier): Unknown identifier `arm`
+K58/GapFamilies.lean:171:53: error(lean.unknownIdentifier): Unknown identifier `arm`
+'K58.five_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.card_nb_le_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.familyB' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'K58.familyC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.dual_five_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.exact_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]

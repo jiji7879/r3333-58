@@ -1,0 +1,11 @@
+words chosen:
+  B: 002102211112020  M_0=[0, 1, 4, 12, 14] missing=3
+  C: 332032200002323  M_0=[3, 7, 8, 9, 10] missing=1
+  D: 330130011110303  M_0=[2, 5, 6, 11, 13] missing=2
+  M_0 parts partition A: True  pairwise disjoint: True
+checked 861 pairs
+PAIR LEVEL WITNESS VALID: True
+monochromatic triangles inside X: 4914 of 11480
+mono triangles A-A-x: 0  A-x-y: 0
+distinct words among the 42: 3
+extremal vertices among the 42: 42

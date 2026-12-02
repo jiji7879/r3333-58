@@ -1,0 +1,6 @@
+PASS unsat_unit_case {'stdout': 'tal real time since initialization:            0.00    seconds\nc maximum resident set size of process:           27.15    MB\nc \nc --- [ shutting down ] ------------------------------------------------------\nc \nc exit 20\n'}
+PASS nonexistent_binary {'error': "[Errno 2] No such file or directory: '/nonexistent/bin/cadical'"}
+PASS SAT_not_accepted {'error': 'CaDiCaL did not return UNSAT for /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/ca-controls/sat.cnf: exit 10'}
+PASS timeout_not_UN,VERDICT {'error': 'CaDiCaL reached 1e-06 seconds: no UNSAT verdict'}
+PASS real_retained_case_replay {'input_sha256': 'a57ef7af845a94cb48bb42550478ca656d88057cbbba70bcbaee398098073325'}
+ALL 5 real execution controls passed; only bounded named CNF/test files were used

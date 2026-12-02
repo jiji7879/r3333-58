@@ -11,6 +11,7 @@ from pathlib import Path
 import shutil
 import subprocess
 from tempfile import NamedTemporaryFile, TemporaryDirectory
+import math
 from time import monotonic
 
 from audit_campaign import body, lines
@@ -243,6 +244,11 @@ def inspect_secondary(folder, evidence):
             row["solver"]["name"] == "CaDiCaL" and len(row["solver"]["sha256"]) == 64 and
             row["solver"]["version"] and row["command"] == [row["solver"]["path"], "formula.cnf"],
             f"CaDiCaL receipt does not match {path}")
+    require(row["exit_code"] in (None, 0, 20), f"Unsupported CaDiCaL exit code: {path}")
+    # This is an identity/version call, not a rehearsal of the historical solve.
+    # In particular, never accept a receipt naming a nonexistent or different binary.
+    require(tool_identity(row["solver"]["path"], "CaDiCaL") == row["solver"],
+            f"CaDiCaL executable does not match receipt: {path}")
     log = validate_artifact(folder, row["log"])
     if row["exit_code"] == 20:
         require("s UNSATISFIABLE" in log.read_text().splitlines(), f"CaDiCaL log: {log}")
@@ -250,6 +256,12 @@ def inspect_secondary(folder, evidence):
 
 
 def inspect_case(root, row, checker=None):
+    """Inspect a receipt; verify a refutation only with an external checker.
+
+    Without `checker`, this is an identity-only inventory, not a DRAT-verified
+    certificate.  In particular, an empty/pro forma DRAT cannot become a closure
+    through this inspection path.
+    """
     folder = case_dir(root, row["id"])
     marker = folder / "verified.json"
     if not marker.exists():
@@ -268,12 +280,14 @@ def inspect_case(root, row, checker=None):
     else:
         validate_artifact(folder, evidence["certificate"])
     secondary = inspect_secondary(folder, evidence)
-    summary = dict(status="CERTIFIED", proof=evidence["drat"], input=evidence["input"],
+    summary = dict(status="CERTIFIED" if checker else "CERTIFIED_METADATA_ONLY",
+                   proof=evidence["drat"], input=evidence["input"],
                    recipe=evidence["recipe"], receipt=artifact(root, marker),
                    provenance=evidence["provenance"])
     if secondary:
         summary["cadical"] = artifact(root, folder / "cadical.json")
         summary["cadical_unsat"] = secondary["exit_code"] == 20
+        summary["cadical_evidence"] = "receipt-metadata-and-binary-identity-only"
     return summary
 
 
@@ -316,9 +330,25 @@ def make_manifest(args):
     print(json.dumps(dict(manifest_sha256=digest(manifest), counts=counts), sort_keys=True))
 
 
+def verify_cadical_unsat(executable, formula, seconds):
+    """Run CaDiCaL itself on this exact formula, never just parse its receipt.
+
+    Exit 20 and an explicit UNSAT line are the only accepted result. A timeout
+    is UNKNOWN to the caller rather than a reason to count another UNSAT case.
+    """
+    try:
+        result = subprocess.run([str(executable), str(formula)], stdout=subprocess.PIPE,
+                                stderr=subprocess.STDOUT, text=True, timeout=seconds)
+    except subprocess.TimeoutExpired as error:
+        raise ValueError(f"CaDiCaL reached {seconds} seconds: no UNSAT verdict") from error
+    require(result.returncode == 20 and "s UNSATISFIABLE" in result.stdout.splitlines(),
+            f"CaDiCaL did not return UNSAT for {formula}: exit {result.returncode}")
+    return result.stdout
+
+
 def verify_manifest(args):
-    if args.require_complete:
-        require(args.checker, "--require-complete requires an independent --checker")
+    require(args.checker, "verify requires --checker for semantic DRAT replay; "
+                        "manifest is only receipt inventory without one")
     manifest = args.manifest / "manifest.json"
     if args.manifest_sha256:
         require(digest(manifest) == args.manifest_sha256, "Release manifest SHA-256 mismatch")
@@ -331,12 +361,32 @@ def verify_manifest(args):
         require(expected == actual, f"Coverage or evidence mismatch: {expected} / {actual}")
         add_counts(counts, actual)
     require(dict(counts) == stored["counts"], "Manifest count mismatch")
-    print(json.dumps(dict(counts=counts, replayed=counts["CERTIFIED"] if args.checker else 0),
-                     sort_keys=True))
+    result = dict(counts=counts, replayed=counts["CERTIFIED"])
     if args.require_complete:
         require(counts["CERTIFIED"] == CASE_COUNT, "The computational cover is incomplete")
     if args.require_cadical:
-        require(counts["CADICAL_UNSAT"] == CASE_COUNT, "The independent CaDiCaL cover is incomplete")
+        require(args.cadical, "--require-cadical needs an executable named by --cadical")
+        require(args.cadical_seconds > 0 and math.isfinite(args.cadical_seconds),
+                "--cadical-seconds must be a positive finite number")
+        require(counts["CERTIFIED"] == CASE_COUNT,
+                "The independent secondary check requires every primary certificate first")
+        solver = tool_identity(args.cadical, "CaDiCaL")
+        live_unsat = 0
+        with TemporaryDirectory(prefix="k58-verify-cadical-") as tmp:
+            formula = Path(tmp) / "formula.cnf"
+            for row in records(index):
+                require(row["status"] == "CERTIFIED",
+                        f"No primary strict certificate for {row['id']}: secondary cannot start")
+                chunks = formula_chunks(row, row["recipe"])
+                require(formula_id(chunks) == row["input"],
+                        f"Input changed before secondary solve: {row['id']}")
+                formula.unlink(missing_ok=True)
+                write_formula(formula, chunks)
+                verify_cadical_unsat(solver["path"], formula, args.cadical_seconds)
+                live_unsat += 1
+        result["cadical_live_unsat"] = live_unsat
+        result["cadical_binary_sha256"] = solver["sha256"]
+    print(json.dumps(result, sort_keys=True))
 
 
 def import_legacy(args):
@@ -360,7 +410,7 @@ def import_legacy(args):
             fcntl.flock(lock, fcntl.LOCK_EX)
             marker = folder / "verified.json"
             if marker.exists():
-                inspect_case(args.root, row)
+                inspect_case(args.root, row, checker=checker)
                 processed["ALREADY_CERTIFIED"] += 1
                 continue
             attempt = source
@@ -464,9 +514,14 @@ def main():
     check = commands.add_parser("verify")
     check.add_argument("manifest", type=Path)
     check.add_argument("--manifest-sha256")
-    check.add_argument("--checker")
+    check.add_argument("--checker", required=True,
+                       help="external checker invoked on the regenerated formula and actual proof bytes")
     check.add_argument("--require-complete", action="store_true")
     check.add_argument("--require-cadical", action="store_true")
+    check.add_argument("--cadical", default=shutil.which("cadical"),
+                       help="generation-time CaDiCaL executable used by the optional second check")
+    check.add_argument("--cadical-seconds", type=float, default=60.0,
+                       help="per-case time cap for the optional independent CaDiCaL solve")
     check.set_defaults(run=verify_manifest)
     export = commands.add_parser("export-input")
     export.add_argument("case_id")

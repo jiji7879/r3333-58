@@ -1,0 +1,12 @@
+{
+ "modules": 113,
+ "order_matches": true,
+ "axiom_prints": 844,
+ "unique_axiom_names": 579,
+ "check_targets": 528,
+ "unresolved_check_targets": [],
+ "sets_subset_allowed": true,
+ "forbidden_lines": [],
+ "log": "checks/lean-full-fresh.log.gz",
+ "excluded": "optional generated replay tree and a full upstream catalogue rebuild"
+}

@@ -47,8 +47,8 @@ Two modes:
   values), `engine` (solver binary/version), `encoding` (formula encoding or
   added derived clauses), `preprocessing` (one-shot CNF transform), `policy`
   (this document — not measurable, always `INCOMPLETE`).
-* **Closed statuses** (a refutation): `VERIFIED_UNSAT`, `CHECKED_UNSAT`,
-  `UNSAT`. Everything else — `OPEN`, `UNKNOWN`, `TIMEOUT`, `PROOF_PENDING`,
+* **Closed statuses** (a checked refutation): `VERIFIED_UNSAT`, `CHECKED_UNSAT`.
+  Bare solver `UNSAT` is not accepted. Everything else — `OPEN`, `UNKNOWN`, `TIMEOUT`, `PROOF_PENDING`,
   `COVER_READY`, `MODEL_READY`, `SAT`, `VERIFIED_SAT`, `CHECK_FAILED` — is not a
   refutation. `COVER_READY` is not `VERIFIED_UNSAT`; a model is not a refutation.
 * **Trust levels**: `cross_checked` (default) charges and requires two
@@ -69,8 +69,12 @@ pins.inputs       {<case>: {baseline: {sha256, bytes}, treatment: {sha256, bytes
 pins.solver       {id, version, sha256}
 pins.checkers     [{id, sha256, role?}]
 transform         {kind, declared_delta, binding, derivation}
-certificate       {status, checker_sha256, checker_exit, verified_line, relax_used,
-                   cost_basis, cross_check}
+certificate       {status, checker_sha256, checker_exit,
+                   verified_line: {found, log_sha256,
+                     per_case: [{case, found, checker_exit, checker_sha256, log_sha256}]},
+                   baseline_checks: [{case, found, checker_exit,
+                                      checker_sha256, log_sha256}],
+                   relax_used, cost_basis, cross_check}
 runs              [{case, arm, seed, order, cap, status, metrics, counters?,
                     metric_valid?, solver_sha256?}]
 controls          [{id, role, semantics_rejected, apparent_ratio?}]
@@ -93,7 +97,7 @@ policy-invariant unit of work.
 | rule | blocks | observed instance in this repository |
 |---|---|---|
 | `R1_schema` | unparseable / unevaluable record | — |
-| `R2_pins` | missing input pin, solver binary pin, checker pin; exit ≠ 20; no literal `s VERIFIED`; relaxed check; cross-check is the same binary as the primary; cost basis ≠ trust; an `engine` claim without a per-run binary hash on both arms | `lrat` receipt: lrat-trim exits 20 **and** prints `s VERIFIED`; `missing_empty_clause` control exits 0 yet is rejected only via a warning line — exit code alone would have accepted it |
+| `R2_pins` | missing input pin, solver binary pin, checker pin; exit not permitted by the named checker (`drat-trim` 0, `lrat-trim` 20); missing, wrong-checker, or incomplete per-case log bindings; a rejected baseline DRAT check; relaxed check; cross-check is the same binary as the primary; cost basis ≠ trust; an `engine` claim without a per-run binary hash on both arms | `lrat` receipt: lrat-trim exits 20 **and** prints `s VERIFIED`; `missing_empty_clause` control exits 0 yet is rejected only via a warning line — exit code alone would have accepted it |
 | `R3_prereg` | no pre-registration, undeclared arms, more runs than declared, measured cases/caps/seeds/orders outside the declared sets | every published receipt: pre-registration is unrecorded (waived in `audit`) |
 | `R4_comparability` | inputs unpinned; a transform claim whose two inputs are byte-identical; a "no change" claim whose inputs differ; unpaired cells; different cap sets; solver changed while not claiming `engine`; an `engine` arm mixing two binaries | `sms` A/B: no input hash at all |
 | `R5_status` | closure claimed while a run is OPEN/UNKNOWN/FAILED; closed run without a certificate block | — (generic cap-as-UNSAT guard) |
@@ -198,9 +202,14 @@ Before an override is merged, the coordinator requires:
 5. no change to `tools/color-resolved-wallcc/campaign.py` defaults,
    `run`/`finalise`, the ledgers, the frozen coverage or the encoders; an
    override is an explicit flag whose value is part of the cached budget;
-6. `python3 tests/test_gate.py` passing (26 cases, including cap-as-UNSAT,
+6. `python3 tools/admission/tests/test_gate.py` passing (including cap-as-UNSAT,
+   bare-UNSAT rejection, corrupted/misbound DRAT evidence, checker-specific exit conventions,
    control-equivalence, hidden regression, seed instability, unpinned solver,
-   relaxed certificate, same-binary cross-check).
+   relaxed certificate and same-binary cross-check). Old normalised records lacking
+   per-case log bindings must be rebuilt from their original receipt with the current
+   adapter rather than silently upgraded. This gate remains a record/available-artifact
+   audit, not a native proof checker or a claim that every DRAT byte was nontrivial:
+   use a separate zero-proof probe to distinguish `VACUOUS_INPUT` when that distinction matters.
 
 ## 9. Limits of this gate
 

@@ -30,7 +30,7 @@ def main():
         log = here / f'm6-{node}-coordinator-replay.log'
         before = time.monotonic()
         with log.open('wb') as stream:
-            run = subprocess.run([str(checker), str(cnf), str(proof), '-i', '-w'],
+            run = subprocess.run([str(checker), str(cnf), str(proof), '-i'],
                                  stdout=stream, stderr=subprocess.STDOUT, check=False)
         text = log.read_text(errors='replace')
         rec = {'id': node, 'returncode': run.returncode,

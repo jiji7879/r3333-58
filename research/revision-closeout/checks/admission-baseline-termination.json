@@ -1,0 +1,80 @@
+[
+ {
+  "rc": 1,
+  "baseline": [
+   "CHECK_FAILED"
+  ],
+  "decision": "REJECT",
+  "exit_code": 2,
+  "opt_in_eligible": false,
+  "blocking": [
+   "R5_status",
+   "R2_pins"
+  ]
+ },
+ {
+  "rc": null,
+  "baseline": [
+   "CHECK_FAILED"
+  ],
+  "decision": "REJECT",
+  "exit_code": 2,
+  "opt_in_eligible": false,
+  "blocking": [
+   "R5_status",
+   "R2_pins"
+  ]
+ },
+ {
+  "rc": 124,
+  "baseline": [
+   "CHECK_FAILED"
+  ],
+  "decision": "REJECT",
+  "exit_code": 2,
+  "opt_in_eligible": false,
+  "blocking": [
+   "R5_status",
+   "R2_pins"
+  ]
+ },
+ {
+  "rc": 137,
+  "baseline": [
+   "CHECK_FAILED"
+  ],
+  "decision": "REJECT",
+  "exit_code": 2,
+  "opt_in_eligible": false,
+  "blocking": [
+   "R5_status",
+   "R2_pins"
+  ]
+ },
+ {
+  "rc": -9,
+  "baseline": [
+   "CHECK_FAILED"
+  ],
+  "decision": "REJECT",
+  "exit_code": 2,
+  "opt_in_eligible": false,
+  "blocking": [
+   "R5_status",
+   "R2_pins"
+  ]
+ },
+ {
+  "rc": -15,
+  "baseline": [
+   "CHECK_FAILED"
+  ],
+  "decision": "REJECT",
+  "exit_code": 2,
+  "opt_in_eligible": false,
+  "blocking": [
+   "R5_status",
+   "R2_pins"
+  ]
+ }
+]

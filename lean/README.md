@@ -112,12 +112,18 @@ mistake.
 
 ## What is not here
 
-1. **The classification.**  `Templates.Classified n` is the precise statement:
+1. **The classification.** `Templates.Classified n` is the precise statement:
    every triangle-free 3-colouring of `K_15` / `K_16` is isomorphic, up to
-   relabelling vertices and colours, to `U` or `T`.  The objects and their
-   triangle-freeness are now checked; the completeness is not.  The pinned K60
-   repository proves it (`k16CriticalCatalogue_complete`,
-   `k15CriticalCatalogue_complete`), so porting is the cheaper route.
+   relabelling vertices and colours, to one of the two templates. `Classification.lean`
+   discharges this at orders 15 and 16 using the pinned K60 critical catalogues;
+   `K58.classified_15` and `classified_16` are imported by `Check.lean` with the
+   standard foundational axioms. There is no K14 classification theorem here.
+   The separate census in `results/arm-alphabet-14/` reports 651 / 332 / 115
+   classes (vertex-labelled / colour-2-swap / all-colour), not a Lean theorem.
+   The catalogue sources and generated replay tree are outside this normal build check.
+   The imported catalogue completeness theorems are `R4333.k16CriticalCatalogue_complete`
+   and `k15CriticalCatalogue_complete`; they do not themselves prove the case-level
+   marking lemma or refute a K58 formula.
 2. **The marking lemma.**  A sender in an arm that reached its threshold must
    realise the units of one of the emitted cases: root pinning (using the
    classification), the second classified block at the sender, the palette

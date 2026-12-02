@@ -84,7 +84,7 @@ def main():
         verify_log = args.work / 'verify.log'
         begin_check = time.monotonic()
         with verify_log.open('wb') as stream:
-            checked = subprocess.run([str(checker), str(args.cnf.resolve()), str(drat), '-i', '-w'],
+            checked = subprocess.run([str(checker), str(args.cnf.resolve()), str(drat), '-i'],
                                      stdout=stream, stderr=subprocess.STDOUT, check=False)
         verify_text = verify_log.read_text(errors='replace')
         record['verification_wall_seconds'] = time.monotonic() - begin_check

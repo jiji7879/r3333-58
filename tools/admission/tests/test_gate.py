@@ -202,6 +202,7 @@ def rec_certificate(relax=False, same_cross=False, cost_basis="cross_checked"):
                         "binding": "none", "derivation": None}
     rec["prereg"].update({"cases": ["H1", "H2"], "seeds": [0], "orders": ["AB"]})
     rec["pins"]["checkers"] = [{"id": "lrat-trim", "sha256": CHECKER},
+                               {"id": "drat-trim", "sha256": h("drat-binary")},
                                {"id": "second", "sha256": CROSS}]
     counter = {"conflicts": 49226}
     for case in ("H1", "H2"):
@@ -216,12 +217,48 @@ def rec_certificate(relax=False, same_cross=False, cost_basis="cross_checked"):
         "status": "VERIFIED_UNSAT",
         "checker_sha256": CHECKER,
         "checker_exit": 20,
-        "verified_line": {"found": True, "log_sha256": h("log")},
+        "verified_line": {
+            "found": True, "log_sha256": h("log"),
+            "per_case": [{"case": case, "found": True, "checker_exit": 20,
+                          "checker_sha256": CHECKER, "log_sha256": h(case + "lrat")}
+                         for case in ("H1", "H2")],
+        },
+        "baseline_checks": [{"case": case, "found": True, "checker_exit": 0,
+                             "checker_sha256": h("drat-binary"), "log_sha256": h(case + "drat")}
+                            for case in ("H1", "H2")],
         "relax_used": relax,
         "cost_basis": cost_basis,
         "cross_check": {"status": "VERIFIED_UNSAT",
                         "checker_sha256": CHECKER if same_cross else CROSS},
     }
+    return rec
+
+
+def rec_valid_drat():
+    rec = rec_certificate()
+    rec["certificate"]["checker_sha256"] = h("drat-binary")
+    rec["certificate"]["checker_exit"] = 0
+    for entry in rec["certificate"]["verified_line"]["per_case"]:
+        entry.update(checker_sha256=h("drat-binary"), checker_exit=0)
+    return rec
+
+
+def rec_wrong_drat_exit():
+    rec = rec_valid_drat()
+    rec["certificate"]["checker_exit"] = 20
+    return rec
+
+
+def rec_bare_unsat():
+    rec = rec_certificate()
+    for run in rec["runs"]:
+        run["status"] = "UNSAT"
+    return rec
+
+
+def rec_unbound_log():
+    rec = rec_certificate()
+    rec["certificate"]["verified_line"]["per_case"][0]["checker_sha256"] = h("other-log")
     return rec
 
 
@@ -300,6 +337,10 @@ CASES = [
     ("certificate whose cross-check is the same binary", rec_certificate(same_cross=True), "INCOMPLETE", 3),
     ("certificate cost basis mismatch", rec_certificate(cost_basis="single_checker"), "INCOMPLETE", 3),
     ("clean certificate at cross-checked trust", rec_certificate(), "OPT_IN_EVIDENCE_BACKED", 0),
+    ("drat success code is zero", rec_valid_drat(), "OPT_IN_EVIDENCE_BACKED", 0),
+    ("drat with lrat's exit twenty", rec_wrong_drat_exit(), "INCOMPLETE", 3),
+    ("bare solver UNSAT is not checked evidence", rec_bare_unsat(), "REJECT", 2),
+    ("log detached from its checker", rec_unbound_log(), "INCOMPLETE", 3),
     ("conflicts alone as the primary metric", rec_conflicts_as_gain(), "REJECT", 2),
     ("option arm whose counters never move", rec_inert_option(), "INCOMPLETE", 3),
     ("seeds that do not diverge at the evaluation cap", rec_inert_seeds(), "INCOMPLETE", 3),

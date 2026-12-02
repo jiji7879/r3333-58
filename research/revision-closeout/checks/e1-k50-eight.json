@@ -1,0 +1,138 @@
+[
+ {
+  "tag": "u00000",
+  "file": ".ultramath/smwikrjou/m6/pool50u/u00000.col",
+  "nvars": 200,
+  "nclauses": 1575,
+  "cnf_sha256": "52e02dbdb5e858f33096ecfaea69642563d1e5acc45909eb2e35015a8455afb5",
+  "source_col_sha256": "d2e59c7877b4c07fc8b8233c639a0525e873c5e7a44d1b7c44b2eae979681078",
+  "proof_bytes": 2528,
+  "proof_sha256": "e6b73a73b0a1e07fbe63ba7b44498adfb9f8cd104cc754406508fb4eb22b496c",
+  "checker_args": [
+   "drat-trim",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00000.cnf",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00000.drat"
+  ],
+  "checker_exit": 0,
+  "verdict": "s VERIFIED"
+ },
+ {
+  "tag": "u00001",
+  "file": ".ultramath/smwikrjou/m6/pool50u/u00001.col",
+  "nvars": 200,
+  "nclauses": 1575,
+  "cnf_sha256": "669567d47a9374445160ca458b2a48e1de639e3cc2e5d75c1193e5541e6e9e98",
+  "source_col_sha256": "7d6fe2ea24c362b3bcb0ac530f4dfe93471b28ff16b3f42042261be4592b3c12",
+  "proof_bytes": 2544,
+  "proof_sha256": "ee0f5a4207bc373dc94233d13088565f1d125fa4f070f84c534bd641ae40ba67",
+  "checker_args": [
+   "drat-trim",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00001.cnf",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00001.drat"
+  ],
+  "checker_exit": 0,
+  "verdict": "s VERIFIED"
+ },
+ {
+  "tag": "u00002",
+  "file": ".ultramath/smwikrjou/m6/pool50u/u00002.col",
+  "nvars": 200,
+  "nclauses": 1575,
+  "cnf_sha256": "48e98bb0d243dcf6e8629638f7be5165fb05ef89d1352bf0cf376452f04b34ef",
+  "source_col_sha256": "16dd344638e5dac7b1d1c5fee1e35787664d81fa763734c575aa739ce52fa7c1",
+  "proof_bytes": 2609,
+  "proof_sha256": "f5723c9a78ce06e68c28a0d28e7a7d2e1902421a11c640db60c0eb30002ac997",
+  "checker_args": [
+   "drat-trim",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00002.cnf",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00002.drat"
+  ],
+  "checker_exit": 0,
+  "verdict": "s VERIFIED"
+ },
+ {
+  "tag": "u00003",
+  "file": ".ultramath/smwikrjou/m6/pool50u/u00003.col",
+  "nvars": 200,
+  "nclauses": 1575,
+  "cnf_sha256": "bf59da21c1cd113a550e2f6bf758c1b0776f88e1eebcc583ab37afcb19ae6399",
+  "source_col_sha256": "7a92ef4f3e9e78719a6aadf1e00b3957ff94fbcc27e83dee0894a696629e8ef8",
+  "proof_bytes": 1971,
+  "proof_sha256": "9e0741059669a6f13dc1f9a63cb7baf90152decad21d2b46983cbaca72dc4753",
+  "checker_args": [
+   "drat-trim",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00003.cnf",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00003.drat"
+  ],
+  "checker_exit": 0,
+  "verdict": "s VERIFIED"
+ },
+ {
+  "tag": "u00004",
+  "file": ".ultramath/smwikrjou/m6/pool50u/u00004.col",
+  "nvars": 200,
+  "nclauses": 1575,
+  "cnf_sha256": "9e8ca1baa9592aa7b6187efc17a16dd1ef0fc3862d87bb0c95e66a182ddff4ac",
+  "source_col_sha256": "1116e46dc532cc1a7d31994273f08403736302ede26278df3ca24524ced71e73",
+  "proof_bytes": 2022,
+  "proof_sha256": "1025bb03e0ce9538f6df5aafff20f7f454a52f5cefb1e1764cec9c7aac74c1b8",
+  "checker_args": [
+   "drat-trim",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00004.cnf",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00004.drat"
+  ],
+  "checker_exit": 0,
+  "verdict": "s VERIFIED"
+ },
+ {
+  "tag": "u00005",
+  "file": ".ultramath/smwikrjou/m6/pool50u/u00005.col",
+  "nvars": 200,
+  "nclauses": 1575,
+  "cnf_sha256": "f21a9b46a1c3248d999132ddfafa4e35792cf72e9f6c52821eea4021c35b0a3c",
+  "source_col_sha256": "7a7fce7c5aff3afd4420186fa18bb9dc7744ce9ffb217d7ca366fe7e67162ad2",
+  "proof_bytes": 1047,
+  "proof_sha256": "7fb5d6b5fc1590428373e42c733464ec8140036981ccc97e7bc1ad08a968518b",
+  "checker_args": [
+   "drat-trim",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00005.cnf",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00005.drat"
+  ],
+  "checker_exit": 0,
+  "verdict": "s VERIFIED"
+ },
+ {
+  "tag": "u00006",
+  "file": ".ultramath/smwikrjou/m6/pool50u/u00006.col",
+  "nvars": 200,
+  "nclauses": 1575,
+  "cnf_sha256": "a47cb61c1f370fccc70798e47d2a8f7a34e4181cd5e2f69a7b2f6535c639a1b1",
+  "source_col_sha256": "a66c089730b0012eb22c2db3f5dd08ee8be4ebddd8e2f84e910339c686c27323",
+  "proof_bytes": 1371,
+  "proof_sha256": "8a94a7c210dc27196979f5e0b5796a30930fdfa780a973a4b7e0ac6192391f19",
+  "checker_args": [
+   "drat-trim",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00006.cnf",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00006.drat"
+  ],
+  "checker_exit": 0,
+  "verdict": "s VERIFIED"
+ },
+ {
+  "tag": "u00007",
+  "file": ".ultramath/smwikrjou/m6/pool50u/u00007.col",
+  "nvars": 200,
+  "nclauses": 1575,
+  "cnf_sha256": "c06dc45a19d8415a728f08d6d98938e4d1821a56ba1e49bcb2ea4becb8fc34a6",
+  "source_col_sha256": "62b3ec97a5ab3295048c0c1f473fb49fd056682be0e9e42c015131bfe4f777fd",
+  "proof_bytes": 1514,
+  "proof_sha256": "8aa0e627a6b1818982b70a030a1fc2e27419978524a4a780470188ba48731cc5",
+  "checker_args": [
+   "drat-trim",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00007.cnf",
+   "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/revision-closeout/e1-k50/u00007.drat"
+  ],
+  "checker_exit": 0,
+  "verdict": "s VERIFIED"
+ }
+]
