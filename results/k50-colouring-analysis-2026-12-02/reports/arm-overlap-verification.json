@@ -1,0 +1,14 @@
+{
+  "cap_certificate_bruteforce": "PASS",
+  "checks": {
+    "cap_independent6_subsets_refuted": 87087,
+    "independent4_ge14": 6229775,
+    "independent4_ge15": 6219010,
+    "outside_supports": 1918350,
+    "resolution15_arms": 8895,
+    "root_arms": 52200
+  },
+  "input_sha256_manifest_entries": 261,
+  "status": "PASS",
+  "summary_matches": true
+}

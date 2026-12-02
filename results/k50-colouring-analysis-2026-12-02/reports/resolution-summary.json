@@ -1,0 +1,18 @@
+{
+  "all_actual_unique": true,
+  "arms": 8895,
+  "arms_with_realised_nontouch": 3198,
+  "arms_with_unique_partition_but_no_realised_nontouch": 5697,
+  "independent5_and_partition_hist": [
+    {
+      "arms": 8895,
+      "independent5_counts": [
+        11,
+        11,
+        11
+      ],
+      "ordered_partitions": 1
+    }
+  ],
+  "nontouch_vectors": 3490
+}

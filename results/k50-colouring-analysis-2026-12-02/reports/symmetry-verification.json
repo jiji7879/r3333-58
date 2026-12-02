@@ -1,0 +1,78 @@
+{
+  "checked_canonical_labellings": 6525,
+  "checked_colour_unlabelled_witnesses": 48,
+  "checked_labelled_witnesses": 48,
+  "class_size_histogram": {
+    "1": 174,
+    "2": 31,
+    "3": 7,
+    "4": 1
+  },
+  "colour_unlabelled_isomorphism_classes": 213,
+  "distinct_strings": 261,
+  "good_4_colourings_checked": 261,
+  "input_files": 261,
+  "labelled_isomorphism_classes": 213,
+  "no_cross_source_label_isomorphisms": true,
+  "nontrivial_labelled_automorphism_groups": {
+    "001_seed_chung_xor.txt": "320",
+    "110_twisted_seed.txt": "64"
+  },
+  "realizable_colour_permutations_on_seeds": "all six permutations of colours 0,1,2, fixing colour 3",
+  "same_partition_modulo_global_colours": true,
+  "source_label_statistics": {
+    "lowbig42": {
+      "class_size_histogram": {
+        "1": 1
+      },
+      "classes": 1,
+      "files": 1
+    },
+    "seed_chung_xor": {
+      "class_size_histogram": {
+        "1": 1
+      },
+      "classes": 1,
+      "files": 1
+    },
+    "twisted_seed": {
+      "class_size_histogram": {
+        "1": 1
+      },
+      "classes": 1,
+      "files": 1
+    },
+    "twisted_walk": {
+      "class_size_histogram": {
+        "1": 97,
+        "2": 22,
+        "3": 3
+      },
+      "classes": 122,
+      "files": 150
+    },
+    "walk_K4": {
+      "class_size_histogram": {
+        "1": 66,
+        "2": 9,
+        "3": 4,
+        "4": 1
+      },
+      "classes": 80,
+      "files": 100
+    },
+    "walk_K8": {
+      "class_size_histogram": {
+        "1": 8
+      },
+      "classes": 8,
+      "files": 8
+    }
+  },
+  "unlabelled_automorphism_orders": {
+    "001_seed_chung_xor.txt": 1920,
+    "110_twisted_seed.txt": 384,
+    "all_other_259_files": 1
+  },
+  "verified": true
+}

@@ -1,0 +1,54 @@
+{
+  "source_zip": "attachments/see-if-analyzing-these-02qv/K50_colorings_2026-12-01.zip",
+  "source_zip_sha256": "b611635bfb88fc55337e45ffe03450f0fda412b30beff704027542fa80b0e26d",
+  "extracted_files": 261,
+  "distinct_strings": 261,
+  "zip_entries_match_extracted_bytes": true,
+  "triangle_free_rechecked": 261,
+  "ordered_input_sha256": "fee0c477ae96d3bf99cda874354e3694ac18a358b52c20c962cf4dc2105b7a8f",
+  "certified_k51_old_edge_hamming_distance_at_least": 3,
+  "results": {
+    "extension-results": {
+      "solver_UNSAT": 261,
+      "drat_trim_VALID": 261,
+      "proof_bytes": 1004864,
+      "proof_set_sha256": "8970dbe45d5a3d6f3057a9ea7f01ff664ababfefae7a090691997dd006dc13e1",
+      "variables": [
+        200
+      ],
+      "clauses": [
+        1575
+      ],
+      "independent_RUP_checker": {
+        "files": 261,
+        "valid": 261,
+        "additions": 61598,
+        "deletions": 11684
+      }
+    },
+    "distance1-results": {
+      "solver_UNSAT": 261,
+      "drat_trim_VALID": 261,
+      "proof_bytes": 422673167,
+      "proof_set_sha256": "179a66523570a786716b1e277edb305d6364acee04f86fb7c1162bf2deeaf3cd",
+      "variables": [
+        8774
+      ],
+      "clauses": [
+        103246
+      ]
+    },
+    "distance2-results": {
+      "solver_UNSAT": 261,
+      "drat_trim_VALID": 261,
+      "proof_bytes": 1841340141,
+      "proof_set_sha256": "1745dee5837a8535cabc3071bdccb2052726a6724b71a2872a2cc56a987bf443",
+      "variables": [
+        12446
+      ],
+      "clauses": [
+        110588
+      ]
+    }
+  }
+}

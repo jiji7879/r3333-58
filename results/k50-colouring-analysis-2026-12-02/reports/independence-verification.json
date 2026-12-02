@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "method": "direct pair checks + self-contained alpha<=16 theorem; no SAT reliance",
+  "input_files": 261,
+  "distinct_input_strings": 261,
+  "colour_graphs": 1044,
+  "verified_independent_16_witnesses": 1044,
+  "verified_alpha_equals_16": 1044,
+  "verified_induced_good_K16_3colourings": 1044,
+  "induced_K16_vertex_degree_signatures_in_colour_order": {
+    "(0, 5, 5, 5)": 4176,
+    "(5, 0, 5, 5)": 4176,
+    "(5, 5, 0, 5)": 4176,
+    "(5, 5, 5, 0)": 4176
+  },
+  "induced_K16_edge_count_signatures_in_colour_order": {
+    "(0, 40, 40, 40)": 261,
+    "(40, 0, 40, 40)": 261,
+    "(40, 40, 0, 40)": 261,
+    "(40, 40, 40, 0)": 261
+  },
+  "input_collection_sha256": "a39a6b3761f739e5d6b5f20a8c1c72ff8ca9c5aab03a48e5aa980b5ec6f0977e",
+  "census_sha256": "44ed42ed20a371edba5910608964e19c0bdb7c39a85bf5bbc4f12fdf1f654086",
+  "summary_sha256": "a05dca4766bade700633d896674c41e5c8efb85425ee43e6ed2f08cece3eee42",
+  "ordered_witness_certificate_list_sha256": "aa5bc36301bbac4a4f4cf8a40b55422058825fc8e5e59487c460a09340ea15d0"
+}
