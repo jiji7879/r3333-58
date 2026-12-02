@@ -1,5 +1,7 @@
 import K58.Arm
 import K58.Attachment
+import K58.MatchingSpokes
+import K58.S42Bridge
 import K58.LemmaD
 import K58.OutsideFamily
 import K58.OutsideFamilyFifteen
@@ -635,3 +637,9 @@ import K58.WallDelimitation
 #print axioms K58.squareG_triangleFree
 #print axioms K58.squareG_degrees
 #print axioms K58.squareG_has_no_critical_degree
+
+-- T0/S42 local five-spoke implication and the general matching-spoke count.
+#print axioms K58.S42.fiveSpokes
+#print axioms K58.S42.good_of_triangleFree
+#print axioms K58.S42.fiveSpokes_of_triangleFree
+#print axioms K58.three_zero_spokes

@@ -12,6 +12,19 @@ Builds in ~15 s.  Every theorem depends only on subsets of
 `native_decide` and no new axiom. `K58/Check.lean` prints the registered
 declarations.
 
+## T0/S42 local spokes, 2026-12-02
+
+`S42FiveSpokes` proves the supplied local finite implication
+`K58.S42.fiveSpokes`, and `S42Bridge` restates it for the project's
+`EdgeCol (Fin 58) 4` and `TriangleFree` definitions. `MatchingSpokes` proves
+`K58.three_zero_spokes`: on a nonred colour-$s$ edge $vh$ with a 14-vertex
+$s$-link at $v$, at least three of the other thirteen link vertices are red
+neighbours of $h$. These are local milestones only. Deriving the actual T0
+`Inputs`, the two centre-to-51 spokes, and the final K14 common-neighbour
+exclusion remains open; no parent or ledger status changes. The original
+projection, LRAT proof, deletion controls and independent verifier are in
+[the S42 package](../results/k58-t0-s42-five-spokes-2026-12-02/README.md).
+
 ## Structural neighbourhood bounds, 2026-12-01
 
 `LemmaD` proves, for partners at $x$ in $k$ distinct non-$c$ colours,

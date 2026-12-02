@@ -14,6 +14,7 @@ OverlapAggregate
 LemmaDSingleSender
 TheoremC
 Mixture
+MatchingSpokes
 Corollaries
 Arm
 Templates
@@ -110,4 +111,6 @@ TicketPremises
 GapFamilies
 TicketBudget
 WallDelimitation
+S42FiveSpokes
+S42Bridge
 Check
