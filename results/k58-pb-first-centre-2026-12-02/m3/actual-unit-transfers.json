@@ -1,0 +1,18 @@
+{
+  "base_clauses": 445646,
+  "base_vars": 158445,
+  "distinct_targets": 24,
+  "negative_control_rejects": true,
+  "reduced_cases_sha256": "fa11c7361f0e955b5f9973a275643fd8af8303ea587446650fb97495ed771327",
+  "schema": "pb58-actual-attached-unit-transfer-replay/v1",
+  "scope": "actual attached base-case physical unit transfer; counter/witness auxiliaries re-extend; no solver or UNSAT claim",
+  "seconds": 27.074644407257438,
+  "solver_calls": 0,
+  "source_to_target_unit_maps": 144,
+  "sources_per_target": [
+    6
+  ],
+  "status": "PASS_ALL_144_ACTUAL_BUILD_MAPS",
+  "unit_literals_compared": 42480,
+  "unit_literals_per_case": 295
+}

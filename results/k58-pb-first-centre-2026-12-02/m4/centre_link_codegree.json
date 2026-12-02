@@ -1,0 +1,16 @@
+{
+  "bound": 11,
+  "cases_checked": 144,
+  "counters_per_case": 14,
+  "literals_per_counter": 14,
+  "representative_aux_vars": 462,
+  "representative_case": [
+    "U",
+    0,
+    0
+  ],
+  "representative_clauses": 812,
+  "schema": "pb58-centre1-codegree12-compact-v1",
+  "solver_called": false,
+  "theorem": "BalancedGlobal.lean:nonred_edge_red_codegree_le_twelve"
+}

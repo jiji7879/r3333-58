@@ -1,0 +1,11 @@
+{
+  "case_count": 144,
+  "schema": "k58-pb58-root-support-pin-audit-v1",
+  "solver_used": false,
+  "stats": {
+    "pins": 62496,
+    "records": 67392,
+    "touched": 19008
+  },
+  "unit_examples": []
+}

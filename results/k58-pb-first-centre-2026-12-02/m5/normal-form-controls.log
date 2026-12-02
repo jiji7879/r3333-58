@@ -1,0 +1,151 @@
+{
+  "automorphism_orders": {
+    "T": 2,
+    "U": 10
+  },
+  "balanced_nonred_codegree_le12_split": {
+    "condition": "m4 BalancedGlobal.lean: centres 1/2 nonred, red codegree<=12, host0 adds one",
+    "impossible_negative_control": "q=(4,4,4) has outer sum12 and is not a live representative",
+    "mixed_shape_kept": 146,
+    "normal_form_branches_over_144": 266112,
+    "normal_form_branches_per_parent": 1848,
+    "old_180_parameter_branches_per_parent": 27720,
+    "physical_support_only_branches_per_parent": 462,
+    "same_shape_kept": 170
+  },
+  "compact_clauses_passed_after_every_transfer": true,
+  "inverse_old_placement_reconstructed_for_all_180": true,
+  "new_template_parameters": 12,
+  "normal_form_keys": [
+    [
+      "T",
+      0,
+      0
+    ],
+    [
+      "T",
+      0,
+      1
+    ],
+    [
+      "T",
+      0,
+      2
+    ],
+    [
+      "T",
+      0,
+      4
+    ],
+    [
+      "T",
+      0,
+      5
+    ],
+    [
+      "T",
+      0,
+      6
+    ],
+    [
+      "T",
+      0,
+      7
+    ],
+    [
+      "T",
+      0,
+      9
+    ],
+    [
+      "T",
+      0,
+      12
+    ],
+    [
+      "U",
+      0,
+      0
+    ],
+    [
+      "U",
+      0,
+      1
+    ],
+    [
+      "U",
+      0,
+      2
+    ]
+  ],
+  "normal_form_multiplier_distribution": {
+    "('T', 0, 0)": 12,
+    "('T', 0, 1)": 12,
+    "('T', 0, 12)": 6,
+    "('T', 0, 2)": 12,
+    "('T', 0, 4)": 12,
+    "('T', 0, 5)": 6,
+    "('T', 0, 6)": 6,
+    "('T', 0, 7)": 12,
+    "('T', 0, 9)": 12,
+    "('U', 0, 0)": 30,
+    "('U', 0, 1)": 30,
+    "('U', 0, 2)": 30
+  },
+  "normal_margin_multiplicities": {
+    "(4, 5, 5)": 4,
+    "(5, 4, 5)": 4,
+    "(5, 5, 4)": 4
+  },
+  "old_parameter_keys_transferred": 180,
+  "old_template_parameters": 180,
+  "outer13_exclusion_conditional_on_balanced_nonred_codegree14": true,
+  "outer13_only_counts_superseded_by_codegree12": true,
+  "overlap_branch_totals": {
+    "False": {
+      "over_144_parents_min_max": [
+        276480,
+        276480
+      ],
+      "per_parent_by_fixed_parent_shape": {
+        "(4, 5, 5)": 1920,
+        "(5, 4, 5)": 1920,
+        "(5, 5, 4)": 1920
+      }
+    },
+    "True": {
+      "over_144_parents_min_max": [
+        273600,
+        273600
+      ],
+      "per_parent_by_fixed_parent_shape": {
+        "(4, 5, 5)": 1900,
+        "(5, 4, 5)": 1900,
+        "(5, 5, 4)": 1900
+      }
+    }
+  },
+  "physical_support_and_all_edge_colours_preserved": true,
+  "root_orbit_representatives": {
+    "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      12
+    ],
+    "U": [
+      0,
+      1,
+      2
+    ]
+  },
+  "solver_called": false,
+  "status": "PASS",
+  "template_parameter_reduction_factor": 15,
+  "wall_seconds": 2.169
+}

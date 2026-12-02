@@ -1,0 +1,17 @@
+PASS both receipts agree except explicit output-path metadata
+PASS base/final prefix and whole-file SHA256: 351688a01783eb698db25597f5220e344a684f995f3cf977fb28657408822229 3b3cb19af76a42a3cb608a43f5d5f352dfe797fea71486fe43259a4fb1ea93a1
+PASS DIMACS header: p cnf 164288 3981451; all 3981451 clauses parsed
+PASS deltas: 11 new vars and 35 new clauses
+PASS first two added unit lines: [158446, 0] [158774, 0]
+PASS raw CNF bytes: 116110118
+PASS q banks 170/146, q12 rejected by default and retained only raw
+PASS 180->12 transfers and totals 27720/1848/462, normalized total 266112
+NO SOLVER CALLED; BUILT_NOT_SOLVED
+validation user=15.31 sys=0.39 elapsed=15.75 maxrss_kb=996796
+'K58.degree_sum_57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.attached_exact_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.nonred_edge_red_codegree_le_twelve_attached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_codegree_fourteen_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_codegree_fourteen_of_attached_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean user=2.27 sys=1.10 elapsed=3.14 maxrss_kb=6732584
+3b3cb19af76a42a3cb608a43f5d5f352dfe797fea71486fe43259a4fb1ea93a1  fresh.rebuilt.cnf

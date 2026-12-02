@@ -1,0 +1,18 @@
+{
+  "status": "PASS_INDEPENDENT_EXPLICIT_VALUATIONS_NOT_SOLVER_VERDICTS",
+  "identity_case_embeddings": 22,
+  "automorphic_models_normalized": 22,
+  "coverage": "22 CNF cases covering every palette and every root representative for each kind; one automorphism per case (not all 72 CNFs)",
+  "original_clauses_per_witness": 589295,
+  "m2_clauses_per_witness": 541397,
+  "variables_each": 972,
+  "base_ordered_identity_clauses": 445646,
+  "negative_controls": [
+    "wrong host arms rejected",
+    "off-orbit old aux rejected new and normalized"
+  ],
+  "candidate_sha256": "882c56fb489b6e11d5dc528c847677708d927c179b56cc2db4af683706a0efbb",
+  "process_cpu_seconds": 15.828058,
+  "solver_runs": 0,
+  "scope": "Witness/base identity controls only; no full K58 solve or timing comparison"
+}

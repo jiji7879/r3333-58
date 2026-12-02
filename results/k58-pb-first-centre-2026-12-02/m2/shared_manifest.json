@@ -1,0 +1,73 @@
+{
+  "attached_comparison": {
+    "clause_reduction_percent": 64.55421890101411,
+    "clause_saving": 2570172,
+    "clauses": 3981416,
+    "variable_saving": 1974,
+    "variables": 164277
+  },
+  "base": {
+    "clauses": 445646,
+    "ordered_identity_to_attached_nwit0": true,
+    "sha256": "d67c7f23cc081ddfb6e1eb8f2d1f4a118a7d05058c37b27e9ee5b37d6edcfee1",
+    "variables": 158445
+  },
+  "base_check_seconds": 0.3157695787958801,
+  "branch_union_receipt_sha256": "e85e479bc9c2f8fc04279836d88e5435e8926baf49b65a85076e422815326b31",
+  "control_receipt_sha256": "b95d0cd15fe9a0e948038c81b31a111b9f96aa51e9a01eb142181df80ce82540",
+  "generator_sha256": "87e9a6d0400009780654388ded4f92d8c4928331769f1e56aea1022580579898",
+  "independent_m6_acceptance": {
+    "forward": 180,
+    "process_cpu_seconds": 11.331863,
+    "receipt": "../m6/receipts/shared-acceptance.json",
+    "reverse": 12,
+    "status": "PASS_INDEPENDENT_SHARED_ROLE_CONTROLS_NOT_SOLVER_EVIDENCE"
+  },
+  "pilot_status": {
+    "candidate_hash_unchanged_after_solver": true,
+    "conflicts": 6100881,
+    "decisions": 30135040,
+    "deleted_unverified_proof_bytes": 1597839810,
+    "m2_approved": true,
+    "max_observed_process_rss_bytes": 384561152,
+    "propagations": 4026829645,
+    "raw_drat_retained": false,
+    "receipt": "../m7/pilot-shared-U-U0-root1/receipt.json",
+    "restarts": 206764,
+    "scope": "ONE_GUARDED_RUN_COMPLETED_AT_600_SECONDS; NO_M2_RETRY",
+    "sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+    "solver_process_cpu_seconds": 599.466834,
+    "status": "OPEN_NOT_A_REFUTATION_NO_MEASURED_SOLVER_SPEEDUP",
+    "target": "../m7/candidate-shared-U-U0-root1.cnf",
+    "wall_seconds": 600.421507097315
+  },
+  "proof_sha256": "19da4ac2515b625f28d8e76408f88a3826a1a6fdf4afb988ba5b94256c8f9b6f",
+  "reference": {
+    "bytes": 30354899,
+    "clauses": 1411244,
+    "sha256": "f8242345018ddc1786c90a1da13514055c6637d49593221be0288540631114db",
+    "variables": 162303
+  },
+  "reference_case": {
+    "case": [
+      "U",
+      0,
+      0
+    ],
+    "nwit": 6,
+    "rootkind": "U"
+  },
+  "result_sha256": "48634699c773fbbc997ae3b3bf3db674cb9b962940a9a8417ec69d7975f82b95",
+  "scope": "GENERATION_AND_SEMANTIC_ENCODING_ONLY_NOT_A_SOLVER_VERDICT",
+  "solver_runs": 0,
+  "source_attachments_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "witness_each": {
+    "clauses": 160933,
+    "count": 6,
+    "variables": 643
+  }
+}

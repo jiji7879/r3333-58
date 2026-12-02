@@ -1,0 +1,16 @@
+{
+  "approval_receipts": {
+    "cross_generator": "shared-fresh-identity.json",
+    "m2": ".ultramath/smx5txy4h/m3 direction d3 finding f55 (member m2)",
+    "m6": ".ultramath/smx5txy4h/m6/receipts/shared-acceptance.json and shared-fresh-identity.json; direction d2 finding f56",
+    "target": "target-shared-U-U0-root1.json"
+  },
+  "board_agreement_recorded": true,
+  "candidate_description": "Fresh U/U0/root1 six-witness shared-role encoding; exact same attached physical base/pins/caps; no m4 extra constraints; not one of the eight old sample identities",
+  "candidate_sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "independent_controls_checked": true,
+  "new_artifact_not_old_sample": true,
+  "pending_gates": [],
+  "schema": "k58-pb58-pilot-approval/v1",
+  "semantic_reconstruction_checked": true
+}

@@ -1,0 +1,23 @@
+{
+  "all": {
+    "aux_vars": 28074,
+    "clauses": 56424,
+    "lo_hi_records": 210,
+    "records": 468,
+    "solver_called": false
+  },
+  "cap-only": {
+    "aux_vars": 12030,
+    "clauses": 25176,
+    "lo_hi_records": 0,
+    "records": 258,
+    "solver_called": false
+  },
+  "endpoint": {
+    "aux_vars": 16044,
+    "clauses": 31248,
+    "lo_hi_records": 210,
+    "records": 210,
+    "solver_called": false
+  }
+}

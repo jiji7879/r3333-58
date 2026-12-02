@@ -1,0 +1,30 @@
+{
+  "elapsed_seconds": 43.171558452770114,
+  "forward_source_models": 180,
+  "new_witness": {
+    "clauses": 160933,
+    "vars": 643
+  },
+  "normalized_targets_covered": 12,
+  "old_witness": {
+    "clauses": 589295,
+    "vars": 972
+  },
+  "reverse_models": 12,
+  "wrong_arm_aux_rejected_both": [
+    1,
+    2
+  ],
+  "wrong_nonred_colour": {
+    "edge": [
+      16,
+      17
+    ],
+    "from_to": [
+      3,
+      1
+    ],
+    "zero_old_semantic_embeddings": true
+  },
+  "wrong_root_slot_rejected": true
+}

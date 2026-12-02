@@ -1,0 +1,374 @@
+{
+  "actual_case_orbit_counts_by_rootkind_and_centre_kind": {
+    "T/T": 9,
+    "T/U": 3,
+    "U/T": 9,
+    "U/U": 3
+  },
+  "all_15_witnesses_counterfactual_not_the_attached_formula": {
+    "T/T": {
+      "count": 9,
+      "representatives": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "sizes": [
+        12,
+        12,
+        12,
+        12,
+        6,
+        6,
+        12,
+        12,
+        6
+      ]
+    },
+    "T/U": {
+      "count": 3,
+      "representatives": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "sizes": [
+        30,
+        30,
+        30
+      ]
+    },
+    "U/T": {
+      "count": 2,
+      "representatives": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          5
+        ]
+      ],
+      "sizes": [
+        72,
+        18
+      ]
+    },
+    "U/U": {
+      "count": 1,
+      "representatives": [
+        [
+          0,
+          0
+        ]
+      ],
+      "sizes": [
+        90
+      ]
+    }
+  },
+  "automorphism_orders": {
+    "T": {
+      "colour_preserving": 2,
+      "induced_palettes": 6,
+      "palette_augmented": 12
+    },
+    "U": {
+      "colour_preserving": 10,
+      "induced_palettes": 6,
+      "palette_augmented": 60
+    }
+  },
+  "input_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "palette_augmented_U_to_T_isomorphisms": 0,
+  "palette_position_orbits_without_global_recolouring": {
+    "T": {
+      "count": 9,
+      "representatives": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          5
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          0,
+          12
+        ]
+      ],
+      "sizes": [
+        12,
+        12,
+        12,
+        12,
+        6,
+        6,
+        12,
+        12,
+        6
+      ]
+    },
+    "U": {
+      "count": 3,
+      "representatives": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "sizes": [
+        30,
+        30,
+        30
+      ]
+    }
+  },
+  "perm_order": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "position_orbits": {
+    "T": {
+      "count": 9,
+      "orbits": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12
+        ]
+      ],
+      "sizes": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1
+      ]
+    },
+    "U": {
+      "count": 3,
+      "orbits": [
+        [
+          0,
+          3,
+          5,
+          7,
+          14
+        ],
+        [
+          1,
+          6,
+          9,
+          10,
+          11
+        ],
+        [
+          2,
+          4,
+          8,
+          12,
+          13
+        ]
+      ],
+      "sizes": [
+        5,
+        5,
+        5
+      ]
+    }
+  },
+  "reduced_case_manifest": {
+    "cases": 24,
+    "path": "reduced_cases.json",
+    "sha256": "fa11c7361f0e955b5f9973a275643fd8af8303ea587446650fb97495ed771327"
+  },
+  "root_A_automorphism_counts_fixing_centre_and_witnesses_2_through_7": {
+    "T": 1,
+    "U": 1
+  },
+  "root_A_projection_fixing_centre_all_other_centres_witnessed": {
+    "T": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "U": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ]
+  },
+  "root_A_projection_fixing_centre_and_witnesses_2_through_7": {
+    "T": [
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "U": [
+      [
+        0,
+        1,
+        2
+      ]
+    ]
+  },
+  "transfer_receipts": {
+    "distinct_targets": 24,
+    "original_cases_per_target": 6,
+    "path": "case_transfers.json",
+    "sha256": "0eba69954d7562210961d69acc2dae5965cb469ae7e1441b495da4bb780076d7",
+    "source_cases": 144
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "m6-candidate12-full-case-v1",
+  "status": "BUILT_AND_SEMANTICALLY_ACCEPTED_NOT_SOLVED",
+  "rootkind": "U",
+  "centre_case_zero_based": [
+    "U",
+    0,
+    0
+  ],
+  "physical_centres_with_witnesses": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "sources_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "frozen_component_sha256": "313a058e2fcbae33a922e0111cd6a099d8baf69de996931ec6c5a262a5a99882",
+  "base_prefix": {
+    "vars": 158445,
+    "clauses": 445646,
+    "sha256": "d67c7f23cc081ddfb6e1eb8f2d1f4a118a7d05058c37b27e9ee5b37d6edcfee1"
+  },
+  "witness_additions": [
+    {
+      "centre": 2,
+      "added_vars": 2364,
+      "added_clauses": 232411
+    },
+    {
+      "centre": 3,
+      "added_vars": 2364,
+      "added_clauses": 232411
+    },
+    {
+      "centre": 4,
+      "added_vars": 2364,
+      "added_clauses": 232411
+    },
+    {
+      "centre": 5,
+      "added_vars": 2364,
+      "added_clauses": 232411
+    },
+    {
+      "centre": 6,
+      "added_vars": 2364,
+      "added_clauses": 232411
+    },
+    {
+      "centre": 7,
+      "added_vars": 2364,
+      "added_clauses": 232411
+    }
+  ],
+  "final_vars": 172629,
+  "final_clauses": 1840112,
+  "final_cnf_sha256": "4d3e2864e67a10e1b7649230c4edd4b4ede1c089dfbf24d9a927ec7fa8678a9e",
+  "original_attached_clause_count_for_arithmetic_comparison": 3981416,
+  "semantics_receipt": "receipts/candidate12-acceptance.json",
+  "solver_called": false,
+  "physical_base_or_pins_changed": false,
+  "process_cpu_seconds": 2.375697,
+  "wall_seconds": 2.386154
+}

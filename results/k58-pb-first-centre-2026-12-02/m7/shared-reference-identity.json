@@ -1,0 +1,10 @@
+{
+  "clauses": 1411244,
+  "exact_cnf_hash_identity": true,
+  "m2_cross_receipt": "m2-shared-reference-U-U0-root0.json",
+  "m7_receipt": "reconstruction-shared-reference-U-U0-root0.json",
+  "schema": "m7-shared-reference-cross-generator-identity/v1",
+  "sha256": "f8242345018ddc1786c90a1da13514055c6637d49593221be0288540631114db",
+  "solver_called": false,
+  "variables": 162303
+}

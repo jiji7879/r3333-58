@@ -1,0 +1,41 @@
+{
+  "derived_families": {
+    "gluing": 141834,
+    "position_at_most_one": 12915,
+    "position_coverage": 15,
+    "red_and_host": 5082,
+    "root_occupancy": 504,
+    "root_support": 504,
+    "selector_and_kind": 79
+  },
+  "full_six_witness_clauses": 1411244,
+  "m2_projected_per_witness": 160948,
+  "m2_projection_overcount_per_witness": 15,
+  "m2_root_shared_sha256": "87e9a6d0400009780654388ded4f92d8c4928331769f1e56aea1022580579898",
+  "non_glue_total": 19099,
+  "schema": "m7-shared-role-arithmetic-audit/v1",
+  "solver_called": false,
+  "standalone_witness_metadata": {
+    "aux_interval": [
+      6613,
+      7255
+    ],
+    "clause_lengths": {
+      "2": 18537,
+      "3": 134442,
+      "4": 7392,
+      "6": 168,
+      "7": 336,
+      "12": 1,
+      "16": 42,
+      "42": 6,
+      "43": 6,
+      "44": 3
+    },
+    "clauses": 160933,
+    "glue": 141834,
+    "root_occupancy": 504,
+    "root_support": 504,
+    "variables": 643
+  }
+}

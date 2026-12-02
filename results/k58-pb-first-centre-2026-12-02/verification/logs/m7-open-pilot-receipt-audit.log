@@ -1,0 +1,22 @@
+{
+  "candidate_bytes": 30354899,
+  "candidate_sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "child_cpu_seconds": 599.4668340000001,
+  "deleted_partial_raw_drat_bytes": 1597839810,
+  "max_observed_process_rss_bytes": 384561152,
+  "raw_proof_retained": false,
+  "replay_performed_by_this_script": false,
+  "resource_samples": 1200,
+  "schema": "pb58-open-pilot-receipt-replay/v1",
+  "scope": "receipt/hash/log consistency only; no SAT/UNSAT or solver-speed conclusion",
+  "solver_calls": 0,
+  "statistics": {
+    "conflicts": 6100881,
+    "decisions": 30135040,
+    "propagations": 4026829645,
+    "restarts": 206764
+  },
+  "status": "PASS_OPEN_NOT_REFUTATION",
+  "verified_unsat": false,
+  "wall_seconds": 600.421507097315
+}

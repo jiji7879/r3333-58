@@ -1,0 +1,117 @@
+{
+  "added_clauses": 548,
+  "base_clauses": 1624236,
+  "base_cnf_sha256": "669eb24851aee6833407d491ebb506c755d648b157fc7eddac6d35f0ac410c46",
+  "base_vars": 160389,
+  "child_margins": [
+    4,
+    5,
+    5
+  ],
+  "final_clauses": 1624784,
+  "final_cnf_sha256": "7e248ebc64d3b352076e170b0e76bcb0f7af32c5185b7f0e7d3fb35bbb28b15d",
+  "final_vars": 160657,
+  "impossibility_proof": "PairOverlap.lean:nonred_edge_red_codegree_le_twelve_attached: total red codegree=1+sum(q)<=12",
+  "intersection_literals": [
+    [
+      505,
+      509,
+      513,
+      517
+    ],
+    [
+      561,
+      565,
+      569,
+      573,
+      577
+    ],
+    [
+      617,
+      621,
+      625,
+      629,
+      633
+    ]
+  ],
+  "margin_literals": [
+    [
+      505,
+      509,
+      513,
+      517,
+      521,
+      525,
+      529,
+      533,
+      537,
+      541,
+      545,
+      549,
+      553,
+      557
+    ],
+    [
+      561,
+      565,
+      569,
+      573,
+      577,
+      581,
+      585,
+      589,
+      593,
+      597,
+      601,
+      605,
+      609,
+      613
+    ],
+    [
+      617,
+      621,
+      625,
+      629,
+      633,
+      637,
+      641,
+      645,
+      649,
+      653,
+      657,
+      661,
+      665,
+      669
+    ]
+  ],
+  "nwit": 2,
+  "outer13_excluded_by_balanced_codegree14": true,
+  "outer_overlap_total": 12,
+  "outer_overlap_zero_based_cells": [
+    4,
+    4,
+    4
+  ],
+  "parent_margins": [
+    4,
+    5,
+    5
+  ],
+  "parent_zero_based": [
+    "U",
+    0,
+    0
+  ],
+  "prefixcheck_sha256_before_added_clauses": "669eb24851aee6833407d491ebb506c755d648b157fc7eddac6d35f0ac410c46",
+  "rootkind": "U",
+  "schema": "pb58-one-second-level-physical-cnf-v1",
+  "solver_called": false,
+  "sources_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "status": "IMPOSSIBLE_NEGATIVE_CONTROL_SUM12_NOT_A_PILOT",
+  "superseded_by": "live production target overlap (4,4,3), sum(q)<=11",
+  "total_red_codegree_including_host0": 13
+}

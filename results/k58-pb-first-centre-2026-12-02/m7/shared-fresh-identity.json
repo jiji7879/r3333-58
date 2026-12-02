@@ -1,0 +1,11 @@
+{
+  "bytes": 30354899,
+  "clauses": 1411244,
+  "exact_cnf_hash_identity": true,
+  "m2_cross_receipt": "m2-shared-fresh-U-U0-root1.json",
+  "m7_receipt": "target-shared-U-U0-root1.json",
+  "schema": "m7-shared-fresh-cross-generator-identity/v1",
+  "sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "solver_called": false,
+  "variables": 162303
+}

@@ -1,0 +1,37 @@
+{
+  "fixed_palette": 0,
+  "normalized_branches_over_144_parents": 273600,
+  "normalized_branches_per_parent_min_max": [
+    1900,
+    1900
+  ],
+  "normalized_template_branches": 12,
+  "old_full_branches_over_144_parents": 4104000,
+  "old_template_branches": 180,
+  "partition_kind": "nondisjoint satisfiability orbit cover; not an auxiliary assignment partition",
+  "root_representatives": {
+    "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      12
+    ],
+    "U": [
+      0,
+      1,
+      2
+    ]
+  },
+  "schema": "m7-normalized-second-level-cover-audit/v1",
+  "solver_called": false,
+  "source_sha256": {
+    "m6_semantic.py": "ad08543fc05ee94388bf2b819435379c82c8ef94fa09e3bc8a5e87a47a28be6c",
+    "m8_pair_split.py": "01fb9f7e0ce72ddd5cef9374ae8d02de4ebf213c7c1351df1a8e62e40fd06dc1"
+  },
+  "support_overlap_pins": "unchanged because image(placement)=red support is invariant under template relabelling"
+}

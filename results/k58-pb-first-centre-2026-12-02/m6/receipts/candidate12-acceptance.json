@@ -1,0 +1,23 @@
+{
+  "status": "PASS_TWO_DIRECTION_EXPLICIT_VALUATIONS_NOT_SOLVER_VERDICTS",
+  "old_fixed_branches_to_new": 180,
+  "new_selected_banks_to_old": 12,
+  "normalized_targets_reached": 12,
+  "candidate_aux_vars_per_witness": 2364,
+  "candidate_clauses_per_witness": 232411,
+  "candidate_witness_only_dimacs_sha256": "a0acd6d5ed85b18340662a3f5ed052f68e736b38214d6cfcfa5ebbef2b86acfb",
+  "candidate_witness_only_dimacs_header": "p cnf 8976 232411",
+  "original_aux_vars_per_witness": 972,
+  "original_clauses_per_witness": 589295,
+  "original_U_root0_witness_only_dimacs_sha256": "1eade33699ab2c2b25cfcaacc102dacd95b3eb7809ad43ece667846684fb7dc8",
+  "predicted_six_witness_case": {
+    "base_clauses_without_witnesses": 445646,
+    "old_clauses": 3981416,
+    "new_clauses": 1840112,
+    "new_minus_old_aux_witness_vars": 8352
+  },
+  "component_sha256": "313a058e2fcbae33a922e0111cd6a099d8baf69de996931ec6c5a262a5a99882",
+  "process_cpu_seconds": 19.138396,
+  "solver_runs": 0,
+  "case_scope": "Local witness formula only; no K58 case solved or timed."
+}

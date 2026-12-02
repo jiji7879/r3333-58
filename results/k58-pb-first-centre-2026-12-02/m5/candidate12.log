@@ -1,0 +1,17 @@
+{
+  "aux_vars_per_witness": 2364,
+  "branches": 12,
+  "clauses_per_witness": 232411,
+  "compact_component_sha256": "313a058e2fcbae33a922e0111cd6a099d8baf69de996931ec6c5a262a5a99882",
+  "full_case_clause_reduction_percent": 53.782473,
+  "full_case_reference": "m6 receipts/full-case-U-U0-root0.json: 172629 vars, 1840112 clauses, SHA 4d3e2864...; BUILT_NOT_SOLVED",
+  "new_full_case_clauses": 1840112,
+  "old_full_case_clauses": 3981416,
+  "old_witness_aux_vars": 972,
+  "old_witness_clauses": 589295,
+  "semantic_acceptance": "independently reconstructed in both directions by m6 candidate12_acceptance.py",
+  "solver_called": false,
+  "status": "PASS_ACCEPTED_COMPONENT_IDENTITY_NOT_A_SOLVER_RUN",
+  "wall_seconds": 0.183,
+  "witness_only_dimacs_sha256": "a0acd6d5ed85b18340662a3f5ed052f68e736b38214d6cfcfa5ebbef2b86acfb"
+}

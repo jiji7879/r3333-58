@@ -268,6 +268,21 @@ package](results/k58-row-update7-audit-2026-12-02/README.md). Large proofs are
 outside Git, and the package does not advance the 101,594/11,585 or 66,750
 counts or the Ramsey bound.
 
+**Perfect-balance first-centre encoding, 2026-12-02:** the
+[fully replayed evidence package](results/k58-pb-first-centre-2026-12-02/README.md)
+gives an exact **144-to-24** model-equivalent case quotient and a shared-role
+witness encoding preserving the physical projection of all six K15 witnesses.
+The latter reduces 164,277 variables / 3,981,416 clauses to 162,303 /
+1,411,244 (**64.5542% fewer clauses**) while retaining the unchanged
+445,646-clause base. All 144 actual transfers, both 30 MB CNF identities,
+180-forward/12-reverse valuations and 1,092 gluing requirements were replayed.
+One fresh guarded CaDiCaL pilot was **OPEN at 600 s** and its incomplete
+1,597,839,810-byte DRAT was deleted; no closure, solver speedup or retained
+proof follows. Exact Lean codegree bounds give $\sum q\le11$ for the
+centre-1/centre-2 overlaps, and the separately rebuilt fresh second-level
+branch has **164,288 variables / 3,981,451 clauses (+11/+35)**, also unsolved.
+The frozen 101,594/11,585 status, the wall, and the Ramsey bound are unchanged.
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

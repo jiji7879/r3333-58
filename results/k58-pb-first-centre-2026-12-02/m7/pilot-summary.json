@@ -1,0 +1,72 @@
+{
+  "approval": {
+    "cross_generator": "shared-fresh-identity.json",
+    "m2": ".ultramath/smx5txy4h/m3 direction d3 finding f55 (member m2)",
+    "m6": ".ultramath/smx5txy4h/m6/receipts/shared-acceptance.json and shared-fresh-identity.json; direction d2 finding f56",
+    "target": "target-shared-U-U0-root1.json"
+  },
+  "candidate": {
+    "bytes": 30354899,
+    "path": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5txy4h/m7/candidate-shared-U-U0-root1.cnf",
+    "sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373"
+  },
+  "candidate_sha256_after_solver": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "deleted_partial_or_unverified_proof_bytes": 1597839810,
+  "disposition": "NO_REFUTATION; partial proof deleted",
+  "limits": {
+    "checker_seconds": 600,
+    "conflicts": 0,
+    "max_process_memory_bytes": 10737418240,
+    "max_proof_bytes": 4294967296,
+    "min_available_memory_bytes": 2147483648,
+    "min_free_disk_bytes": 2147483648,
+    "solver_seconds": 600
+  },
+  "mode": "PRODUCTION",
+  "raw_proof_retained": false,
+  "resource_sample_count": 1200,
+  "result_scope": "ONE fresh U/U0/root1 shared-role CNF; OPEN only, no case closure, no speedup/refutation/wall/Ramsey conclusion",
+  "schema": "k58-pb58-guarded-drat-pilot/v1",
+  "solver": {
+    "abort_reason": null,
+    "child_cpu_seconds": 599.4668340000001,
+    "command": [
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/cadical-2.1.2",
+      "--seed=0",
+      "--binary=true",
+      "--lrat=false",
+      "--checkproof=3",
+      "-t",
+      "600",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5txy4h/m7/candidate-shared-U-U0-root1.cnf",
+      "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5txy4h/m7/pilot-shared-U-U0-root1/raw.drat"
+    ],
+    "max_observed_process_rss_bytes": 384561152,
+    "max_observed_proof_bytes": 1597771776,
+    "min_observed_filesystem_free_bytes": 39568523264,
+    "min_observed_mem_available_bytes": 10241413120,
+    "returncode": 0,
+    "statistics": {
+      "conflicts": 6100881,
+      "decisions": 30135040,
+      "propagations": 4026829645,
+      "restarts": 206764
+    },
+    "status": "OPEN",
+    "status_lines": [],
+    "status_marker_consistent": true,
+    "wall_seconds": 600.421507097315
+  },
+  "strict_replay_present": false,
+  "toolchain": {
+    "cadical": {
+      "path": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/cadical-2.1.2",
+      "sha256": "a4a6dc61458f4fbb86cd4084e0249b0e93aae239816d58c3fb707a0a0bc7e48b"
+    },
+    "drat_trim": {
+      "path": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+      "sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce"
+    }
+  },
+  "verified_unsat": false
+}

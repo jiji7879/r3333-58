@@ -1,0 +1,40 @@
+{
+  "all_passed": true,
+  "cadical_sha256": "a4a6dc61458f4fbb86cd4084e0249b0e93aae239816d58c3fb707a0a0bc7e48b",
+  "check_count": 7,
+  "checks": [
+    {
+      "name": "UNSAT full raw DRAT strict replay",
+      "passed": true
+    },
+    {
+      "name": "SAT is not UNSAT and proof is removed",
+      "passed": true
+    },
+    {
+      "name": "conflict-capped OPEN is not UNSAT and partial proof is removed",
+      "passed": true
+    },
+    {
+      "name": "proof file cap cannot yield a refutation",
+      "passed": true
+    },
+    {
+      "name": "wrong target SHA rejected before output/solve",
+      "passed": true
+    },
+    {
+      "name": "mid-command truncated proof rejected by strict predicate",
+      "passed": true
+    },
+    {
+      "name": "production without approval is rejected",
+      "passed": true
+    }
+  ],
+  "drat_trim_sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce",
+  "proof_pilot_sha256": "16324b0894eb1ba95adfab81d1105a7ed58979c8002c183a5a670a91e455ac6d",
+  "schema": "k58-pb58-proof-pilot-selftest/v1",
+  "scope": "synthetic tiny CNF controls only; no K58 generation or solve",
+  "wall_seconds": 0.3859729031100869
+}

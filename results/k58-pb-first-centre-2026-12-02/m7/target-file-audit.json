@@ -1,0 +1,13 @@
+{
+  "bytes": 50903277,
+  "clause_lines": 1840112,
+  "header": "p cnf 172629 1840112",
+  "malformed_clause_lines": [],
+  "max_variable_seen": 172629,
+  "min_variable_seen": 1,
+  "parse_wall_seconds": 3.01260341797024,
+  "path": "candidate-U-U0-root1.cnf",
+  "schema": "m7-candidate-raw-file-audit/v1",
+  "sha256": "d15e131862ef015d13bab6b5add9115cc0fc999ebae7db212b03d94398a649c5",
+  "solver_called": false
+}

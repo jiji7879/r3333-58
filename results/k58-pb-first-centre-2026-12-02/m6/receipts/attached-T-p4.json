@@ -1,0 +1,30 @@
+{
+  "kind": "T",
+  "palette": 4,
+  "root_position": 0,
+  "centre": 2,
+  "candidate_sha256": "ff9f71f8e1d25e740cc27366f2a43e6330f2dc014d8a7ac2dd7812cb11bb3bff",
+  "variables_through_witness": 7584,
+  "new_variables": 972,
+  "clauses": 589295,
+  "expected_clauses": 589295,
+  "placement": [
+    0,
+    44,
+    16,
+    17,
+    30,
+    31,
+    32,
+    18,
+    45,
+    33,
+    46,
+    19,
+    47,
+    20,
+    34
+  ],
+  "bad_clauses": [],
+  "status": "EXPLICIT_SATISFYING_VALUATION_NOT_SOLVER_EVIDENCE"
+}

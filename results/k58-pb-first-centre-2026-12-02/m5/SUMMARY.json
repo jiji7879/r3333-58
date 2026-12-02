@@ -1,0 +1,62 @@
+{
+  "schema": "k58-pb58-m5-summary-v1",
+  "member": "m5",
+  "solver_runs_by_m5": 0,
+  "case_closure_or_ramsey_bound_change": false,
+  "artifact_audit": {
+    "support_masks_and_all_115200_words_exactly_regenerated": true,
+    "wall_seconds": 7.071,
+    "maxrss_kib": 199268,
+    "key_delimiting_result": "Every root raw-colour-0 support is in masks; every raw-colour-1 and raw-colour-2 root support is outside. Cross words are colours of ordered template supports, not host assignments. Neither artifact is a drop-in exact replacement for all three attached cells.",
+    "receipt": "artifact-audit-receipt.json"
+  },
+  "attached_per_witness_baseline": {"aux_vars": 972, "clauses": 589295},
+  "fixed_branch_bank": {
+    "aux_vars": 196,
+    "clauses": 19362,
+    "gluing_clauses": 17472,
+    "positive_explicit_valuations": 180,
+    "counts_and_projection_independently_accepted_by_m6_and_m7": true,
+    "receipt": "controls-receipt.json"
+  },
+  "normal_form_cover": {
+    "old_auxiliary_keys": 180,
+    "normal_keys": 12,
+    "identity_palette": true,
+    "root_representatives": {"U": [0, 1, 2], "T": [0, 1, 2, 4, 5, 6, 7, 9, 12]},
+    "same_hosts_red_support_and_all_physical_edges": true,
+    "inverse_reconstruction_all_180": true,
+    "physical_key_sets_pairwise_disjoint": true,
+    "not_disjoint_as_a_bijection_of_old_aux_assignments": true,
+    "raw_key_q_branches_per_parent": 1920,
+    "codegree14_only_branches_per_parent_superseded": 1900,
+    "codegree12_key_q_branches_per_parent": 1848,
+    "codegree12_key_q_branches_over_144": 266112,
+    "physical_support_only_codegree12_branches_per_parent": 462,
+    "receipt": "normal-form-receipt.json"
+  },
+  "unbranched_12_bank_fallback": {
+    "aux_vars_per_witness": 2364,
+    "clauses_per_witness": 232411,
+    "witness_dimacs_sha256": "a0acd6d5ed85b18340662a3f5ed052f68e736b38214d6cfcfa5ebbef2b86acfb",
+    "two_direction_explicit_valuations_independently_accepted_by_m6": true,
+    "all_six_witnesses_at_centres_2_through_7": true,
+    "base_clauses_unchanged": 445646,
+    "final_vars": 172629,
+    "final_clauses": 1840112,
+    "old_final_clauses": 3981416,
+    "clause_reduction_percent": 53.782473,
+    "fresh_fallback_case": ["U", ["U", 0, 1]],
+    "fresh_fallback_sha256": "d15e131862ef015d13bab6b5add9115cc0fc999ebae7db212b03d94398a649c5",
+    "fresh_fallback_status": "BUILT_NOT_SOLVED; held while m2's shared-role candidate undergoes independent acceptance",
+    "receipt": "candidate12-receipt.json"
+  },
+  "independent_external_receipts": [
+    ".ultramath/smx5txy4h/m6/receipts/bank-acceptance12.json",
+    ".ultramath/smx5txy4h/m6/receipts/candidate12-acceptance.json",
+    ".ultramath/smx5txy4h/m7/normalized_cover_audit.json",
+    ".ultramath/smx5txy4h/m8/normalization_receipt.json"
+  ],
+  "runtime_or_conflict_speedup_measured": false,
+  "wall_status": "All original live K58 (15,14,14,14) near-copy wall cases remain open unless independently evidenced by another member's later pilot. Static encoding reduction is not SAT/UNSAT proof evidence."
+}

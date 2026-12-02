@@ -1,0 +1,13 @@
+{
+  "bytes": 30354899,
+  "clause_lines": 1411244,
+  "header": "p cnf 162303 1411244",
+  "malformed_clause_lines": [],
+  "max_variable_seen": 162303,
+  "min_variable_seen": 1,
+  "parse_wall_seconds": 1.8514808011241257,
+  "path": "candidate-shared-U-U0-root1.cnf",
+  "schema": "m7-shared-target-raw-file-audit/v1",
+  "sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "solver_called": false
+}

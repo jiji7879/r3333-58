@@ -1,0 +1,14 @@
+{
+  "aux_vars": 33,
+  "both_directions": "every listed model obeys the bound; all 16384 physical assignments exhausted",
+  "clauses": 58,
+  "excluded_assignments": 106,
+  "expected_projected_models": 16278,
+  "hi": 11,
+  "inputs": 14,
+  "process_cpu_seconds": 4.997693093,
+  "projected_models": 16278,
+  "schema": "pb58-counter14-projection-control-v1",
+  "scope": "tiny counter only; no K58 case CNF and no production verdict",
+  "wall_seconds": 4.998546838760376
+}

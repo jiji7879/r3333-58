@@ -1,0 +1,94 @@
+sha256 983924195ff4e0e9621955ab032f8987f6e6c0c3cd06ce257639fd50e2a0bd63
+{
+  "status": "PASS_SEMANTIC_AND_EXPLICIT_VALUATIONS_NOT_SOLVER_VERDICTS",
+  "fixed_original_branches_explicitly_accepted": 180,
+  "palette_reduced_images_explicitly_accepted": 180,
+  "exact_palette_reduced_cover": [
+    [
+      "T",
+      0
+    ],
+    [
+      "T",
+      1
+    ],
+    [
+      "T",
+      2
+    ],
+    [
+      "T",
+      4
+    ],
+    [
+      "T",
+      5
+    ],
+    [
+      "T",
+      6
+    ],
+    [
+      "T",
+      7
+    ],
+    [
+      "T",
+      9
+    ],
+    [
+      "T",
+      12
+    ],
+    [
+      "U",
+      0
+    ],
+    [
+      "U",
+      1
+    ],
+    [
+      "U",
+      2
+    ]
+  ],
+  "target_branch_count": 12,
+  "root_orbit_representatives": {
+    "U": [
+      0,
+      1,
+      2
+    ],
+    "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      12
+    ]
+  },
+  "source_statement": "The original 2*6*15 fixed branches project onto exactly 12 fixed-palette/root-orbit-representative banks. Palette q realizes T[q_i,q_j]=p[T_i,j]; a colour-preserving h then sends q[r] to its orbit representative. New placement N[h(q(i))]=old(i), without changing any physical edge colour.",
+  "second_implementation_clause_for_clause_matches": 12,
+  "original_attached_kind_palette_valuations": 12,
+  "original_attached_vars_per_witness": 972,
+  "original_attached_clauses_per_witness": 589295,
+  "compact_vars_per_branch": 196,
+  "compact_clauses_per_branch": 19362,
+  "independent_arithmetic": {
+    "mapped_to_red": 196,
+    "red_to_mapped": 42,
+    "host_at_most_one": 364,
+    "position_at_least_one": 14,
+    "position_at_most_one": 1274,
+    "nonroot_gluing": 17472,
+    "total": 19362
+  },
+  "process_cpu_seconds": 10.010458,
+  "solver_runs": 0,
+  "case_scope": "Local semantic witness controls only; no K58 case solved."
+}

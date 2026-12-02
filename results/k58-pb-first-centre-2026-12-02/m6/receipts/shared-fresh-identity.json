@@ -1,0 +1,22 @@
+{
+  "status": "PASS_BYTE_IDENTITY_NOT_SOLVED",
+  "rootkind": "U",
+  "centre_case_zero_based": [
+    "U",
+    0,
+    1
+  ],
+  "case_is_one_of_eight_old_samples": false,
+  "base_prefix_ordered_identical": true,
+  "base_vars": 158445,
+  "base_clauses": 445646,
+  "final_vars": 162303,
+  "final_clauses": 1411244,
+  "generated_cnf_sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "m7_target_sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "m7_target_bytes": 30354899,
+  "byte_compared_clauses": 1411244,
+  "candidate_generator_sha256": "87e9a6d0400009780654388ded4f92d8c4928331769f1e56aea1022580579898",
+  "process_cpu_seconds": 2.055295,
+  "solver_called": false
+}

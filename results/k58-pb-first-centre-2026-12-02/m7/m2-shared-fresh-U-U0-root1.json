@@ -1,0 +1,19 @@
+{
+  "bytes": 30354899,
+  "case": [
+    "U",
+    0,
+    1
+  ],
+  "clauses": 1411244,
+  "m2_compact_sha256": "882c56fb489b6e11d5dc528c847677708d927c179b56cc2db4af683706a0efbb",
+  "m2_root_shared_sha256": "87e9a6d0400009780654388ded4f92d8c4928331769f1e56aea1022580579898",
+  "maxrss_kib": 541996,
+  "process_cpu_seconds": 1.309071153,
+  "rootkind": "U",
+  "schema": "m7-cross-check-using-m2-generator-fresh/v1",
+  "sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "solver_called": false,
+  "variables": 162303,
+  "wall_seconds": 1.3126343437470496
+}

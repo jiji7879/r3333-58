@@ -1,0 +1,116 @@
+{
+  "additional_full_branches_removed_relative_to_codegree14_only": 112320,
+  "by_parent_and_child_shape": {
+    "(4, 5, 5):(4, 5, 5)": {
+      "codegree12": 170,
+      "codegree14_only": 177,
+      "raw": 180,
+      "removed_totals": {
+        "12": 6,
+        "13": 3,
+        "14": 1
+      }
+    },
+    "(4, 5, 5):(5, 4, 5)": {
+      "codegree12": 146,
+      "codegree14_only": 149,
+      "raw": 150,
+      "removed_totals": {
+        "12": 3,
+        "13": 1,
+        "14": 0
+      }
+    },
+    "(4, 5, 5):(5, 5, 4)": {
+      "codegree12": 146,
+      "codegree14_only": 149,
+      "raw": 150,
+      "removed_totals": {
+        "12": 3,
+        "13": 1,
+        "14": 0
+      }
+    },
+    "(5, 4, 5):(4, 5, 5)": {
+      "codegree12": 146,
+      "codegree14_only": 149,
+      "raw": 150,
+      "removed_totals": {
+        "12": 3,
+        "13": 1,
+        "14": 0
+      }
+    },
+    "(5, 4, 5):(5, 4, 5)": {
+      "codegree12": 170,
+      "codegree14_only": 177,
+      "raw": 180,
+      "removed_totals": {
+        "12": 6,
+        "13": 3,
+        "14": 1
+      }
+    },
+    "(5, 4, 5):(5, 5, 4)": {
+      "codegree12": 146,
+      "codegree14_only": 149,
+      "raw": 150,
+      "removed_totals": {
+        "12": 3,
+        "13": 1,
+        "14": 0
+      }
+    },
+    "(5, 5, 4):(4, 5, 5)": {
+      "codegree12": 146,
+      "codegree14_only": 149,
+      "raw": 150,
+      "removed_totals": {
+        "12": 3,
+        "13": 1,
+        "14": 0
+      }
+    },
+    "(5, 5, 4):(5, 4, 5)": {
+      "codegree12": 146,
+      "codegree14_only": 149,
+      "raw": 150,
+      "removed_totals": {
+        "12": 3,
+        "13": 1,
+        "14": 0
+      }
+    },
+    "(5, 5, 4):(5, 5, 4)": {
+      "codegree12": 170,
+      "codegree14_only": 177,
+      "raw": 180,
+      "removed_totals": {
+        "12": 6,
+        "13": 3,
+        "14": 1
+      }
+    }
+  },
+  "child_shape_counts_over_180": {
+    "(4, 5, 5)": 60,
+    "(5, 4, 5)": 60,
+    "(5, 5, 4)": 60
+  },
+  "codegree12_branches_per_parent": 462,
+  "codegree12_full_branches_over_144": 3991680,
+  "codegree12_full_branches_per_parent": 27720,
+  "codegree12_physical_branches_over_144": 66528,
+  "codegree14_only_branches_per_parent": 475,
+  "codegree14_only_full_branches_per_parent": 28500,
+  "consequence": "sum_c q_c <= 11; every branch with sum_c q_c >= 12 is impossible under attached caps",
+  "identity": "red_codegree(1,2) = 1 + sum_c q_c",
+  "proof": "BalancedGlobal.lean:nonred_edge_red_codegree_le_twelve",
+  "raw_full_branches_per_parent": 28800,
+  "raw_physical_branches_per_parent": 480,
+  "schema": "pb58-codegree12-pair-overlap-correction-v1",
+  "scope": "centres 1 and 2 lie in root red arm A, whose internal root template has only colours 1,2,3; their connecting edge is therefore nonred",
+  "solver_used": false,
+  "supersedes": "the codegree-14-only filter sum_c q_c != 13",
+  "warning": "m8 one_branch.json uses q=(4,4,4), outer sum 12 and red codegree 13; it is an impossible negative control, not a representative live branch"
+}

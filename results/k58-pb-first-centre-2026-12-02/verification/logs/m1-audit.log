@@ -1,0 +1,41 @@
+{
+  "schema": "pb58c-independent-literal-audit/v1",
+  "source_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "counts": {
+    "root_kinds": 2,
+    "centre_kinds": 2,
+    "palettes_per_kind": 6,
+    "cases_per_root_kind": 72,
+    "total_cases": 144,
+    "unreduced_cases_including_both_root_kinds": 360,
+    "unit_clauses_per_case_before_base_cards_witnesses": 295,
+    "root_edge_units": 57,
+    "root_template_units": 105,
+    "case_red_and_nonred_link_units": 42,
+    "case_outer_red_positive_units": 14,
+    "case_outer_nonred_negative_units": 28,
+    "case_internal_link_units": 91,
+    "cardinality_calls": 403,
+    "global_degree_cap_calls": 232,
+    "support_cardinality_calls": 171,
+    "support_atomic_lower_or_upper_bounds": 258,
+    "witnesses_at_nwit6": 6,
+    "witness_candidates_each": 43
+  },
+  "all_144_actual_build_comparisons": {
+    "pin_mismatches": [],
+    "cardinality_input_mismatches": [],
+    "witness_input_mismatches": [],
+    "distinct_unit_sets": 144,
+    "exact_ordered_comparison": true
+  },
+  "all_360_explicit_case_transfers_passed": true,
+  "nwit_caveat": "No range validation: values >=14 saturate at fourteen witnesses; negative values use Python slicing and are not a countdown (notably -2 selects 13 centres). The production value 6 selects exactly 2..7.",
+  "elapsed_wall_seconds": 0.6887348480522633,
+  "solver_calls": 0,
+  "case_transfers_sha256": "cf269fd47d87325d5cf0d0c96ea50e612196a4730f3b07b36660b42e54c3f00e"
+}

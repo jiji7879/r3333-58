@@ -1,0 +1,47 @@
+{
+  "schema": "m6-independent-pilot-status-extract-v1",
+  "case": {
+    "rootkind": "U",
+    "centre_kind": "U",
+    "palette": 0,
+    "root_position": 1,
+    "witness_centres": [2, 3, 4, 5, 6, 7],
+    "fresh_not_one_of_old_eight": true
+  },
+  "exact_cnf": {
+    "variables": 162303,
+    "clauses": 1411244,
+    "bytes": 30354899,
+    "sha256_before_and_after_solver": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373"
+  },
+  "terminal_status": "OPEN",
+  "meaning": "Neither SAT nor UNSAT; no refutation and no model claimed",
+  "solver": "CaDiCaL 2.1.2, one process, seed 0, native binary DRAT requested",
+  "wall_seconds": 600.421507097315,
+  "child_process_cpu_seconds": 599.466834,
+  "cadical_reported_process_seconds": 599.44,
+  "conflicts_from_terminal_log": 6100881,
+  "max_observed_process_rss_bytes_by_guard": 384561152,
+  "max_observed_proof_bytes_by_guard": 1597771776,
+  "deleted_partial_proof_bytes": 1597839810,
+  "partial_proof_absent_after_run_confirmed_by_m6": true,
+  "drat_replay_performed": false,
+  "drat_replay_reason": "No terminal UNSAT; partial proof gives no certificate",
+  "verified_unsat": false,
+  "encoding_comparison": {
+    "supplied_variables": 164277,
+    "supplied_clauses": 3981416,
+    "new_variables": 162303,
+    "new_clauses": 1411244,
+    "clauses_removed": 2570172,
+    "clause_reduction_percent": 64.55421890101411,
+    "variables_reduced": 1974
+  },
+  "source_receipt": "../m7/pilot-shared-U-U0-root1/receipt.json",
+  "source_receipt_sha256": "ae4e819d18c75de58e8593d0f8b6a86324900bcd72da4c4979939b634401f856",
+  "source_log_sha256": "9b984c32d1a6a7d2d85872b9f04f931de014a7d70c11df0622efab2b8b7e9da9",
+  "baseline_solve_launched": false,
+  "comparative_solver_speedup_measured": false,
+  "delimiting_result": "An independently projection-equivalent 64.5542%-clause-reduced, six-full-witness encoding still returned OPEN at the allowed fresh-case 600-second pilot. No satisfiability inference or like-for-like runtime comparison follows.",
+  "wall_and_ramsey_status_changed": false
+}

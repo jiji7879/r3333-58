@@ -1,0 +1,113 @@
+{
+  "attached_sources_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "base": {
+    "clauses": 445646,
+    "sha256": "d67c7f23cc081ddfb6e1eb8f2d1f4a118a7d05058c37b27e9ee5b37d6edcfee1",
+    "vars": 158445
+  },
+  "branches": [
+    [
+      "U",
+      0
+    ],
+    [
+      "U",
+      1
+    ],
+    [
+      "U",
+      2
+    ],
+    [
+      "T",
+      0
+    ],
+    [
+      "T",
+      1
+    ],
+    [
+      "T",
+      2
+    ],
+    [
+      "T",
+      4
+    ],
+    [
+      "T",
+      5
+    ],
+    [
+      "T",
+      6
+    ],
+    [
+      "T",
+      7
+    ],
+    [
+      "T",
+      9
+    ],
+    [
+      "T",
+      12
+    ]
+  ],
+  "builder_sha256": "fdf505a61b3e4e27340c205e70167c250d11e87492dc9f981ba290ba41db7619",
+  "case_zero_based": [
+    "U",
+    0,
+    0
+  ],
+  "final_clauses": 1840112,
+  "final_cnf_sha256": "4d3e2864e67a10e1b7649230c4edd4b4ede1c089dfbf24d9a927ec7fa8678a9e",
+  "final_vars": 172629,
+  "maxrss_kib": 418096,
+  "palette": "identity only; 12 local normalized banks",
+  "process_cpu_seconds": 1.8381049360000001,
+  "reference_U_U0_root0_expected_sha256": "4d3e2864e67a10e1b7649230c4edd4b4ede1c089dfbf24d9a927ec7fa8678a9e",
+  "reference_identity_required": true,
+  "rootkind": "U",
+  "schema": "m7-independent-candidate12-reconstruction/v1",
+  "solver_called": false,
+  "status": "BUILT_NOT_SOLVED",
+  "wall_seconds": 1.8444447172805667,
+  "witness_additions": [
+    {
+      "added_clauses": 232411,
+      "added_vars": 2364,
+      "centre": 2
+    },
+    {
+      "added_clauses": 232411,
+      "added_vars": 2364,
+      "centre": 3
+    },
+    {
+      "added_clauses": 232411,
+      "added_vars": 2364,
+      "centre": 4
+    },
+    {
+      "added_clauses": 232411,
+      "added_vars": 2364,
+      "centre": 5
+    },
+    {
+      "added_clauses": 232411,
+      "added_vars": 2364,
+      "centre": 6
+    },
+    {
+      "added_clauses": 232411,
+      "added_vars": 2364,
+      "centre": 7
+    }
+  ]
+}

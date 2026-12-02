@@ -1,0 +1,37 @@
+{
+  "arithmetic": {
+    "aux_vars": 196,
+    "clauses": 19362,
+    "cross_cell_gluing": 12740,
+    "host_at_most_one": 364,
+    "mapped_to_red": 196,
+    "position_at_least_one": 14,
+    "position_at_most_one": 1274,
+    "red_to_mapped": 42,
+    "same_cell_gluing": 4732
+  },
+  "aux_vars_per_branch": 196,
+  "clause_widths": {
+    "2": 1834,
+    "3": 17472,
+    "5": 14,
+    "6": 28,
+    "14": 14
+  },
+  "clauses_per_branch": 19362,
+  "falsified_valuation_controls": {
+    "duplicate_host_clauses": 11,
+    "missing_red_edge_clauses": 1,
+    "wrong_internal_colour_clauses": 1
+  },
+  "not_a_solver_verdict": true,
+  "positive_branch_keys": 180,
+  "positive_keys_exact_cover": {
+    "kinds": 2,
+    "palettes": 6,
+    "roots": 15
+  },
+  "status": "PASS",
+  "template_identity": "U/T matrices and six palettes byte-equal to pb58w in memory",
+  "wall_seconds": 1.386
+}

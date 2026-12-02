@@ -1,0 +1,112 @@
+{
+  "elapsed_seconds": 0.3018401162698865,
+  "independent_fixed_source_sha256": "313a058e2fcbae33a922e0111cd6a099d8baf69de996931ec6c5a262a5a99882",
+  "kind_guarded": {
+    "T": 3696,
+    "U": 3696
+  },
+  "note": "Other-state extra clauses are admitted physically only through root support; see ROOT_SHARED_PROOF.md section 4. This is a subset check, not full subformula equivalence or a solve.",
+  "occurrences_covered": 209664,
+  "shared_gluing_distinct": 141834,
+  "solver_runs": 0,
+  "states": [
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "U",
+        0
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "U",
+        1
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "U",
+        2
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        0
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        1
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        2
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        4
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        5
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        6
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        7
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        9
+      ]
+    },
+    {
+      "fixed_gluing": 17472,
+      "missing": 0,
+      "state": [
+        "T",
+        12
+      ]
+    }
+  ],
+  "status": "PASS_ALL_12_FIXED_STATE_GLUING_SUBSETS",
+  "ternary_unguarded": 134442
+}

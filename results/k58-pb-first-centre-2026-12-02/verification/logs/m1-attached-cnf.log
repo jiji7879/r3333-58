@@ -1,0 +1,27 @@
+{
+  "schema": "pb58c-canonical-cnf-identity/v1",
+  "implementation": "attached",
+  "root_kind": "U",
+  "centre_case": [
+    "U",
+    0,
+    0
+  ],
+  "nwit": 6,
+  "variables": 164277,
+  "clauses": 3981416,
+  "clauses_by_width": {
+    "1": 295,
+    "2": 302238,
+    "3": 263536,
+    "4": 3414993,
+    "12": 6,
+    "16": 258,
+    "43": 90
+  },
+  "canonical_dimacs_sha256": "0981092e7cc9cd7204b5ac437138b6b247ce326ce7a51070dc80520683812a96",
+  "canonical_dimacs_format": "p cnf TOP COUNT\\n, then literals in generated order separated by one space and ' 0\\n'",
+  "build_and_hash_wall_seconds": 2.2863439358770847,
+  "maxrss_kb_linux": 882688,
+  "solver_calls": 0
+}

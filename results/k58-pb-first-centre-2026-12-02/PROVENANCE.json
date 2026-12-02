@@ -1,0 +1,83 @@
+{
+  "base_commit": "a3a604d225e65052cd383dc1548085bc8076b293",
+  "changes": [
+    {
+      "adapted_sha256": "fa69d8b1a51d9a604c8f38497129bbc57c33ab29e1ca37c94b7f04a7a06bc2fa",
+      "original_sha256": "144419fe15c7cf2b77b43fe59b9a753e6a3344a805f9013f261bab9655046de5",
+      "path": "m1/audit.py",
+      "scope": "path-only relocation; encoder and mathematical bodies unchanged"
+    },
+    {
+      "adapted_sha256": "e5b035299645204e6515d6a2e5295ed97932bba3679768748783f3dd4230abaa",
+      "original_sha256": "882c56fb489b6e11d5dc528c847677708d927c179b56cc2db4af683706a0efbb",
+      "path": "m2/compact.py",
+      "scope": "path-only relocation; encoder and mathematical bodies unchanged"
+    },
+    {
+      "adapted_sha256": "27e05b455d94fb19bdabfdabc1d4386def1eed343cc76ad26c76848330f72c0c",
+      "original_sha256": "742420d7c036b732ee4b59a0d1c788967b3d2a3073cd2e0f44c072ceabc407a7",
+      "path": "m3/symmetry_audit.py",
+      "scope": "path-only relocation; encoder and mathematical bodies unchanged"
+    },
+    {
+      "adapted_sha256": "89fcd782d16b26d97d33e60fe8af52b664697d230e9b9376fea7b227e7f8a396",
+      "original_sha256": "6e8a0ca01f70052d06708beaa732df6c83b81c01f12acd4345eadfcda7dca74f",
+      "path": "m4/root_support_bank.py",
+      "scope": "path-only relocation; encoder and mathematical bodies unchanged"
+    },
+    {
+      "adapted_sha256": "9743d25fadb47c3ea772deed6a261b0046ab85ed425a250072416dd5dd47f357",
+      "original_sha256": "3368fea681115bc7b66e3e1c8babff1ba0ac1461aa2117deec6c16291301990b",
+      "path": "m5/controls.py",
+      "scope": "path-only relocation; encoder and mathematical bodies unchanged"
+    },
+    {
+      "adapted_sha256": "ea51089b2d295f13e3745c6fae590ed80058daf94cf43f824c7074207c2cc573",
+      "original_sha256": "fdf505a61b3e4e27340c205e70167c250d11e87492dc9f981ba290ba41db7619",
+      "path": "m7/reconstruct_candidate12.py",
+      "scope": "path-only relocation; encoder and mathematical bodies unchanged"
+    },
+    {
+      "adapted_sha256": "c8db945dffe469e6ec4b5158d4ef2b08daab23f6d531a26e9563ed735e0f6eff",
+      "original_sha256": "fb567ed6729c79d2631c7aa5c1a735424de6f251015812661fd3045d9a6b293b",
+      "path": "m8/pair_split.py",
+      "scope": "path-only relocation; encoder and mathematical bodies unchanged"
+    },
+    {
+      "adapted_sha256": "e9760981b87e756a13258f3540de2589461c1344241bc49c122c06a1b87bcba1",
+      "original_sha256": "a0cd3e254e6d46bb4c5a24f87b68c7dd075b10778cec12a276e466508e3d4aa5",
+      "path": "m8/PROOF.md",
+      "scope": "documentation-only correction: centres 3..7 are five witnesses, not nine"
+    },
+    {
+      "adapted_sha256": "13ed6840472a12f583b52089c3c87922f2879e18471f88ab5cd225ee61ee0e82",
+      "original_sha256": "16c5f059a2bb6eb8a46c8793df4413d071aabcd4c4fb57515f86ac34f77a65fe",
+      "path": "m7/README.md",
+      "scope": "documentation-only pointer to the later completed pilot report"
+    }
+  ],
+  "excluded": "No DRAT, no partial proof, no caches, no fresh second-level 116 MB CNF (regenerated on replay), no superseded 12-bank full-case CNF.",
+  "input_attachments": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "input_tables": {
+    "cross_words.json.gz": "b6b6790836c37a374edf8f2b57cae9cf21214ba86ca1069287d058bc5d3ef0be",
+    "root_words.json": "093d07af7fd9bcb2e335957a8ef705a67d2e3fec706979a80ca3f135d1f21486",
+    "support_masks.json": "29efe1fe47d1866e89d9371de75d68792cc0533ff60c49aaaa75f24bce583a90"
+  },
+  "large_included_artifacts": {
+    "m2/U-U0-root0.shared.cnf": {
+      "bytes": 30354899,
+      "sha256": "f8242345018ddc1786c90a1da13514055c6637d49593221be0288540631114db"
+    },
+    "m7/candidate-shared-U-U0-root1.cnf": {
+      "bytes": 30354899,
+      "sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373"
+    }
+  },
+  "lean_dependencies": "The three audited Lean files import the repository lean/K58 modules and cached catalogue at the pinned base commit; replay.sh sets LEAN_PATH explicitly.",
+  "schema": "k58-pb-first-centre-source-provenance/v1",
+  "source_swarm": "smx5txy4h"
+}

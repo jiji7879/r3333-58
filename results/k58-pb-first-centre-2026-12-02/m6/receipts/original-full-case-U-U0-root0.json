@@ -1,0 +1,16 @@
+{
+  "status": "IDENTITY_REBUILD_NOT_SOLVED",
+  "rootkind": "U",
+  "case": [
+    "U",
+    0,
+    0
+  ],
+  "nwit": 6,
+  "vars": 164277,
+  "clauses": 3981416,
+  "dimacs_sha256": "0981092e7cc9cd7204b5ac437138b6b247ce326ce7a51070dc80520683812a96",
+  "process_cpu_seconds": 4.122576,
+  "wall_seconds": 4.145282,
+  "solver_called": false
+}

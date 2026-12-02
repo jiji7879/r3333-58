@@ -1,0 +1,266 @@
+[
+  {
+    "rootkind": "U",
+    "centre_kind": "U",
+    "palette": 0,
+    "root_position": 0,
+    "pb58c_case": [
+      "U",
+      0,
+      0
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "U",
+    "palette": 0,
+    "root_position": 1,
+    "pb58c_case": [
+      "U",
+      0,
+      1
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "U",
+    "palette": 0,
+    "root_position": 2,
+    "pb58c_case": [
+      "U",
+      0,
+      2
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 0,
+    "pb58c_case": [
+      "T",
+      0,
+      0
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 1,
+    "pb58c_case": [
+      "T",
+      0,
+      1
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 2,
+    "pb58c_case": [
+      "T",
+      0,
+      2
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 4,
+    "pb58c_case": [
+      "T",
+      0,
+      4
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 5,
+    "pb58c_case": [
+      "T",
+      0,
+      5
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 6,
+    "pb58c_case": [
+      "T",
+      0,
+      6
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 7,
+    "pb58c_case": [
+      "T",
+      0,
+      7
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 9,
+    "pb58c_case": [
+      "T",
+      0,
+      9
+    ]
+  },
+  {
+    "rootkind": "U",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 12,
+    "pb58c_case": [
+      "T",
+      0,
+      12
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "U",
+    "palette": 0,
+    "root_position": 0,
+    "pb58c_case": [
+      "U",
+      0,
+      0
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "U",
+    "palette": 0,
+    "root_position": 1,
+    "pb58c_case": [
+      "U",
+      0,
+      1
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "U",
+    "palette": 0,
+    "root_position": 2,
+    "pb58c_case": [
+      "U",
+      0,
+      2
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 0,
+    "pb58c_case": [
+      "T",
+      0,
+      0
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 1,
+    "pb58c_case": [
+      "T",
+      0,
+      1
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 2,
+    "pb58c_case": [
+      "T",
+      0,
+      2
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 4,
+    "pb58c_case": [
+      "T",
+      0,
+      4
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 5,
+    "pb58c_case": [
+      "T",
+      0,
+      5
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 6,
+    "pb58c_case": [
+      "T",
+      0,
+      6
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 7,
+    "pb58c_case": [
+      "T",
+      0,
+      7
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 9,
+    "pb58c_case": [
+      "T",
+      0,
+      9
+    ]
+  },
+  {
+    "rootkind": "T",
+    "centre_kind": "T",
+    "palette": 0,
+    "root_position": 12,
+    "pb58c_case": [
+      "T",
+      0,
+      12
+    ]
+  }
+]

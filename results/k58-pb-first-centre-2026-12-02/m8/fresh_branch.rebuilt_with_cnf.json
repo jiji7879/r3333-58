@@ -1,0 +1,74 @@
+{
+  "added_clauses": 35,
+  "base_clauses": 3981416,
+  "base_cnf_sha256": "351688a01783eb698db25597f5220e344a684f995f3cf977fb28657408822229",
+  "base_vars": 164277,
+  "child_margins": [
+    5,
+    5,
+    4
+  ],
+  "child_zero_based": [
+    "U",
+    0,
+    1
+  ],
+  "codegree12_bound_source": "PairOverlap.lean:nonred_edge_red_codegree_le_twelve_attached",
+  "final_clauses": 3981451,
+  "final_cnf_sha256": "3b3cb19af76a42a3cb608a43f5d5f352dfe797fea71486fe43259a4fb1ea93a1",
+  "final_vars": 164288,
+  "host0_position_unit": 158774,
+  "intersection_literals": [
+    [
+      505,
+      509,
+      513,
+      517,
+      521
+    ],
+    [
+      561,
+      565,
+      569,
+      573,
+      577
+    ],
+    [
+      617,
+      621,
+      625,
+      629
+    ]
+  ],
+  "nwit": 6,
+  "outer_overlap_total": 11,
+  "outer_overlap_upper_bound": 11,
+  "outer_overlap_zero_based_cells": [
+    4,
+    4,
+    3
+  ],
+  "output": "fresh.rebuilt.cnf",
+  "parent_margins": [
+    5,
+    5,
+    4
+  ],
+  "parent_zero_based": [
+    "U",
+    0,
+    1
+  ],
+  "prefixcheck_sha256_before_added_clauses": "351688a01783eb698db25597f5220e344a684f995f3cf977fb28657408822229",
+  "rootkind": "U",
+  "schema": "pb58-one-second-level-cnf-v1",
+  "selector_unit": 158446,
+  "solver_called": false,
+  "sources_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "status": "BUILT_NOT_SOLVED",
+  "total_red_codegree_including_host0": 12
+}

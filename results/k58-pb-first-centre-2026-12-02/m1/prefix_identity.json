@@ -1,0 +1,15 @@
+{
+  "schema": "pb58c-no-witness-prefix/v1",
+  "root_kind": "U",
+  "centre_case": [
+    "U",
+    0,
+    0
+  ],
+  "nwit": 0,
+  "variables": 158445,
+  "clauses": 445646,
+  "canonical_dimacs_sha256": "d67c7f23cc081ddfb6e1eb8f2d1f4a118a7d05058c37b27e9ee5b37d6edcfee1",
+  "build_and_hash_wall_seconds": 0.3031767909415066,
+  "solver_calls": 0
+}

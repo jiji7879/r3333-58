@@ -1,0 +1,669 @@
+{
+  "schema": "pb58c-independent-literal-audit/v1",
+  "source_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "independent_template_checks": {
+    "U": {
+      "automorphism_order": 10,
+      "automorphisms": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          0,
+          10,
+          13,
+          7,
+          4,
+          14,
+          9,
+          3,
+          12,
+          6,
+          1,
+          11,
+          8,
+          2,
+          5
+        ],
+        [
+          3,
+          9,
+          4,
+          14,
+          13,
+          7,
+          10,
+          0,
+          12,
+          6,
+          11,
+          1,
+          2,
+          8,
+          5
+        ],
+        [
+          3,
+          11,
+          8,
+          0,
+          13,
+          5,
+          6,
+          14,
+          2,
+          10,
+          9,
+          1,
+          12,
+          4,
+          7
+        ],
+        [
+          5,
+          9,
+          2,
+          14,
+          12,
+          0,
+          11,
+          7,
+          13,
+          1,
+          10,
+          6,
+          4,
+          8,
+          3
+        ],
+        [
+          5,
+          10,
+          8,
+          7,
+          12,
+          3,
+          1,
+          14,
+          4,
+          11,
+          9,
+          6,
+          13,
+          2,
+          0
+        ],
+        [
+          7,
+          6,
+          4,
+          5,
+          2,
+          3,
+          1,
+          0,
+          8,
+          9,
+          11,
+          10,
+          13,
+          12,
+          14
+        ],
+        [
+          7,
+          11,
+          12,
+          0,
+          2,
+          14,
+          9,
+          5,
+          13,
+          1,
+          6,
+          10,
+          8,
+          4,
+          3
+        ],
+        [
+          14,
+          1,
+          12,
+          3,
+          8,
+          7,
+          10,
+          5,
+          4,
+          11,
+          6,
+          9,
+          2,
+          13,
+          0
+        ],
+        [
+          14,
+          6,
+          13,
+          5,
+          8,
+          0,
+          11,
+          3,
+          2,
+          10,
+          1,
+          9,
+          4,
+          12,
+          7
+        ]
+      ],
+      "position_orbits": [
+        [
+          0,
+          3,
+          5,
+          7,
+          14
+        ],
+        [
+          1,
+          6,
+          9,
+          10,
+          11
+        ],
+        [
+          2,
+          4,
+          8,
+          12,
+          13
+        ]
+      ],
+      "position_orbit_sizes": [
+        5,
+        5,
+        5
+      ],
+      "orbit_representatives": [
+        0,
+        1,
+        2
+      ],
+      "monochromatic_triangles": 0
+    },
+    "T": {
+      "automorphism_order": 2,
+      "automorphisms": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        [
+          3,
+          11,
+          8,
+          0,
+          13,
+          5,
+          6,
+          14,
+          2,
+          10,
+          9,
+          1,
+          12,
+          4,
+          7
+        ]
+      ],
+      "position_orbits": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          2,
+          8
+        ],
+        [
+          4,
+          13
+        ],
+        [
+          5
+        ],
+        [
+          6
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12
+        ]
+      ],
+      "position_orbit_sizes": [
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1
+      ],
+      "orbit_representatives": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        12
+      ],
+      "monochromatic_triangles": 0
+    }
+  },
+  "perms_lexicographic_zero_based": [
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      2,
+      1
+    ],
+    [
+      1,
+      0,
+      2
+    ],
+    [
+      1,
+      2,
+      0
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0
+    ]
+  ],
+  "counts": {
+    "root_kinds": 2,
+    "centre_kinds": 2,
+    "palettes_per_kind": 6,
+    "cases_per_root_kind": 72,
+    "total_cases": 144,
+    "unreduced_cases_including_both_root_kinds": 360,
+    "unit_clauses_per_case_before_base_cards_witnesses": 295,
+    "root_edge_units": 57,
+    "root_template_units": 105,
+    "case_red_and_nonred_link_units": 42,
+    "case_outer_red_positive_units": 14,
+    "case_outer_nonred_negative_units": 28,
+    "case_internal_link_units": 91,
+    "cardinality_calls": 403,
+    "global_degree_cap_calls": 232,
+    "support_cardinality_calls": 171,
+    "support_atomic_lower_or_upper_bounds": 258,
+    "witnesses_at_nwit6": 6,
+    "witness_candidates_each": 43
+  },
+  "all_144_actual_build_comparisons": {
+    "pin_mismatches": [],
+    "cardinality_input_mismatches": [],
+    "witness_input_mismatches": [],
+    "distinct_unit_sets": 144,
+    "exact_ordered_comparison": true
+  },
+  "all_360_explicit_case_transfers_passed": true,
+  "nwit_actual_centre_lists": {
+    "-17": [],
+    "-16": [],
+    "-15": [],
+    "-14": [
+      2
+    ],
+    "-13": [
+      2,
+      3
+    ],
+    "-12": [
+      2,
+      3,
+      4
+    ],
+    "-11": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "-10": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "-9": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "-8": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "-7": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "-6": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "-5": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "-4": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "-3": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "-2": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "-1": [],
+    "0": [],
+    "1": [
+      2
+    ],
+    "2": [
+      2,
+      3
+    ],
+    "3": [
+      2,
+      3,
+      4
+    ],
+    "4": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "5": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "6": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "7": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "8": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "9": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "10": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "11": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "12": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "13": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "14": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "15": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "16": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ]
+  },
+  "nwit_caveat": "No range validation: values >=14 saturate at fourteen witnesses; negative values use Python slicing and are not a countdown (notably -2 selects 13 centres). The production value 6 selects exactly 2..7.",
+  "elapsed_wall_seconds": 0.6887348480522633,
+  "solver_calls": 0
+}

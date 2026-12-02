@@ -1,0 +1,13 @@
+{
+  "exact_clause_stream_identity": true,
+  "matching_fields": [
+    "variables",
+    "clauses",
+    "clauses_by_width",
+    "canonical_dimacs_sha256"
+  ],
+  "variables": 164277,
+  "clauses": 3981416,
+  "canonical_dimacs_sha256": "0981092e7cc9cd7204b5ac437138b6b247ce326ce7a51070dc80520683812a96",
+  "solver_calls": 0
+}

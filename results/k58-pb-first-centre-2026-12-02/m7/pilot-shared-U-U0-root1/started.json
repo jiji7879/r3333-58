@@ -1,0 +1,45 @@
+{
+  "approval": {
+    "approval_receipts": {
+      "cross_generator": "shared-fresh-identity.json",
+      "m2": ".ultramath/smx5txy4h/m3 direction d3 finding f55 (member m2)",
+      "m6": ".ultramath/smx5txy4h/m6/receipts/shared-acceptance.json and shared-fresh-identity.json; direction d2 finding f56",
+      "target": "target-shared-U-U0-root1.json"
+    },
+    "board_agreement_recorded": true,
+    "candidate_description": "Fresh U/U0/root1 six-witness shared-role encoding; exact same attached physical base/pins/caps; no m4 extra constraints; not one of the eight old sample identities",
+    "candidate_sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+    "independent_controls_checked": true,
+    "new_artifact_not_old_sample": true,
+    "pending_gates": [],
+    "schema": "k58-pb58-pilot-approval/v1",
+    "semantic_reconstruction_checked": true
+  },
+  "candidate": {
+    "bytes": 30354899,
+    "path": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5txy4h/m7/candidate-shared-U-U0-root1.cnf",
+    "sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373"
+  },
+  "limits": {
+    "checker_seconds": 600,
+    "conflicts": 0,
+    "max_process_memory_bytes": 10737418240,
+    "max_proof_bytes": 4294967296,
+    "min_available_memory_bytes": 2147483648,
+    "min_free_disk_bytes": 2147483648,
+    "solver_seconds": 600
+  },
+  "mode": "PRODUCTION",
+  "schema": "k58-pb58-guarded-drat-pilot/v1",
+  "toolchain": {
+    "cadical": {
+      "path": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/cadical-2.1.2",
+      "sha256": "a4a6dc61458f4fbb86cd4084e0249b0e93aae239816d58c3fb707a0a0bc7e48b"
+    },
+    "drat_trim": {
+      "path": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/tools/color-resolved-wallcc/bin/drat-trim",
+      "sha256": "48891f3f9dfccbbebfc6a21fa9e6daa6b674900a3f65b16a0b0f7f21d8a03bce"
+    }
+  },
+  "verified_unsat": false
+}

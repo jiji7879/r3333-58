@@ -1,0 +1,29 @@
+'K58.attachedDegrees_of_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.cpart_lower_attached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.cpart_upper_attached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.common_codegree_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.red_edge_nonred_codegree_le_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.nonred_edge_red_codegree_le_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.nonred_edge_nonred_codegree_le_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.nonred_edge_red_codegree_ne_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.pair_outside_ge_six_attached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.pair_outside_ge_seven_of_two_nonred' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean wall=1.08 user=1.00 sys=0.31 maxrss=1725796KB
+{"all_endpoint_lowers": 342, "all_mixture_caps": 684, "existing_caps": 216, "existing_lowers": 132, "new_cap_only": 258, "new_endpoint_lo_hi": 210, "new_records": 468}
+root_support_bank.json sha256 de63cd26d9f7a8541bb5e1f681230dd8acf1f99cd12e8643d8e1d207267a41cf
+JSON receipts parse: OK
+c4ec2d2a830dfc1e8e8438582aaed3b5c14f3fa437af84280ede53ac7b09db1f  BalancedGlobal.lean
+fccb30ab5939f8dded9fff869f3567f4c239992900094152687c3b4577bc51c7  lean-check.log
+89fcd782d16b26d97d33e60fe8af52b664697d230e9b9376fea7b227e7f8a396  root_support_bank.py
+de63cd26d9f7a8541bb5e1f681230dd8acf1f99cd12e8643d8e1d207267a41cf  root_support_bank.json
+e9833691dc1ec16b99dac44fc636eb2177139701364a66e4f51fb76582877d97  measure_extension.py
+b7f4933e036c22c10d68eb67d656b3554b803ed886a5c8211ffc3b240b300406  extension_counts.json
+80d91fe543a0b4b7bc944f624fc5a7bcfd64049ccd4ab72025afcf2f5affeea4  audit_case_pins.py
+a1b21531dfbd93b502f3d2b40db1632fd3d2ee7467d953eda8f55b8ae6788b9b  case_pin_audit.json
+4d8b8b86cf906c2b4afd647a3e2aeadd561c77091e2483620d6cb1e678c4bc53  pair_overlap_receipt.py
+fe01841d7e32b549ba6d41aa474e661e9dc97faf9bba7ea3332425950f4b29ff  pair_overlap_bound.json
+402a8845c0dd3bb47ae5203a6faadaa5261b59765b33017bf649638412bc8fd5  centre_link_codegree.py
+a8d10bca5f80f853758353ff67108ebae31d0187f978aa3f1ea0290bbc01d72c  centre_link_codegree.json
+63b7fc070cc52731603123af76e1b9f40a1dd8f5aeb0a375403f5ec5aec459ef  counter_semantics.py
+a7fd0e1de2aa5f2abca44805c62b7b4324473095ab08463e13c19ebfc1265c48  counter_semantics.json
+22e6b625b7c5606f3b3cf34ce466bceec7a3cdd1dfdfe28a5aa7d6fee506ae2a  README.md

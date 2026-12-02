@@ -10,6 +10,59 @@ dated block at its top says which numbers to ignore.
 
 `R(3,3,3,3) ∈ [51, 62]` (Radziszowski DS1.18). **Nothing has moved the bound.**
 
+## 2026-12-02: perfect-balance first-centre encoding, fully replayed
+
+Start with the [first-centre evidence package](results/k58-pb-first-centre-2026-12-02/README.md).
+Its complete 22-step replay passed in 153.915 seconds; the handover ZIP also
+contains the two exact 30 MB shared-role CNFs and is deliberately not committed.
+A clean-extraction source-mode test removed both CNFs, regenerated their exact
+hashes, and passed restoration plus all 22 checks in 158.421 seconds
+([archive validation](results/k58-pb-first-centre-2026-12-02-validation.json)).
+These are **encoding/model-transfer results, not newly certified exclusions**.
+
+* The supplied 144-case U/T first-centre split has an exact **24-case
+  model-equivalent quotient**, with palette 0, U roots `[0,1,2]` and T roots
+  `[0,1,2,4,5,6,7,9,12]` at each root kind. The replay rebuilt all actual
+  attached base formulas and mapped 42,480 physical unit literals; every target
+  has exactly six sources. The vertex transfers preserve every fixed centre and
+  outer cell and re-extend auxiliaries. This is not an arbitrary recolouring,
+  and no sixfold runtime improvement has been measured.
+* Shared-role normalization retains the complete physical projection of all six
+  witnesses. It replaces 972 variables / 589,295 clauses per witness by 643 /
+  160,933, so a full case goes from 164,277 variables / 3,981,416 clauses to
+  162,303 / 1,411,244: **64.5542% fewer clauses** with the unchanged
+  445,646-clause base prefix. Separate generators reproduce root-0 SHA
+  `f8242345018ddc1786c90a1da13514055c6637d49593221be0288540631114db`
+  and fresh root-1 SHA
+  `fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373`.
+  The 180-forward/12-reverse checks cover all 1,092 selected-state gluing
+  requirements. This is local auxiliary relabelling, not a free host-global
+  symmetry or colour-only quotient.
+* The single guarded CaDiCaL 2.1.2 pilot on fresh U/U0/root1 was **OPEN at
+  600 seconds**: 6,100,881 conflicts, 600.421507 wall / 599.466834 child-CPU
+  seconds, no resource abort. Its 1,597,839,810-byte partial DRAT was deleted,
+  and there is no verified proof or comparable baseline. Do not repeat this
+  pilot merely for a larger timeout or call compactness a solver speedup.
+* Exact balanced-profile Lean bounds now cap common codegrees at 10/12/11 by
+  edge/base colour class. For centres 1 and 2 the three outer overlaps satisfy
+  $\sum q\le11$, so $q=(4,4,4)$ is only a negative control. The arithmetic bank
+  is 170 equal-margin / 146 mixed-margin vectors (27,720 attached auxiliary,
+  1,848 normalized cover, or 462 physical support branches per parent), not a
+  proposed sweep. The fresh second-level `q=(4,4,3)` formula is separately
+  rebuilt: **164,288 variables / 3,981,451 clauses, +11 variables and +35
+  clauses**, still `BUILT_NOT_SOLVED`. Older +16 / 164,293 counts for this
+  fresh target were a prose error and must not be quoted.
+* The three new proof subjects compile under the repository Lean setup and
+  report only `propext`, `Classical.choice`, `Quot.sound`. The packaged
+  `K58_PB_ATTACHMENTS` relocation uses exact copies of the three attachments;
+  use `K58_REPO_ROOT` for the lean dependency tree. Reproduction is
+  `bash results/k58-pb-first-centre-2026-12-02/replay.sh <workdir>`,
+  then `python3 results/k58-pb-first-centre-2026-12-02/verify_manifest.py`.
+
+The frozen cover still reads **101,594 CERTIFIED / 11,585 OPEN**. The
+$(15,14,14,14)$ wall, separate 66,750-exclusion union, 8,055 open hard parents,
+and actual bound $R(3,3,3,3)\in[51,62]$ are unchanged by this work.
+
 ## 2026-12-02: parent-1500 UPDATE 7, structural and local proof audit
 
 Start with the [checked UPDATE 7 evidence

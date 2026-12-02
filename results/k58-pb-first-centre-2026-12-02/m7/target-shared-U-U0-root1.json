@@ -1,0 +1,192 @@
+{
+  "attached_sources_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "base": {
+    "clauses": 445646,
+    "sha256": "a14bd820af38c67fe57d1b6946c3725ffa2965eec2479ee2cf248965db62c681",
+    "vars": 158445
+  },
+  "builder_sha256": "ced485a92ae0c9463101ef962a88896f735a65d28d8c984b0fd2f7630b6a17b4",
+  "case_zero_based": [
+    "U",
+    0,
+    1
+  ],
+  "cnf_file": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5txy4h/m7/candidate-shared-U-U0-root1.cnf",
+  "common_base_builder_sha256": "fdf505a61b3e4e27340c205e70167c250d11e87492dc9f981ba290ba41db7619",
+  "expected_sha256_argument": null,
+  "final_clauses": 1411244,
+  "final_cnf_sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373",
+  "final_vars": 162303,
+  "maxrss_kib": 321360,
+  "normalization": "identity palette + root-orbit representative",
+  "process_cpu_seconds": 2.5663034139999996,
+  "rootkind": "U",
+  "schema": "m7-independent-shared-role-reconstruction/v1",
+  "solver_called": false,
+  "states": [
+    [
+      "U",
+      0
+    ],
+    [
+      "U",
+      1
+    ],
+    [
+      "U",
+      2
+    ],
+    [
+      "T",
+      0
+    ],
+    [
+      "T",
+      1
+    ],
+    [
+      "T",
+      2
+    ],
+    [
+      "T",
+      4
+    ],
+    [
+      "T",
+      5
+    ],
+    [
+      "T",
+      6
+    ],
+    [
+      "T",
+      7
+    ],
+    [
+      "T",
+      9
+    ],
+    [
+      "T",
+      12
+    ]
+  ],
+  "status": "BUILT_NOT_SOLVED",
+  "wall_seconds": 2.5746936830691993,
+  "witness_additions": [
+    {
+      "centre": 2,
+      "clauses": 160933,
+      "glue": 141834,
+      "variables": 643,
+      "widths": {
+        "2": 18537,
+        "3": 134442,
+        "4": 7392,
+        "6": 168,
+        "7": 336,
+        "12": 1,
+        "16": 42,
+        "42": 6,
+        "43": 6,
+        "44": 3
+      }
+    },
+    {
+      "centre": 3,
+      "clauses": 160933,
+      "glue": 141834,
+      "variables": 643,
+      "widths": {
+        "2": 18537,
+        "3": 134442,
+        "4": 7392,
+        "6": 168,
+        "7": 336,
+        "12": 1,
+        "16": 42,
+        "42": 6,
+        "43": 6,
+        "44": 3
+      }
+    },
+    {
+      "centre": 4,
+      "clauses": 160933,
+      "glue": 141834,
+      "variables": 643,
+      "widths": {
+        "2": 18537,
+        "3": 134442,
+        "4": 7392,
+        "6": 168,
+        "7": 336,
+        "12": 1,
+        "16": 42,
+        "42": 6,
+        "43": 6,
+        "44": 3
+      }
+    },
+    {
+      "centre": 5,
+      "clauses": 160933,
+      "glue": 141834,
+      "variables": 643,
+      "widths": {
+        "2": 18537,
+        "3": 134442,
+        "4": 7392,
+        "6": 168,
+        "7": 336,
+        "12": 1,
+        "16": 42,
+        "42": 6,
+        "43": 6,
+        "44": 3
+      }
+    },
+    {
+      "centre": 6,
+      "clauses": 160933,
+      "glue": 141834,
+      "variables": 643,
+      "widths": {
+        "2": 18537,
+        "3": 134442,
+        "4": 7392,
+        "6": 168,
+        "7": 336,
+        "12": 1,
+        "16": 42,
+        "42": 6,
+        "43": 6,
+        "44": 3
+      }
+    },
+    {
+      "centre": 7,
+      "clauses": 160933,
+      "glue": 141834,
+      "variables": 643,
+      "widths": {
+        "2": 18537,
+        "3": 134442,
+        "4": 7392,
+        "6": 168,
+        "7": 336,
+        "12": 1,
+        "16": 42,
+        "42": 6,
+        "43": 6,
+        "44": 3
+      }
+    }
+  ]
+}

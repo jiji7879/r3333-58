@@ -1,0 +1,22 @@
+{
+  "status": "PASS_INDEPENDENT_SHARED_ROLE_CONTROLS_NOT_SOLVER_EVIDENCE",
+  "forward_original_fixed_branches": 180,
+  "normalized_states_reached": 12,
+  "reverse_original_cnf_valuations": 12,
+  "old_vars_per_witness": 972,
+  "new_vars_per_witness": 643,
+  "old_clauses_per_witness": 589295,
+  "new_clauses_per_witness": 160933,
+  "new_witness_with_43_control_units_dimacs_sha256": "43f67ba3f1ce26e1064040107647575de7a358995199b34357d8e93c7b92b834",
+  "wrong_nonred_flip_16_17": {
+    "from": 3,
+    "to": 1,
+    "surviving_original_embeddings_all_180": 0
+  },
+  "wrong_host_arms_rejected": true,
+  "wrong_root_occupancy_rejected": true,
+  "candidate_sha256": "87e9a6d0400009780654388ded4f92d8c4928331769f1e56aea1022580579898",
+  "process_cpu_seconds": 11.331863,
+  "solver_runs": 0,
+  "case_scope": "Local semantics and original/compact CNFs only; no K58 solve or speed claim"
+}

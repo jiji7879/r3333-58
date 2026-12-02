@@ -1,0 +1,113 @@
+{
+  "basis": ".ultramath/smx5txy4h/m4/BalancedGlobal.lean nonred_edge_red_codegree_le_twelve",
+  "by_margins": {
+    "(4, 5, 5):(4, 5, 5)": {
+      "codegree12_kept": 170,
+      "m8_current": 177,
+      "removed_by_outer_overlap_sum": {
+        "12": 6,
+        "13": 0,
+        "14": 1
+      },
+      "removed_total": 7
+    },
+    "(4, 5, 5):(5, 4, 5)": {
+      "codegree12_kept": 146,
+      "m8_current": 149,
+      "removed_by_outer_overlap_sum": {
+        "12": 3,
+        "13": 0,
+        "14": 0
+      },
+      "removed_total": 3
+    },
+    "(4, 5, 5):(5, 5, 4)": {
+      "codegree12_kept": 146,
+      "m8_current": 149,
+      "removed_by_outer_overlap_sum": {
+        "12": 3,
+        "13": 0,
+        "14": 0
+      },
+      "removed_total": 3
+    },
+    "(5, 4, 5):(4, 5, 5)": {
+      "codegree12_kept": 146,
+      "m8_current": 149,
+      "removed_by_outer_overlap_sum": {
+        "12": 3,
+        "13": 0,
+        "14": 0
+      },
+      "removed_total": 3
+    },
+    "(5, 4, 5):(5, 4, 5)": {
+      "codegree12_kept": 170,
+      "m8_current": 177,
+      "removed_by_outer_overlap_sum": {
+        "12": 6,
+        "13": 0,
+        "14": 1
+      },
+      "removed_total": 7
+    },
+    "(5, 4, 5):(5, 5, 4)": {
+      "codegree12_kept": 146,
+      "m8_current": 149,
+      "removed_by_outer_overlap_sum": {
+        "12": 3,
+        "13": 0,
+        "14": 0
+      },
+      "removed_total": 3
+    },
+    "(5, 5, 4):(4, 5, 5)": {
+      "codegree12_kept": 146,
+      "m8_current": 149,
+      "removed_by_outer_overlap_sum": {
+        "12": 3,
+        "13": 0,
+        "14": 0
+      },
+      "removed_total": 3
+    },
+    "(5, 5, 4):(5, 4, 5)": {
+      "codegree12_kept": 146,
+      "m8_current": 149,
+      "removed_by_outer_overlap_sum": {
+        "12": 3,
+        "13": 0,
+        "14": 0
+      },
+      "removed_total": 3
+    },
+    "(5, 5, 4):(5, 5, 4)": {
+      "codegree12_kept": 170,
+      "m8_current": 177,
+      "removed_by_outer_overlap_sum": {
+        "12": 6,
+        "13": 0,
+        "14": 1
+      },
+      "removed_total": 7
+    }
+  },
+  "condition": "centre1-centre2 root-template edge is pinned non-red; common host 0 is red, so 1+sum(q)<=12",
+  "m8_example_q_444_outer_sum": 12,
+  "m8_example_status": "semantically excluded by m4; unsuitable as nontrivial pilot",
+  "m8_example_total_red_codegree": 13,
+  "new_range": "sum(q)<=11",
+  "normalized_12_template_branches_per_parent_min_max": [
+    1848,
+    1848
+  ],
+  "normalized_total_over_144": 266112,
+  "physical_branches_per_parent_new": 462,
+  "physical_branches_per_parent_old": 475,
+  "schema": "m7-codegree12-split-tightening/v1",
+  "solver_called": false,
+  "source_sha256": {
+    "m4_BalancedGlobal.lean": "c4ec2d2a830dfc1e8e8438582aaed3b5c14f3fa437af84280ede53ac7b09db1f",
+    "m8_pair_split.py": "8c6c7bb7333198315cd4b9f40304371a5cb2816aa04dee8bdb12e4519537b8ac"
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "automorphism_orders": {
+    "T": 2,
+    "U": 10
+  },
+  "full_branches_over_144_parents": 4147200,
+  "full_branches_per_parent_min_max": [
+    28800,
+    28800
+  ],
+  "full_child_parameter_count": 180,
+  "normalized_branches_over_144_parents": 276480,
+  "normalized_branches_per_parent_min_max": [
+    1920,
+    1920
+  ],
+  "normalized_parameter_count": 12,
+  "normalized_transfer_multiplicities": {
+    "('T', 0, 0)": 12,
+    "('T', 0, 1)": 12,
+    "('T', 0, 12)": 6,
+    "('T', 0, 2)": 12,
+    "('T', 0, 4)": 12,
+    "('T', 0, 5)": 6,
+    "('T', 0, 6)": 6,
+    "('T', 0, 7)": 12,
+    "('T', 0, 9)": 12,
+    "('U', 0, 0)": 30,
+    "('U', 0, 1)": 30,
+    "('U', 0, 2)": 30
+  },
+  "notes": [
+    "Finite branch counts only; no CNF except an explicitly requested one is built.",
+    "Full default branches are disjoint on attached auxiliary assignments; physical branches are disjoint on physical supports.",
+    "The 12-normal-form/1900-branch variant is a satisfiability cover through fresh auxiliary re-extension, not a disjoint partition of old assignments.",
+    "No SAT/UNSAT/UNKNOWN claim is made. max_outer=11 is the kernel-checked nonred-edge codegree<=12 consequence; larger values are arithmetic controls only."
+  ],
+  "outer13_excluded": false,
+  "outer_overlap_upper_bound": 14,
+  "overlap_counts_by_margins": {
+    "(4, 5, 5):(4, 5, 5)": {
+      "codegree14_only": 177,
+      "kept": 180,
+      "max_outer_overlap": 14,
+      "raw": 180,
+      "removed_by_bound": 0
+    },
+    "(4, 5, 5):(5, 4, 5)": {
+      "codegree14_only": 149,
+      "kept": 150,
+      "max_outer_overlap": 13,
+      "raw": 150,
+      "removed_by_bound": 0
+    },
+    "(4, 5, 5):(5, 5, 4)": {
+      "codegree14_only": 149,
+      "kept": 150,
+      "max_outer_overlap": 13,
+      "raw": 150,
+      "removed_by_bound": 0
+    },
+    "(5, 4, 5):(4, 5, 5)": {
+      "codegree14_only": 149,
+      "kept": 150,
+      "max_outer_overlap": 13,
+      "raw": 150,
+      "removed_by_bound": 0
+    },
+    "(5, 4, 5):(5, 4, 5)": {
+      "codegree14_only": 177,
+      "kept": 180,
+      "max_outer_overlap": 14,
+      "raw": 180,
+      "removed_by_bound": 0
+    },
+    "(5, 4, 5):(5, 5, 4)": {
+      "codegree14_only": 149,
+      "kept": 150,
+      "max_outer_overlap": 13,
+      "raw": 150,
+      "removed_by_bound": 0
+    },
+    "(5, 5, 4):(4, 5, 5)": {
+      "codegree14_only": 149,
+      "kept": 150,
+      "max_outer_overlap": 13,
+      "raw": 150,
+      "removed_by_bound": 0
+    },
+    "(5, 5, 4):(5, 4, 5)": {
+      "codegree14_only": 149,
+      "kept": 150,
+      "max_outer_overlap": 13,
+      "raw": 150,
+      "removed_by_bound": 0
+    },
+    "(5, 5, 4):(5, 5, 4)": {
+      "codegree14_only": 177,
+      "kept": 180,
+      "max_outer_overlap": 14,
+      "raw": 180,
+      "removed_by_bound": 0
+    }
+  },
+  "parent_case_count": 144,
+  "physical_branches_over_144_parents": 69120,
+  "physical_branches_per_parent_min_max": [
+    480,
+    480
+  ],
+  "random_support_coverage_controls": 180,
+  "root_orbit_representatives_zero_based": {
+    "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      9,
+      12
+    ],
+    "U": [
+      0,
+      1,
+      2
+    ]
+  },
+  "schema": "pb58-second-level-pair-split-v1",
+  "sources_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  }
+}

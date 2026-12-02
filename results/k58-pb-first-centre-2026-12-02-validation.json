@@ -1,0 +1,35 @@
+{
+  "archive": "results/k58-pb-first-centre-2026-12-02.zip",
+  "archive_bytes": 14616218,
+  "archive_integrity": "PASS_ZIP_CRC_AND_COMPLETE_MANIFEST",
+  "archive_members": 220,
+  "archive_sha256": "4c88e9cfe62e4e7c925a74cc0f68c005dcaa26cb1318c14d947082682d31ac69",
+  "extracted_replay_summary_sha256": "48e106e9c766e7cf58e1f47134993079ce36a2a36d37cf0314b369098e090382",
+  "included_cnfs": [
+    "k58-pb-first-centre-2026-12-02/m2/U-U0-root0.shared.cnf",
+    "k58-pb-first-centre-2026-12-02/m7/candidate-shared-U-U0-root1.cnf"
+  ],
+  "manifest_modes_checked": [
+    "complete archive",
+    "committed sources excluding only two generated CNFs"
+  ],
+  "ramsey_or_wall_change": false,
+  "raw_proof_files": [],
+  "replay_seconds": 158.4207503660582,
+  "replay_status": "PASS_ALL_REPLAYS_NO_PRODUCTION_SOLVER_CALL",
+  "replay_steps": 23,
+  "restored_artifacts": [
+    {
+      "bytes": 30354899,
+      "path": "m2/U-U0-root0.shared.cnf",
+      "sha256": "f8242345018ddc1786c90a1da13514055c6637d49593221be0288540631114db"
+    },
+    {
+      "bytes": 30354899,
+      "path": "m7/candidate-shared-U-U0-root1.cnf",
+      "sha256": "fcb7331377ca32ae05c6c74818c3f75c12f9577655003476ac84d4eb443df373"
+    }
+  ],
+  "schema": "k58-pb-first-centre-archive-validation/v1",
+  "source_mode_test": "Removed both CNFs from a clean extraction; deterministic restoration plus all 22 original semantic/identity checks passed."
+}

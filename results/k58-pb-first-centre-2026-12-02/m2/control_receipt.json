@@ -1,0 +1,605 @@
+{
+  "identities": [
+    {
+      "case": [
+        "U",
+        0,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        0,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        0,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        1,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        1,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        1,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        2,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        2,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        2,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        3,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        3,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        3,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        4,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        4,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        4,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        5,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        5,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "U",
+        5,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        4
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        5
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        6
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        7
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        9
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        0,
+        12
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        4
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        5
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        6
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        7
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        9
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        1,
+        12
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        4
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        5
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        6
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        7
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        9
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        2,
+        12
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        4
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        5
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        6
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        7
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        9
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        3,
+        12
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        4
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        5
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        6
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        7
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        9
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        4,
+        12
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        0
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        1
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        2
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        4
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        5
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        6
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        7
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        9
+      ],
+      "identity": "accepted"
+    },
+    {
+      "case": [
+        "T",
+        5,
+        12
+      ],
+      "identity": "accepted"
+    }
+  ],
+  "summary": {
+    "automorphic_models_reconstructed": 12,
+    "elapsed_seconds": 68.73030348401517,
+    "identity_embeddings_accepted": 72,
+    "literal_allocation": {
+      "compact_witness_clauses": 541397,
+      "original_witness_clauses": 589295,
+      "saving": 47898,
+      "shared_encoder_ordered_identity": true,
+      "variables_each": 972
+    },
+    "negative_controls": {
+      "off_orbit_old_accept_new_reject_then_normalizable": true,
+      "wrong_arm_both_reject": [
+        16,
+        30
+      ],
+      "wrong_colour_and_pin_reject": [
+        16,
+        30,
+        2,
+        3
+      ]
+    }
+  }
+}

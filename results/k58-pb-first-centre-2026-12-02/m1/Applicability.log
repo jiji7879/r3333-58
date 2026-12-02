@@ -1,0 +1,9 @@
+'K58.classified_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.template_triangleFree_15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.pb_two_colour_card_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.pb_card_le_five_of_avoids' depends on axioms: [propext, Classical.choice, Quot.sound]
+K58.classified_15 : K58.Classified 15
+K58.pb_card_le_five_of_avoids.{u_1} {α : Type u_1} [Fintype α] [DecidableEq α] (S : Finset α) (c : α → α → Fin 4)
+  (hsym : ∀ (a b : α), c a b = c b a) (p q : Fin 4) (hpq : p ≠ q)
+  (havoid : ∀ a ∈ S, ∀ b ∈ S, a ≠ b → c a b = p ∨ c a b = q)
+  (hno : ∀ a ∈ S, ∀ b ∈ S, ∀ d ∈ S, a ≠ b → b ≠ d → a ≠ d → ¬(c a b = c a d ∧ c a d = c b d)) : S.card ≤ 5

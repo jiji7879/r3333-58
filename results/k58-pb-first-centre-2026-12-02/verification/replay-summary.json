@@ -1,0 +1,191 @@
+{
+  "case_quotient": {
+    "actual_unit_literals_compared": 42480,
+    "model_equivalent_cases": 24,
+    "source_cases": 144
+  },
+  "input_attachments_sha256": {
+    "pb58c.py": "bf0b5afc47bbeac0e4eda416a987c1ca833c0113ad6e413b19331c2e71c1c56c",
+    "pb58w.py": "410777edd1a82a380b50d597a694be3ff608fb10b99dbaae3e49d68a67b38c58",
+    "pb58w_run.py": "7530d09ec588bb65d3b8fd9aac5d49a77528a4011e3740c2666c14350781db67"
+  },
+  "input_tables_sha256": {
+    "cross_words.json.gz": "b6b6790836c37a374edf8f2b57cae9cf21214ba86ca1069287d058bc5d3ef0be",
+    "root_words.json": "093d07af7fd9bcb2e335957a8ef705a67d2e3fec706979a80ca3f135d1f21486",
+    "support_masks.json": "29efe1fe47d1866e89d9371de75d68792cc0533ff60c49aaaa75f24bce583a90"
+  },
+  "pilot": {
+    "child_cpu_seconds": 599.4668340000001,
+    "deleted_partial_raw_drat_bytes": 1597839810,
+    "partial_raw_drat_retained": false,
+    "solver_calls_in_this_replay": 0,
+    "status": "OPEN",
+    "verified_unsat": false,
+    "wall_seconds": 600.421507097315
+  },
+  "python_sat_version": "1.9.dev22",
+  "schema": "k58-pb-first-centre-full-replay/v1",
+  "scope": "Exact encoding/model-transfer and artifact replay only. No case closure, measured solver speedup, wall closure, or Ramsey-bound change.",
+  "second_level": {
+    "added_clauses": 35,
+    "added_vars": 11,
+    "branch_status": "BUILT_NOT_SOLVED",
+    "final_clauses": 3981451,
+    "final_vars": 164288,
+    "normalized_cover_branches": 1848,
+    "original_disjoint_branches": 27720,
+    "physical_support_branches": 462
+  },
+  "seconds": 153.9149253652431,
+  "shared_role": {
+    "base_clauses": 445646,
+    "base_vars": 158445,
+    "clause_reduction_percent": 64.55421890101411,
+    "clauses_removed": 2570172,
+    "forward_original_branches": 180,
+    "new_clauses": 1411244,
+    "new_vars": 162303,
+    "original_clauses": 3981416,
+    "original_vars": 164277,
+    "per_witness_clauses": 160933,
+    "per_witness_vars": 643,
+    "reverse_original_valuations": 12,
+    "selected_state_gluing_requirements": 1092,
+    "variables_removed": 1974
+  },
+  "status": "PASS_ALL_REPLAYS_NO_PRODUCTION_SOLVER_CALL",
+  "steps": [
+    {
+      "log": "verification/logs/m1-audit.log",
+      "name": "m1-audit",
+      "returncode": 0,
+      "seconds": 0.716916800942272
+    },
+    {
+      "log": "verification/logs/m1-independent-cnf.log",
+      "name": "m1-independent-cnf",
+      "returncode": 0,
+      "seconds": 4.836047031916678
+    },
+    {
+      "log": "verification/logs/m1-attached-cnf.log",
+      "name": "m1-attached-cnf",
+      "returncode": 0,
+      "seconds": 4.921867961995304
+    },
+    {
+      "log": "verification/logs/m1-cnf-comparison.log",
+      "name": "m1-cnf-comparison",
+      "returncode": 0,
+      "seconds": 0.028082996606826782
+    },
+    {
+      "log": "verification/logs/m1-preliminary-runner-distinction.log",
+      "name": "m1-preliminary-runner-distinction",
+      "returncode": 0,
+      "seconds": 4.442537574097514
+    },
+    {
+      "log": "verification/logs/m1-support-cap-axioms.log",
+      "name": "m1-support-cap-axioms",
+      "returncode": 0,
+      "seconds": 2.898423718754202
+    },
+    {
+      "log": "verification/logs/m3-symmetry-quotient.log",
+      "name": "m3-symmetry-quotient",
+      "returncode": 0,
+      "seconds": 0.11063395533710718
+    },
+    {
+      "log": "verification/logs/m3-all-144-actual-unit-transfers.log",
+      "name": "m3-all-144-actual-unit-transfers",
+      "returncode": 0,
+      "seconds": 27.11739767808467
+    },
+    {
+      "log": "verification/logs/m4-balanced-global-and-counters.log",
+      "name": "m4-balanced-global-and-counters",
+      "returncode": 0,
+      "seconds": 7.213103360962123
+    },
+    {
+      "log": "verification/logs/m5-fixed-bank-controls.log",
+      "name": "m5-fixed-bank-controls",
+      "returncode": 0,
+      "seconds": 1.4151859530247748
+    },
+    {
+      "log": "verification/logs/m5-normalization-180-to-12.log",
+      "name": "m5-normalization-180-to-12",
+      "returncode": 0,
+      "seconds": 2.1573909148573875
+    },
+    {
+      "log": "verification/logs/m5-12bank-component-identity.log",
+      "name": "m5-12bank-component-identity",
+      "returncode": 0,
+      "seconds": 0.22603383660316467
+    },
+    {
+      "log": "verification/logs/m5-support-table-reconstruction.log",
+      "name": "m5-support-table-reconstruction",
+      "returncode": 0,
+      "seconds": 7.140276170801371
+    },
+    {
+      "log": "verification/logs/m2-shared-role-controls.log",
+      "name": "m2-shared-role-controls",
+      "returncode": 0,
+      "seconds": 43.28485146723688
+    },
+    {
+      "log": "verification/logs/m2-union-controls.log",
+      "name": "m2-union-controls",
+      "returncode": 0,
+      "seconds": 0.4178287503309548
+    },
+    {
+      "log": "verification/logs/m6-shared-180-forward-12-reverse.log",
+      "name": "m6-shared-180-forward-12-reverse",
+      "returncode": 0,
+      "seconds": 11.68164271209389
+    },
+    {
+      "log": "verification/logs/m6-fixed-bank-acceptance.log",
+      "name": "m6-fixed-bank-acceptance",
+      "returncode": 0,
+      "seconds": 9.809961177874357
+    },
+    {
+      "log": "verification/logs/m6-fresh-target-byte-identity.log",
+      "name": "m6-fresh-target-byte-identity",
+      "returncode": 0,
+      "seconds": 2.1211449201218784
+    },
+    {
+      "log": "verification/logs/m7-dual-shared-role-byte-reconstruction.log",
+      "name": "m7-dual-shared-role-byte-reconstruction",
+      "returncode": 0,
+      "seconds": 4.590505689848214
+    },
+    {
+      "log": "verification/logs/m7-open-pilot-receipt-audit.log",
+      "name": "m7-open-pilot-receipt-audit",
+      "returncode": 0,
+      "seconds": 0.03896002983674407
+    },
+    {
+      "log": "verification/logs/m8-pair-overlap-axioms.log",
+      "name": "m8-pair-overlap-axioms",
+      "returncode": 0,
+      "seconds": 3.0141533692367375
+    },
+    {
+      "log": "verification/logs/m8-fresh-second-level-rebuild.log",
+      "name": "m8-fresh-second-level-rebuild",
+      "returncode": 0,
+      "seconds": 15.68691053474322
+    }
+  ]
+}

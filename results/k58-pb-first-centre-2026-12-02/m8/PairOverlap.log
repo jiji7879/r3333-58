@@ -1,0 +1,11 @@
+'K58.degree_sum_57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.attached_exact_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.nonred_edge_red_codegree_le_twelve_attached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_codegree_fourteen_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_codegree_fourteen_of_attached_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.degree_sum_57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.attached_exact_degrees' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.nonred_edge_red_codegree_le_twelve_attached' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_codegree_fourteen_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.no_codegree_fourteen_of_attached_caps' depends on axioms: [propext, Classical.choice, Quot.sound]
+lean user=2.27 sys=1.10 elapsed=3.14 maxrss_kb=6732584

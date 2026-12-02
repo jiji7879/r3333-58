@@ -1,0 +1,189 @@
+{
+  "data_dir": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-pb-endgame-tables-2026-12-02",
+  "maxrss_kib": 199268,
+  "schema": "m5-independent-artifact-audit-v1",
+  "sha256": {
+    "cross_words.json.gz": "b6b6790836c37a374edf8f2b57cae9cf21214ba86ca1069287d058bc5d3ef0be",
+    "cross_words_uncompressed.json": "c4fb9ffa2c3e1a259d0d12eff322c41f236706ec25b28439bc87463acb57db61",
+    "support_masks.json": "29efe1fe47d1866e89d9371de75d68792cc0533ff60c49aaaa75f24bce583a90"
+  },
+  "status": "PASS: exact semantic reconstruction of all masks/charts/words",
+  "templates": {
+    "T15": {
+      "local_distinct_word_count_multiplicities": {
+        "4/5/5": {
+          "800": 6,
+          "1600": 24
+        },
+        "5/4/5": {
+          "800": 6,
+          "1600": 24
+        },
+        "5/5/4": {
+          "800": 6,
+          "1600": 24
+        },
+        "5/5/5": {}
+      },
+      "raw_word_occurrences": {
+        "4/5/5": 48000,
+        "5/4/5": 48000,
+        "5/5/4": 48000,
+        "5/5/5": 0
+      },
+      "root_class_in_support_masks": {
+        "colour_0": {
+          "inside": 15,
+          "outside": 0
+        },
+        "colour_1": {
+          "inside": 0,
+          "outside": 15
+        },
+        "colour_2": {
+          "inside": 0,
+          "outside": 15
+        }
+      },
+      "support_counts_by_size": {
+        "4": 72,
+        "5": 11
+      },
+      "support_total": 83,
+      "word_counts": {
+        "4/5/5": 24000,
+        "5/4/5": 24000,
+        "5/5/4": 24000,
+        "5/5/5": 0
+      }
+    },
+    "T16": {
+      "local_distinct_word_count_multiplicities": {
+        "4/5/5": {},
+        "5/4/5": {},
+        "5/5/4": {},
+        "5/5/5": {
+          "4000": 96
+        }
+      },
+      "raw_word_occurrences": {
+        "4/5/5": 0,
+        "5/4/5": 0,
+        "5/5/4": 0,
+        "5/5/5": 768000
+      },
+      "root_class_in_support_masks": {
+        "colour_0": {
+          "inside": 16,
+          "outside": 0
+        },
+        "colour_1": {
+          "inside": 0,
+          "outside": 16
+        },
+        "colour_2": {
+          "inside": 0,
+          "outside": 16
+        }
+      },
+      "support_counts_by_size": {
+        "4": 96,
+        "5": 16
+      },
+      "support_total": 112,
+      "word_counts": {
+        "4/5/5": 0,
+        "5/4/5": 0,
+        "5/5/4": 0,
+        "5/5/5": 24000
+      }
+    },
+    "U15": {
+      "local_distinct_word_count_multiplicities": {
+        "4/5/5": {
+          "800": 30
+        },
+        "5/4/5": {
+          "800": 30
+        },
+        "5/5/4": {
+          "800": 30
+        },
+        "5/5/5": {}
+      },
+      "raw_word_occurrences": {
+        "4/5/5": 48000,
+        "5/4/5": 48000,
+        "5/5/4": 48000,
+        "5/5/5": 0
+      },
+      "root_class_in_support_masks": {
+        "colour_0": {
+          "inside": 15,
+          "outside": 0
+        },
+        "colour_1": {
+          "inside": 0,
+          "outside": 15
+        },
+        "colour_2": {
+          "inside": 0,
+          "outside": 15
+        }
+      },
+      "support_counts_by_size": {
+        "4": 60,
+        "5": 11
+      },
+      "support_total": 71,
+      "word_counts": {
+        "4/5/5": 4800,
+        "5/4/5": 4800,
+        "5/5/4": 4800,
+        "5/5/5": 0
+      }
+    },
+    "U16": {
+      "local_distinct_word_count_multiplicities": {
+        "4/5/5": {},
+        "5/4/5": {},
+        "5/5/4": {},
+        "5/5/5": {
+          "800": 96
+        }
+      },
+      "raw_word_occurrences": {
+        "4/5/5": 0,
+        "5/4/5": 0,
+        "5/5/4": 0,
+        "5/5/5": 768000
+      },
+      "root_class_in_support_masks": {
+        "colour_0": {
+          "inside": 16,
+          "outside": 0
+        },
+        "colour_1": {
+          "inside": 0,
+          "outside": 16
+        },
+        "colour_2": {
+          "inside": 0,
+          "outside": 16
+        }
+      },
+      "support_counts_by_size": {
+        "4": 80,
+        "5": 16
+      },
+      "support_total": 96,
+      "word_counts": {
+        "4/5/5": 0,
+        "5/4/5": 0,
+        "5/5/4": 0,
+        "5/5/5": 4800
+      }
+    }
+  },
+  "wall_seconds": 7.071
+}
