@@ -1,0 +1,142 @@
+{
+  "scope": "UPDATE_6 parents 1166,10786,18692,18927,63671,111686 and x=18,19,20",
+  "historical_producer_location_reported": "user remote near_row/proofs/{parent}_x{x}.cnf and .drat",
+  "historical_producer_artifacts_located_locally": false,
+  "fresh_m7_drat_replay": false,
+  "fresh_m7_replay_reason": "1166 was already independently replayed and must not be duplicated; no eligible guard proof was located for the other five parents",
+  "parents": {
+    "1166": {
+      "status": "three later local guard proofs retained and metadata/hash-verified; separate direct bare-parent certificate also retained",
+      "in_reconstructed_65796_union": true,
+      "guard_formulas": {
+        "18": {
+          "formula": {
+            "path": ".ultramath/smx40e671/m1/formulas/row1166-x18.cnf",
+            "exists": true,
+            "bytes": 3257610,
+            "sha256": "df7109caea4a48e2b652c278212ce61db8b77b05316426c48bb40bbc9c60ea3c",
+            "encoding": "row.cnf + 47 case pins + sixteen direct 15-literal at-most-14 clauses; no auxiliary variables"
+          },
+          "proof_gzip": {
+            "path": ".ultramath/smx40e671/m1/drat/row1166-x18.drat.gz",
+            "exists": true,
+            "bytes": 154866666,
+            "sha256": "15d7817be89740137806fc2065b787e0c47034a82a4a29c8f88abc7d43ddae05",
+            "decompressed_bytes": 689303321,
+            "decompressed_sha256": "98c2266d06c240782627dd1e851becea9c37be8b39264ebb541766ad5be180df"
+          },
+          "plain_proof_also_retained": ".ultramath/smx40e671/m1/drat/row1166-x18.drat",
+          "backward_checker_log": {
+            "path": "results/k58-case1166-row-closure-2026-12-01/x18-drat.log",
+            "sha256": "18278668be57d87f1d9ed55ebabb464f4dace94c249fa6fd3ef09b6390dacb28",
+            "verified": true,
+            "zero_rat_core": true,
+            "warning_lines": 112
+          },
+          "forward_rup_only_checker_log": null,
+          "provenance": "new local replacement artifact from smx40e671, not the unshipped UPDATE_6 remote near_row proof"
+        },
+        "19": {
+          "formula": {
+            "path": ".ultramath/smx40e671/m2/work/x19.cnf",
+            "exists": true,
+            "bytes": 3257610,
+            "sha256": "693cf95fece46f88e1ed390105d433ed7cace5d66af222b956b778fc4e0b6fd2",
+            "encoding": "row.cnf + 47 case pins + sixteen direct 15-literal at-most-14 clauses; no auxiliary variables"
+          },
+          "proof_gzip": {
+            "path": ".ultramath/smx40e671/m2/work/proof.drat.gz",
+            "exists": true,
+            "bytes": 155021880,
+            "sha256": "eb03771604d7440814ad5907947203c326589d179f3c963ed6d9099354165c5d",
+            "decompressed_bytes": 689038621,
+            "decompressed_sha256": "fe6d94ee6c1b1822651e20224ac09e30f048f1fc9c25d5e57c79ce372badbd74"
+          },
+          "plain_proof_also_retained": ".ultramath/smx40e671/m2/work/proof.drat",
+          "backward_checker_log": {
+            "path": "results/k58-case1166-row-closure-2026-12-01/x19-drat.log",
+            "sha256": "c561bf8ff1c1a57ffc48b8617f2de1f1f8c368c52afb3ebc6b2b3f1d8844ddc1",
+            "verified": true,
+            "zero_rat_core": true,
+            "warning_lines": 112
+          },
+          "forward_rup_only_checker_log": {
+            "path": ".ultramath/smx40e671/m2/work/drat-trim-forward-RUP.log",
+            "sha256": "74cd94545e92e65b55e238b6107837fc9b76fb6c16d0fbf8e367281c3cbd43d7",
+            "verified": true,
+            "zero_rat_core": true,
+            "warning_lines": 0
+          },
+          "provenance": "new local replacement artifact from smx40e671, not the unshipped UPDATE_6 remote near_row proof"
+        },
+        "20": {
+          "formula": {
+            "path": ".ultramath/smx40e671/m3/row_x20_guard.cnf",
+            "exists": true,
+            "bytes": 3257784,
+            "sha256": "fcb136cc9ecd831b6be55b981561dfdfcaea6a69ba64f62f9bcff3200bf0ee11",
+            "encoding": "row.cnf + 47 case pins + sixteen direct 15-literal at-most-14 clauses; no auxiliary variables"
+          },
+          "proof_gzip": {
+            "path": ".ultramath/smx40e671/m3/proof_x20.drat.gz",
+            "exists": true,
+            "bytes": 129257093,
+            "sha256": "b67a65c8b5bdd5433a8b4ad4635283f5dea04bcc61f32496f5ff3f327dfdee34",
+            "decompressed_bytes": 574781474,
+            "decompressed_sha256": "f2f2cc91814886571dd0ffac8baa801479a0b349ffdcf1ed0f0093064b1bda3f"
+          },
+          "plain_proof_also_retained": null,
+          "backward_checker_log": {
+            "path": "results/k58-case1166-row-closure-2026-12-01/x20-drat.log",
+            "sha256": "0eb7c7636ae14280de030ee9b7d04264191b3d0108b9da6c205b64c1bc5e0497",
+            "verified": true,
+            "zero_rat_core": true,
+            "warning_lines": 112
+          },
+          "forward_rup_only_checker_log": {
+            "path": ".ultramath/smx40e671/m3/drat_trim_x20_forward.log",
+            "sha256": "f116fa112919932c11394f65bd6e3b3335fd0253a1236adbf4af8d5ce49f8065",
+            "verified": true,
+            "zero_rat_core": true,
+            "warning_lines": 0
+          },
+          "provenance": "new local replacement artifact from smx40e671, not the unshipped UPDATE_6 remote near_row proof"
+        }
+      },
+      "explicit_second_independent_replay_f19": {
+        "path": "results/k58-lemma-d-instances-2026-12-01/independent-replay-1166-19.log",
+        "sha256": "091f2c0467be2e83567a7249c7ce11109f12e766db33b627b8c2b7bb4b691c0d",
+        "verified": true,
+        "zero_rat_core": true,
+        "warning_lines": 2
+      },
+      "metadata_verifier_log": "1166-metadata-verify.log (in m7 directory)"
+    },
+    "10786": {
+      "status": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+      "in_reconstructed_65796_union": false,
+      "guard_formulas": null
+    },
+    "18692": {
+      "status": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+      "in_reconstructed_65796_union": false,
+      "guard_formulas": null
+    },
+    "18927": {
+      "status": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+      "in_reconstructed_65796_union": false,
+      "guard_formulas": null
+    },
+    "63671": {
+      "status": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+      "in_reconstructed_65796_union": false,
+      "guard_formulas": null
+    },
+    "111686": {
+      "status": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+      "in_reconstructed_65796_union": false,
+      "guard_formulas": null
+    }
+  },
+  "absence_scope": "point-in-time filename/content-ledgers search plus 301 ZIP central directories; this is not a claim about the user's remote filesystem"
+}

@@ -1,0 +1,9 @@
+{
+  "compressed_proof": "far-0.0.drat.gz",
+  "compressed_sha256": "544bf4081bffd7808e158a3a13e1b48e98dfc3fdab75e0342fa5b1e9cd8785f6",
+  "raw_proof_format": "Kissat binary DRAT (decompressed bytes)",
+  "raw_proof_bytes": 3653949791,
+  "raw_proof_sha256": "c401e3735333266bac7b24e140c4e99b9b660354f8a19e73752f4c59bd66277a",
+  "decompression_seconds": 14.299,
+  "gzip_full_stream_read": true
+}

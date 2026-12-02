@@ -1,0 +1,331 @@
+{
+  "scope": "Shortlist only; no solver was launched for these cases. Selection requires coordinator approval and a fresh exact-formula/proof identity chain.",
+  "closed_calibration_case": "0.0",
+  "closed_formula_sha256": "b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e",
+  "hardness_caveat": "All records only have about 300 s OPEN timestamps. The 1490 s proof-producing UNSAT for 0.0 calibrates this one encoding on this VM, not a runtime ordering for other far cases. No candidate is represented as likely easy or representative of the whole family.",
+  "candidates": [
+    {
+      "key": "1104.0",
+      "A": [
+        2,
+        4,
+        5,
+        8,
+        11
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 1,
+      "shared_with_17": 1,
+      "seconds": 300.01,
+      "size_shape": [
+        5,
+        4,
+        5
+      ],
+      "A_intersection_M": [],
+      "points_outside_Z16_union_Z17": 14,
+      "rationale": "First recommendation: maximally distant form (A disjoint from M, shared_with_16=shared_with_17=1, 14 points outside Z16 union Z17 including root), while retaining the certified 5,4,5 size pattern. This is a new structural test, not a reroll."
+    },
+    {
+      "key": "2129.0",
+      "A": [
+        1,
+        3,
+        5,
+        8
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 3,
+      "shared_with_17": 3,
+      "seconds": 300.01,
+      "size_shape": [
+        4,
+        5,
+        5
+      ],
+      "A_intersection_M": [
+        1,
+        3
+      ],
+      "points_outside_Z16_union_Z17": 12,
+      "rationale": "Second: different 4,5,5 size shape with shared counts 3/3; tests the other minimum-total-size boundary rather than another 5,4,5 run."
+    },
+    {
+      "key": "79.57",
+      "A": [
+        1,
+        3,
+        5,
+        8,
+        10
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 3,
+      "shared_with_17": 3,
+      "seconds": 300.01,
+      "size_shape": [
+        5,
+        5,
+        5
+      ],
+      "A_intersection_M": [
+        1,
+        3
+      ],
+      "points_outside_Z16_union_Z17": 13,
+      "rationale": "Third: 5,5,5 size shape with the same A,D as certified 0.0 but C augmented by 42. Useful as a deliberately close sensitivity comparison only after a structurally different case."
+    },
+    {
+      "key": "1472.0",
+      "A": [
+        4,
+        9,
+        11,
+        14,
+        15
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 1,
+      "shared_with_17": 1,
+      "seconds": 300.0,
+      "size_shape": [
+        5,
+        4,
+        5
+      ],
+      "A_intersection_M": [],
+      "points_outside_Z16_union_Z17": 14,
+      "rationale": "Alternative maximal-distance A with no M intersection and shared counts 1/1; use to test robustness across class-0 sets if 1104.0 closes."
+    },
+    {
+      "key": "1840.0",
+      "A": [
+        8,
+        10,
+        11,
+        13,
+        15
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 1,
+      "shared_with_17": 1,
+      "seconds": 300.0,
+      "size_shape": [
+        5,
+        4,
+        5
+      ],
+      "A_intersection_M": [],
+      "points_outside_Z16_union_Z17": 14,
+      "rationale": "Second alternative maximal-distance A with no M intersection and shared counts 1/1."
+    },
+    {
+      "key": "3179.0",
+      "A": [
+        1,
+        4,
+        5,
+        14
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 2,
+      "shared_with_17": 2,
+      "seconds": 300.01,
+      "size_shape": [
+        4,
+        5,
+        5
+      ],
+      "A_intersection_M": [
+        1
+      ],
+      "points_outside_Z16_union_Z17": 13,
+      "rationale": "4,5,5 shape with shared counts 2/2 and one A element in M; intermediate overlap regime."
+    },
+    {
+      "key": "8429.0",
+      "A": [
+        4,
+        6,
+        8,
+        15
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 2,
+      "shared_with_17": 2,
+      "seconds": 300.0,
+      "size_shape": [
+        4,
+        5,
+        5
+      ],
+      "A_intersection_M": [
+        6
+      ],
+      "points_outside_Z16_union_Z17": 13,
+      "rationale": "4,5,5 shape with shared counts 2/2 and one A element in M; distinct class-0 geometry from 3179.0."
+    },
+    {
+      "key": "368.0",
+      "A": [
+        1,
+        4,
+        5,
+        7,
+        14
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 3,
+      "shared_with_17": 3,
+      "seconds": 300.01,
+      "size_shape": [
+        5,
+        4,
+        5
+      ],
+      "A_intersection_M": [
+        1,
+        7
+      ],
+      "points_outside_Z16_union_Z17": 12,
+      "rationale": "5,4,5 shape with shared counts 3/3 and two A elements in M; less structurally distant from 0.0 than the leading candidates."
+    },
+    {
+      "key": "920.0",
+      "A": [
+        2,
+        3,
+        6,
+        8,
+        13
+      ],
+      "C": [
+        38,
+        39,
+        40,
+        41
+      ],
+      "D": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "shared_with_16": 3,
+      "shared_with_17": 3,
+      "seconds": 300.01,
+      "size_shape": [
+        5,
+        4,
+        5
+      ],
+      "A_intersection_M": [
+        3,
+        6
+      ],
+      "points_outside_Z16_union_Z17": 12,
+      "rationale": "5,4,5 shape with shared counts 3/3 and two A elements in M; another distinct class-0 geometry, but not a first diversity choice."
+    }
+  ]
+}

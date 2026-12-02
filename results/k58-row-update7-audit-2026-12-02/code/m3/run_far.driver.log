@@ -1,0 +1,68 @@
+{"updated_utc": "2026-12-02T03:20:31.810215+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 15.001, "solver_cap_seconds": 3300, "rss_bytes": 21536768, "peak_rss_bytes": 21536768, "compressed_proof_bytes_so_far": 36700160, "free_disk_bytes": 45329936384, "mem_available_bytes": 11617632256, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:21:16.811426+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 60.002, "solver_cap_seconds": 3300, "rss_bytes": 23617536, "peak_rss_bytes": 23617536, "compressed_proof_bytes_so_far": 145227776, "free_disk_bytes": 45220581376, "mem_available_bytes": 11456913408, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:22:16.813417+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 120.004, "solver_cap_seconds": 3300, "rss_bytes": 26034176, "peak_rss_bytes": 26034176, "compressed_proof_bytes_so_far": 281018368, "free_disk_bytes": 45084512256, "mem_available_bytes": 11577565184, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:23:16.815343+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 180.006, "solver_cap_seconds": 3300, "rss_bytes": 34619392, "peak_rss_bytes": 34619392, "compressed_proof_bytes_so_far": 404488192, "free_disk_bytes": 44960493568, "mem_available_bytes": 11373727744, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:24:16.817115+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 240.008, "solver_cap_seconds": 3300, "rss_bytes": 35606528, "peak_rss_bytes": 35606528, "compressed_proof_bytes_so_far": 519831552, "free_disk_bytes": 44831748096, "mem_available_bytes": 11442016256, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:25:16.819065+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 300.01, "solver_cap_seconds": 3300, "rss_bytes": 34824192, "peak_rss_bytes": 36249600, "compressed_proof_bytes_so_far": 628883456, "free_disk_bytes": 44659187712, "mem_available_bytes": 11525808128, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:26:16.821190+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 360.012, "solver_cap_seconds": 3300, "rss_bytes": 31764480, "peak_rss_bytes": 36470784, "compressed_proof_bytes_so_far": 727187456, "free_disk_bytes": 44414038016, "mem_available_bytes": 11357573120, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:27:16.823690+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 420.014, "solver_cap_seconds": 3300, "rss_bytes": 32907264, "peak_rss_bytes": 36470784, "compressed_proof_bytes_so_far": 823918592, "free_disk_bytes": 44166938624, "mem_available_bytes": 11390447616, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:28:16.826098+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 480.017, "solver_cap_seconds": 3300, "rss_bytes": 33767424, "peak_rss_bytes": 36470784, "compressed_proof_bytes_so_far": 924319744, "free_disk_bytes": 43923910656, "mem_available_bytes": 11561758720, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:29:16.828578+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 540.019, "solver_cap_seconds": 3300, "rss_bytes": 34107392, "peak_rss_bytes": 36470784, "compressed_proof_bytes_so_far": 1019215872, "free_disk_bytes": 43698937856, "mem_available_bytes": 11613093888, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:30:16.830678+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 600.021, "solver_cap_seconds": 3300, "rss_bytes": 35364864, "peak_rss_bytes": 36470784, "compressed_proof_bytes_so_far": 1112539136, "free_disk_bytes": 43473809408, "mem_available_bytes": 11514290176, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:31:16.832587+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 660.023, "solver_cap_seconds": 3300, "rss_bytes": 36155392, "peak_rss_bytes": 36470784, "compressed_proof_bytes_so_far": 1203503104, "free_disk_bytes": 43269713920, "mem_available_bytes": 11587915776, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:32:16.834395+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 720.025, "solver_cap_seconds": 3300, "rss_bytes": 36155392, "peak_rss_bytes": 36470784, "compressed_proof_bytes_so_far": 1292107776, "free_disk_bytes": 43068018688, "mem_available_bytes": 11611480064, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:33:16.836498+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 780.027, "solver_cap_seconds": 3300, "rss_bytes": 36155392, "peak_rss_bytes": 36470784, "compressed_proof_bytes_so_far": 1388838912, "free_disk_bytes": 42863554560, "mem_available_bytes": 11572629504, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:34:16.838294+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 840.029, "solver_cap_seconds": 3300, "rss_bytes": 39911424, "peak_rss_bytes": 39911424, "compressed_proof_bytes_so_far": 1479016448, "free_disk_bytes": 42664550400, "mem_available_bytes": 11629318144, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:35:16.840250+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 900.031, "solver_cap_seconds": 3300, "rss_bytes": 44179456, "peak_rss_bytes": 44179456, "compressed_proof_bytes_so_far": 1567096832, "free_disk_bytes": 42479403008, "mem_available_bytes": 11624648704, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:36:16.842185+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 960.033, "solver_cap_seconds": 3300, "rss_bytes": 44339200, "peak_rss_bytes": 44339200, "compressed_proof_bytes_so_far": 1659633664, "free_disk_bytes": 42296131584, "mem_available_bytes": 11649789952, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:37:16.844355+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 1020.035, "solver_cap_seconds": 3300, "rss_bytes": 50245632, "peak_rss_bytes": 50245632, "compressed_proof_bytes_so_far": 1744568320, "free_disk_bytes": 42116272128, "mem_available_bytes": 11617394688, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:38:16.846307+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 1080.037, "solver_cap_seconds": 3300, "rss_bytes": 50675712, "peak_rss_bytes": 50675712, "compressed_proof_bytes_so_far": 1832910848, "free_disk_bytes": 41935085568, "mem_available_bytes": 11636875264, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:39:16.848261+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 1140.039, "solver_cap_seconds": 3300, "rss_bytes": 51122176, "peak_rss_bytes": 51122176, "compressed_proof_bytes_so_far": 1914699776, "free_disk_bytes": 41748783104, "mem_available_bytes": 11614978048, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:40:16.850075+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 1200.041, "solver_cap_seconds": 3300, "rss_bytes": 51122176, "peak_rss_bytes": 51122176, "compressed_proof_bytes_so_far": 2000683008, "free_disk_bytes": 41572835328, "mem_available_bytes": 11656491008, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:41:16.852254+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 1260.043, "solver_cap_seconds": 3300, "rss_bytes": 51163136, "peak_rss_bytes": 51163136, "compressed_proof_bytes_so_far": 2084569088, "free_disk_bytes": 41399250944, "mem_available_bytes": 11629297664, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:42:16.856259+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 1320.047, "solver_cap_seconds": 3300, "rss_bytes": 51437568, "peak_rss_bytes": 51437568, "compressed_proof_bytes_so_far": 2163736576, "free_disk_bytes": 41226207232, "mem_available_bytes": 11632721920, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:43:16.858151+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 1380.049, "solver_cap_seconds": 3300, "rss_bytes": 52154368, "peak_rss_bytes": 52154368, "compressed_proof_bytes_so_far": 2235564032, "free_disk_bytes": 41069658112, "mem_available_bytes": 11630223360, "stop_reason": null}
+{"updated_utc": "2026-12-02T03:44:16.859971+00:00", "pid": 1584834, "state": "running", "elapsed_seconds": 1440.05, "solver_cap_seconds": 3300, "rss_bytes": 53227520, "peak_rss_bytes": 53227520, "compressed_proof_bytes_so_far": 2309750784, "free_disk_bytes": 40896614400, "mem_available_bytes": 11643437056, "stop_reason": null}
+{
+  "schema": "one-bounded-far-run-v1",
+  "started_utc": "2026-12-02T03:20:16.808926+00:00",
+  "formula": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5jyx8o/m3/far-0.0.cnf",
+  "formula_sha256": "b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e",
+  "kissat": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-case1500-counter-portfolio-2026-12-01/bin/kissat",
+  "kissat_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+  "kissat_version": "4.0.4",
+  "command": [
+    "prlimit",
+    "--as=3221225472",
+    "--",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-case1500-counter-portfolio-2026-12-01/bin/kissat",
+    "--unsat",
+    "--factor=false",
+    "--time=3300",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5jyx8o/m3/far-0.0.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5jyx8o/m3/far-0.0.drat.gz"
+  ],
+  "solver_time_cap_seconds": 3300,
+  "address_space_cap_bytes": 3221225472,
+  "minimum_free_disk_guard_bytes": 23622320128,
+  "minimum_available_ram_guard_bytes": 1073741824,
+  "precheck": {
+    "free_disk_bytes": 45366755328,
+    "mem_available_bytes": 11654139904,
+    "active_solvers": []
+  },
+  "state": "solver_finished",
+  "pid": 1584834,
+  "started_monotonic": 2143274.102105131,
+  "finished_utc": "2026-12-02T03:45:21.081783+00:00",
+  "exit_code": 20,
+  "result": "UNSAT",
+  "elapsed_seconds": 1490.275,
+  "peak_solver_rss_bytes": 53555200,
+  "stop_reason": null,
+  "compressed_proof_bytes": 2368126596,
+  "gzip_integrity": true,
+  "proof_status": "candidate complete proof; strict independent replay still required",
+  "free_disk_bytes_after": 40724176896,
+  "mem_available_bytes_after": 11760504832
+}

@@ -1,0 +1,66 @@
+{
+  "row": {
+    "header": [
+      "p",
+      "cnf",
+      "17847",
+      "169339"
+    ],
+    "root_pins_make_class1_non_c": true,
+    "class1_pairs_checked": 91
+  },
+  "d3": {
+    "triangle_free_patterns": 17136,
+    "with_rainbow_centre": 17100,
+    "without_rainbow_centre": 36,
+    "swap_representatives": 18,
+    "representative_cover_relies_on_19_20_symmetry": true,
+    "pentagon_count_matches_update": true
+  },
+  "near_199_62": {
+    "W_size": 20,
+    "need": 4,
+    "outside_candidates": 24,
+    "outside_clauses": 947,
+    "final_top": 18513,
+    "selector_range": [
+      18030,
+      18053
+    ],
+    "counter_aux_range": [
+      18054,
+      18513
+    ],
+    "aux_disjoint": true
+  },
+  "parent_1500": {
+    "shape": "555",
+    "A": [
+      1,
+      3,
+      6,
+      7,
+      12
+    ],
+    "C": [
+      32,
+      34,
+      35,
+      36,
+      37
+    ],
+    "D": [
+      44,
+      45,
+      47,
+      48,
+      49
+    ],
+    "Zparts_size": 15,
+    "root_colour1_unit": true,
+    "at_most_13_clauses": 365,
+    "final_variable": 18029,
+    "two_Fx_overlap_argument": "UNSAT excludes <=13 in nonroot Z17; common root gives >=15 overlap"
+  }
+}
+counter projection cases: 44 all passed both SAT and UNSAT directions

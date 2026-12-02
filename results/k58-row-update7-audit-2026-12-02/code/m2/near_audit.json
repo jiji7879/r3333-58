@@ -1,0 +1,36 @@
+{
+  "audit": "PASS_EXACT_BOUNDED_UNKNOWN_RECEIPT",
+  "formula_sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+  "verdict": "BOUNDED_UNKNOWN_SOLVER_TIME_LIMIT",
+  "no_complete_proof_or_check_exists": true,
+  "partial_proof_deleted_non_evidence": {
+    "bytes": 4715623280,
+    "sha256": "6a297d98101171389d043f874e81049ed76172eb71ff41dc5f89c8bc09627d1f",
+    "raw_bytes": 7592024929,
+    "raw_sha256": "f7b0796cd92a3ad21713ae7835311eb3419f23aa41b250e21414bd8c970c34ee"
+  },
+  "wall_seconds": 3300.031,
+  "process_seconds": 3212.83,
+  "maximum_rss_bytes": 128401408,
+  "conflicts": 75740949,
+  "decisions": 275201676,
+  "restarts": 3438547,
+  "solver_result_lines": [
+    "s UNKNOWN"
+  ],
+  "controls": {
+    "nontrivial_unsat_proof_replay": "PASS",
+    "wrong_formula_negative_control": "REJECTED",
+    "sat_model_clause_check": "PASS"
+  },
+  "growth_projection": {
+    "note": "LINEAR EXTRAPOLATION ONLY; not a proof-size bound or solver verdict",
+    "observed_compressed_gib": 4.3917664140462875,
+    "observed_raw_gib": 7.0706242034211755,
+    "observed_compressed_bytes_per_wall_second": 1428963.327920253,
+    "projected_compressed_gib_at_36000_seconds": 47.90972900123252,
+    "projected_raw_gib_at_36000_seconds": 77.13335763305324,
+    "free_gib_above_20gib_floor_at_actual_start": 21.67078399658203
+  },
+  "scope": "Evidence only about this engine/configuration/budget on the exact 199.62 cube; no mathematical nonexistence or branch closure follows"
+}

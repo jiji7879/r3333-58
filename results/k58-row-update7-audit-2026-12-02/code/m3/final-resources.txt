@@ -1,0 +1,13 @@
+utc=2026-12-02T04:08:03Z
+
+Disk:
+Filesystem        1B-blocks         Used   Available Use% Mounted on
+/dev/vda4      265400401920 224322850816 38913290240  86% /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680
+
+Memory:
+               total        used        free      shared  buff/cache   available
+Mem:     16764669952  5053325312  6480424960  1995603968  7581810688 11711344640
+Swap:              0           0           0
+
+Active solvers/checkers at report time:
+1586697 bin/kissat --unsat --factor=false --time=3300 --flushproof=true near_1500_x18_199_62.cnf near_1500_x18_199_62.partial.drat.gz

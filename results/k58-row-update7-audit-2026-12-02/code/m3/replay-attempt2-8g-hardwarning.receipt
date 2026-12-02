@@ -1,0 +1,9 @@
+started_utc=2026-12-02T03:47:44Z
+checker=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-case1500-counter-portfolio-2026-12-01/bin/drat-trim
+checker_sha256=4716575ea135cd3c52a8e3cdd2a60f5d0c994f5757fb14b6217f7ebf657a656b
+command=gzip -dc far-0.0.drat.gz | prlimit --as=8589934592 -- drat-trim far-0.0.cnf -U -W -i -t 3300
+gzip_exit=0
+checker_exit=80
+elapsed_seconds=73
+finished_utc=2026-12-02T03:48:57Z
+verdict=NOT_VERIFIED

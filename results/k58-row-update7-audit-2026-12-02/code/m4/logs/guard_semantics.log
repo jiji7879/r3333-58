@@ -1,0 +1,34 @@
+{
+  "guard": 11598,
+  "guarded_clauses": 798,
+  "candidate_count": 43,
+  "root_literal": 66,
+  "root_is_candidate": false,
+  "independent_encoding": "EncType.totalizer",
+  "checks": [
+    {
+      "test": "guard alone (positive control)",
+      "satisfiable": true,
+      "candidate_true_count_in_returned_model": 14,
+      "clauses": 799
+    },
+    {
+      "test": "guard + independent at-most-13 => UNSAT",
+      "satisfiable": false,
+      "candidate_true_count_in_returned_model": null,
+      "clauses": 1940
+    },
+    {
+      "test": "no guard + independent at-most-13 => SAT",
+      "satisfiable": true,
+      "candidate_true_count_in_returned_model": 0,
+      "clauses": 1939
+    },
+    {
+      "test": "guard + exact-14 constraints => SAT",
+      "satisfiable": true,
+      "candidate_true_count_in_returned_model": 14,
+      "clauses": 3081
+    }
+  ]
+}

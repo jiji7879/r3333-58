@@ -1,0 +1,33 @@
+{
+  "label": "SMOKE_PHP4_NO_NEAR_BUDGET",
+  "phase": "SOLVING",
+  "verdict": "NO_VERDICT",
+  "started_utc": "2026-12-02T03:22:17.299346+00:00",
+  "formula": "smoke/php4.cnf",
+  "formula_sha256": "b2838c8920cd87a351b181de070db470060df34119926fe3ffc82f2911b6efc3",
+  "solver_budget_seconds": 10,
+  "checker_budget_seconds": 60,
+  "memory_address_space_cap_gib": 1.0,
+  "disk_floor_gib": 20.0,
+  "proof_is_evidence": false,
+  "disk_free_bytes_at_start": 45083979776,
+  "memory_available_bytes_at_start": 11571298304,
+  "updated_utc": "2026-12-02T03:22:17.300904+00:00",
+  "solver_command": [
+    "bin/kissat",
+    "--unsat",
+    "--factor=false",
+    "--time=10",
+    "--flushproof=true",
+    "smoke/php4.cnf",
+    "smoke/php4.partial.drat.gz"
+  ],
+  "pid": 1585561,
+  "solver_pid": 1585562,
+  "solver_elapsed_seconds": 0.001,
+  "solver_returncode_so_far": null,
+  "compressed_partial_bytes": 0,
+  "disk_free_bytes": 45083971584,
+  "memory_available_bytes": 11571298304,
+  "guard": null
+}

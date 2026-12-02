@@ -1,0 +1,2 @@
+axiom Classical.choice.{u} : {α : Sort u} → Nonempty α → α
+'targetUnit_varsBelow' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -10,6 +10,56 @@ dated block at its top says which numbers to ignore.
 
 `R(3,3,3,3) ∈ [51, 62]` (Radziszowski DS1.18). **Nothing has moved the bound.**
 
+## 2026-12-02: parent-1500 UPDATE 7, structural and local proof audit
+
+Start with the [checked UPDATE 7 evidence
+package](results/k58-row-update7-audit-2026-12-02/README.md). It includes its own
+sources, receipts and verifier; its handover ZIP is not committed and does not
+include multi-gigabyte DRAT files.
+
+* Parent 1500 / $F_{18}$ far cube `0.0` is UNSAT against exact CNF SHA-256
+  `b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e`, with
+  two complete `-U -i` replays returning `s VERIFIED` and zero RAT core. The
+  2,368,126,596-byte compressed proof is at
+  `.ultramath/smx5jyx8o/m3/far-0.0.drat.gz`; this is proof capture of a reported
+  far exclusion, not a new parent exclusion. The remaining 153 records and the
+  old reported 29,716-proof/provenance chain are not assembled.
+* Exact $F_{18}/F_{19}/F_{20}$ model equivalence is established including every
+  parent unit, row block, counter and near/far cube. Auxiliary re-extension is
+  essential: this is **not** a literal DRAT renaming. Two complete independently
+  refuted $F_x$ branches would close a parent by the audited Lean near-copy
+  theorem; this package does not provide them.
+* Near record `199.62` really forces a 15/16-point three-coloured arm in both
+  distinct/equal partner-colour cases, with the three precise sharp slack
+  profiles. A complete 12-colour-guard × U/T catalogue embedding construction
+  is checked, with full clause artifacts and four pure-kernel numerical
+  corollaries. Its 600 s representative solve and the 3300 s base solve remain
+  UNKNOWN. Partial DRAT was deleted; no near proof, parent closure or cover
+  advance exists. All 24 would cover only `199.62`.
+* The attachment's broad 20-point near-family wording is false: only 49 of 144
+  near records have it; 108 force a large class by degree caps, and the other
+  36 have 72 checked local arithmetic witnesses that are **not** SAT models.
+* Five older parents—10786, 18692, 18927, 63671 and 111686—still lack local
+  original guard CNF/proof/replay chains. Parent 1166 has separate local
+  replacements and is already counted, not an additional exclusion.
+* The requested ten-hour near capture was not done. Measured growth projects
+  47.91 GiB compressed at 36,000 s (not a rigorous size bound), so this VM's
+  ~39 GiB free, with a 20 GiB reserve, is not a suitable raw-proof destination.
+  Do not retry identical near/catalogue formulas without a new structural
+  reason and proof-storage plan.
+
+A follow-up four-member palette audit was then accepted in full: conditional
+U/T gadget transfer is correct, and abstractly there are two six-guard colour
+orbits. But the proposed 24-to-4 near reduction is **unsound** because root
+edges are literally pinned in every colour. Each nonidentity recolouring sends
+any unchanged near model out of Near through explicit root-unit/exact-one
+clauses; fresh auxiliaries cannot fix it. The accepted 24-case split remains
+the supported split, and no general smaller-cover impossibility was proved.
+Expanded native and relocated-input checks verify all these sources and 16
+Lean axiom reports. The global figures remain 101,594/11,585, the separate
+66,750 exclusion union, 8,055 open hard parents, 73 direct full closures, and
+unchanged $R(3,3,3,3)\in[51,62]$.
+
 **Latest 2026-12-01: Lemma D is proved and integrated in Lean.** For distinct
 non-$c$ partner colours at $x$, `K58.lemmaD` gives
 $n+5k\le49+|Z_x\cup\bigcup_iZ_{p_i}|$, using the refined disjoint parts

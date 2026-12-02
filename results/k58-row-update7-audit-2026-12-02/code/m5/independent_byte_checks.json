@@ -1,0 +1,12 @@
+{
+  "near": {
+    "actual": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+    "receipt": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+    "match": true
+  },
+  "far": {
+    "actual": "b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e",
+    "receipt": "b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e",
+    "match": true
+  }
+}

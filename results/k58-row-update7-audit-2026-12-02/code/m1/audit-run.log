@@ -1,0 +1,600 @@
+{
+  "status": "PASS: structural identities only; no solver verdict",
+  "row": {
+    "path": "research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf",
+    "sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+    "variables": 17847,
+    "clauses": 169339
+  },
+  "open_json_sha256": "b11e0ebfd9a402aa7e37e735a7e41ab20310d27f00fa96cbabe3d9c5e0bb9e31",
+  "parent_case": {
+    "index": 1500,
+    "shape_A_C_D": [
+      "555",
+      [
+        1,
+        3,
+        6,
+        7,
+        12
+      ],
+      [
+        32,
+        34,
+        35,
+        36,
+        37
+      ],
+      [
+        44,
+        45,
+        47,
+        48,
+        49
+      ]
+    ],
+    "units": [
+      11598,
+      12076,
+      12554,
+      13032,
+      290,
+      -510,
+      726,
+      -938,
+      -1146,
+      1350,
+      1550,
+      -1746,
+      -1938,
+      -2126,
+      -2310,
+      2490,
+      -2666,
+      -2838,
+      -3006,
+      -3382,
+      -3386,
+      3390,
+      -3394,
+      3398,
+      3402,
+      3406,
+      3410,
+      -3414,
+      -3418,
+      -3422,
+      -3426,
+      -3430,
+      -3434,
+      3438,
+      3442,
+      -3446,
+      3450,
+      3454,
+      3458,
+      -3462,
+      -3466,
+      -3470,
+      -3474,
+      -3478,
+      -3482,
+      -3486,
+      -3490
+    ],
+    "unit_count": 47,
+    "Z16": [
+      0,
+      1,
+      3,
+      6,
+      7,
+      12,
+      30,
+      31,
+      32,
+      33,
+      34,
+      44,
+      45,
+      46,
+      47,
+      48
+    ],
+    "Z17": [
+      0,
+      1,
+      3,
+      6,
+      7,
+      12,
+      32,
+      34,
+      35,
+      36,
+      37,
+      44,
+      45,
+      47,
+      48,
+      49
+    ],
+    "intersection": [
+      0,
+      1,
+      3,
+      6,
+      7,
+      12,
+      32,
+      34,
+      44,
+      45,
+      47,
+      48
+    ],
+    "union": [
+      0,
+      1,
+      3,
+      6,
+      7,
+      12,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ]
+  },
+  "enumeration": {
+    "parent_cases": 125248,
+    "A_sets": 101,
+    "level1_representatives": 11474,
+    "level1_weight_sum_A_C": 213213,
+    "level2_representatives_if_all_split": 788697,
+    "full_weight_A_C_D": 448896448
+  },
+  "orbit_partition_checks": {
+    "class2": [
+      {
+        "size": 4,
+        "representatives": 79,
+        "subsets_exhaustively_partitioned": 1001,
+        "orbit_weight_sum": 1001
+      },
+      {
+        "size": 5,
+        "representatives": 105,
+        "subsets_exhaustively_partitioned": 2002,
+        "orbit_weight_sum": 2002
+      }
+    ],
+    "class3": [
+      {
+        "size": 4,
+        "representatives": 57,
+        "subsets_exhaustively_partitioned": 1001,
+        "orbit_weight_sum": 1001
+      },
+      {
+        "size": 5,
+        "representatives": 63,
+        "subsets_exhaustively_partitioned": 2002,
+        "orbit_weight_sum": 2002
+      }
+    ]
+  },
+  "record_partition": {
+    "total": 154,
+    "near_A_subset_M": 144,
+    "far_complement": 10,
+    "near_inside_Z16_union_Z17": 49,
+    "exact_copies_of_16": [
+      "367.119"
+    ],
+    "near_shared17_range": [
+      10,
+      14
+    ],
+    "near_shared16_range": [
+      10,
+      16
+    ],
+    "far_shared_ranges": [
+      1,
+      3
+    ],
+    "far_C_values": [
+      [
+        38,
+        39,
+        40,
+        41
+      ],
+      [
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    ],
+    "far_D_values": [
+      [
+        50,
+        51,
+        52,
+        53,
+        54
+      ]
+    ],
+    "shared17_shared16_histogram": [
+      {
+        "pair": [
+          1,
+          1
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          2,
+          2
+        ],
+        "count": 2
+      },
+      {
+        "pair": [
+          3,
+          3
+        ],
+        "count": 5
+      },
+      {
+        "pair": [
+          10,
+          14
+        ],
+        "count": 22
+      },
+      {
+        "pair": [
+          11,
+          13
+        ],
+        "count": 12
+      },
+      {
+        "pair": [
+          11,
+          14
+        ],
+        "count": 8
+      },
+      {
+        "pair": [
+          11,
+          15
+        ],
+        "count": 13
+      },
+      {
+        "pair": [
+          12,
+          13
+        ],
+        "count": 6
+      },
+      {
+        "pair": [
+          12,
+          14
+        ],
+        "count": 12
+      },
+      {
+        "pair": [
+          12,
+          15
+        ],
+        "count": 4
+      },
+      {
+        "pair": [
+          12,
+          16
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          13,
+          11
+        ],
+        "count": 13
+      },
+      {
+        "pair": [
+          13,
+          12
+        ],
+        "count": 3
+      },
+      {
+        "pair": [
+          13,
+          14
+        ],
+        "count": 6
+      },
+      {
+        "pair": [
+          13,
+          15
+        ],
+        "count": 1
+      },
+      {
+        "pair": [
+          14,
+          10
+        ],
+        "count": 22
+      },
+      {
+        "pair": [
+          14,
+          11
+        ],
+        "count": 5
+      },
+      {
+        "pair": [
+          14,
+          12
+        ],
+        "count": 12
+      },
+      {
+        "pair": [
+          14,
+          13
+        ],
+        "count": 4
+      }
+    ]
+  },
+  "near_guard": {
+    "physical_inputs": [
+      294,
+      730,
+      1354,
+      1554,
+      2494,
+      3546,
+      3554,
+      3558,
+      3562,
+      3566,
+      3594,
+      3598,
+      3606,
+      3610,
+      3614
+    ],
+    "meaning": "at most 13 colour-1 neighbours in Z17 minus root; root is separately pinned colour 1",
+    "top_before": 17847,
+    "top_after": 18029,
+    "fresh_range": [
+      17848,
+      18029
+    ],
+    "clauses": 365,
+    "finite_semantics_check": {
+      "parameters": [
+        15,
+        13
+      ],
+      "accepted_with_explicit_auxiliary_model": 32752,
+      "rejected_by_unit_propagation": 16,
+      "clauses": 365,
+      "auxiliary_variables": 182
+    }
+  },
+  "frozen_guards": {
+    "python_sat": "1.9.dev22",
+    "degree_blocks": [
+      {
+        "vertex": 17,
+        "guard": 11598,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 18,
+        "guard": 12076,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 19,
+        "guard": 12554,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 20,
+        "guard": 13032,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 21,
+        "guard": 13510,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 22,
+        "guard": 13988,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 23,
+        "guard": 14466,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 24,
+        "guard": 14944,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 25,
+        "guard": 15422,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 26,
+        "guard": 15900,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 27,
+        "guard": 16378,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 28,
+        "guard": 16856,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      },
+      {
+        "vertex": 29,
+        "guard": 17334,
+        "degree_inputs": 43,
+        "at_least": 14,
+        "degree_auxiliary": 406,
+        "degree_clauses": 797,
+        "support_disjunctions": 1
+      }
+    ],
+    "global_guard_counter": {
+      "inputs": [
+        11598,
+        12076,
+        12554,
+        13032,
+        13510,
+        13988,
+        14466,
+        14944,
+        15422,
+        15900,
+        16378,
+        16856,
+        17334
+      ],
+      "at_least": 4,
+      "clauses": 67,
+      "auxiliary": [
+        17812,
+        17847
+      ],
+      "exact_clause_set_match": true
+    }
+  },
+  "formulas": {
+    "parent1500": {
+      "path": "evidence/1500-parent.cnf",
+      "sha256": "56a1b08f136cf5f8343a93a9b1489cdd4223c94cd1d068f727dcc3ddf0f6ef7e",
+      "variables": 17847,
+      "clauses": 169386,
+      "bytes": 3256198
+    },
+    "F18": {
+      "path": "evidence/1500_x18-F18.cnf",
+      "sha256": "ee7eecdfc71516bb00debdef3a575f6ff05c41618cadc3b6dca792004fada6f1",
+      "variables": 18029,
+      "clauses": 169751,
+      "bytes": 3262508
+    },
+    "case0.0": {
+      "path": "evidence/1500_x18_case0.0.cnf",
+      "sha256": "b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e",
+      "variables": 18029,
+      "clauses": 169794,
+      "bytes": 3262834
+    },
+    "case199.62": {
+      "path": "evidence/1500_x18_case199.62.cnf",
+      "sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+      "variables": 18029,
+      "clauses": 169794,
+      "bytes": 3262834
+    }
+  },
+  "separate_earlier_positive_object": {
+    "sha256": "4228079423ccad69c0b0931b33f3ac3d581929c94d59d04ab605c20f3a4da441",
+    "variables": 19254,
+    "clauses": 172256,
+    "shared_parent_clauses": 169386,
+    "positive_placement_units": 50,
+    "D_layer_clauses": 2820,
+    "distinction": "No F18 at-most-13 near counter and no 43-literal 199.62 neighbourhood cube; a different encoding/object."
+  },
+  "scope": "The 154 records are retimed/open records, not proofs or a complete cover ledger. The separate 50-positive-placement/D-layer formula is not the F18 cube."
+}

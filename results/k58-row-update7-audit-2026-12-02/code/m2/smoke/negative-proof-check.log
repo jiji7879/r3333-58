@@ -1,0 +1,5 @@
+c reading proof from stdin
+c parsing input formula with 2 variables and 2 clauses
+c finished parsing, read 54 bytes from proof file
+c detected empty clause; start verification via backward checking
+c WARNING: RAT check on proof pivot failed : [19] -2 0

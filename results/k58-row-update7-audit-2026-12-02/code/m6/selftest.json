@@ -1,0 +1,212 @@
+{
+  "Z16": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    12,
+    30,
+    31,
+    32,
+    33,
+    34,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "Z17": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    12,
+    32,
+    34,
+    35,
+    36,
+    37,
+    44,
+    45,
+    47,
+    48,
+    49
+  ],
+  "Z18": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    12,
+    32,
+    35,
+    36,
+    37,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "actual_template": {
+    "templates": [
+      {
+        "clauses": 25440,
+        "identity_embedding_accepted": true,
+        "kind": "U",
+        "triangle_free_checked": true,
+        "wrong_edge_rejected_for_identity": true
+      },
+      {
+        "clauses": 25440,
+        "identity_embedding_accepted": true,
+        "kind": "T",
+        "triangle_free_checked": true,
+        "wrong_edge_rejected_for_identity": true
+      }
+    ]
+  },
+  "counter_assignments": 280,
+  "fixed_centre_cover": {
+    "colour_guards": 12,
+    "guard_choices": {
+      "0,0": [
+        2,
+        3
+      ],
+      "0,2": [
+        3
+      ],
+      "0,3": [
+        2
+      ],
+      "2,0": [
+        3
+      ],
+      "2,2": [
+        0,
+        3
+      ],
+      "2,3": [
+        0
+      ],
+      "3,0": [
+        2
+      ],
+      "3,2": [
+        0
+      ],
+      "3,3": [
+        0,
+        2
+      ]
+    },
+    "outside_Z17_minus_Z18": [
+      34,
+      49
+    ],
+    "rainbow_guards": 6,
+    "same_colour_guards": 6,
+    "strengthened_formulas": 24,
+    "template_types_per_guard": 2
+  },
+  "near_base_clauses": 169794,
+  "near_base_sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+  "near_base_variables": 18029,
+  "orientation_cover": {
+    "minimum_orientation_cubes_hit": 2,
+    "nonmonochrome_triangles": 24,
+    "orientation_cubes": 18,
+    "strengthened_formulas": 36,
+    "template_types_per_cube": 2
+  },
+  "records_with_triple_union_at_most_20": [
+    "199.62",
+    "207.62",
+    "234.62",
+    "247.57",
+    "247.62",
+    "253.57",
+    "253.62",
+    "257.57",
+    "257.62",
+    "258.57",
+    "258.62",
+    "259.57",
+    "259.62",
+    "260.57",
+    "260.62",
+    "261.57",
+    "261.62",
+    "262.57",
+    "262.62",
+    "322.52",
+    "322.53",
+    "322.55",
+    "322.56",
+    "367.35",
+    "367.37",
+    "367.43",
+    "367.49",
+    "367.52",
+    "367.53",
+    "367.54",
+    "367.55",
+    "367.56",
+    "367.114",
+    "367.119",
+    "2398.62",
+    "2443.57",
+    "2443.62",
+    "2608.62",
+    "2653.57",
+    "2653.62",
+    "2713.62",
+    "2758.57",
+    "2758.62",
+    "4288.62",
+    "4333.57",
+    "4333.62",
+    "7543.62",
+    "7588.57",
+    "7588.62"
+  ],
+  "row_semantics": {
+    "edges": 1653,
+    "triangle_clauses": 123424
+  },
+  "row_sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+  "toy_gadget": {
+    "host_colourings": 729,
+    "host_vertices": 4,
+    "injections_per_colouring": 24,
+    "result": "exact equivalence to direct embedding definition"
+  },
+  "union_size": 20,
+  "union_vertices": [
+    0,
+    1,
+    3,
+    6,
+    7,
+    12,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ]
+}

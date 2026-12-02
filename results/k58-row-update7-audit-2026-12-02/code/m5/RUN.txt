@@ -1,0 +1,21 @@
+Exact structural audit run
+==========================
+Command: python3 symmetry_audit.py > audit_stdout.json
+Final run: exit 0; elapsed 6.48 s; max RSS 101180 KiB (GNU time).
+No SAT/SMT/DRAT solver or checker was invoked.
+Python: 3.12.14
+python-sat: 1.9.dev22
+Frozen input asserted by SHA256: 9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71
+
+Final artefact hashes:
+640b6b9664818186103823aefe8c57c2c748a6c75fa97e4c83d4c4dabf417615  symmetry_audit.py
+4e01079876ca3c09f880fa4dbf49eec11c2e3d65a4d93ee4d90b03d0dd45a6de  receipt.json
+8a1449ba7dcc67e7e0f86535043b620205a102817b9eb15e72fd6d30db037d01  audit_stdout.json
+ee7eecdfc71516bb00debdef3a575f6ff05c41618cadc3b6dca792004fada6f1  1500_x18_parent.cnf
+6aade2765484f5edc6684b3c5e190389659912b6dbff300a87d1b7d76edc368a  1500_x19_parent.cnf
+c0a6a2c181ea71f825e6cb1ad6ed3a10dfb2d543360c651af0eacea7b2f74ac9  1500_x20_parent.cnf
+
+Independent target cross-checks (read-only comparisons by inspected manifest/hash):
+m1 evidence/identity.json F18: ee7eecdfc71516bb00debdef3a575f6ff05c41618cadc3b6dca792004fada6f1 (match)
+m1 and m2 near 199.62: 648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e (match)
+m1 and m3 far 0.0: b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e (match)

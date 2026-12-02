@@ -1,0 +1,22 @@
+== TheoremC ==
+LEAN_PATH=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5jyx8o/m4/build:/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/lean:/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/lean/replay/.catalogue/lib:/opt/mathlib/.lake/packages/Cli/.lake/build/lib/lean:/opt/mathlib/.lake/packages/batteries/.lake/build/lib/lean:/opt/mathlib/.lake/packages/Qq/.lake/build/lib/lean:/opt/mathlib/.lake/packages/aesop/.lake/build/lib/lean:/opt/mathlib/.lake/packages/proofwidgets/.lake/build/lib/lean:/opt/mathlib/.lake/packages/importGraph/.lake/build/lib/lean:/opt/mathlib/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/opt/mathlib/.lake/packages/plausible/.lake/build/lib/lean:/opt/mathlib/.lake/packages/mathlib/.lake/build/lib/lean:/opt/mathlib/.lake/build/lib/lean:/opt/cslib/.lake/build/lib/lean:/opt/lean/lib/lean
+K58/TheoremC.lean:37:0: warning: automatically included section variable(s) unused in theorem `K58.card_sdiff_le_of_card_le_inter`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+K58/TheoremC.lean:54:0: warning: automatically included section variable(s) unused in theorem `K58.inter_card_ge_fourteen`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+K58/TheoremC.lean:83:5: warning: Variable name `hm3` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm3
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'K58.theoremC' depends on axioms: [propext, Classical.choice, Quot.sound]
+elapsed=4.50 maxrss_kb=1913864 exit=0

@@ -1,0 +1,4 @@
+'K58.ForcedCore.fifteen_of_union_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.ForcedCore.pinnedArm_of_union_twenty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.ForcedCore.critical_disjunction_of_equal_colours' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.ForcedCore.pinnedArm_disjunction_of_equal_colours' depends on axioms: [propext, Classical.choice, Quot.sound]

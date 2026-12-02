@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "case": 1166,
+  "bare_formula_normalized_identical": true,
+  "guard_formulas_and_all_proof_hashes": true,
+  "new_total_exclusions": 65788,
+  "effective_cases_remaining": 28740,
+  "hard_parents_remaining": 8063,
+  "all_four_retained_checks": "s VERIFIED"
+}

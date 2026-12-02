@@ -1,0 +1,32 @@
+{
+  "base_prefix_clauses_compared": 169794,
+  "base_prefix_sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+  "bytes": 6956448,
+  "formula": "near199_62_fixed00_U.cnf",
+  "fresh_variable_count": 600,
+  "fresh_variables_exactly": [
+    18030,
+    18629
+  ],
+  "gadget_clauses_replayed": 180317,
+  "gadget_subcounts": {
+    "arm_membership": 600,
+    "injectivity": 4200,
+    "internal_colour": 163800,
+    "local_exactly_one": 11715,
+    "orientation": 2
+  },
+  "header": [
+    18629,
+    350111
+  ],
+  "orientation_units": [
+    3173,
+    3333
+  ],
+  "parsed_clauses": 350111,
+  "passive_colour": 2,
+  "scheme": "fixed24",
+  "sha256": "cdbf4f28f95a3a374d513aeff46d11f94c3d40c1cea0148170f8884ab023f93f",
+  "verdict": "FORMULA_STRUCTURE_VERIFIED_NO_SOLVER_RUN"
+}

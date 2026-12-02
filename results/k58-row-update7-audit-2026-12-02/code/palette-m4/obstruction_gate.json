@@ -1,0 +1,298 @@
+{
+  "abstract_guard_orbits_not_a_near_cover": {
+    "all_manifest_branches_have": {
+      "clauses": 350111,
+      "eligible_hosts": 40,
+      "fresh_variables": [
+        18030,
+        18629
+      ],
+      "variables": 18629
+    },
+    "conditional_retained_guard_kind_pairs": [
+      [
+        0,
+        "U"
+      ],
+      [
+        0,
+        "T"
+      ],
+      [
+        2,
+        "U"
+      ],
+      [
+        2,
+        "T"
+      ]
+    ],
+    "conditional_retained_manifest_branch_indices": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "emitted_by_this_script": false,
+    "equal_colour_orbit_guards": [
+      0,
+      1,
+      5,
+      6,
+      10,
+      11
+    ],
+    "equal_colour_representative_guard": 0,
+    "manifest_sha256": "98719cdbfee0af367cc475695d5833b5b280cd77b85e8174d1934b6304ace4b9",
+    "rainbow_orbit_guards": [
+      2,
+      3,
+      4,
+      7,
+      8,
+      9
+    ],
+    "rainbow_representative_guard": 2
+  },
+  "colour_convention": "zero-based CNF colours; NON1=(0,2,3), distinguished colour 1 fixed",
+  "near_base_clauses": 169794,
+  "near_base_sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+  "near_base_variables": 18029,
+  "near_suffix": {
+    "cube_units": 43,
+    "parent_units": 47,
+    "sinz_clauses": 365
+  },
+  "near_suffix_literal_fixed_for_all_six_permutations": true,
+  "omitted_guard_comparison": {
+    "mapped_equals_target_orientation_units": [
+      [
+        3173
+      ],
+      [
+        3335
+      ]
+    ],
+    "permutation": "swap colours 2 and 3; fix 0 and 1",
+    "source_guard": 3,
+    "source_orientation_units": [
+      [
+        3173
+      ],
+      [
+        3336
+      ]
+    ],
+    "target_guard": 2,
+    "template_kind": "irrelevant to obstruction; same for U and T",
+    "unrepaired_base_core": {
+      "B_binary": [
+        -119,
+        -120
+      ],
+      "B_unit": [
+        119
+      ],
+      "piB_unit": [
+        120
+      ]
+    }
+  },
+  "permutations": [
+    {
+      "all_cores_checked": 0,
+      "broken_root_edges": 0,
+      "first_core": null,
+      "identity": true,
+      "moved_non1_colours": [],
+      "palette_zero_based": {
+        "0": 0,
+        "1": 1,
+        "2": 2,
+        "3": 3
+      }
+    },
+    {
+      "all_cores_checked": 28,
+      "broken_root_edges": 28,
+      "first_core": {
+        "B_exact_one_binary": [
+          -119,
+          -120
+        ],
+        "B_positive_unit": [
+          119
+        ],
+        "piB_positive_unit": [
+          120
+        ],
+        "reason": "B entails original; pi(B) entails image; B's binary entails not both",
+        "root_class_colour": 2,
+        "root_vertex": 30
+      },
+      "identity": false,
+      "moved_non1_colours": [
+        2,
+        3
+      ],
+      "palette_zero_based": {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "3": 2
+      }
+    },
+    {
+      "all_cores_checked": 29,
+      "broken_root_edges": 29,
+      "first_core": {
+        "B_exact_one_binary": [
+          -1,
+          -3
+        ],
+        "B_positive_unit": [
+          1
+        ],
+        "piB_positive_unit": [
+          3
+        ],
+        "reason": "B entails original; pi(B) entails image; B's binary entails not both",
+        "root_class_colour": 0,
+        "root_vertex": 1
+      },
+      "identity": false,
+      "moved_non1_colours": [
+        0,
+        2
+      ],
+      "palette_zero_based": {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      }
+    },
+    {
+      "all_cores_checked": 43,
+      "broken_root_edges": 43,
+      "first_core": {
+        "B_exact_one_binary": [
+          -1,
+          -3
+        ],
+        "B_positive_unit": [
+          1
+        ],
+        "piB_positive_unit": [
+          3
+        ],
+        "reason": "B entails original; pi(B) entails image; B's binary entails not both",
+        "root_class_colour": 0,
+        "root_vertex": 1
+      },
+      "identity": false,
+      "moved_non1_colours": [
+        0,
+        2,
+        3
+      ],
+      "palette_zero_based": {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      }
+    },
+    {
+      "all_cores_checked": 43,
+      "broken_root_edges": 43,
+      "first_core": {
+        "B_exact_one_binary": [
+          -1,
+          -4
+        ],
+        "B_positive_unit": [
+          1
+        ],
+        "piB_positive_unit": [
+          4
+        ],
+        "reason": "B entails original; pi(B) entails image; B's binary entails not both",
+        "root_class_colour": 0,
+        "root_vertex": 1
+      },
+      "identity": false,
+      "moved_non1_colours": [
+        0,
+        2,
+        3
+      ],
+      "palette_zero_based": {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      }
+    },
+    {
+      "all_cores_checked": 29,
+      "broken_root_edges": 29,
+      "first_core": {
+        "B_exact_one_binary": [
+          -1,
+          -4
+        ],
+        "B_positive_unit": [
+          1
+        ],
+        "piB_positive_unit": [
+          4
+        ],
+        "reason": "B entails original; pi(B) entails image; B's binary entails not both",
+        "root_class_colour": 0,
+        "root_vertex": 1
+      },
+      "identity": false,
+      "moved_non1_colours": [
+        0,
+        3
+      ],
+      "palette_zero_based": {
+        "0": 3,
+        "1": 1,
+        "2": 2,
+        "3": 0
+      }
+    }
+  ],
+  "prior_accepted_fixed00_U": {
+    "clauses": 350111,
+    "exact_near_clause_line_prefix": 169794,
+    "fresh_variables_seen_exactly": [
+      18030,
+      18629
+    ],
+    "gadget_clauses_after_orientation": 180315,
+    "orientation_units": [
+      [
+        3173
+      ],
+      [
+        3333
+      ]
+    ],
+    "path": ".ultramath/smx5jyx8o/m6/near199_62_fixed00_U.cnf",
+    "sha256": "cdbf4f28f95a3a374d513aeff46d11f94c3d40c1cea0148170f8884ab023f93f",
+    "variables": 18629
+  },
+  "root_exact_one_binaries_checked": 171,
+  "root_positive_units_checked": 57,
+  "row_sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+  "scope": [
+    "This does not assert that the near base is SAT or UNSAT.",
+    "This does not rule out an unrelated proof of a reduced cover.",
+    "It rules out the proposed pure-palette model-transfer justification, including fresh-auxiliary re-extension.",
+    "No reduced representative CNF was generated and no solver was run."
+  ],
+  "verdict": "STOP: pure non-1-colour permutation does not preserve near-base host models"
+}

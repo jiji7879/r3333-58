@@ -1,0 +1,32 @@
+9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71  ../../../research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf
+c01e4a81bea72a5fce3c7f14096ae6f133d3efafc683e3f0a96be8004cf8ad26  ../../../results/k58-pin-node-closures-2026-11-30/code/k58m7.py
+717f6774ecd317cf66b7068e94da83da28a541f2b518c5da947bfae370da7029  ../../../research/k58-row-00457a253b04/K58-row-update-2/sender_cases/sender_cases.py
+89ca02b7f1b5bb4d81b76d89e328c147a264abefdaac62857478544ba45300d8  ../../../research/k58-row-00457a253b04/K58-row-update-2/generator/dense.py
+674c642de2787239d8c1f6483df88fb6e87247e724195df2fafd47bccb5ebefc  ../../../.scratch/k58-row-update-7/K58-row-update-7/LEMMA_D.md
+7d860a395fd9d99a88ba82be2daa70b316a47a47adc8243366684533895033db  ../../../.scratch/k58-row-update-7/K58-row-update-7/THEOREM_C.md
+cc67aadab59ebf160797a555b1ca4025939a2c4b0a838c5469c36388115e479c  ../../../.scratch/k58-row-update-7/K58-row-update-7/UPDATE_7.md
+0ae5f70232d4eb1419f5b23cf440c0e3569a35b57f9bf7d0e18fcee34219b3a5  ../../../.scratch/k58-row-update-7/K58-row-update-7/near_copy.py
+cc1e73524c824d46eb079c9ddd42f0534e8e97bb4307f6fd8eb58ee23571c784  ../../../.scratch/k58-row-update-7/K58-row-update-7/near_split.py
+f0b07aa491a736b32a60c8613e717a16dc898c874a9f4408dcf6e9eda5f2359d  ../../../.scratch/k58-row-update-7/K58-row-update-7/near_d3_lib.py
+b11e0ebfd9a402aa7e37e735a7e41ab20310d27f00fa96cbabe3d9c5e0bb9e31  ../../../.scratch/k58-row-update-7/K58-row-update-7/1500_x18.open.json
+353c885acb946e70b10daef69de7ffb04175e6d19b57986a29b3da25656093c3  ../../../lean/K58/LemmaD.lean
+4fcfb5ad853e213e5342c08ad83e46013012fbd6d95bca21706bc0bd247c3e14  ../../../lean/K58/TheoremC.lean
+e1580ad6d822f11b84fd1212584854720708d48be66712497bdecbe748e21d33  ../../../lean/K58/Classification.lean
+4f0ef4f685f181b2262bc8179da1b0fbfc81b3b29cff24b6ed8d71758a6740ed  ../../../lean/K58/LemmaDSingleSender.lean
+25839494a81fd0cd685b818721695c10564cccc7392e5d612316de5e508fa189  ../../../lean/K58/OverlapAggregate.lean
+09082c97fa56856b3bf713ac9a516852cee4a92a90238988c4e13b6dddffeee0  ../../../lean/K58/RefinedRainbow.lean
+11564bfea4a83678a51c0f865729bcb30764c7be33ed39948092c29fdb2a7e7e  ../../../lean/K58/GlobalDegreeSum.lean
+11d61ab18b3a231c37b6aa95493a446fdafeba3cd05e604b9541f2772e459cfb  ../../../lean/K58/Check.lean
+2d1581ce3e21c4ffc5d51e4fcb2e80f1157a475c38f37f44d370269f7b5100e2  semantic_checks.py
+fb8365e74b011c1ebe388da5862b894b2115c1990ad531a90b7a4c890519fa75  semantic_checks.json
+85ad493e2f34a6f07dbb5ca7bbd1b3a006aa80a16ddd804cdb6504561e1f28f9  guard_semantics.py
+5f140f47e6a942c6776b5cb209366927a933c35ec1f562645531ac77f943809e  guard_semantics.json
+
+Final live-Templates pass (source copies cmp-verified):
+fa83d6304410bf23dd75df4d35aeb5052a2a4c43228fb55559509c8ff6c03e77  K58/Templates.lean
+11d61ab18b3a231c37b6aa95493a446fdafeba3cd05e604b9541f2772e459cfb  build/K58/Check.lean
+2d1581ce3e21c4ffc5d51e4fcb2e80f1157a475c38f37f44d370269f7b5100e2  semantic_checks.py
+fb8365e74b011c1ebe388da5862b894b2115c1990ad531a90b7a4c890519fa75  semantic_checks.json
+85ad493e2f34a6f07dbb5ca7bbd1b3a006aa80a16ddd804cdb6504561e1f28f9  guard_semantics.py
+5f140f47e6a942c6776b5cb209366927a933c35ec1f562645531ac77f943809e  guard_semantics.json
+52531250df2ecd59704333d7757cac9092ce3b8e24ba53014544188f1624dab7  AUDIT.md

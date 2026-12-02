@@ -1,0 +1,32 @@
+{
+  "schema": "one-bounded-far-run-v1",
+  "started_utc": "2026-12-02T03:20:16.808926+00:00",
+  "formula": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5jyx8o/m3/far-0.0.cnf",
+  "formula_sha256": "b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e",
+  "kissat": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-case1500-counter-portfolio-2026-12-01/bin/kissat",
+  "kissat_sha256": "b77de62fb1945d2ffab165b1f05e25c9e8ae7fc43de3a4fb8346fc2c9954097f",
+  "kissat_version": "4.0.4",
+  "command": [
+    "prlimit",
+    "--as=3221225472",
+    "--",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/results/k58-case1500-counter-portfolio-2026-12-01/bin/kissat",
+    "--unsat",
+    "--factor=false",
+    "--time=3300",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5jyx8o/m3/far-0.0.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx5jyx8o/m3/far-0.0.drat.gz"
+  ],
+  "solver_time_cap_seconds": 3300,
+  "address_space_cap_bytes": 3221225472,
+  "minimum_free_disk_guard_bytes": 23622320128,
+  "minimum_available_ram_guard_bytes": 1073741824,
+  "precheck": {
+    "free_disk_bytes": 45366755328,
+    "mem_available_bytes": 11654139904,
+    "active_solvers": []
+  },
+  "state": "running",
+  "pid": 1584834,
+  "started_monotonic": 2143274.102105131
+}

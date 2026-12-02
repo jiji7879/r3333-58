@@ -1,0 +1,173 @@
+{
+  "near_path_hits": [
+    "results/k58-near-copy-theorem-2026-11-30",
+    ".scratch/nearcopy1166",
+    ".scratch/nearcopy-pilot",
+    ".scratch/nearcopy-direct1092",
+    ".ultramath/smx5jyx8o/m3/near_copy.py",
+    ".ultramath/smx5jyx8o/m2/reference_export/near_copy.py",
+    ".ultramath/smx5jyx8o/m1/comparison/near_copy.py",
+    "results/k58-near-copy-theorem-2026-11-30/verify_direct1092.py",
+    "results/k58-near-copy-theorem-2026-11-30/summary.json",
+    "results/k58-near-copy-theorem-2026-11-30/PARENT_CONDITIONAL_AUDIT.md",
+    "results/k58-near-copy-theorem-2026-11-30/direct1092-drat-check.log",
+    "results/k58-near-copy-theorem-2026-11-30/direct1092-summary.json",
+    "results/k58-near-copy-theorem-2026-11-30/identity-ledger.json",
+    "results/k58-near-copy-theorem-2026-11-30/verify.log",
+    "results/k58-near-copy-theorem-2026-11-30/theorem-c-proof.md",
+    "results/k58-near-copy-theorem-2026-11-30/verify_scope.py",
+    "results/k58-near-copy-theorem-2026-11-30/README.md",
+    "results/k58-near-copy-theorem-2026-11-30/theoremc-integrated-build.log",
+    "results/k58-near-copy-theorem-2026-11-30/sha256-check.log",
+    "results/k58-near-copy-theorem-2026-11-30/SHA256SUMS",
+    "results/k58-near-copy-theorem-2026-11-30/direct1092-rerun.out",
+    "results/k58-near-copy-theorem-2026-11-30/artifact-scan.log",
+    "results/.scratch/nearcopy-direct1092",
+    ".scratch/nearcopy1166/x19-drat.log",
+    ".scratch/nearcopy1166/x20-drat.log",
+    ".scratch/nearcopy1166/base1166-drat.log",
+    ".scratch/nearcopy1166/x18-drat.log",
+    ".scratch/nearcopy-pilot/1825-drat.log",
+    ".scratch/nearcopy-pilot/1828-drat.log",
+    ".scratch/k58-row-update-7/K58-row-update-7/near_copy.py"
+  ],
+  "near_zip_member_hits": [
+    {
+      "archive": "attachments/see-what-you-can-qcx4/K58-row-update-7.zip",
+      "member": "K58-row-update-7/near_copy.py"
+    }
+  ],
+  "ordinary_files_scanned": 969726,
+  "parent_numbered_proof_or_metadata_path_hits": [
+    ".ultramath/smx24rf10/m4/.scratch/case_c1166.drat",
+    ".ultramath/smx4d45qr/m1/case1166-verify.log",
+    ".ultramath/smx4d45qr/m7/replay-1166-18-driver.log",
+    ".ultramath/smx4d45qr/m7/replay-1166-19-driver.log",
+    ".ultramath/smx4d45qr/m7/out/case1166-base.cnf",
+    ".ultramath/smx4d45qr/m7/out/case1166-x18-atmost14.cnf",
+    ".ultramath/smx4d45qr/m7/out/case1166-x19-atmost14.cnf",
+    ".ultramath/smx4d45qr/m7/logs/case1166-x18-drat.log",
+    ".ultramath/smx4d45qr/m7/logs/case1166-x19-drat.log",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01012-01221-10122-12010_c1166_min_n14.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c10786_small_n13.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c18927_small_n13.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c10786_min_n14.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c1166_small_n13.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01010-01201-10122-12210_c1166_min_n14.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01001-10122-12210-21001_c1166_small_n13.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01010-01201-10122-12210_c1166_small_n13.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01012-01221-10122-12010_c1166_small_n13.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c18927_min_n14.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c1166_min_n14.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-01001-10122-12210-21001_c1166_min_n14.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c18692_min_n14.cnf",
+    ".ultramath/smwz941g3/m1/work/pairs/cnf/waveA-14-00120-10010-10102-12210_c18692_small_n13.cnf",
+    ".ultramath/smx40e671/m1/formulas/row1166-x18.cnf.meta.json",
+    ".ultramath/smx40e671/m1/formulas/row1166-pins-only.cnf",
+    ".ultramath/smx40e671/m1/formulas/row1166-x18.cnf",
+    ".ultramath/smx40e671/m1/drat/row1166-x18.drat",
+    ".ultramath/smx40e671/m1/drat/row1166-x18.drat.gz",
+    ".ultramath/smwyob8l4/m2/installed/full-audit/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".ultramath/smwyob8l4/m2/installed/full-audit/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".ultramath/smwyob8l4/m6/audit_e/installed/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".ultramath/smwyob8l4/m6/audit_e/installed/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".ultramath/smwyob8l4/m3/installed/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".ultramath/smwyob8l4/m3/installed/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".ultramath/smwyfnpf0/m5/pkg/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".ultramath/smwyfnpf0/m5/pkg/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".ultramath/smwyfnpf0/m8/.scratch/A/evidence/K58_wall_campaign/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".ultramath/smwyfnpf0/m8/.scratch/A/evidence/K58_wall_campaign/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".ultramath/smx5jyx8o/m7/1166-metadata-verify.log",
+    ".ultramath/smx44pohy/m3/.scratch/probe1166.cnf",
+    ".ultramath/smx44pohy/m1/out/case1166.cnf",
+    ".ultramath/smx44pohy/m1/audit/replay-1166.json",
+    "results/k58-lemma-d-instances-2026-12-01/independent-replay-1166-19.log",
+    "results/k58-lemma-d-instances-2026-12-01/replay-1166-18-driver.log",
+    "results/k58-lemma-d-instances-2026-12-01/replay-1166-19-driver.log",
+    "results/k58-lemma-d-instances-2026-12-01/out/case1166-x18-atmost14.cnf.gz",
+    "results/k58-lemma-d-instances-2026-12-01/out/case1166-x19-atmost14.cnf.gz",
+    "results/k58-lemma-d-instances-2026-12-01/logs/case1166-x18-drat.log",
+    "results/k58-lemma-d-instances-2026-12-01/logs/case1166-x19-drat.log",
+    ".scratch/nearcopy1166/base1166-drat.log",
+    ".scratch/k58/work/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.compact.log",
+    ".scratch/k58/work/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.jsonl",
+    ".scratch/k58/work/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.check.log",
+    ".scratch/k58/work/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.log",
+    ".scratch/K58_six_distinct_zero_sets/four-certs/1166.xz",
+    ".scratch/K58_six_distinct_zero_sets/four-certs/1166.json",
+    ".scratch/judge-smx4d45qr-m7/m7/replay-1166-18-driver.log",
+    ".scratch/judge-smx4d45qr-m7/m7/judge-replay-1166-19.log",
+    ".scratch/judge-smx4d45qr-m7/m7/replay-1166-19-driver.log",
+    ".scratch/judge-smx4d45qr-m7/m7/out/case1166-base.cnf",
+    ".scratch/judge-smx4d45qr-m7/m7/out/case1166-x18-atmost14.cnf",
+    ".scratch/judge-smx4d45qr-m7/m7/out/case1166-x19-atmost14.cnf",
+    ".scratch/judge-smx4d45qr-m7/m7/logs/case1166-x18-drat.log",
+    ".scratch/judge-smx4d45qr-m7/m7/logs/case1166-x19-drat.log",
+    ".scratch/review-attachments-v1/audited-K58/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".scratch/review-attachments-v1/audited-K58/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".scratch/wall983774/base/K58_wall_campaign/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".scratch/wall983774/base/K58_wall_campaign/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".scratch/wall983774/counts/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".scratch/wall983774/counts/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".scratch/wall983774/work/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz",
+    ".scratch/wall983774/work/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz",
+    ".scratch/mt/runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.compact.log",
+    ".scratch/mt/runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.jsonl",
+    ".scratch/mt/runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.check.log",
+    ".scratch/mt/runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.log"
+  ],
+  "parent_numbered_proof_or_metadata_zip_member_hits": [
+    {
+      "archive": "results/K58-weekly-research-update-2026-12-01.zip",
+      "member": "K58-weekly-research-update/proofs/logs/case1166-drat.log"
+    },
+    {
+      "archive": "results/K58-weekly-research-update-2026-12-01.zip",
+      "member": "K58-weekly-research-update/proofs/case1166-summary.json"
+    },
+    {
+      "archive": "dist/runs-2026-11-16-batch1.zip",
+      "member": "runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.compact.log"
+    },
+    {
+      "archive": "dist/runs-2026-11-16-batch1.zip",
+      "member": "runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.jsonl"
+    },
+    {
+      "archive": "dist/runs-2026-11-16-batch1.zip",
+      "member": "runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.check.log"
+    },
+    {
+      "archive": "dist/runs-2026-11-16-batch1.zip",
+      "member": "runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.log"
+    },
+    {
+      "archive": "dist/runs-2026-11-16-batch1.part3of3.zip",
+      "member": "runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.check.log"
+    },
+    {
+      "archive": "dist/runs-2026-11-16-batch1.part3of3.zip",
+      "member": "runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.compact.log"
+    },
+    {
+      "archive": "dist/runs-2026-11-16-batch1.part3of3.zip",
+      "member": "runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.jsonl"
+    },
+    {
+      "archive": "dist/runs-2026-11-16-batch1.part3of3.zip",
+      "member": "runs/2026-11-16-batch1/evidence/22/226895c89bc780ff48f4e1611b7fe22a21f8b7dd7557410a8fb9d48d4964a7f5/first/UTT-_1_1166.log"
+    },
+    {
+      "archive": "attachments/let-s-try-and-rbdv/K58_wall_sweep_evidence.zip",
+      "member": "K58_wall_campaign/campaign/cap128/rows/63/63671c5b7aa0086ba718a39b676f0a6be5a0d21c8057c889c4af0eb40a8e7543.json.gz"
+    },
+    {
+      "archive": "attachments/let-s-try-and-rbdv/K58_wall_sweep_evidence.zip",
+      "member": "K58_wall_campaign/campaign/cap128/rows/d9/d90e466e23e2e01cd52a3df73de3d40bd2631161101f319f436dacd64e1e1166.json.gz"
+    }
+  ],
+  "scope": "all non-.git ordinary paths and ZIP central directories below repository root",
+  "warning": "These are lexical candidates only. A numeric basename is not an F_x formula/proof identity.",
+  "zip_archives_scanned": 301,
+  "zip_archives_unreadable": []
+}

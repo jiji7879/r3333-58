@@ -1,0 +1,54 @@
+{
+  "status": "PASS physical audit; all five nonidentity palette actions have an auxiliary-independent root-pin obstruction",
+  "row_sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+  "near_sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+  "representative_prefix_checked": "cdbf4f28f95a3a374d513aeff46d11f94c3d40c1cea0148170f8884ab023f93f",
+  "ledger": {
+    "path": "palette_residuals.jsonl.gz",
+    "rows": 21472,
+    "sha256": "6fa1963e4e291bf33b2ff6ac7d6d6fe586077d408fa91658914a518c4e31adc2",
+    "contents": "Every source near-base clause whose image is absent from the whole near-base canonical clause set, with region, source index, source clause, image, and target-membership flags."
+  },
+  "permutations": [
+    {
+      "permutation": "(2 3)",
+      "whole_near_base_residual": 158,
+      "unit_residual": 158,
+      "class0_residual": 0,
+      "root_unit": 119,
+      "mapped_unit": 120
+    },
+    {
+      "permutation": "(0 2)",
+      "whole_near_base_residual": 5289,
+      "unit_residual": 129,
+      "class0_residual": 5160,
+      "root_unit": 1,
+      "mapped_unit": 3
+    },
+    {
+      "permutation": "(0 2 3)",
+      "whole_near_base_residual": 5368,
+      "unit_residual": 208,
+      "class0_residual": 5160,
+      "root_unit": 1,
+      "mapped_unit": 3
+    },
+    {
+      "permutation": "(0 3 2)",
+      "whole_near_base_residual": 5368,
+      "unit_residual": 208,
+      "class0_residual": 5160,
+      "root_unit": 1,
+      "mapped_unit": 4
+    },
+    {
+      "permutation": "(0 3)",
+      "whole_near_base_residual": 5289,
+      "unit_residual": 129,
+      "class0_residual": 5160,
+      "root_unit": 1,
+      "mapped_unit": 4
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+started_utc=2026-12-02T03:58:12Z
+command=gzip -dc far-0.0.drat.gz | prlimit --as=8589934592 -- ./drat-trim-local far-0.0.cnf -U -i -t 3300
+gzip_exit=0
+checker_exit=0
+elapsed_seconds=434
+finished_utc=2026-12-02T04:05:26Z
+verdict=STRICT_REPLAY_VERIFIED_LOCALLY_BUILT_CHECKER

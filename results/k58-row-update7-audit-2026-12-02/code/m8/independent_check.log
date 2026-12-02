@@ -1,0 +1,4 @@
+PASS: independently exhaustive cap feasibility for all 154 records
+PASS: all 72 saved no-large-class endpoint witnesses (36 near x 2 relations)
+PASS: counts 144 near / 10 far / 49 subset-W / 108 cap-forced / 36 exceptions
+PASS: input record hash and frozen-row hash

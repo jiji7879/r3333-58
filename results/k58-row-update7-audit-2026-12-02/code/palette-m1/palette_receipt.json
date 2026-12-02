@@ -1,0 +1,2331 @@
+{
+  "auxiliary_layout": {
+    "accounting": "135308 + 9745 + 13*(797+1066) + 67 = 169339",
+    "all_private_variables_accounted": [
+      6613,
+      17847
+    ],
+    "class0_counters": [
+      {
+        "aux_first": 6614,
+        "aux_last": 6823,
+        "bound": 10,
+        "candidate_count": 31,
+        "candidate_literals": [
+          289,
+          293,
+          297,
+          301,
+          305,
+          309,
+          313,
+          317,
+          321,
+          325,
+          329,
+          333,
+          337,
+          361,
+          365,
+          369,
+          373,
+          377,
+          381,
+          385,
+          389,
+          393,
+          417,
+          421,
+          425,
+          429,
+          433,
+          437,
+          441,
+          445,
+          449
+        ],
+        "clauses": 409,
+        "first_clause": 135308,
+        "guard": 6613,
+        "last_clause": 135716,
+        "vertex": 1
+      },
+      {
+        "aux_first": 6825,
+        "aux_last": 7216,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          505,
+          509,
+          513,
+          517,
+          521,
+          525,
+          529,
+          533,
+          537,
+          541,
+          545,
+          549,
+          553,
+          557,
+          561,
+          565,
+          569,
+          573,
+          577,
+          581,
+          585,
+          589,
+          593,
+          597,
+          601,
+          605,
+          609,
+          613,
+          617,
+          621,
+          625,
+          629,
+          633,
+          637,
+          641,
+          645,
+          649,
+          653,
+          657,
+          661,
+          665,
+          669
+        ],
+        "clauses": 770,
+        "first_clause": 135717,
+        "guard": 6824,
+        "last_clause": 136486,
+        "vertex": 2
+      },
+      {
+        "aux_first": 7218,
+        "aux_last": 7427,
+        "bound": 10,
+        "candidate_count": 31,
+        "candidate_literals": [
+          725,
+          729,
+          733,
+          737,
+          741,
+          745,
+          749,
+          753,
+          757,
+          761,
+          765,
+          769,
+          773,
+          797,
+          801,
+          805,
+          809,
+          813,
+          817,
+          821,
+          825,
+          829,
+          853,
+          857,
+          861,
+          865,
+          869,
+          873,
+          877,
+          881,
+          885
+        ],
+        "clauses": 409,
+        "first_clause": 136487,
+        "guard": 7217,
+        "last_clause": 136895,
+        "vertex": 3
+      },
+      {
+        "aux_first": 7429,
+        "aux_last": 7820,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          933,
+          937,
+          941,
+          945,
+          949,
+          953,
+          957,
+          961,
+          965,
+          969,
+          973,
+          977,
+          981,
+          985,
+          989,
+          993,
+          997,
+          1001,
+          1005,
+          1009,
+          1013,
+          1017,
+          1021,
+          1025,
+          1029,
+          1033,
+          1037,
+          1041,
+          1045,
+          1049,
+          1053,
+          1057,
+          1061,
+          1065,
+          1069,
+          1073,
+          1077,
+          1081,
+          1085,
+          1089,
+          1093,
+          1097
+        ],
+        "clauses": 770,
+        "first_clause": 136896,
+        "guard": 7428,
+        "last_clause": 137665,
+        "vertex": 4
+      },
+      {
+        "aux_first": 7822,
+        "aux_last": 8213,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          1141,
+          1145,
+          1149,
+          1153,
+          1157,
+          1161,
+          1165,
+          1169,
+          1173,
+          1177,
+          1181,
+          1185,
+          1189,
+          1193,
+          1197,
+          1201,
+          1205,
+          1209,
+          1213,
+          1217,
+          1221,
+          1225,
+          1229,
+          1233,
+          1237,
+          1241,
+          1245,
+          1249,
+          1253,
+          1257,
+          1261,
+          1265,
+          1269,
+          1273,
+          1277,
+          1281,
+          1285,
+          1289,
+          1293,
+          1297,
+          1301,
+          1305
+        ],
+        "clauses": 770,
+        "first_clause": 137666,
+        "guard": 7821,
+        "last_clause": 138435,
+        "vertex": 5
+      },
+      {
+        "aux_first": 8215,
+        "aux_last": 8424,
+        "bound": 10,
+        "candidate_count": 31,
+        "candidate_literals": [
+          1349,
+          1353,
+          1357,
+          1361,
+          1365,
+          1369,
+          1373,
+          1377,
+          1381,
+          1385,
+          1389,
+          1393,
+          1397,
+          1421,
+          1425,
+          1429,
+          1433,
+          1437,
+          1441,
+          1445,
+          1449,
+          1453,
+          1477,
+          1481,
+          1485,
+          1489,
+          1493,
+          1497,
+          1501,
+          1505,
+          1509
+        ],
+        "clauses": 409,
+        "first_clause": 138436,
+        "guard": 8214,
+        "last_clause": 138844,
+        "vertex": 6
+      },
+      {
+        "aux_first": 8426,
+        "aux_last": 8635,
+        "bound": 10,
+        "candidate_count": 31,
+        "candidate_literals": [
+          1549,
+          1553,
+          1557,
+          1561,
+          1565,
+          1569,
+          1573,
+          1577,
+          1581,
+          1585,
+          1589,
+          1593,
+          1597,
+          1621,
+          1625,
+          1629,
+          1633,
+          1637,
+          1641,
+          1645,
+          1649,
+          1653,
+          1677,
+          1681,
+          1685,
+          1689,
+          1693,
+          1697,
+          1701,
+          1705,
+          1709
+        ],
+        "clauses": 409,
+        "first_clause": 138845,
+        "guard": 8425,
+        "last_clause": 139253,
+        "vertex": 7
+      },
+      {
+        "aux_first": 8637,
+        "aux_last": 9028,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          1741,
+          1745,
+          1749,
+          1753,
+          1757,
+          1761,
+          1765,
+          1769,
+          1773,
+          1777,
+          1781,
+          1785,
+          1789,
+          1793,
+          1797,
+          1801,
+          1805,
+          1809,
+          1813,
+          1817,
+          1821,
+          1825,
+          1829,
+          1833,
+          1837,
+          1841,
+          1845,
+          1849,
+          1853,
+          1857,
+          1861,
+          1865,
+          1869,
+          1873,
+          1877,
+          1881,
+          1885,
+          1889,
+          1893,
+          1897,
+          1901,
+          1905
+        ],
+        "clauses": 770,
+        "first_clause": 139254,
+        "guard": 8636,
+        "last_clause": 140023,
+        "vertex": 8
+      },
+      {
+        "aux_first": 9030,
+        "aux_last": 9421,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          1933,
+          1937,
+          1941,
+          1945,
+          1949,
+          1953,
+          1957,
+          1961,
+          1965,
+          1969,
+          1973,
+          1977,
+          1981,
+          1985,
+          1989,
+          1993,
+          1997,
+          2001,
+          2005,
+          2009,
+          2013,
+          2017,
+          2021,
+          2025,
+          2029,
+          2033,
+          2037,
+          2041,
+          2045,
+          2049,
+          2053,
+          2057,
+          2061,
+          2065,
+          2069,
+          2073,
+          2077,
+          2081,
+          2085,
+          2089,
+          2093,
+          2097
+        ],
+        "clauses": 770,
+        "first_clause": 140024,
+        "guard": 9029,
+        "last_clause": 140793,
+        "vertex": 9
+      },
+      {
+        "aux_first": 9423,
+        "aux_last": 9814,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          2121,
+          2125,
+          2129,
+          2133,
+          2137,
+          2141,
+          2145,
+          2149,
+          2153,
+          2157,
+          2161,
+          2165,
+          2169,
+          2173,
+          2177,
+          2181,
+          2185,
+          2189,
+          2193,
+          2197,
+          2201,
+          2205,
+          2209,
+          2213,
+          2217,
+          2221,
+          2225,
+          2229,
+          2233,
+          2237,
+          2241,
+          2245,
+          2249,
+          2253,
+          2257,
+          2261,
+          2265,
+          2269,
+          2273,
+          2277,
+          2281,
+          2285
+        ],
+        "clauses": 770,
+        "first_clause": 140794,
+        "guard": 9422,
+        "last_clause": 141563,
+        "vertex": 10
+      },
+      {
+        "aux_first": 9816,
+        "aux_last": 10207,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          2305,
+          2309,
+          2313,
+          2317,
+          2321,
+          2325,
+          2329,
+          2333,
+          2337,
+          2341,
+          2345,
+          2349,
+          2353,
+          2357,
+          2361,
+          2365,
+          2369,
+          2373,
+          2377,
+          2381,
+          2385,
+          2389,
+          2393,
+          2397,
+          2401,
+          2405,
+          2409,
+          2413,
+          2417,
+          2421,
+          2425,
+          2429,
+          2433,
+          2437,
+          2441,
+          2445,
+          2449,
+          2453,
+          2457,
+          2461,
+          2465,
+          2469
+        ],
+        "clauses": 770,
+        "first_clause": 141564,
+        "guard": 9815,
+        "last_clause": 142333,
+        "vertex": 11
+      },
+      {
+        "aux_first": 10209,
+        "aux_last": 10418,
+        "bound": 10,
+        "candidate_count": 31,
+        "candidate_literals": [
+          2489,
+          2493,
+          2497,
+          2501,
+          2505,
+          2509,
+          2513,
+          2517,
+          2521,
+          2525,
+          2529,
+          2533,
+          2537,
+          2561,
+          2565,
+          2569,
+          2573,
+          2577,
+          2581,
+          2585,
+          2589,
+          2593,
+          2617,
+          2621,
+          2625,
+          2629,
+          2633,
+          2637,
+          2641,
+          2645,
+          2649
+        ],
+        "clauses": 409,
+        "first_clause": 142334,
+        "guard": 10208,
+        "last_clause": 142742,
+        "vertex": 12
+      },
+      {
+        "aux_first": 10420,
+        "aux_last": 10811,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          2661,
+          2665,
+          2669,
+          2673,
+          2677,
+          2681,
+          2685,
+          2689,
+          2693,
+          2697,
+          2701,
+          2705,
+          2709,
+          2713,
+          2717,
+          2721,
+          2725,
+          2729,
+          2733,
+          2737,
+          2741,
+          2745,
+          2749,
+          2753,
+          2757,
+          2761,
+          2765,
+          2769,
+          2773,
+          2777,
+          2781,
+          2785,
+          2789,
+          2793,
+          2797,
+          2801,
+          2805,
+          2809,
+          2813,
+          2817,
+          2821,
+          2825
+        ],
+        "clauses": 770,
+        "first_clause": 142743,
+        "guard": 10419,
+        "last_clause": 143512,
+        "vertex": 13
+      },
+      {
+        "aux_first": 10813,
+        "aux_last": 11204,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          2833,
+          2837,
+          2841,
+          2845,
+          2849,
+          2853,
+          2857,
+          2861,
+          2865,
+          2869,
+          2873,
+          2877,
+          2881,
+          2885,
+          2889,
+          2893,
+          2897,
+          2901,
+          2905,
+          2909,
+          2913,
+          2917,
+          2921,
+          2925,
+          2929,
+          2933,
+          2937,
+          2941,
+          2945,
+          2949,
+          2953,
+          2957,
+          2961,
+          2965,
+          2969,
+          2973,
+          2977,
+          2981,
+          2985,
+          2989,
+          2993,
+          2997
+        ],
+        "clauses": 770,
+        "first_clause": 143513,
+        "guard": 10812,
+        "last_clause": 144282,
+        "vertex": 14
+      },
+      {
+        "aux_first": 11206,
+        "aux_last": 11597,
+        "bound": 14,
+        "candidate_count": 42,
+        "candidate_literals": [
+          3001,
+          3005,
+          3009,
+          3013,
+          3017,
+          3021,
+          3025,
+          3029,
+          3033,
+          3037,
+          3041,
+          3045,
+          3049,
+          3053,
+          3057,
+          3061,
+          3065,
+          3069,
+          3073,
+          3077,
+          3081,
+          3085,
+          3089,
+          3093,
+          3097,
+          3101,
+          3105,
+          3109,
+          3113,
+          3117,
+          3121,
+          3125,
+          3129,
+          3133,
+          3137,
+          3141,
+          3145,
+          3149,
+          3153,
+          3157,
+          3161,
+          3165
+        ],
+        "clauses": 770,
+        "first_clause": 144283,
+        "guard": 11205,
+        "last_clause": 145052,
+        "vertex": 15
+      }
+    ],
+    "class0_support_template": {
+      "allowed_supports": [
+        [
+          1,
+          3,
+          5,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          10
+        ],
+        [
+          1,
+          3,
+          6,
+          7
+        ],
+        [
+          1,
+          3,
+          6,
+          12
+        ],
+        [
+          1,
+          3,
+          7,
+          12
+        ],
+        [
+          1,
+          3,
+          8,
+          10
+        ],
+        [
+          1,
+          4,
+          5,
+          7
+        ],
+        [
+          1,
+          4,
+          5,
+          14
+        ],
+        [
+          1,
+          4,
+          6,
+          8
+        ],
+        [
+          1,
+          4,
+          6,
+          15
+        ],
+        [
+          1,
+          4,
+          7,
+          14
+        ],
+        [
+          1,
+          4,
+          8,
+          15
+        ],
+        [
+          1,
+          5,
+          7,
+          14
+        ],
+        [
+          1,
+          5,
+          8,
+          10
+        ],
+        [
+          1,
+          6,
+          7,
+          12
+        ],
+        [
+          1,
+          6,
+          8,
+          15
+        ],
+        [
+          1,
+          10,
+          12,
+          14
+        ],
+        [
+          1,
+          10,
+          12,
+          15
+        ],
+        [
+          1,
+          10,
+          14,
+          15
+        ],
+        [
+          1,
+          12,
+          14,
+          15
+        ],
+        [
+          2,
+          3,
+          5,
+          7
+        ],
+        [
+          2,
+          3,
+          6,
+          8
+        ],
+        [
+          2,
+          3,
+          6,
+          13
+        ],
+        [
+          2,
+          3,
+          8,
+          13
+        ],
+        [
+          2,
+          4,
+          5,
+          8
+        ],
+        [
+          2,
+          4,
+          5,
+          11
+        ],
+        [
+          2,
+          4,
+          6,
+          7
+        ],
+        [
+          2,
+          4,
+          6,
+          9
+        ],
+        [
+          2,
+          4,
+          7,
+          9
+        ],
+        [
+          2,
+          4,
+          8,
+          11
+        ],
+        [
+          2,
+          5,
+          8,
+          11
+        ],
+        [
+          2,
+          6,
+          7,
+          9
+        ],
+        [
+          2,
+          6,
+          8,
+          13
+        ],
+        [
+          2,
+          9,
+          11,
+          13
+        ],
+        [
+          3,
+          5,
+          8,
+          10
+        ],
+        [
+          3,
+          6,
+          7,
+          12
+        ],
+        [
+          3,
+          6,
+          8,
+          13
+        ],
+        [
+          3,
+          10,
+          12,
+          13
+        ],
+        [
+          4,
+          5,
+          7,
+          14
+        ],
+        [
+          4,
+          5,
+          8,
+          11
+        ],
+        [
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          4,
+          6,
+          8,
+          15
+        ],
+        [
+          4,
+          9,
+          11,
+          14
+        ],
+        [
+          4,
+          9,
+          11,
+          15
+        ],
+        [
+          4,
+          9,
+          14,
+          15
+        ],
+        [
+          4,
+          11,
+          14,
+          15
+        ],
+        [
+          5,
+          10,
+          11,
+          14
+        ],
+        [
+          6,
+          9,
+          12,
+          13
+        ],
+        [
+          6,
+          9,
+          12,
+          15
+        ],
+        [
+          6,
+          9,
+          13,
+          15
+        ],
+        [
+          6,
+          12,
+          13,
+          15
+        ],
+        [
+          7,
+          9,
+          12,
+          14
+        ],
+        [
+          8,
+          10,
+          11,
+          13
+        ],
+        [
+          8,
+          10,
+          11,
+          15
+        ],
+        [
+          8,
+          10,
+          13,
+          15
+        ],
+        [
+          8,
+          11,
+          13,
+          15
+        ],
+        [
+          9,
+          11,
+          14,
+          15
+        ],
+        [
+          9,
+          12,
+          13,
+          15
+        ],
+        [
+          10,
+          11,
+          13,
+          15
+        ],
+        [
+          10,
+          12,
+          14,
+          15
+        ],
+        [
+          1,
+          3,
+          5,
+          8,
+          10
+        ],
+        [
+          1,
+          3,
+          6,
+          7,
+          12
+        ],
+        [
+          1,
+          4,
+          5,
+          7,
+          14
+        ],
+        [
+          1,
+          4,
+          6,
+          8,
+          15
+        ],
+        [
+          1,
+          10,
+          12,
+          14,
+          15
+        ],
+        [
+          2,
+          3,
+          6,
+          8,
+          13
+        ],
+        [
+          2,
+          4,
+          5,
+          8,
+          11
+        ],
+        [
+          2,
+          4,
+          6,
+          7,
+          9
+        ],
+        [
+          4,
+          9,
+          11,
+          14,
+          15
+        ],
+        [
+          6,
+          9,
+          12,
+          13,
+          15
+        ],
+        [
+          8,
+          10,
+          11,
+          13,
+          15
+        ]
+      ],
+      "description": "Decoded selector supports are exactly the colour-1-free 4/5-subsets whose colour-2 induced degrees are [1,1,2,2] (P4) or [2,2,2,2,2] (C5).",
+      "internal_positive_pin_colour_counts": {
+        "0": 0,
+        "1": 35,
+        "2": 35,
+        "3": 35
+      }
+    },
+    "global_counter": {
+      "aux": [
+        17812,
+        17847
+      ],
+      "bound": 4,
+      "clauses": 67,
+      "first_clause": 169272
+    },
+    "senders": [
+      {
+        "counter_aux": [
+          11599,
+          12004
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 145053,
+        "guard": 11598,
+        "selector_aux": [
+          12005,
+          12075
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          145850,
+          146915
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          145053,
+          145849
+        ],
+        "vertex": 17
+      },
+      {
+        "counter_aux": [
+          12077,
+          12482
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 146916,
+        "guard": 12076,
+        "selector_aux": [
+          12483,
+          12553
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          147713,
+          148778
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          146916,
+          147712
+        ],
+        "vertex": 18
+      },
+      {
+        "counter_aux": [
+          12555,
+          12960
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 148779,
+        "guard": 12554,
+        "selector_aux": [
+          12961,
+          13031
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          149576,
+          150641
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          148779,
+          149575
+        ],
+        "vertex": 19
+      },
+      {
+        "counter_aux": [
+          13033,
+          13438
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 150642,
+        "guard": 13032,
+        "selector_aux": [
+          13439,
+          13509
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          151439,
+          152504
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          150642,
+          151438
+        ],
+        "vertex": 20
+      },
+      {
+        "counter_aux": [
+          13511,
+          13916
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 152505,
+        "guard": 13510,
+        "selector_aux": [
+          13917,
+          13987
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          153302,
+          154367
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          152505,
+          153301
+        ],
+        "vertex": 21
+      },
+      {
+        "counter_aux": [
+          13989,
+          14394
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 154368,
+        "guard": 13988,
+        "selector_aux": [
+          14395,
+          14465
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          155165,
+          156230
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          154368,
+          155164
+        ],
+        "vertex": 22
+      },
+      {
+        "counter_aux": [
+          14467,
+          14872
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 156231,
+        "guard": 14466,
+        "selector_aux": [
+          14873,
+          14943
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          157028,
+          158093
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          156231,
+          157027
+        ],
+        "vertex": 23
+      },
+      {
+        "counter_aux": [
+          14945,
+          15350
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 158094,
+        "guard": 14944,
+        "selector_aux": [
+          15351,
+          15421
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          158891,
+          159956
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          158094,
+          158890
+        ],
+        "vertex": 24
+      },
+      {
+        "counter_aux": [
+          15423,
+          15828
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 159957,
+        "guard": 15422,
+        "selector_aux": [
+          15829,
+          15899
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          160754,
+          161819
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          159957,
+          160753
+        ],
+        "vertex": 25
+      },
+      {
+        "counter_aux": [
+          15901,
+          16306
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 161820,
+        "guard": 15900,
+        "selector_aux": [
+          16307,
+          16377
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          162617,
+          163682
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          161820,
+          162616
+        ],
+        "vertex": 26
+      },
+      {
+        "counter_aux": [
+          16379,
+          16784
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 163683,
+        "guard": 16378,
+        "selector_aux": [
+          16785,
+          16855
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          164480,
+          165545
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          163683,
+          164479
+        ],
+        "vertex": 27
+      },
+      {
+        "counter_aux": [
+          16857,
+          17262
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 165546,
+        "guard": 16856,
+        "selector_aux": [
+          17263,
+          17333
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          166343,
+          167408
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          165546,
+          166342
+        ],
+        "vertex": 28
+      },
+      {
+        "counter_aux": [
+          17335,
+          17740
+        ],
+        "decoded_supports_sha256": "68854a44c136e0d150eb4207eaf9a01604674f52f8b580c92345385cfa4372ad",
+        "first_clause": 167409,
+        "guard": 17334,
+        "selector_aux": [
+          17741,
+          17811
+        ],
+        "support_binary_clauses": 1065,
+        "support_clauses": [
+          168206,
+          169271
+        ],
+        "support_disjunction_literals": 72,
+        "threshold_clauses": [
+          167409,
+          168205
+        ],
+        "vertex": 29
+      }
+    ]
+  },
+  "colour_convention": {
+    "nonroot": "internal (0,2,3) / human (2,3,4)",
+    "root": "internal 1 / human 1"
+  },
+  "edge_layout": {
+    "existence_clauses": 1653,
+    "host_edges": 1653,
+    "host_literal_index": "var(u,v,c)=4*index(sorted(u,v))+1+c; index is zero-based in lexicographic combinations(range(58),2)",
+    "host_variables": 6612,
+    "negative_units": 41,
+    "pairwise_exclusion_clauses": 9918,
+    "positive_units": 272,
+    "root_colour_counts": {
+      "0": 15,
+      "1": 14,
+      "2": 14,
+      "3": 14
+    },
+    "root_units": {
+      "1": 1,
+      "10": 37,
+      "11": 41,
+      "12": 45,
+      "13": 49,
+      "14": 53,
+      "15": 57,
+      "16": 62,
+      "17": 66,
+      "18": 70,
+      "19": 74,
+      "2": 5,
+      "20": 78,
+      "21": 82,
+      "22": 86,
+      "23": 90,
+      "24": 94,
+      "25": 98,
+      "26": 102,
+      "27": 106,
+      "28": 110,
+      "29": 114,
+      "3": 9,
+      "30": 119,
+      "31": 123,
+      "32": 127,
+      "33": 131,
+      "34": 135,
+      "35": 139,
+      "36": 143,
+      "37": 147,
+      "38": 151,
+      "39": 155,
+      "4": 13,
+      "40": 159,
+      "41": 163,
+      "42": 167,
+      "43": 171,
+      "44": 176,
+      "45": 180,
+      "46": 184,
+      "47": 188,
+      "48": 192,
+      "49": 196,
+      "5": 17,
+      "50": 200,
+      "51": 204,
+      "52": 208,
+      "53": 212,
+      "54": 216,
+      "55": 220,
+      "56": 224,
+      "57": 228,
+      "6": 21,
+      "7": 25,
+      "8": 29,
+      "9": 33
+    },
+    "triangle_clauses": 123424,
+    "unit_clauses": 313,
+    "unit_colour_counts": {
+      "0": 50,
+      "1": 105,
+      "2": 79,
+      "3": 79
+    }
+  },
+  "identity_positive_control": "all 169794 clauses fixed pointwise",
+  "literal_map_definition": "Map each signed host-edge literal by (u,v,c)->(u,v,sigma(c)); preserve its sign; leave all auxiliary variables fixed. Clause membership uses sorted literals.",
+  "near_base": {
+    "bytes": 3262834,
+    "clauses": 169794,
+    "sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+    "variables": 18029
+  },
+  "permutations": [
+    {
+      "class0_residual_with_fixed_aux": 0,
+      "human_permutation": "(3 4)",
+      "images": {
+        "0": 0,
+        "1": 1,
+        "2": 3,
+        "3": 2
+      },
+      "permutation": "(2 3)",
+      "regions": [
+        {
+          "clauses": 1653,
+          "fixed_point_clauses": 0,
+          "ordered_list_fixed": false,
+          "region": "row.existence",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 9918,
+          "fixed_point_clauses": 1653,
+          "ordered_list_fixed": false,
+          "region": "row.pairwise",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 123424,
+          "fixed_point_clauses": 61712,
+          "ordered_list_fixed": false,
+          "region": "row.triangles",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 313,
+          "fixed_point_clauses": 155,
+          "ordered_list_fixed": false,
+          "region": "row.units",
+          "same_region_residual": 158
+        },
+        {
+          "clauses": 9745,
+          "fixed_point_clauses": 9745,
+          "ordered_list_fixed": true,
+          "region": "row.class0_counters",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 10361,
+          "fixed_point_clauses": 10361,
+          "ordered_list_fixed": true,
+          "region": "row.sender_thresholds",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 13858,
+          "fixed_point_clauses": 13858,
+          "ordered_list_fixed": true,
+          "region": "row.sender_support_selectors",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 67,
+          "fixed_point_clauses": 67,
+          "ordered_list_fixed": true,
+          "region": "row.global_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 47,
+          "fixed_point_clauses": 47,
+          "ordered_list_fixed": true,
+          "region": "parent.units",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 365,
+          "fixed_point_clauses": 365,
+          "ordered_list_fixed": true,
+          "region": "near.sinz_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 43,
+          "fixed_point_clauses": 43,
+          "ordered_list_fixed": true,
+          "region": "near.cube_units",
+          "same_region_residual": 0
+        }
+      ],
+      "root_obstruction": {
+        "at_most_one_clause": [
+          -120,
+          -119
+        ],
+        "edge": [
+          0,
+          30
+        ],
+        "human_colour": 3,
+        "internal_colour": 2,
+        "mapped_unit": 120,
+        "unit": 119,
+        "vertex": 30
+      },
+      "root_obstruction_meaning": "Palette relabelling makes mapped_unit true, while the unchanged target base requires unit; exact-one forbids both. No auxiliary extension can change this.",
+      "sum_of_disjoint_same_region_residuals": 158,
+      "tiny_sat_controls": [
+        {
+          "case": "positive_original_pin_only",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        },
+        {
+          "case": "negative_both_original_and_permuted_pins",
+          "clauses": 9,
+          "expected": false,
+          "satisfiable": false
+        },
+        {
+          "case": "negative_permuted_pin_alone_still_satisfiable",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        }
+      ],
+      "unit_residual": 158,
+      "whole_near_base_residual_against_whole_near_base": 158,
+      "whole_near_base_residual_ledger_rows": 158,
+      "whole_row_residual_against_whole_row": 158
+    },
+    {
+      "class0_residual_with_fixed_aux": 5160,
+      "human_permutation": "(2 3)",
+      "images": {
+        "0": 2,
+        "1": 1,
+        "2": 0,
+        "3": 3
+      },
+      "permutation": "(0 2)",
+      "regions": [
+        {
+          "clauses": 1653,
+          "fixed_point_clauses": 0,
+          "ordered_list_fixed": false,
+          "region": "row.existence",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 9918,
+          "fixed_point_clauses": 1653,
+          "ordered_list_fixed": false,
+          "region": "row.pairwise",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 123424,
+          "fixed_point_clauses": 61712,
+          "ordered_list_fixed": false,
+          "region": "row.triangles",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 313,
+          "fixed_point_clauses": 184,
+          "ordered_list_fixed": false,
+          "region": "row.units",
+          "same_region_residual": 129
+        },
+        {
+          "clauses": 9745,
+          "fixed_point_clauses": 4585,
+          "ordered_list_fixed": false,
+          "region": "row.class0_counters",
+          "same_region_residual": 5160
+        },
+        {
+          "clauses": 10361,
+          "fixed_point_clauses": 10361,
+          "ordered_list_fixed": true,
+          "region": "row.sender_thresholds",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 13858,
+          "fixed_point_clauses": 13858,
+          "ordered_list_fixed": true,
+          "region": "row.sender_support_selectors",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 67,
+          "fixed_point_clauses": 67,
+          "ordered_list_fixed": true,
+          "region": "row.global_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 47,
+          "fixed_point_clauses": 47,
+          "ordered_list_fixed": true,
+          "region": "parent.units",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 365,
+          "fixed_point_clauses": 365,
+          "ordered_list_fixed": true,
+          "region": "near.sinz_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 43,
+          "fixed_point_clauses": 43,
+          "ordered_list_fixed": true,
+          "region": "near.cube_units",
+          "same_region_residual": 0
+        }
+      ],
+      "root_obstruction": {
+        "at_most_one_clause": [
+          -3,
+          -1
+        ],
+        "edge": [
+          0,
+          1
+        ],
+        "human_colour": 2,
+        "internal_colour": 0,
+        "mapped_unit": 3,
+        "unit": 1,
+        "vertex": 1
+      },
+      "root_obstruction_meaning": "Palette relabelling makes mapped_unit true, while the unchanged target base requires unit; exact-one forbids both. No auxiliary extension can change this.",
+      "sum_of_disjoint_same_region_residuals": 5289,
+      "tiny_sat_controls": [
+        {
+          "case": "positive_original_pin_only",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        },
+        {
+          "case": "negative_both_original_and_permuted_pins",
+          "clauses": 9,
+          "expected": false,
+          "satisfiable": false
+        },
+        {
+          "case": "negative_permuted_pin_alone_still_satisfiable",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        }
+      ],
+      "unit_residual": 129,
+      "whole_near_base_residual_against_whole_near_base": 5289,
+      "whole_near_base_residual_ledger_rows": 5289,
+      "whole_row_residual_against_whole_row": 5289
+    },
+    {
+      "class0_residual_with_fixed_aux": 5160,
+      "human_permutation": "(2 3 4)",
+      "images": {
+        "0": 2,
+        "1": 1,
+        "2": 3,
+        "3": 0
+      },
+      "permutation": "(0 2 3)",
+      "regions": [
+        {
+          "clauses": 1653,
+          "fixed_point_clauses": 0,
+          "ordered_list_fixed": false,
+          "region": "row.existence",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 9918,
+          "fixed_point_clauses": 0,
+          "ordered_list_fixed": false,
+          "region": "row.pairwise",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 123424,
+          "fixed_point_clauses": 30856,
+          "ordered_list_fixed": false,
+          "region": "row.triangles",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 313,
+          "fixed_point_clauses": 105,
+          "ordered_list_fixed": false,
+          "region": "row.units",
+          "same_region_residual": 208
+        },
+        {
+          "clauses": 9745,
+          "fixed_point_clauses": 4585,
+          "ordered_list_fixed": false,
+          "region": "row.class0_counters",
+          "same_region_residual": 5160
+        },
+        {
+          "clauses": 10361,
+          "fixed_point_clauses": 10361,
+          "ordered_list_fixed": true,
+          "region": "row.sender_thresholds",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 13858,
+          "fixed_point_clauses": 13858,
+          "ordered_list_fixed": true,
+          "region": "row.sender_support_selectors",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 67,
+          "fixed_point_clauses": 67,
+          "ordered_list_fixed": true,
+          "region": "row.global_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 47,
+          "fixed_point_clauses": 47,
+          "ordered_list_fixed": true,
+          "region": "parent.units",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 365,
+          "fixed_point_clauses": 365,
+          "ordered_list_fixed": true,
+          "region": "near.sinz_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 43,
+          "fixed_point_clauses": 43,
+          "ordered_list_fixed": true,
+          "region": "near.cube_units",
+          "same_region_residual": 0
+        }
+      ],
+      "root_obstruction": {
+        "at_most_one_clause": [
+          -3,
+          -1
+        ],
+        "edge": [
+          0,
+          1
+        ],
+        "human_colour": 2,
+        "internal_colour": 0,
+        "mapped_unit": 3,
+        "unit": 1,
+        "vertex": 1
+      },
+      "root_obstruction_meaning": "Palette relabelling makes mapped_unit true, while the unchanged target base requires unit; exact-one forbids both. No auxiliary extension can change this.",
+      "sum_of_disjoint_same_region_residuals": 5368,
+      "tiny_sat_controls": [
+        {
+          "case": "positive_original_pin_only",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        },
+        {
+          "case": "negative_both_original_and_permuted_pins",
+          "clauses": 9,
+          "expected": false,
+          "satisfiable": false
+        },
+        {
+          "case": "negative_permuted_pin_alone_still_satisfiable",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        }
+      ],
+      "unit_residual": 208,
+      "whole_near_base_residual_against_whole_near_base": 5368,
+      "whole_near_base_residual_ledger_rows": 5368,
+      "whole_row_residual_against_whole_row": 5368
+    },
+    {
+      "class0_residual_with_fixed_aux": 5160,
+      "human_permutation": "(2 4 3)",
+      "images": {
+        "0": 3,
+        "1": 1,
+        "2": 0,
+        "3": 2
+      },
+      "permutation": "(0 3 2)",
+      "regions": [
+        {
+          "clauses": 1653,
+          "fixed_point_clauses": 0,
+          "ordered_list_fixed": false,
+          "region": "row.existence",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 9918,
+          "fixed_point_clauses": 0,
+          "ordered_list_fixed": false,
+          "region": "row.pairwise",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 123424,
+          "fixed_point_clauses": 30856,
+          "ordered_list_fixed": false,
+          "region": "row.triangles",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 313,
+          "fixed_point_clauses": 105,
+          "ordered_list_fixed": false,
+          "region": "row.units",
+          "same_region_residual": 208
+        },
+        {
+          "clauses": 9745,
+          "fixed_point_clauses": 4585,
+          "ordered_list_fixed": false,
+          "region": "row.class0_counters",
+          "same_region_residual": 5160
+        },
+        {
+          "clauses": 10361,
+          "fixed_point_clauses": 10361,
+          "ordered_list_fixed": true,
+          "region": "row.sender_thresholds",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 13858,
+          "fixed_point_clauses": 13858,
+          "ordered_list_fixed": true,
+          "region": "row.sender_support_selectors",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 67,
+          "fixed_point_clauses": 67,
+          "ordered_list_fixed": true,
+          "region": "row.global_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 47,
+          "fixed_point_clauses": 47,
+          "ordered_list_fixed": true,
+          "region": "parent.units",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 365,
+          "fixed_point_clauses": 365,
+          "ordered_list_fixed": true,
+          "region": "near.sinz_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 43,
+          "fixed_point_clauses": 43,
+          "ordered_list_fixed": true,
+          "region": "near.cube_units",
+          "same_region_residual": 0
+        }
+      ],
+      "root_obstruction": {
+        "at_most_one_clause": [
+          -4,
+          -1
+        ],
+        "edge": [
+          0,
+          1
+        ],
+        "human_colour": 2,
+        "internal_colour": 0,
+        "mapped_unit": 4,
+        "unit": 1,
+        "vertex": 1
+      },
+      "root_obstruction_meaning": "Palette relabelling makes mapped_unit true, while the unchanged target base requires unit; exact-one forbids both. No auxiliary extension can change this.",
+      "sum_of_disjoint_same_region_residuals": 5368,
+      "tiny_sat_controls": [
+        {
+          "case": "positive_original_pin_only",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        },
+        {
+          "case": "negative_both_original_and_permuted_pins",
+          "clauses": 9,
+          "expected": false,
+          "satisfiable": false
+        },
+        {
+          "case": "negative_permuted_pin_alone_still_satisfiable",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        }
+      ],
+      "unit_residual": 208,
+      "whole_near_base_residual_against_whole_near_base": 5368,
+      "whole_near_base_residual_ledger_rows": 5368,
+      "whole_row_residual_against_whole_row": 5368
+    },
+    {
+      "class0_residual_with_fixed_aux": 5160,
+      "human_permutation": "(2 4)",
+      "images": {
+        "0": 3,
+        "1": 1,
+        "2": 2,
+        "3": 0
+      },
+      "permutation": "(0 3)",
+      "regions": [
+        {
+          "clauses": 1653,
+          "fixed_point_clauses": 0,
+          "ordered_list_fixed": false,
+          "region": "row.existence",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 9918,
+          "fixed_point_clauses": 1653,
+          "ordered_list_fixed": false,
+          "region": "row.pairwise",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 123424,
+          "fixed_point_clauses": 61712,
+          "ordered_list_fixed": false,
+          "region": "row.triangles",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 313,
+          "fixed_point_clauses": 184,
+          "ordered_list_fixed": false,
+          "region": "row.units",
+          "same_region_residual": 129
+        },
+        {
+          "clauses": 9745,
+          "fixed_point_clauses": 4585,
+          "ordered_list_fixed": false,
+          "region": "row.class0_counters",
+          "same_region_residual": 5160
+        },
+        {
+          "clauses": 10361,
+          "fixed_point_clauses": 10361,
+          "ordered_list_fixed": true,
+          "region": "row.sender_thresholds",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 13858,
+          "fixed_point_clauses": 13858,
+          "ordered_list_fixed": true,
+          "region": "row.sender_support_selectors",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 67,
+          "fixed_point_clauses": 67,
+          "ordered_list_fixed": true,
+          "region": "row.global_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 47,
+          "fixed_point_clauses": 47,
+          "ordered_list_fixed": true,
+          "region": "parent.units",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 365,
+          "fixed_point_clauses": 365,
+          "ordered_list_fixed": true,
+          "region": "near.sinz_counter",
+          "same_region_residual": 0
+        },
+        {
+          "clauses": 43,
+          "fixed_point_clauses": 43,
+          "ordered_list_fixed": true,
+          "region": "near.cube_units",
+          "same_region_residual": 0
+        }
+      ],
+      "root_obstruction": {
+        "at_most_one_clause": [
+          -4,
+          -1
+        ],
+        "edge": [
+          0,
+          1
+        ],
+        "human_colour": 2,
+        "internal_colour": 0,
+        "mapped_unit": 4,
+        "unit": 1,
+        "vertex": 1
+      },
+      "root_obstruction_meaning": "Palette relabelling makes mapped_unit true, while the unchanged target base requires unit; exact-one forbids both. No auxiliary extension can change this.",
+      "sum_of_disjoint_same_region_residuals": 5289,
+      "tiny_sat_controls": [
+        {
+          "case": "positive_original_pin_only",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        },
+        {
+          "case": "negative_both_original_and_permuted_pins",
+          "clauses": 9,
+          "expected": false,
+          "satisfiable": false
+        },
+        {
+          "case": "negative_permuted_pin_alone_still_satisfiable",
+          "clauses": 8,
+          "expected": true,
+          "satisfiable": true
+        }
+      ],
+      "unit_residual": 129,
+      "whole_near_base_residual_against_whole_near_base": 5289,
+      "whole_near_base_residual_ledger_rows": 5289,
+      "whole_row_residual_against_whole_row": 5289
+    }
+  ],
+  "projection_conclusion": "For every nonidentity sigma, B and sigma(B) contain incompatible root pins relative to exact-one; the natural edge relabelling sends no hypothetical B-model into B. Fresh auxiliaries cannot repair a host unit. This does not decide B's SAT/UNSAT status or incidental equisatisfiability of B and sigma(B).",
+  "python_sat": "1.9.dev22",
+  "representative_guard0_U": {
+    "bytes": 6956448,
+    "clauses": 350111,
+    "following_orientation_units": [
+      3173,
+      3333
+    ],
+    "near_prefix_byte_identical": true,
+    "path": ".ultramath/smx5jyx8o/m6/near199_62_fixed00_U.cnf",
+    "sha256": "cdbf4f28f95a3a374d513aeff46d11f94c3d40c1cea0148170f8884ab023f93f",
+    "variables": 18629
+  },
+  "residual_ledger": {
+    "contents": "Every source near-base clause whose image is absent from the whole near-base canonical clause set, with region, source index, source clause, image, and target-membership flags.",
+    "path": "palette_residuals.jsonl.gz",
+    "rows": 21472,
+    "sha256": "6fa1963e4e291bf33b2ff6ac7d6d6fe586077d408fa91658914a518c4e31adc2"
+  },
+  "row": {
+    "clauses": 169339,
+    "path": "research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf",
+    "sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+    "variables": 17847
+  },
+  "scope": "Physical near-base palette obstruction only. No catalogue/gadget orbit reduction, no branch solve, no near/far closure, no parent closure, no F18 cover, and no Ramsey-bound advancement.",
+  "status": "PASS physical audit; all five nonidentity palette actions have an auxiliary-independent root-pin obstruction"
+}

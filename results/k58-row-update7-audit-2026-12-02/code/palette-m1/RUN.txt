@@ -1,0 +1,13 @@
+Final command (from .ultramath/smx5owvam/m1):
+  /usr/bin/time -v python3 palette_audit.py > run.log 2> run.time
+  python3 -m py_compile palette_audit.py
+
+Final result: exit 0; py_compile exit 0.
+Wall time: 3.68 s; user 3.63 s; system 0.04 s; max RSS 169068 KiB.
+python-sat version: see palette_receipt.json (1.9.dev22).
+
+The only SAT calls are 15 one-edge controls: seven exact-one clauses plus one or two units each. No near/parent/fixed24 formula was solved; no proof-producing or timed pilot, far sweep, detached job, or other long solver was launched.
+
+The script checks the frozen row and near SHA-256 identities, complete host/auxiliary clause partition, exact counter regeneration, all 13 decoded support tables, all five nonidentity palette maps, identity positive control, and accepted guard0/U hash/near-prefix/orientation units.
+
+See run.log for concise counts, run.time for resource diagnostics, and palette_receipt.json plus palette_residuals.jsonl.gz for full evidence.

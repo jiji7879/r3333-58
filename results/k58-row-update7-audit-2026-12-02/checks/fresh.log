@@ -1,0 +1,32 @@
+== exact near/far target reconstruction ==
+== encoding, all-input counters and tail orbits ==
+== bounded UNKNOWN receipt, not a near proof ==
+== full F18/F19/F20 model-symmetry audit ==
+== Lemma D/Theorem C executable semantics ==
+== 24-formula forced-catalogue family and structural replays ==
+== 154-record arithmetic and six-parent reference identities ==
+records=154 near=144 far=10; near subset-W=49
+near forced by exact degree-cap arithmetic=108; refined local no-large-class witnesses=36
+199.62 distinct-sender endpoint profiles (passive degree, |Q16|+|Q17|, total bin deficit):
+  (15, 5, 0) models 2
+  (16, 4, 0) models 17
+  (16, 5, 1) models 4
+All proposed no-large-class endpoint witnesses passed independent checks.
+These local witnesses are arithmetic obstructions, not SAT/global-colouring certificates.
+== palette quotient: conditional gadget transfer but exact root obstruction ==
+== focused Lean sources and axiom gates ==
+{
+  "status": "PASS_EXACT_ARTIFACT_AND_RECEIPT_IDENTITIES",
+  "near_199_62_sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+  "far_0_0_sha256": "b6db08dcaee42e44a05b579e9ea2907f5a9170ba8684f71e302605f6bb142a7e",
+  "original_far_replays_reviewed": [
+    441.322,
+    433.927
+  ],
+  "optional_fresh_far_replay": false,
+  "lean_axiom_reports_checked": 16,
+  "palette_quotient": "conditional gadget transfer established; whole-near reduction rejected on root pins",
+  "scope": "one far cube certified by prior full replays; no near/parent/cover/Ramsey closure"
+}
+PASS: compact structural/identity checks; no new near/far solver was run.
+Parent 1500, F18, the cover and the Ramsey bound remain unadvanced.

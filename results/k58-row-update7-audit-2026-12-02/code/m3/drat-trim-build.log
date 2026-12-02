@@ -1,0 +1,61 @@
+drat-trim.c: In function 'printClause':
+drat-trim.c:80:3: warning: this 'while' clause does not guard... [-Wmisleading-indentation]
+   80 |   while (*clause) printf ("%i ", *clause++); printf ("0\n"); }
+      |   ^~~~~
+drat-trim.c:80:46: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'while'
+   80 |   while (*clause) printf ("%i ", *clause++); printf ("0\n"); }
+      |                                              ^~~~~~
+drat-trim.c: In function 'propagate':
+drat-trim.c:194:38: warning: unused parameter 'init' [-Wunused-parameter]
+  194 | int propagate (struct solver* S, int init, int mark) { // Performs unit propagation (init not used?)
+      |                                  ~~~~^~~~
+drat-trim.c: In function 'printCore':
+drat-trim.c:266:10: warning: unused variable 'j' [-Wunused-variable]
+  266 |   int i, j;
+      |          ^
+drat-trim.c: In function 'printProof':
+drat-trim.c:328:12: warning: unused variable 'lemmas' [-Wunused-variable]
+  328 |       int *lemmas = S->DB + (ad >> INFOBITS);
+      |            ^~~~~~
+drat-trim.c:364:9: warning: unused variable 'flag' [-Wunused-variable]
+  364 |     int flag = 0;
+      |         ^~~~
+drat-trim.c: In function 'printDependenciesFile':
+drat-trim.c:459:64: warning: unused parameter 'RATflag' [-Wunused-parameter]
+  459 | void printDependenciesFile (struct solver *S, int* clause, int RATflag, int mode) {
+      |                                                            ~~~~^~~~~~~
+drat-trim.c: In function 'checkRAT':
+drat-trim.c:560:11: warning: unused variable 'id' [-Wunused-variable]
+  560 |       int id = watched[ID] >> 1;
+      |           ^~
+drat-trim.c: In function 'verify':
+drat-trim.c:895:20: warning: variable 'skipped' set but not used [-Wunused-but-set-variable=]
+  895 |   int checked = 0, skipped = 0;
+      |                    ^~~~~~~
+drat-trim.c:895:7: warning: variable 'checked' set but not used [-Wunused-but-set-variable=]
+  895 |   int checked = 0, skipped = 0;
+      |       ^~~~~~~
+drat-trim.c:770:7: warning: unused variable 'top_flag' [-Wunused-variable]
+  770 |   int top_flag = 1;
+      |       ^~~~~~~~
+drat-trim.c: In function 'getHash':
+drat-trim.c:981:22: warning: suggest parentheses around arithmetic in operand of '^' [-Wparentheses]
+  981 |   return (1023 * sum + prod ^ (31 * xor)) % BIGINIT; }
+      |           ~~~~~~~~~~~^~~~~~
+drat-trim.c: In function 'parse':
+drat-trim.c:1060:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+ 1060 |     if (tmp > 0 && tmp != EOF) break; tmp = fscanf (S->inputFile, "%*s\n"); }  // In case a commment line was found
+      |     ^~
+drat-trim.c:1060:39: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+ 1060 |     if (tmp > 0 && tmp != EOF) break; tmp = fscanf (S->inputFile, "%*s\n"); }  // In case a commment line was found
+      |                                       ^~~
+drat-trim.c:1141:21: warning: comparison of integer expressions of different signedness: 'int' and 'long unsigned int' [-Wsign-compare]
+ 1141 |       for (i = 0; i < sizeof ignore; i++) { if (ignore[i] == '\n') break; }
+      |                     ^
+drat-trim.c: In function 'propagate':
+drat-trim.c:205:12: warning: '_watch' may be used uninitialized [-Wmaybe-uninitialized]
+  205 |     while (*watch != END) {                            // While there are watched clauses (watched by lit)
+      |            ^~~~~~
+drat-trim.c:197:39: note: '_watch' was declared here
+  197 |   int i, lit, _lit = 0; long *watch, *_watch;
+      |                                       ^~~~~~

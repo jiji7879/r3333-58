@@ -1,0 +1,520 @@
+{
+  "all_palette_permutations": [
+    {
+      "palette_old_to_new": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "root_obstruction": null
+    },
+    {
+      "palette_old_to_new": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -119,
+          -120
+        ],
+        "new_colour": 3,
+        "old_colour": 2,
+        "root_positive_unit": 119,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 30
+      }
+    },
+    {
+      "palette_old_to_new": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -3
+        ],
+        "new_colour": 2,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 2,
+        "vertex": 1
+      }
+    },
+    {
+      "palette_old_to_new": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -4
+        ],
+        "new_colour": 2,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 1
+      }
+    },
+    {
+      "palette_old_to_new": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -3
+        ],
+        "new_colour": 3,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 2,
+        "vertex": 1
+      }
+    },
+    {
+      "palette_old_to_new": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -4
+        ],
+        "new_colour": 3,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 1
+      }
+    }
+  ],
+  "candidate_retained_formula_indices_zero_based": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "candidate_retained_guards": {
+    "common": {
+      "def": [
+        0,
+        0,
+        2
+      ],
+      "guard": 0
+    },
+    "rainbow": {
+      "def": [
+        0,
+        2,
+        3
+      ],
+      "guard": 2
+    }
+  },
+  "fixed_colour": 1,
+  "guard_orbit_rows": [
+    {
+      "canonical_def": [
+        0,
+        0,
+        2
+      ],
+      "canonical_guard": 0,
+      "identity": true,
+      "palette_old_to_new": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "root_obstruction": null,
+      "source_def": [
+        0,
+        0,
+        2
+      ],
+      "source_guard": 0
+    },
+    {
+      "canonical_def": [
+        0,
+        0,
+        2
+      ],
+      "canonical_guard": 0,
+      "identity": false,
+      "palette_old_to_new": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -119,
+          -120
+        ],
+        "new_colour": 3,
+        "old_colour": 2,
+        "root_positive_unit": 119,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 30
+      },
+      "source_def": [
+        0,
+        0,
+        3
+      ],
+      "source_guard": 1
+    },
+    {
+      "canonical_def": [
+        0,
+        2,
+        3
+      ],
+      "canonical_guard": 2,
+      "identity": true,
+      "palette_old_to_new": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "root_obstruction": null,
+      "source_def": [
+        0,
+        2,
+        3
+      ],
+      "source_guard": 2
+    },
+    {
+      "canonical_def": [
+        0,
+        2,
+        3
+      ],
+      "canonical_guard": 2,
+      "identity": false,
+      "palette_old_to_new": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -119,
+          -120
+        ],
+        "new_colour": 3,
+        "old_colour": 2,
+        "root_positive_unit": 119,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 30
+      },
+      "source_def": [
+        0,
+        3,
+        2
+      ],
+      "source_guard": 3
+    },
+    {
+      "canonical_def": [
+        0,
+        2,
+        3
+      ],
+      "canonical_guard": 2,
+      "identity": false,
+      "palette_old_to_new": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -3
+        ],
+        "new_colour": 2,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 2,
+        "vertex": 1
+      },
+      "source_def": [
+        2,
+        0,
+        3
+      ],
+      "source_guard": 4
+    },
+    {
+      "canonical_def": [
+        0,
+        0,
+        2
+      ],
+      "canonical_guard": 0,
+      "identity": false,
+      "palette_old_to_new": [
+        2,
+        1,
+        0,
+        3
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -3
+        ],
+        "new_colour": 2,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 2,
+        "vertex": 1
+      },
+      "source_def": [
+        2,
+        2,
+        0
+      ],
+      "source_guard": 5
+    },
+    {
+      "canonical_def": [
+        0,
+        0,
+        2
+      ],
+      "canonical_guard": 0,
+      "identity": false,
+      "palette_old_to_new": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -3
+        ],
+        "new_colour": 3,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 2,
+        "vertex": 1
+      },
+      "source_def": [
+        2,
+        2,
+        3
+      ],
+      "source_guard": 6
+    },
+    {
+      "canonical_def": [
+        0,
+        2,
+        3
+      ],
+      "canonical_guard": 2,
+      "identity": false,
+      "palette_old_to_new": [
+        3,
+        1,
+        0,
+        2
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -3
+        ],
+        "new_colour": 3,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 2,
+        "vertex": 1
+      },
+      "source_def": [
+        2,
+        3,
+        0
+      ],
+      "source_guard": 7
+    },
+    {
+      "canonical_def": [
+        0,
+        2,
+        3
+      ],
+      "canonical_guard": 2,
+      "identity": false,
+      "palette_old_to_new": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -4
+        ],
+        "new_colour": 2,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 1
+      },
+      "source_def": [
+        3,
+        0,
+        2
+      ],
+      "source_guard": 8
+    },
+    {
+      "canonical_def": [
+        0,
+        2,
+        3
+      ],
+      "canonical_guard": 2,
+      "identity": false,
+      "palette_old_to_new": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -4
+        ],
+        "new_colour": 3,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 1
+      },
+      "source_def": [
+        3,
+        2,
+        0
+      ],
+      "source_guard": 9
+    },
+    {
+      "canonical_def": [
+        0,
+        0,
+        2
+      ],
+      "canonical_guard": 0,
+      "identity": false,
+      "palette_old_to_new": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -4
+        ],
+        "new_colour": 2,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 1
+      },
+      "source_def": [
+        3,
+        3,
+        0
+      ],
+      "source_guard": 10
+    },
+    {
+      "canonical_def": [
+        0,
+        0,
+        2
+      ],
+      "canonical_guard": 0,
+      "identity": false,
+      "palette_old_to_new": [
+        3,
+        1,
+        2,
+        0
+      ],
+      "root_obstruction": {
+        "exact_one_negative_binary": [
+          -1,
+          -4
+        ],
+        "new_colour": 3,
+        "old_colour": 0,
+        "root_positive_unit": 1,
+        "source_colour_for_same_target_literal": 3,
+        "vertex": 1
+      },
+      "source_def": [
+        3,
+        3,
+        2
+      ],
+      "source_guard": 11
+    }
+  ],
+  "near_base_sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+  "negative_control": "The identity has no moved root pin; all five nonidentity permutations do.",
+  "nonroot_colours_zero_based": [
+    0,
+    2,
+    3
+  ],
+  "row_sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+  "scope": "No full-row palette audit, no CNF generation, no solver, no SAT/UNSAT claim, and no proof that an unrelated four-formula cover is mathematically impossible.",
+  "semantic_conclusion": "For every actual near model G and each nonidentity p, the p-recolouring violates the indicated frozen root unit and exact-one semantics. Thus G is not transferred to a near model. This obstructs the proposed symmetry argument even if the near formula is UNSAT; it is not a SAT existence claim.",
+  "status": "PASS: pure colour-only model transfer is obstructed",
+  "targeted_near_cnf_check": {
+    "all_57_literal_root_units_present": true,
+    "all_witness_exact_one_negative_binaries_present": true,
+    "clauses": 169794,
+    "note": "Targeted collection only; no clause-region palette invariance claim.",
+    "path": ".ultramath/smx5jyx8o/m1/evidence/1500_x18_case199.62.cnf",
+    "sha256": "648e8507a30a1d9a680409e285b86cc7b19be1e8c95221ca9c52c0b6039aa22e",
+    "variables": 18029,
+    "witness_binary_count": 3
+  }
+}

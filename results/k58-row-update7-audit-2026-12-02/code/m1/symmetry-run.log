@@ -1,0 +1,109 @@
+{
+  "status": "PASS: complete row auxiliary classification and tail-symmetry premises",
+  "python_sat": "1.9.dev22",
+  "physical_clause_set_size": 135308,
+  "auxiliary_clause_set_size": 34031,
+  "degree_clause_count": 20106,
+  "support_clause_count": 13858,
+  "support_physical_vertices": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "global_guard_clause_count": 67,
+  "adjacent_tail_swaps": [
+    [
+      35,
+      36
+    ],
+    [
+      36,
+      37
+    ],
+    [
+      37,
+      38
+    ],
+    [
+      38,
+      39
+    ],
+    [
+      39,
+      40
+    ],
+    [
+      40,
+      41
+    ],
+    [
+      41,
+      42
+    ],
+    [
+      42,
+      43
+    ],
+    [
+      49,
+      50
+    ],
+    [
+      50,
+      51
+    ],
+    [
+      51,
+      52
+    ],
+    [
+      52,
+      53
+    ],
+    [
+      53,
+      54
+    ],
+    [
+      54,
+      55
+    ],
+    [
+      55,
+      56
+    ],
+    [
+      56,
+      57
+    ]
+  ],
+  "physical_clause_images_checked": 2164928,
+  "semantic_transfer": "Physical clauses permute within the row; every degree block is an exact at-least encoder on an invariant input set; support clauses and guard variables are fixed; the final at-least-four counter is fixed.",
+  "R_3_3_two_colours_of_K6_exhaustively_checked": 32768,
+  "scope": "Establishes model-preserving S9 x S9 tail symmetry of row satisfiability, and stabilised symmetry for parent/near counters as argued in REPORT.md. It does not settle the separate F18/F19/F20 vertex-18/19/20 swap and is not a proof assembly."
+}

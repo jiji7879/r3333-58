@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "cases_compared": 125248,
+  "accepted_union_size": 65796,
+  "parents": [
+    {
+      "parent": 1166,
+      "shape": "555",
+      "Z17_size": 16,
+      "counter": {
+        "nonroot_inputs": 15,
+        "at_most": 13,
+        "input_assignments_exhausted": 32768,
+        "satisfying_input_projections": 32752,
+        "auxiliary_variables": 182,
+        "counter_clauses": 365,
+        "semantics": "projection satisfiable iff at most k inputs are true",
+        "status": "PASS"
+      },
+      "in_accepted_union": true
+    },
+    {
+      "parent": 10786,
+      "shape": "555",
+      "Z17_size": 16,
+      "counter": {
+        "nonroot_inputs": 15,
+        "at_most": 13,
+        "input_assignments_exhausted": 32768,
+        "satisfying_input_projections": 32752,
+        "auxiliary_variables": 182,
+        "counter_clauses": 365,
+        "semantics": "projection satisfiable iff at most k inputs are true",
+        "status": "PASS"
+      },
+      "in_accepted_union": false
+    },
+    {
+      "parent": 18692,
+      "shape": "455",
+      "Z17_size": 15,
+      "counter": {
+        "nonroot_inputs": 14,
+        "at_most": 13,
+        "input_assignments_exhausted": 16384,
+        "satisfying_input_projections": 16383,
+        "auxiliary_variables": 169,
+        "counter_clauses": 338,
+        "semantics": "projection satisfiable iff at most k inputs are true",
+        "status": "PASS"
+      },
+      "in_accepted_union": false
+    },
+    {
+      "parent": 18927,
+      "shape": "455",
+      "Z17_size": 15,
+      "counter": {
+        "nonroot_inputs": 14,
+        "at_most": 13,
+        "input_assignments_exhausted": 16384,
+        "satisfying_input_projections": 16383,
+        "auxiliary_variables": 169,
+        "counter_clauses": 338,
+        "semantics": "projection satisfiable iff at most k inputs are true",
+        "status": "PASS"
+      },
+      "in_accepted_union": false
+    },
+    {
+      "parent": 63671,
+      "shape": "455",
+      "Z17_size": 15,
+      "counter": {
+        "nonroot_inputs": 14,
+        "at_most": 13,
+        "input_assignments_exhausted": 16384,
+        "satisfying_input_projections": 16383,
+        "auxiliary_variables": 169,
+        "counter_clauses": 338,
+        "semantics": "projection satisfiable iff at most k inputs are true",
+        "status": "PASS"
+      },
+      "in_accepted_union": false
+    },
+    {
+      "parent": 111686,
+      "shape": "545",
+      "Z17_size": 15,
+      "counter": {
+        "nonroot_inputs": 14,
+        "at_most": 13,
+        "input_assignments_exhausted": 16384,
+        "satisfying_input_projections": 16383,
+        "auxiliary_variables": 169,
+        "counter_clauses": 338,
+        "semantics": "projection satisfiable iff at most k inputs are true",
+        "status": "PASS"
+      },
+      "in_accepted_union": false
+    }
+  ]
+}

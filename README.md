@@ -244,6 +244,30 @@ small-semantics tests. All six matched cap-180 runs were UNKNOWN and root
 propagation increased by only 11 literals. It is an encoding/measurement
 result, not a new exclusion or speed improvement.
 
+**Parent-1500 UPDATE 7 structural audit, 2026-12-02:** a far level-2 cube
+`1500/x18/0.0` now has a complete, twice-replayed RUP-only DRAT certificate
+against exact CNF SHA `b6db08dc…`, without changing the already-reported
+mathematical exclusion or any ledger count. The other far records, complete
+$F_{18}$ and parent 1500 remain open. Exact model-level
+$F_{18}/F_{19}/F_{20}$ symmetry is established, with fresh auxiliary
+assignments—not DRAT renaming. Record `199.62` provably forces a critical
+catalogue arm and has an exact 24-formula strengthened cover, but the 3300 s
+near and 600 s catalogue pilots were UNKNOWN; no complete near proof exists.
+The reported ten-hour run was not performed and needs a suitable proof store.
+Original source proof files are still missing for parents 10786, 18692, 18927,
+63671 and 111686; only 1166 has existing local replacements among the six.
+
+A further exact palette audit rejected the proposed 24-to-4 colour quotient:
+the conditional U/T gadget transfer works, but the frozen row pins root edges
+in all four literal colours. Every nonidentity recolouring therefore violates
+unchanged root units, which fresh auxiliaries cannot repair. The 24-formula
+cover remains supported; no smaller-cover impossibility theorem or parent
+closure is claimed. All structural/identity checks and both palette Lean
+kernels are reproducible in the [UPDATE 7 evidence
+package](results/k58-row-update7-audit-2026-12-02/README.md). Large proofs are
+outside Git, and the package does not advance the 101,594/11,585 or 66,750
+counts or the Ramsey bound.
+
 ## 2. Lower bound: previous work
 
 `results/`, `artifacts/` and `tools/` hold the earlier work on the lower bound

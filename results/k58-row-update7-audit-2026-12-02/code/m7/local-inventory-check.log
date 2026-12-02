@@ -1,0 +1,60 @@
+{
+  "parents": {
+    "1166": "three later local guard proofs retained and metadata/hash-verified; separate direct bare-parent certificate also retained",
+    "10786": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+    "18692": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+    "18927": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+    "63671": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives",
+    "111686": "no parent-x guard CNF, raw or compressed DRAT, or checker replay located in the searched workspace/archives"
+  },
+  "1166": {
+    "18": {
+      "cnf_exists": true,
+      "proof_gzip_exists": true,
+      "backward": {
+        "path": "results/k58-case1166-row-closure-2026-12-01/x18-drat.log",
+        "sha256": "18278668be57d87f1d9ed55ebabb464f4dace94c249fa6fd3ef09b6390dacb28",
+        "verified": true,
+        "zero_rat_core": true,
+        "warning_lines": 112
+      },
+      "forward": null
+    },
+    "19": {
+      "cnf_exists": true,
+      "proof_gzip_exists": true,
+      "backward": {
+        "path": "results/k58-case1166-row-closure-2026-12-01/x19-drat.log",
+        "sha256": "c561bf8ff1c1a57ffc48b8617f2de1f1f8c368c52afb3ebc6b2b3f1d8844ddc1",
+        "verified": true,
+        "zero_rat_core": true,
+        "warning_lines": 112
+      },
+      "forward": {
+        "path": ".ultramath/smx40e671/m2/work/drat-trim-forward-RUP.log",
+        "sha256": "74cd94545e92e65b55e238b6107837fc9b76fb6c16d0fbf8e367281c3cbd43d7",
+        "verified": true,
+        "zero_rat_core": true,
+        "warning_lines": 0
+      }
+    },
+    "20": {
+      "cnf_exists": true,
+      "proof_gzip_exists": true,
+      "backward": {
+        "path": "results/k58-case1166-row-closure-2026-12-01/x20-drat.log",
+        "sha256": "0eb7c7636ae14280de030ee9b7d04264191b3d0108b9da6c205b64c1bc5e0497",
+        "verified": true,
+        "zero_rat_core": true,
+        "warning_lines": 112
+      },
+      "forward": {
+        "path": ".ultramath/smx40e671/m3/drat_trim_x20_forward.log",
+        "sha256": "f116fa112919932c11394f65bd6e3b3335fd0253a1236adbf4af8d5ce49f8065",
+        "verified": true,
+        "zero_rat_core": true,
+        "warning_lines": 0
+      }
+    }
+  }
+}

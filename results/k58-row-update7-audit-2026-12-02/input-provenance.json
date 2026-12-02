@@ -1,0 +1,71 @@
+{
+  "installation": "optional fail-closed installer, required only for a checkout missing these untracked inputs",
+  "files": [
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/1500_x18.open.json",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/1500_x18.open.json",
+      "sha256": "b11e0ebfd9a402aa7e37e735a7e41ab20310d27f00fa96cbabe3d9c5e0bb9e31",
+      "bytes": 25158
+    },
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/LEMMA_D.md",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/LEMMA_D.md",
+      "sha256": "674c642de2787239d8c1f6483df88fb6e87247e724195df2fafd47bccb5ebefc",
+      "bytes": 2145
+    },
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/README.md",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/README.md",
+      "sha256": "143daf2f555d546f2e5be296595fa0bd0d658f94644595cf4718b4ccca2f1195",
+      "bytes": 2132
+    },
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/THEOREM_C.md",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/THEOREM_C.md",
+      "sha256": "7d860a395fd9d99a88ba82be2daa70b316a47a47adc8243366684533895033db",
+      "bytes": 3502
+    },
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/UPDATE_7.md",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/UPDATE_7.md",
+      "sha256": "cc67aadab59ebf160797a555b1ca4025939a2c4b0a838c5469c36388115e479c",
+      "bytes": 5735
+    },
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/near_copy.py",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/near_copy.py",
+      "sha256": "0ae5f70232d4eb1419f5b23cf440c0e3569a35b57f9bf7d0e18fcee34219b3a5",
+      "bytes": 9182
+    },
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/near_d3_lib.py",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/near_d3_lib.py",
+      "sha256": "f0b07aa491a736b32a60c8613e717a16dc898c874a9f4408dcf6e9eda5f2359d",
+      "bytes": 1592
+    },
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/near_split.py",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/near_split.py",
+      "sha256": "cc1e73524c824d46eb079c9ddd42f0534e8e97bb4307f6fd8eb58ee23571c784",
+      "bytes": 14133
+    },
+    {
+      "archive_path": "inputs/.scratch/k58-row-update-7/K58-row-update-7/test_d3.py",
+      "repo_path": ".scratch/k58-row-update-7/K58-row-update-7/test_d3.py",
+      "sha256": "37950e62b7d3370c5f8af84e0ab156618d8cb7dac68bce579dc0333c83339f7d",
+      "bytes": 1467
+    },
+    {
+      "archive_path": "inputs/research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf",
+      "repo_path": "research/k58-row-00457a253b04/K58-row-handoff/formulas/row.cnf",
+      "sha256": "9b408ba408d1ebc15ed7f3be798f3e94bdbac43feee01023e4e10ccc1b6fdd71",
+      "bytes": 3255841
+    },
+    {
+      "archive_path": "inputs/research/k58-row-00457a253b04/K58-row-update-2/sender_cases/sender_cases.py",
+      "repo_path": "research/k58-row-00457a253b04/K58-row-update-2/sender_cases/sender_cases.py",
+      "sha256": "717f6774ecd317cf66b7068e94da83da28a541f2b518c5da947bfae370da7029",
+      "bytes": 5794
+    }
+  ]
+}

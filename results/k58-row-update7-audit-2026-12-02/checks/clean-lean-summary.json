@@ -1,0 +1,16 @@
+{
+  "background_job": "jmx5pjdsc",
+  "exit_code": 0,
+  "lean_modules_in_order": 113,
+  "all_ordered_modules_completed": true,
+  "modules_compiled_before_foreground_cap": 80,
+  "modules_completed_in_background_log": 34,
+  "modules_present_from_foreground_on_background_resume": 1,
+  "including": "K58/Check.olean",
+  "printed_axiom_lists_checked": 830,
+  "choice_abbreviation": "PhysicalBridge.open Classical prints standard Classical.choice as choice; checks/ChoiceAlias.lean with pp.fullNames resolves it as only [propext, Classical.choice, Quot.sound]",
+  "unexpected_axioms": [],
+  "scope": "clean source rebuild with existing catalogue cache; no SAT-cover or Ramsey proof",
+  "structural_verifier_seconds": 75.076,
+  "status": "PASS"
+}
