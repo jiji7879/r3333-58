@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "source": ".ultramath/smx2bfozl",
+  "archive": ".ultramath/campaign-archive/smx2bfozl/smx2bfozl.tar.zst",
+  "archive_sha256": "5e595f4a59f8d311c93e228932ee2fe1cbaa1e6d903e73e05af3d6336d4e808a",
+  "files_and_symlinks_unlinked": 27212,
+  "source_pre_prune_fully_rehashed": true,
+  "source_absent_after": true,
+  "restore_from_repository_root": "zstd -dc .ultramath/campaign-archive/smx2bfozl/smx2bfozl.tar.zst | tar -x",
+  "verify_again": "python3 tools/lossless_ultramath_archive.py smx2bfozl --verify-only",
+  "note": "Only manifest-listed validated duplicates were removed. No suffix selection; no raw-proof exclusion."
+}

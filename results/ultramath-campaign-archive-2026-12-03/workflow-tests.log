@@ -1,0 +1,46 @@
+test_actual_drat_replay_then_prune (tools.test_lossless_ultramath_archive.ArchiveTests.test_actual_drat_replay_then_prune) ... 2026-12-03T09:55:22.270972+00:00 creating /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst.part
+2026-12-03T09:55:22.279002+00:00 archive written: 471 bytes; sha256=eec175f5059471d63328fd111af0c96c8fc25c72350737ee5bb2550c6886e083
+2026-12-03T09:55:22.279051+00:00 RUN zstd -q -t -- /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst
+2026-12-03T09:55:22.279987+00:00 streaming and hashing all 7 archive entries
+2026-12-03T09:55:22.281086+00:00 archive integrity and full streamed content verification PASS
+2026-12-03T09:55:22.281323+00:00 rehydrating the selected proof from the archive into /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/ultramath-archive-replays/smtree-test-fixture
+2026-12-03T09:55:22.319899+00:00 rehydrated DRAT replay PASS (without -w)
+2026-12-03T09:55:22.320173+00:00 re-hashing every source file immediately before duplicate retirement
+2026-12-03T09:55:22.320569+00:00 source retired: 4 file/link duplicates removed
+2026-12-03T09:55:22.320612+00:00 RUN zstd -q -t -- /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst
+2026-12-03T09:55:22.321744+00:00 streaming and hashing all 7 archive entries
+2026-12-03T09:55:22.323033+00:00 archive integrity and full streamed content verification PASS
+ok
+test_all_bytes_metadata_and_symlinks_verified (tools.test_lossless_ultramath_archive.ArchiveTests.test_all_bytes_metadata_and_symlinks_verified) ... 2026-12-03T09:55:22.323895+00:00 creating /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst.part
+2026-12-03T09:55:22.330428+00:00 archive written: 474 bytes; sha256=a854a79924444ab22af436a04f87fbb63d9bc0ff2a702efb61356bbfa212a7b0
+2026-12-03T09:55:22.330478+00:00 RUN zstd -q -t -- /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst
+2026-12-03T09:55:22.331592+00:00 streaming and hashing all 7 archive entries
+2026-12-03T09:55:22.332832+00:00 archive integrity and full streamed content verification PASS
+ok
+test_corruption_and_changed_source_are_refused (tools.test_lossless_ultramath_archive.ArchiveTests.test_corruption_and_changed_source_are_refused) ... 2026-12-03T09:55:22.334943+00:00 creating /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst.part
+2026-12-03T09:55:22.341285+00:00 archive written: 473 bytes; sha256=44b62f43c3e0399dc916d790f9aa78ae8292c63f9a0625c7210be44219a8eff4
+2026-12-03T09:55:22.341368+00:00 RUN zstd -q -t -- /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst
+ok
+test_equal_length_changed_source_blocks_pruning (tools.test_lossless_ultramath_archive.ArchiveTests.test_equal_length_changed_source_blocks_pruning) ... 2026-12-03T09:55:22.342949+00:00 creating /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst.part
+2026-12-03T09:55:22.349906+00:00 archive written: 473 bytes; sha256=16da3fe05b8758f61d710ed7d53f7541d92faf1fa9a9e8862af82dab75e03324
+2026-12-03T09:55:22.349952+00:00 RUN zstd -q -t -- /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst
+2026-12-03T09:55:22.350837+00:00 streaming and hashing all 7 archive entries
+2026-12-03T09:55:22.352045+00:00 archive integrity and full streamed content verification PASS
+2026-12-03T09:55:22.352287+00:00 rehydrating the selected proof from the archive into /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/ultramath-archive-replays/smtree-test-fixture
+2026-12-03T09:55:22.391613+00:00 rehydrated DRAT replay PASS (without -w)
+2026-12-03T09:55:22.392117+00:00 re-hashing every source file immediately before duplicate retirement
+ok
+test_unindexed_source_file_blocks_pruning (tools.test_lossless_ultramath_archive.ArchiveTests.test_unindexed_source_file_blocks_pruning) ... 2026-12-03T09:55:22.393137+00:00 creating /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst.part
+2026-12-03T09:55:22.400093+00:00 archive written: 472 bytes; sha256=be7d4171a99da97a3fe35d301260267b1727879372be488d8d52a7883bbc7ee2
+2026-12-03T09:55:22.400137+00:00 RUN zstd -q -t -- /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/campaign-archive/smtree-test-fixture/smtree-test-fixture.tar.zst
+2026-12-03T09:55:22.401025+00:00 streaming and hashing all 7 archive entries
+2026-12-03T09:55:22.402187+00:00 archive integrity and full streamed content verification PASS
+2026-12-03T09:55:22.402413+00:00 rehydrating the selected proof from the archive into /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/ultramath-archive-replays/smtree-test-fixture
+2026-12-03T09:55:22.440689+00:00 rehydrated DRAT replay PASS (without -w)
+2026-12-03T09:55:22.441091+00:00 re-hashing every source file immediately before duplicate retirement
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.171s
+
+OK

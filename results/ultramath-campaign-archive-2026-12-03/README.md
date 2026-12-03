@@ -99,6 +99,36 @@ and the unrelated repository changes remain untouched.
 
 ### Completed receipts
 
-No historical source removal is recorded here yet. The initial background
-archive is still in progress; this section must be updated from measured
-receipts before being treated as a completion report.
+The first archive has now completed and its receipt is recorded below.
+
+## 1. `smx2bfozl` — completed
+
+- Original manifest: **27,208 files, 61 directories, 4 symlinks**;
+  16,070,488,087 logical file bytes and 16,152,956,928 allocated file bytes.
+- Archive: **2,693,393,850 bytes**, SHA-256
+  `5e595f4a59f8d311c93e228932ee2fe1cbaa1e6d903e73e05af3d6336d4e808a`.
+  Including manifest, logs and receipts, the retained bundle occupies
+  2,694,846,590 bytes of logical file data.
+- Validation: zstd integrity passed; all **27,273** archive entries matched the
+  manifest's paths, types, payloads and recorded metadata.
+- Replay: freshly rehydrated `m6/proofs/P0_pivot_63d40828.drat` against its CNF
+  returned **`s VERIFIED`**, checker exit 0, 0 RAT lemmas, no `-w`. Checker
+  SHA-256: `dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454`.
+- Retirement: after re-hashing every source, **27,212** ordinary files and links
+  were unlinked and the 61 now-empty directories removed. The old source path
+  is absent; its archive and all receipts remain.
+- Independent post-retirement check: `--verify-only` again passed zstd
+  integrity and all 27,273 streamed entry comparisons.
+- Storage sizes: source files occupied 16,152,956,928 allocated bytes (not
+  counting small directory overheads). The retained archive bundle, including
+  its directory, manifest, logs and receipts, occupies 2,694,864,896 allocated
+  bytes. The source-file-minus-retained-bundle reduction is 13,458,092,032
+  bytes. The rounded `df -h` snapshots moved from `181G used/66G free` to
+  `171G used/76G free`; because other sessions wrote concurrently, that net
+  filesystem change is not attributed solely to this cleanup.
+
+Small local copies: [verification](verification-smx2bfozl.json),
+[DRAT receipt](drat-replay-smx2bfozl.json),
+[retirement receipt](retirement-smx2bfozl.json),
+[full checker output](drat-replay-smx2bfozl.log), and
+[post-retirement verification log](verify-smx2bfozl.log).
