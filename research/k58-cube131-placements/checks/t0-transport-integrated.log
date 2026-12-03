@@ -1,0 +1,16 @@
+AFin : Finset (Fin 58)
+RedLinkOne : EdgeCol (Fin 58) 4 → Prop
+T0Chart : EdgeCol (Fin 58) 4 → Prop
+redA_of_chart : ∀ (G : EdgeCol (Fin 58) 4), T0Chart G → ∀ e ∈ endpoints, G.col 1 e = 0
+card_nbr_two_of_chart : ∀ (G : EdgeCol (Fin 58) 4), T0Chart G → (nbr G 51 2).card = 14
+five_common_red_of_chart : ∀ (G : EdgeCol (Fin 58) 4),
+  TriangleFree G → T0Chart G → 5 ≤ (commonNbr G (nbr G 51 2) 1 2 0).card
+chart_excluded : ∀ (G : EdgeCol (Fin 58) 4), TriangleFree G → T0Chart G → G.col 1 51 = 2 → G.col 2 51 = 2 → False
+chart_not_both : ∀ (G : EdgeCol (Fin 58) 4), TriangleFree G → T0Chart G → ¬(G.col 1 51 = 2 ∧ G.col 2 51 = 2)
+'K58.S42K14.redA_of_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.card_nbr_two_of_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.spokes_of_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.five_common_red_of_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.chart_excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.chart_not_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.chart_kills_second' depends on axioms: [propext, Classical.choice, Quot.sound]

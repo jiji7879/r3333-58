@@ -1,0 +1,99 @@
+{
+ "r4_sat": {
+  "sha256": "42435826c2a89da3d87cfaaba0e613cc85a5b6689c35dc324e33b500e89de949",
+  "vars": 349516,
+  "clauses": 858965,
+  "unsatisfied": 0
+ },
+ "r4_invariants": {
+  "max_codegree": 12,
+  "n_over_12": 0,
+  "n_matching_below_12": 13,
+  "failing_edges": [
+   [
+    2,
+    36,
+    11
+   ],
+   [
+    7,
+    57,
+    11
+   ],
+   [
+    8,
+    19,
+    10
+   ],
+   [
+    9,
+    48,
+    10
+   ],
+   [
+    10,
+    47,
+    11
+   ],
+   [
+    17,
+    20,
+    11
+   ],
+   [
+    18,
+    24,
+    11
+   ],
+   [
+    27,
+    29,
+    11
+   ],
+   [
+    27,
+    34,
+    11
+   ],
+   [
+    30,
+    38,
+    11
+   ],
+   [
+    33,
+    43,
+    11
+   ],
+   [
+    44,
+    49,
+    11
+   ],
+   [
+    48,
+    54,
+    11
+   ]
+  ]
+ },
+ "r6_sat": {
+  "sha256": "3aff7c8f06496d830611dc29e7f29a728acf6f8c745c77427342be9213d463ad",
+  "vars": 436527,
+  "clauses": 1102210,
+  "unsatisfied": 0
+ },
+ "r6_invariants": {
+  "max_codegree": 12,
+  "n_over_12": 0,
+  "n_matching_below_12": 0,
+  "failing_edges": []
+ },
+ "r6_strengthened": {
+  "sha256": "adb2c14a7b52142959cf48af0804806bf801a65115b4206dee8ddca85a04c9ce",
+  "vars": 268257,
+  "clauses": 630510,
+  "unsatisfied": 0
+ },
+ "documented_witness_ok": true
+}

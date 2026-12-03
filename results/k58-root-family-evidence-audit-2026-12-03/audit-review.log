@@ -1,0 +1,52 @@
+
+strata: 41  closed: 20 (= 13 replay + 7 ledger-exclusion)  open: 21 (11585 rows)
+residual (15,14,14,14): T--- t=[15, 1, 1, 1] rows=308, U--- t=[3, 5, 5, 5] rows=73
+39-claim gap: 19 strata / 11204 rows of the open set are not the two residual families
+ledger-named proof files present in tree: 0 of 1598
+ticket-pin proof bytes under results/: 0 of 29
+
+profile          kinds      rows   cert1121   open1128  class
+15,14,14,14      T---        308          0        308  OPEN
+15,14,14,14      U---         73          0         73  OPEN
+15,15,14,13      TT--       4736          0       4736  OPEN
+15,15,14,13      TU--       2630          0       2630  OPEN
+15,15,14,13      UU--        366          0        366  OPEN
+15,15,15,12      TTT-      52044      39011          0  CLOSED-replay
+15,15,15,12      TTU-      26304      20306          0  CLOSED-replay
+15,15,15,12      TUU-       4451       3405          0  CLOSED-replay
+15,15,15,12      UUU-        641        472          0  CLOSED-replay
+16,14,14,13      T---         65          0         65  OPEN
+16,14,14,13      U---         23          0         23  OPEN
+16,15,13,13      TT--        467          0        467  OPEN
+16,15,13,13      TU--        151          0        151  OPEN
+16,15,13,13      UT--        341          0        341  OPEN
+16,15,13,13      UU--         87          0         87  OPEN
+16,15,14,12      TT--        928          0        928  OPEN
+16,15,14,12      TU--        290          0        290  OPEN
+16,15,14,12      UT--        676          0        676  OPEN
+16,15,14,12      UU--        164          0        164  OPEN
+16,15,15,11      TTT-       9228       9202          0  CLOSED-replay
+16,15,15,11      TTU-       3552       3533          0  CLOSED-replay
+16,15,15,11      TUU-        641        631          0  CLOSED-replay
+16,15,15,11      UTT-       1776       1760          0  CLOSED-replay
+16,15,15,11      UTU-        732        716          0  CLOSED-replay
+16,15,15,11      UUU-        244        228          0  CLOSED-replay
+16,16,13,12      TT--         56          0         56  OPEN
+16,16,13,12      TU--         70          0         70  OPEN
+16,16,13,12      UU--         14          0         14  OPEN
+16,16,14,11      TT--         56          0         56  OPEN
+16,16,14,11      TU--         70          0         70  OPEN
+16,16,14,11      UU--         14          0         14  OPEN
+16,16,15,10      TTT-        828          0          0  CLOSED-replay
+16,16,15,10      TTU-        416          0          0  CLOSED-replay
+16,16,15,10      TUT-        336          0          0  CLOSED-replay
+16,16,15,10      TUU-        122          0          0  CLOSED-ledger-exclusion
+16,16,15,10      UUT-         42          0          0  CLOSED-ledger-exclusion
+16,16,15,10      UUU-         23          0          0  CLOSED-ledger-exclusion
+16,16,16,9       TTT-        140          0          0  CLOSED-ledger-exclusion
+16,16,16,9       TTU-         56          0          0  CLOSED-ledger-exclusion
+16,16,16,9       TUU-          9          0          0  CLOSED-ledger-exclusion
+16,16,16,9       UUU-          9          0          0  CLOSED-ledger-exclusion
+
+AUDIT PASSED: all structural checks hold
+wrote coverage.json

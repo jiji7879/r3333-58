@@ -1,0 +1,12 @@
+# existence search for the named round-4 tags, 2026-12-03T09:28:25Z, pwd=/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx7co87u/m2
+## find by name (whole repo tree, incl. dotdirs, excl. .git)
+--- pattern *14b_111_round4*
+  exit=0 hits=0
+--- pattern *4bc_111_round4*
+  exit=0 hits=0
+## any file name containing 'round4'
+  ./.ultramath/smx71kety/m3/run/round4_model.bits
+  ./.ultramath/smx71kety/m3/run/round4.cnf.gz
+  ./.ultramath/smx71kety/m3/run/round4_base.cnf.gz
+## git history for such paths (all refs)
+## text search for the tag strings anywhere in tracked or untracked files

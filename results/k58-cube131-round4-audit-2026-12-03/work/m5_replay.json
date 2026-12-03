@@ -1,0 +1,16 @@
+{
+ "pinned_sha256": "112bd9b9879873c42471b27b76d5bf5fdfe1dd7eba48d85938a80d98b36054d1",
+ "status": "UNSAT_VERIFIED",
+ "drat_verified": true,
+ "alpha": 16,
+ "invariants": {
+  "max_codegree": 12,
+  "n_over_12": 0,
+  "n_matching_below_12": 0,
+  "failing_edges": []
+ },
+ "mark_union": 21,
+ "D": 34,
+ "core_sha256": "9f7308d0c703589cd4d543063a0e9cf522addbf60cddc54756b69c9492bd9550",
+ "drat_sha256": "11a0c1c8898c85a2775cb61de1525f5d120a71f1ee661cc0e16a19a402b71f12"
+}

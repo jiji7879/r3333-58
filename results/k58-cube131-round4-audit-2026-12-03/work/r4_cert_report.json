@@ -1,0 +1,9 @@
+{
+ "failing_edges_match": true,
+ "n_expansion_sets": 15,
+ "expansion_sets_valid": true,
+ "n_outside16": 0,
+ "outside16_valid": true,
+ "alpha": 18,
+ "outside_alpha": 15
+}

@@ -1,0 +1,54 @@
+{
+ "r6_D_alpha2": {
+  "tag": "r6_D_alpha2",
+  "vertices": 34,
+  "edges": 135,
+  "k": 13,
+  "witness": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   22
+  ],
+  "witness_independent": true,
+  "at14_drat_verified": true,
+  "at14_cnf_sha256": "c454a526ae6b2e90c56ef3ea5aba6ad15ed8cc0a2870d947c60c0d87ecee1a04",
+  "at14_drat_sha256": "354cae3ac97f0262c9e5033a4fdcbdd7041fe4b037cf5db0a5eb5c155a09cd6d"
+ },
+ "4bc_D_alpha2": {
+  "tag": "4bc_D_alpha2",
+  "vertices": 34,
+  "edges": 130,
+  "k": 15,
+  "witness": [
+   9,
+   10,
+   14,
+   23,
+   27,
+   28,
+   29,
+   39,
+   40,
+   41,
+   42,
+   50,
+   53,
+   55,
+   57
+  ],
+  "witness_independent": true,
+  "at16_drat_verified": true,
+  "at16_cnf_sha256": "eeaf1ba0c67c2512e54fc04d3a52325719670d9123f34005c7d003b4d003aa30",
+  "at16_drat_sha256": "c13bfec3bf0d78d542ddc192ee8969dd02b14b606160a667eea777c9bebcd276"
+ }
+}

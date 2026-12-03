@@ -1,0 +1,118 @@
+== 0. tool identities
+4.0.4
+-rwxr-x--- 1 np1879048199 projects 56224 Nov 30 06:01 ../../../../.ultramath/smx2ohdb1/m6/bin/drat-trim
+== 1. the named round-4 tags do not exist
+  pattern *14b_111_round4* : 0 hits
+  pattern *4bc_111_round4* : 0 hits
+  files containing 'round4' in the name:
+    ../../../../.ultramath/smx71kety/m3/run/round4_model.bits
+    ../../../../.ultramath/smx71kety/m3/run/round4.cnf.gz
+    ../../../../.ultramath/smx71kety/m3/run/round4_base.cnf.gz
+    ../../../../research/k58-cube131-placements/checks/round4-reproduce.log
+== 2. rebuild the pin instance of the clean red model into first-full.cnf
+first-full.cnf sha256 0c89c4e6d65a95b4b872cf7c698539a04d05a2d88fdb3a2530a1bd27cb95d538
+header p cnf 158445 468335  clause-terminators counted 468335 match True
+bits bytes 54566 -> capacity 436528 >= vars 158445
+red edges 435 pins 1653
+15-regular and triangle-free: OK
+unit clauses in first-full 338 pins directly contradicted 0 []
+wrote pin_full.cnf bytes 8958146 sha256 108d4cd2d1773e28977fb7100a3fdf03d465d5d7b38a25ea662b3cce6f142e4b
+pin_test.cnf sha256 c4c9943077c390b0fab2fc1bc63c9f4180c1099c9eba87a6a5691cf9784755cb bytes 8958146 identical to mine: False
+  first 80 bytes mine   b'p cnf 158445 469988\n1 2 3 4 0\n-1 -2 0\n-1 -3 0\n-1 -4 0\n-2 -3 0\n-2 -4 0\n-3 -4 0\n5 '
+  first 80 bytes theirs b'p cnf 158445 469988\n1 2 3 4 0\n-1 -2 0\n-1 -3 0\n-1 -4 0\n-2 -3 0\n-2 -4 0\n-3 -4 0\n5 '
+  kissat: s UNSATISFIABLE  c conflicts:                                1               20.55 per second
+c 26 of 469988 clauses in core                            
+c 1 of 38245 lemmas in core using 26 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+  expected: s VERIFIED, 26 of 469988 clauses in core
+== 3. independence encoding self test, then the DRAT-checked independence numbers
+encoding self-test: 122 graphs x all k, kissat vs brute force: OK
+r4_red_alpha_at18 SATISFIABLE [1, 3, 6, 7, 11, 14, 22, 23, 25, 26, 36, 39, 41, 42, 43, 52, 53, 54]
+r4_red_alpha_at19 UNSATISFIABLE True
+r4_red_alpha alpha = 18 witness [1, 3, 6, 7, 11, 14, 22, 23, 25, 26, 36, 39, 41, 42, 43, 52, 53, 54] True
+r4_outside_alpha_at15 SATISFIABLE [0, 1, 2, 3, 5, 14, 15, 16, 17, 18, 28, 29, 30, 31, 32]
+r4_outside_alpha_at16 UNSATISFIABLE True
+r4_outside_alpha alpha = 15 witness [16, 17, 18, 19, 21, 30, 31, 32, 33, 34, 44, 45, 46, 47, 48] True
+r6_red_alpha_at16 SATISFIABLE [0, 16, 17, 18, 19, 20, 30, 31, 32, 33, 36, 44, 45, 46, 47, 48]
+r6_red_alpha_at17 UNSATISFIABLE True
+r6_red_alpha alpha = 16 witness [0, 16, 17, 18, 19, 20, 30, 31, 32, 33, 36, 44, 45, 46, 47, 48] True
+r6_outside_alpha_at15 SATISFIABLE [0, 1, 2, 3, 4, 14, 15, 16, 17, 20, 28, 29, 30, 31, 32]
+r6_outside_alpha_at16 UNSATISFIABLE True
+r6_outside_alpha alpha = 15 witness [16, 17, 18, 19, 20, 30, 31, 32, 33, 36, 44, 45, 46, 47, 48] True
+r6: |AuBuC| = 21 0 in A u B u C: True |D| = 34
+r6_D_alpha_at13 SATISFIABLE [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+r6_D_alpha_at14 UNSATISFIABLE True
+r6_D_alpha alpha = 13 witness [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 22] True
+wrote indep_report.json
+== 4. clause-level replay of the round-4 and terminal models
+== r4 model against r4_in.cnf
+  r4.bits.gz vs r4_in.cnf (round-4 input)
+    sha256 42435826c2a89da3d87cfaaba0e613cc85a5b6689c35dc324e33b500e89de949
+    349516 vars  858965 clauses  unsatisfied 0
+  r4 red graph: 15-regular, triangle-free, max codegree 12, 0 pairs over 12, 13 red edges with matching < 12
+== r6 model against r6_in.cnf
+  r6.bits.gz vs r6_in.cnf (= r5_next, terminal instance)
+    sha256 3aff7c8f06496d830611dc29e7f29a728acf6f8c745c77427342be9213d463ad
+    436527 vars  1102210 clauses  unsatisfied 0
+  r6 red graph: 15-regular, triangle-free, max codegree 12, 0 pairs over 12, 0 red edges with matching < 12
+== r6 model against first-strengthened.cnf
+  r6.bits.gz vs bundle-v2/first-strengthened.cnf
+    sha256 adb2c14a7b52142959cf48af0804806bf801a65115b4206dee8ddca85a04c9ce
+    268257 vars  630510 clauses  unsatisfied 0
+  documented 16-witness red-independent: True [13, 14, 16, 17, 27, 28, 30, 31, 34, 37, 40, 49, 50, 52, 55, 57]
+wrote sat_report.json
+== 5. the seven red-literal clauses, rebuilt and replayed
+first-full.cnf 0c89c4e6d65a95b4b872cf7c698539a04d05a2d88fdb3a2530a1bd27cb95d538 158445 468335
+  clause 0: len 11 pin_sha 00c936d8c3a71655 matches_stored True solver UNSATISFIABLE drat True ['c 26 of 468346 clauses in core                            ']
+  clause 1: len 14 pin_sha 3339e908aa5c819e matches_stored True solver UNSATISFIABLE drat True ['c 35 of 468349 clauses in core                            ']
+  clause 2: len 7 pin_sha e4a3d63c707e8c63 matches_stored True solver UNSATISFIABLE drat True ['c 39 of 468342 clauses in core                            ']
+  clause 3: len 6 pin_sha d8e0aaf10f9b403b matches_stored True solver UNSATISFIABLE drat True ['c 39 of 468341 clauses in core                            ']
+  clause 4: len 8 pin_sha b1577af2df7be43b matches_stored True solver UNSATISFIABLE drat True ['c 27 of 468343 clauses in core                            ']
+  clause 5: len 11 pin_sha 8a0305007e210df5 matches_stored True solver UNSATISFIABLE drat True ['c 26 of 468346 clauses in core                            ']
+  clause 6: len 7 pin_sha f9c01eff9aefc422 matches_stored True solver UNSATISFIABLE drat True ['c 52 of 468342 clauses in core                            ']
+all 7 clauses DRAT-verified; wrote clauses_replay.json
+== 6. the 4bc_111 guarded job: model check and invariants
+4bc_111_guarded.cnf.gz compressed d3d6c9ef6e056662928b8d6fcdc3623e178fb3040cb874d17e6749402e0c3554 
+                        raw        78f14ec8637c3439b97b9614b22b965690e7b81ae71a4c216f328b4b554c5b57
+  4bc model vs 4bc_111_guarded.cnf
+    sha256 78f14ec8637c3439b97b9614b22b965690e7b81ae71a4c216f328b4b554c5b57
+    226398 vars  512876 clauses  unsatisfied 0
+  4bc red graph: 15-regular, triangle-free, max codegree 12, 0 pairs over 12, 11 red edges with matching < 12
+|AuBuC| 21 0 in it True |D| 34
+wrote 4bc_report.json
+== 6b. m5's UNSAT_UNCHECKED extension test, replayed with the trusted drat-trim
+m5 extend.json: {"pinned_sha256": "112bd9b9879873c42471b27b76d5bf5fdfe1dd7eba48d85938a80d98b36054d1", "budget": 2000000, "solve_s": 0.2, "full_sha256": "0c89c4e6d65a95b4b872cf7c698539a04d05a2d88fdb3a2530a1bd27cb95d538", "status": "UNSAT_UNCHECKED"}
+clean.red.bits bytes 207 sha256 f7f62fe72e595aba4a62f220cda6c97be5c3d74ef5a636190220e3923ad36f49
+red edges in clean.red.bits: 435
+  m5 clean red graph: 15-regular, triangle-free, max codegree 12, 0 pairs over 12, 0 red edges with matching < 12
+rebuilt pinned_sha256 112bd9b9879873c42471b27b76d5bf5fdfe1dd7eba48d85938a80d98b36054d1 matches m5 record: True
+kissat: UNSATISFIABLE ['c conflicts:                                1               20.65 per second', 'c decisions:                                0                0.00 per conflict']
+c 41 of 469988 clauses in core                            
+c 1 of 51284 lemmas in core using 41 resolution steps
+c 0 RAT lemmas in core; 0 redundant literals in core lemmas
+s VERIFIED
+m5_at15 SATISFIABLE [0, 16, 17, 18, 19, 21, 30, 31, 32, 33, 34, 44, 45, 46, 47, 48]
+alpha >= 15 ? SATISFIABLE
+m5_at16 SATISFIABLE [0, 16, 17, 18, 19, 21, 30, 31, 32, 33, 34, 44, 45, 46, 47, 48]
+alpha >= 16 ? SATISFIABLE
+m5_at17 UNSATISFIABLE True
+alpha >= 17 ? UNSATISFIABLE
+wrote m5_replay.json
+== 6c. the round-4 certificate file, field by field
+  r4 red graph: 15-regular, triangle-free, max codegree 12, 0 pairs over 12, 13 red edges with matching < 12
+failing_edges: claimed 13 computed 13 identical True
+expansion_sets: 15 all valid (red-free in O, deficiency>=2): True
+outside16 entries: 0 all red-free: True
+alpha 18 outside_alpha 15 status REFINED
+wrote r4_cert_report.json
+== 7. model hashes of every verdict above
+160de42dc1d633863a347c02968abe4adfc26faab455a13b6a56d6d5647ea6b2  indep_report.json
+8acd609c6a922c6ef8f28b93c54d082a03707f4393f2851e046864156fd4814c  sat_report.json
+bb1dbbc1c9b77d88d1b4427be6154b622f8f9fe9b62a7f5b3bd38b253a0e32fb  clauses_replay.json
+044961d70499a9a55033d1bb8fce1a2b69861d3537619fd8b391853aaad7b3a1  4bc_report.json
+3917a27b2c56ff001b391e1fad299a17d34df768f19c4e665289f92750ca360c  D_indep.json
+cb473c8761d07eeaf18a590fbd7bd37d2d8bae212afc1fd4aa7615f42903f49f  i4_report.json
+c0c2892ec9651f042b93fb6aef6d6f189e9311289868645dba40f2f8301fec41  pin_build.json
+a7b09a63559315a907481bab8aa1984ef713887dddf787627a70f5dedda2b0c8  r4_cert_report.json
+de0155094d82e6e0ac1223e7a568ac3f82f6f1f3882bfe753c08a2a1e2932923  m5_replay.json

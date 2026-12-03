@@ -1,0 +1,16 @@
+{
+  "status": "UNKNOWN",
+  "solver": "CaDiCaL 2.1.2 at /opt/lean/bin/cadical",
+  "wall_limit_seconds": 1200,
+  "exit_code": 0,
+  "conflicts": 7769006,
+  "decisions": 29538629,
+  "process_seconds": 1006.03,
+  "maximum_resident_mib": 226.48,
+  "input_uncompressed_sha256": "a8b6dfc54c745d713815f34780472c21ba4b1b4ec5b480b782bdab49c26e11b6",
+  "trace_path_in_scratch": ".scratch/k58-131-2026-12-03/first-full-k14-all-centres.drat",
+  "trace_sha256": "8a06b3133b37cac468956e73c39092d32d31110579362964b7fcd2b8b194b898",
+  "trace_complete": false,
+  "drat_verified": false,
+  "scope": "No SAT or UNSAT verdict; no placement exclusion."
+}

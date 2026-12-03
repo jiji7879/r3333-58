@@ -1,0 +1,24 @@
+== r4 model against r4_in.cnf
+  r4.bits.gz vs r4_in.cnf (round-4 input)
+    sha256 42435826c2a89da3d87cfaaba0e613cc85a5b6689c35dc324e33b500e89de949
+    349516 vars  858965 clauses  unsatisfied 0
+  r4 red graph: 15-regular, triangle-free, max codegree 12, 0 pairs over 12, 13 red edges with matching < 12
+== r6 model against r6_in.cnf
+  r6.bits.gz vs r6_in.cnf (= r5_next, terminal instance)
+    sha256 3aff7c8f06496d830611dc29e7f29a728acf6f8c745c77427342be9213d463ad
+    436527 vars  1102210 clauses  unsatisfied 0
+  r6 red graph: 15-regular, triangle-free, max codegree 12, 0 pairs over 12, 0 red edges with matching < 12
+== r6 model against first-strengthened.cnf
+  r6.bits.gz vs bundle-v2/first-strengthened.cnf
+    sha256 adb2c14a7b52142959cf48af0804806bf801a65115b4206dee8ddca85a04c9ce
+    268257 vars  630510 clauses  unsatisfied 0
+  documented 16-witness red-independent: True [13, 14, 16, 17, 27, 28, 30, 31, 34, 37, 40, 49, 50, 52, 55, 57]
+wrote sat_report.json
+4bc_111_guarded.cnf.gz compressed d3d6c9ef6e056662928b8d6fcdc3623e178fb3040cb874d17e6749402e0c3554 
+                        raw        78f14ec8637c3439b97b9614b22b965690e7b81ae71a4c216f328b4b554c5b57
+  4bc model vs 4bc_111_guarded.cnf
+    sha256 78f14ec8637c3439b97b9614b22b965690e7b81ae71a4c216f328b4b554c5b57
+    226398 vars  512876 clauses  unsatisfied 0
+  4bc red graph: 15-regular, triangle-free, max codegree 12, 0 pairs over 12, 11 red edges with matching < 12
+|AuBuC| 21 0 in it True |D| 34
+wrote 4bc_report.json

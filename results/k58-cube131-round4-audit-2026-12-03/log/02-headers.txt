@@ -1,0 +1,30 @@
+# header lines (p cnf VAR CLS), 2026-12-03T09:28:57Z
+.scratch/k58-131-2026-12-03/bundle/first-full.cnf                                               p cnf 158445 468335
+.scratch/k58-131-2026-12-03/bundle-v2/first-strengthened.cnf                                    p cnf 268257 630510
+.ultramath/smx71kety/m8/work/r4_in.cnf                                                          p cnf 349516 858965
+.ultramath/smx71kety/m8/work/r4_next.cnf.gz                                                     p cnf 393350 981582
+.ultramath/smx71kety/m8/work/r5_next.cnf.gz                                                     p cnf 436527 1102210
+.ultramath/smx71kety/m8/work/review131/strengthened/4bc_111_guarded.cnf.gz                      p cnf 226398 512876
+.ultramath/smx71kety/m3/run/round4.cnf.gz                                                       p cnf 332563 867913
+
+# hashes
+adb2c14a7b52142959cf48af0804806bf801a65115b4206dee8ddca85a04c9ce  .scratch/k58-131-2026-12-03/bundle-v2/first-strengthened.cnf
+0c89c4e6d65a95b4b872cf7c698539a04d05a2d88fdb3a2530a1bd27cb95d538  .scratch/k58-131-2026-12-03/bundle/first-full.cnf
+717190e5c00c901a1a56c82a05f8f1b80f5ffe1141ac6f37a38d9719a8ff7ce4  .ultramath/smx7co87u/m2/work/r4_next.cnf
+3aff7c8f06496d830611dc29e7f29a728acf6f8c745c77427342be9213d463ad  .ultramath/smx7co87u/m2/work/r5_next.cnf
+78f14ec8637c3439b97b9614b22b965690e7b81ae71a4c216f328b4b554c5b57  .ultramath/smx7co87u/m2/work/4bc_111_guarded.cnf
+492727e1c834ab6c77b5c65b7c03a553a22c3745e63233ec1d946882a6694c56  .ultramath/smx7co87u/m2/work/round4.cnf
+
+# head of the m3 round4.cnf (the file NOT to substitute for the named tags)
+p cnf 332563 867913
+933 6613 0
+-6613 6614 0
+# last clause line:
+-6369 332563 0
+total 100328
+drwxr-x--- 2 np1879048199 projects     4096 Dec  3 09:28 .
+drwxr-x--- 4 np1879048199 projects     4096 Dec  3 09:28 ..
+-rw-r----- 1 np1879048199 projects 10898439 Dec  3 09:28 4bc_111_guarded.cnf
+-rw-r----- 1 np1879048199 projects 19637025 Dec  3 09:28 r4_next.cnf
+-rw-r----- 1 np1879048199 projects 21883684 Dec  3 09:28 r5_next.cnf
+-rw-r----- 1 np1879048199 projects 50301201 Dec  3 09:28 round4.cnf

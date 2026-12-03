@@ -1,0 +1,81 @@
+{
+ "guarded_gz_sha256": "d3d6c9ef6e056662928b8d6fcdc3623e178fb3040cb874d17e6749402e0c3554",
+ "guarded_raw_sha256": "78f14ec8637c3439b97b9614b22b965690e7b81ae71a4c216f328b4b554c5b57",
+ "sat": {
+  "sha256": "78f14ec8637c3439b97b9614b22b965690e7b81ae71a4c216f328b4b554c5b57",
+  "vars": 226398,
+  "clauses": 512876,
+  "unsatisfied": 0
+ },
+ "model_bits_sha256": "d1b5586a34143f53e055a7625a0574a5036e52aa7c1336f22c00cb3766eaf58b",
+ "model_bits_bytes": 28300,
+ "invariants": {
+  "max_codegree": 12,
+  "n_over_12": 0,
+  "n_matching_below_12": 11,
+  "failing_edges": [
+   [
+    7,
+    32,
+    11
+   ],
+   [
+    7,
+    55,
+    11
+   ],
+   [
+    15,
+    18,
+    11
+   ],
+   [
+    16,
+    22,
+    11
+   ],
+   [
+    19,
+    21,
+    11
+   ],
+   [
+    22,
+    30,
+    10
+   ],
+   [
+    31,
+    43,
+    11
+   ],
+   [
+    44,
+    49,
+    10
+   ],
+   [
+    46,
+    56,
+    10
+   ],
+   [
+    47,
+    51,
+    11
+   ],
+   [
+    48,
+    56,
+    11
+   ]
+  ]
+ },
+ "mark_union": 21,
+ "zero_in_union": true,
+ "D_size": 34,
+ "alpha_red": 18,
+ "alpha_red_basis": "4bc_red_alpha_at19.cnf UNSAT, drat-trim s VERIFIED",
+ "alpha_D": 15,
+ "alpha_D_basis": "4bc_D_alpha2_at16.cnf UNSAT, drat-trim s VERIFIED"
+}

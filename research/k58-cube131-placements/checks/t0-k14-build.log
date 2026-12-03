@@ -1,0 +1,208 @@
+== K58/Basic
+== K58/TwoColour
+== K58/ThreeColour
+== K58/DegreeCap
+== K58/Mixture
+== K58/MatchingSpokes
+'K58.three_zero_spokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/Ticket
+== K58/S42FiveSpokes
+'K58.S42.fiveSpokes' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/S42Bridge
+'K58.S42.good_of_triangleFree' depends on axioms: [propext]
+'K58.S42.fiveSpokes_of_triangleFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/S42K14Audit
+'K58.S42K14.nbr_two_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.five_common_red' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.excluded_of_K14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.excluded_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/S42K14Three
+'K58.S42K14.k14CommonBound_of_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.excluded_of_inputs_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/K14Base
+lean/K58/K14Base.lean:89:0: warning: automatically included section variable(s) unused in theorem `K58.clique_le_two`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/K58/K14Base.lean:145:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+lean/K58/K14Base.lean:176:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+lean/K58/K14Base.lean:124:19: warning: Variable name `hc0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/K58/K14Base.lean:124:33: warning: Variable name `hd0` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd0
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/K58/K14Base.lean:420:19: warning: Variable name `hcd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hcd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'K58.deg3_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.nb3_le_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.clique_le_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.k14_structure_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.five_set_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.exists_red_neighbour_in_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/K14Structure
+lean/K58/K14Structure.lean:71:4: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'K58.nb3_zero_eq_of_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.k14_structure_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/K14Cyc
+lean/K58/K14Cyc.lean:45:106: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+lean/K58/K14Cyc.lean:45:106: warning: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/K58/K14Cyc.lean:52:0: warning: automatically included section variable(s) unused in theorem `K58.permCol_triangleFree`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'K58.five_set_cycle_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/K14Residual
+'K58.k14_structure_C5' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/K14Core
+'K14Core.core' depends on axioms: [propext, Quot.sound]
+== K58/K14Transport
+'K58.S42K14.k14ThreeColourBound_of_fin14' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/K14Reduction
+lean/K58/K14Reduction.lean:51:5: warning: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+lean/K58/K14Reduction.lean:99:29: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'K58.S42K14.fin14Bound_of_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.k14ThreeColourBound_of_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.excluded_of_inputs_three_of_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/K14Final
+lean/K58/K14Final.lean:20:0: warning: automatically included section variable(s) unused in theorem `K58.ne_col_of_two`:
+  [Fintype V]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+lean/K58/K14Final.lean:42:10: warning: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha, hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/K58/K14Final.lean:43:10: warning: This simp argument is unused:
+  beq_iff_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ha]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/K58/K14Final.lean:106:28: warning: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/K58/K14Final.lean:110:28: warning: This simp argument is unused:
+  hc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hd2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+lean/K58/K14Final.lean:636:6: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+k14Exclusion : K14Exclusion
+excluded_of_inputs_three_core : ∀ (G : EdgeCol (Fin 58) 4),
+  TriangleFree G →
+    S42.Inputs G.col →
+      (nbr G 51 2).card = 14 → G.col 1 51 = 2 → G.col 2 51 = 2 → (∀ e ∈ endpoints, G.col 1 e = 0) → False
+'K58.S42K14.excluded_of_inputs_three_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+k14ThreeColourBound_core : K14ThreeColourBound
+'K58.S42K14.k14Exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.S42K14.k14ThreeColourBound_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+== K58/T0K14
+lean/K58/T0K14.lean:31:12: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1 ≤ e ≤ 3
+  0 ≤ d ≤ 13
+  0 ≤ c ≤ 14
+  0 ≤ b ≤ 14
+  0 ≤ a ≤ 14
+  42 ≤ a + b + c ≤ 57
+where
+ a := ↑(deg G z 1)
+ b := ↑(deg G z 2)
+ c := ↑(deg G z 3)
+ d := ↑(deg G z ((fun i => i) ⟨1, ⋯⟩))
+ e := ↑↑((fun i => i) ⟨1, ⋯⟩)
+lean/K58/T0K14.lean:31:12: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1 ≤ e ≤ 3
+  0 ≤ d ≤ 13
+  0 ≤ c ≤ 14
+  0 ≤ b ≤ 14
+  0 ≤ a ≤ 14
+  42 ≤ a + b + c ≤ 57
+where
+ a := ↑(deg G z 1)
+ b := ↑(deg G z 2)
+ c := ↑(deg G z 3)
+ d := ↑(deg G z ((fun i => i) ⟨2, ⋯⟩))
+ e := ↑↑((fun i => i) ⟨2, ⋯⟩)
+lean/K58/T0K14.lean:31:12: error: omega could not prove the goal:
+a possible counterexample may satisfy the constraints
+  1 ≤ e ≤ 3
+  0 ≤ d ≤ 13
+  0 ≤ c ≤ 14
+  0 ≤ b ≤ 14
+  0 ≤ a ≤ 14
+  42 ≤ a + b + c ≤ 57
+where
+ a := ↑(deg G z 1)
+ b := ↑(deg G z 2)
+ c := ↑(deg G z 3)
+ d := ↑(deg G z ((fun i => i) ⟨3, ⋯⟩))
+ e := ↑↑((fun i => i) ⟨3, ⋯⟩)
+'K58.T0K14.nonred_link_card' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'K58.T0K14.commonNbr_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.T0K14.common_support_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]

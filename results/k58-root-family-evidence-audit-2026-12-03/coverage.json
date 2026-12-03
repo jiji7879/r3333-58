@@ -1,0 +1,1100 @@
+{
+ "checks": {
+  "closed": 20,
+  "closed_ledger_exclusion": 7,
+  "closed_replay": 13,
+  "non_residual_open_rows": 11204,
+  "non_residual_open_strata": 19,
+  "open": 21,
+  "open_rows": 11585,
+  "residual": [
+   {
+    "kinds": "T---",
+    "rows": 308,
+    "t": [
+     15,
+     1,
+     1,
+     1
+    ]
+   },
+   {
+    "kinds": "U---",
+    "rows": 73,
+    "t": [
+     3,
+     5,
+     5,
+     5
+    ]
+   }
+  ],
+  "strata_total": 41
+ },
+ "in_tree_proofs": {
+  "ledger_named_dirs": {
+   "B-ttt": {
+    "directory_in_tree": false,
+    "ledger_rows": 813
+   },
+   "B-ttt-retry": {
+    "directory_in_tree": false,
+    "ledger_rows": 15
+   },
+   "B-ttu": {
+    "directory_in_tree": false,
+    "ledger_rows": 404
+   },
+   "B-ttu-retry": {
+    "directory_in_tree": false,
+    "ledger_rows": 12
+   },
+   "B-tut": {
+    "directory_in_tree": false,
+    "ledger_rows": 329
+   },
+   "B-tut-retry": {
+    "directory_in_tree": false,
+    "ledger_rows": 7
+   },
+   "full-root-tails": {
+    "directory_in_tree": false,
+    "ledger_rows": 5
+   },
+   "matched": {
+    "directory_in_tree": false,
+    "ledger_rows": 13
+   }
+  },
+  "ledger_named_rows": 1598,
+  "ticketpin": {
+   "profiles": {
+    "(15, 14, 14, 14)": 29
+   },
+   "proof_bytes_present_under_results": 0,
+   "rows": 29
+  }
+ },
+ "inputs": {
+  "dist/k58-solver.zip": "47fabb092f82e5a87ef1a038527a136d8ef03a4054f1aa15952dcaab405e9354",
+  "k58-solver/k58/case-ledger.jsonl.gz": "d34e8b27689d9ecb0e472634624e2e9505ec18616e70ac329c0add23dc5c62ed",
+  "lean/K58/Plans.lean": "24649504f2a79c63212c7832dd15dda22ae9fb978c1021f5fd4180ad215be6b0",
+  "release/2026-11-21-checkpoint/cases.jsonl.gz": "8c8b4e005ba750fa78162e9e209365dd0c59f33e10137e67ee485371544f7267",
+  "release/2026-11-21-checkpoint/manifest.json": "ce90ee33d7df566fe69f32405d693d7fe06942a4c6108e18d630b8f62226fc1d",
+  "results/k58-release-2026-11-28/README.md": "8ac269514b6155f55aa33649bbc3e218b048298001f523e7b432d1ad963ef3f6",
+  "results/pb-balance-2026-11-24/ticketpin29.tsv": "18941ad083f3144070c9b46159dee90eb4c5f8a9ab5ccae61283c2b98803946c"
+ },
+ "strata": [
+  {
+   "checkpoint_1121": {
+    "OPEN": 308
+   },
+   "class": "OPEN",
+   "kinds": "T---",
+   "ledger_status": {
+    "OPEN": 308
+   },
+   "open_1128": 308,
+   "profile": [
+    15,
+    14,
+    14,
+    14
+   ],
+   "rows": 308,
+   "t": [
+    15,
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 73
+   },
+   "class": "OPEN",
+   "kinds": "U---",
+   "ledger_status": {
+    "OPEN": 73
+   },
+   "open_1128": 73,
+   "profile": [
+    15,
+    14,
+    14,
+    14
+   ],
+   "rows": 73,
+   "t": [
+    3,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 4736
+   },
+   "class": "OPEN",
+   "kinds": "TT--",
+   "ledger_status": {
+    "OPEN": 4736
+   },
+   "open_1128": 4736,
+   "profile": [
+    15,
+    15,
+    14,
+    13
+   ],
+   "rows": 4736,
+   "t": [
+    2,
+    2,
+    15,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 2630
+   },
+   "class": "OPEN",
+   "kinds": "TU--",
+   "ledger_status": {
+    "OPEN": 2630
+   },
+   "open_1128": 2630,
+   "profile": [
+    15,
+    15,
+    14,
+    13
+   ],
+   "rows": 2630,
+   "t": [
+    3,
+    1,
+    15,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 366
+   },
+   "class": "OPEN",
+   "kinds": "UU--",
+   "ledger_status": {
+    "OPEN": 366
+   },
+   "open_1128": 366,
+   "profile": [
+    15,
+    15,
+    14,
+    13
+   ],
+   "rows": 366,
+   "t": [
+    2,
+    2,
+    15,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 39011,
+    "LEGACY_EVIDENCE_NEEDED": 28,
+    "OPEN": 13005
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TTT-",
+   "ledger_status": {
+    "CERTIFIED": 28,
+    "OPEN": 52016
+   },
+   "open_1128": 0,
+   "profile": [
+    15,
+    15,
+    15,
+    12
+   ],
+   "rows": 52044,
+   "t": [
+    11,
+    11,
+    11,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 20306,
+    "LEGACY_EVIDENCE_NEEDED": 16,
+    "OPEN": 5982
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TTU-",
+   "ledger_status": {
+    "CERTIFIED": 16,
+    "OPEN": 26288
+   },
+   "open_1128": 0,
+   "profile": [
+    15,
+    15,
+    15,
+    12
+   ],
+   "rows": 26304,
+   "t": [
+    9,
+    9,
+    16,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 3405,
+    "LEGACY_EVIDENCE_NEEDED": 16,
+    "OPEN": 1030
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TUU-",
+   "ledger_status": {
+    "CERTIFIED": 16,
+    "OPEN": 4435
+   },
+   "open_1128": 0,
+   "profile": [
+    15,
+    15,
+    15,
+    12
+   ],
+   "rows": 4451,
+   "t": [
+    3,
+    16,
+    16,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 472,
+    "LEGACY_EVIDENCE_NEEDED": 20,
+    "OPEN": 149
+   },
+   "class": "CLOSED-replay",
+   "kinds": "UUU-",
+   "ledger_status": {
+    "CERTIFIED": 20,
+    "OPEN": 621
+   },
+   "open_1128": 0,
+   "profile": [
+    15,
+    15,
+    15,
+    12
+   ],
+   "rows": 641,
+   "t": [
+    11,
+    11,
+    11,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 65
+   },
+   "class": "OPEN",
+   "kinds": "T---",
+   "ledger_status": {
+    "OPEN": 65
+   },
+   "open_1128": 65,
+   "profile": [
+    16,
+    14,
+    14,
+    13
+   ],
+   "rows": 65,
+   "t": [
+    1,
+    2,
+    2,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 23
+   },
+   "class": "OPEN",
+   "kinds": "U---",
+   "ledger_status": {
+    "OPEN": 23
+   },
+   "open_1128": 23,
+   "profile": [
+    16,
+    14,
+    14,
+    13
+   ],
+   "rows": 23,
+   "t": [
+    1,
+    2,
+    2,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 467
+   },
+   "class": "OPEN",
+   "kinds": "TT--",
+   "ledger_status": {
+    "OPEN": 467
+   },
+   "open_1128": 467,
+   "profile": [
+    16,
+    15,
+    13,
+    13
+   ],
+   "rows": 467,
+   "t": [
+    1,
+    5,
+    14,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 151
+   },
+   "class": "OPEN",
+   "kinds": "TU--",
+   "ledger_status": {
+    "OPEN": 151
+   },
+   "open_1128": 151,
+   "profile": [
+    16,
+    15,
+    13,
+    13
+   ],
+   "rows": 151,
+   "t": [
+    1,
+    5,
+    14,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 341
+   },
+   "class": "OPEN",
+   "kinds": "UT--",
+   "ledger_status": {
+    "OPEN": 341
+   },
+   "open_1128": 341,
+   "profile": [
+    16,
+    15,
+    13,
+    13
+   ],
+   "rows": 341,
+   "t": [
+    1,
+    5,
+    14,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 87
+   },
+   "class": "OPEN",
+   "kinds": "UU--",
+   "ledger_status": {
+    "OPEN": 87
+   },
+   "open_1128": 87,
+   "profile": [
+    16,
+    15,
+    13,
+    13
+   ],
+   "rows": 87,
+   "t": [
+    1,
+    5,
+    14,
+    14
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 928
+   },
+   "class": "OPEN",
+   "kinds": "TT--",
+   "ledger_status": {
+    "OPEN": 928
+   },
+   "open_1128": 928,
+   "profile": [
+    16,
+    15,
+    14,
+    12
+   ],
+   "rows": 928,
+   "t": [
+    1,
+    5,
+    15,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 290
+   },
+   "class": "OPEN",
+   "kinds": "TU--",
+   "ledger_status": {
+    "OPEN": 290
+   },
+   "open_1128": 290,
+   "profile": [
+    16,
+    15,
+    14,
+    12
+   ],
+   "rows": 290,
+   "t": [
+    1,
+    5,
+    15,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 676
+   },
+   "class": "OPEN",
+   "kinds": "UT--",
+   "ledger_status": {
+    "OPEN": 676
+   },
+   "open_1128": 676,
+   "profile": [
+    16,
+    15,
+    14,
+    12
+   ],
+   "rows": 676,
+   "t": [
+    1,
+    5,
+    15,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 164
+   },
+   "class": "OPEN",
+   "kinds": "UU--",
+   "ledger_status": {
+    "OPEN": 164
+   },
+   "open_1128": 164,
+   "profile": [
+    16,
+    15,
+    14,
+    12
+   ],
+   "rows": 164,
+   "t": [
+    1,
+    5,
+    15,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 9202,
+    "LEGACY_EVIDENCE_NEEDED": 15,
+    "OPEN": 11
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TTT-",
+   "ledger_status": {
+    "CERTIFIED": 15,
+    "OPEN": 9213
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    15,
+    15,
+    11
+   ],
+   "rows": 9228,
+   "t": [
+    17,
+    10,
+    10,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 3533,
+    "LEGACY_EVIDENCE_NEEDED": 13,
+    "OPEN": 6
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TTU-",
+   "ledger_status": {
+    "CERTIFIED": 13,
+    "OPEN": 3539
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    15,
+    15,
+    11
+   ],
+   "rows": 3552,
+   "t": [
+    17,
+    4,
+    16,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 631,
+    "LEGACY_EVIDENCE_NEEDED": 7,
+    "OPEN": 3
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TUU-",
+   "ledger_status": {
+    "CERTIFIED": 7,
+    "OPEN": 634
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    15,
+    15,
+    11
+   ],
+   "rows": 641,
+   "t": [
+    5,
+    16,
+    16,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 1760,
+    "LEGACY_EVIDENCE_NEEDED": 16
+   },
+   "class": "CLOSED-replay",
+   "kinds": "UTT-",
+   "ledger_status": {
+    "CERTIFIED": 16,
+    "OPEN": 1760
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    15,
+    15,
+    11
+   ],
+   "rows": 1776,
+   "t": [
+    17,
+    10,
+    10,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 716,
+    "LEGACY_EVIDENCE_NEEDED": 16
+   },
+   "class": "CLOSED-replay",
+   "kinds": "UTU-",
+   "ledger_status": {
+    "CERTIFIED": 16,
+    "OPEN": 716
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    15,
+    15,
+    11
+   ],
+   "rows": 732,
+   "t": [
+    17,
+    4,
+    16,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "CERTIFIED": 228,
+    "LEGACY_EVIDENCE_NEEDED": 16
+   },
+   "class": "CLOSED-replay",
+   "kinds": "UUU-",
+   "ledger_status": {
+    "CERTIFIED": 16,
+    "OPEN": 228
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    15,
+    15,
+    11
+   ],
+   "rows": 244,
+   "t": [
+    17,
+    10,
+    10,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 56
+   },
+   "class": "OPEN",
+   "kinds": "TT--",
+   "ledger_status": {
+    "OPEN": 56
+   },
+   "open_1128": 56,
+   "profile": [
+    16,
+    16,
+    13,
+    12
+   ],
+   "rows": 56,
+   "t": [
+    4,
+    4,
+    14,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 70
+   },
+   "class": "OPEN",
+   "kinds": "TU--",
+   "ledger_status": {
+    "OPEN": 70
+   },
+   "open_1128": 70,
+   "profile": [
+    16,
+    16,
+    13,
+    12
+   ],
+   "rows": 70,
+   "t": [
+    1,
+    7,
+    14,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 14
+   },
+   "class": "OPEN",
+   "kinds": "UU--",
+   "ledger_status": {
+    "OPEN": 14
+   },
+   "open_1128": 14,
+   "profile": [
+    16,
+    16,
+    13,
+    12
+   ],
+   "rows": 14,
+   "t": [
+    4,
+    4,
+    14,
+    13
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 56
+   },
+   "class": "OPEN",
+   "kinds": "TT--",
+   "ledger_status": {
+    "OPEN": 56
+   },
+   "open_1128": 56,
+   "profile": [
+    16,
+    16,
+    14,
+    11
+   ],
+   "rows": 56,
+   "t": [
+    4,
+    4,
+    15,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 70
+   },
+   "class": "OPEN",
+   "kinds": "TU--",
+   "ledger_status": {
+    "OPEN": 70
+   },
+   "open_1128": 70,
+   "profile": [
+    16,
+    16,
+    14,
+    11
+   ],
+   "rows": 70,
+   "t": [
+    1,
+    7,
+    15,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "OPEN": 14
+   },
+   "class": "OPEN",
+   "kinds": "UU--",
+   "ledger_status": {
+    "OPEN": 14
+   },
+   "open_1128": 14,
+   "profile": [
+    16,
+    16,
+    14,
+    11
+   ],
+   "rows": 14,
+   "t": [
+    4,
+    4,
+    15,
+    12
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 828
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TTT-",
+   "ledger_status": {
+    "CERTIFIED": 828
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    15,
+    10
+   ],
+   "rows": 828,
+   "t": [
+    17,
+    17,
+    5,
+    11
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 416
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TTU-",
+   "ledger_status": {
+    "CERTIFIED": 416
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    15,
+    10
+   ],
+   "rows": 416,
+   "t": [
+    17,
+    17,
+    5,
+    11
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 336
+   },
+   "class": "CLOSED-replay",
+   "kinds": "TUT-",
+   "ledger_status": {
+    "CERTIFIED": 336
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    15,
+    10
+   ],
+   "rows": 336,
+   "t": [
+    17,
+    17,
+    5,
+    11
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 122
+   },
+   "class": "CLOSED-ledger-exclusion",
+   "kinds": "TUU-",
+   "ledger_status": {
+    "TEMPLATE_EXCLUSION": 122
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    15,
+    10
+   ],
+   "rows": 122,
+   "t": [
+    6,
+    17,
+    16,
+    11
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 42
+   },
+   "class": "CLOSED-ledger-exclusion",
+   "kinds": "UUT-",
+   "ledger_status": {
+    "TEMPLATE_EXCLUSION": 42
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    15,
+    10
+   ],
+   "rows": 42,
+   "t": [
+    17,
+    17,
+    5,
+    11
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 23
+   },
+   "class": "CLOSED-ledger-exclusion",
+   "kinds": "UUU-",
+   "ledger_status": {
+    "TEMPLATE_EXCLUSION": 23
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    15,
+    10
+   ],
+   "rows": 23,
+   "t": [
+    17,
+    17,
+    5,
+    11
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 140
+   },
+   "class": "CLOSED-ledger-exclusion",
+   "kinds": "TTT-",
+   "ledger_status": {
+    "PROFILE_EXCLUSION": 140
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    16,
+    9
+   ],
+   "rows": 140,
+   "t": [
+    13,
+    13,
+    13,
+    10
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 56
+   },
+   "class": "CLOSED-ledger-exclusion",
+   "kinds": "TTU-",
+   "ledger_status": {
+    "PROFILE_EXCLUSION": 56
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    16,
+    9
+   ],
+   "rows": 56,
+   "t": [
+    12,
+    12,
+    17,
+    10
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 9
+   },
+   "class": "CLOSED-ledger-exclusion",
+   "kinds": "TUU-",
+   "ledger_status": {
+    "PROFILE_EXCLUSION": 9
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    16,
+    9
+   ],
+   "rows": 9,
+   "t": [
+    7,
+    17,
+    17,
+    10
+   ]
+  },
+  {
+   "checkpoint_1121": {
+    "LEGACY_EVIDENCE_NEEDED": 9
+   },
+   "class": "CLOSED-ledger-exclusion",
+   "kinds": "UUU-",
+   "ledger_status": {
+    "PROFILE_EXCLUSION": 9
+   },
+   "open_1128": 0,
+   "profile": [
+    16,
+    16,
+    16,
+    9
+   ],
+   "rows": 9,
+   "t": [
+    13,
+    13,
+    13,
+    10
+   ]
+  }
+ ]
+}

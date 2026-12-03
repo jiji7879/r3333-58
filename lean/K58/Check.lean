@@ -3,6 +3,8 @@ import K58.Attachment
 import K58.MatchingSpokes
 import K58.S42Bridge
 import K58.K14Final
+import K58.T0K14
+import K58.T0Transport
 import K58.K14Sharp
 import K58.LemmaD
 import K58.OutsideFamily
@@ -650,6 +652,14 @@ import K58.WallDelimitation
 #print axioms K58.S42K14.k14Exclusion
 #print axioms K58.S42K14.k14ThreeColourBound_core
 #print axioms K58.S42K14.excluded_of_inputs_three_core
+#print axioms K58.T0K14.nonred_link_card
+#print axioms K58.T0K14.commonNbr_le_four
+#print axioms K58.T0K14.common_support_le_four
+#print axioms K58.S42K14.redA_of_chart
+#print axioms K58.S42K14.card_nbr_two_of_chart
+#print axioms K58.S42K14.five_common_red_of_chart
+#print axioms K58.S42K14.chart_excluded
+#print axioms K58.S42K14.chart_not_both
 #print axioms K58.S42K14Sharp.k13_triangleFree
 #print axioms K58.S42K14Sharp.k13_common_five
 #print axioms K58.S42K14Sharp.k14four_triangleFree

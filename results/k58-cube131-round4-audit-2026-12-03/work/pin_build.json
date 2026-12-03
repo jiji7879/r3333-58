@@ -1,0 +1,9 @@
+{
+ "first_full_sha256": "0c89c4e6d65a95b4b872cf7c698539a04d05a2d88fdb3a2530a1bd27cb95d538",
+ "pin_cnf_sha256": "108d4cd2d1773e28977fb7100a3fdf03d465d5d7b38a25ea662b3cce6f142e4b",
+ "pins": 1653,
+ "red_edges": 435,
+ "nvar": 158445,
+ "nclause": 469988,
+ "direct_unit_conflicts": []
+}

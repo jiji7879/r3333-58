@@ -1,0 +1,40 @@
+# SHA-256 inventory of round-stage and placement artifacts, 2026-12-03T09:28:37Z
+# repository root = /workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo
+590d46a04615551a2d3358e902b2898de96cda02457ab71e0738a4fceaffb6d0  4371597  .ultramath/smx71kety/m8/work/r3_next.cnf.gz
+42435826c2a89da3d87cfaaba0e613cc85a5b6689c35dc324e33b500e89de949  17373823  .ultramath/smx71kety/m8/work/r4_in.cnf
+5099127dd195857c90bce7437ee068e8a96aa364c0184032d9b3044471d7f05e  18418  .ultramath/smx71kety/m8/work/r4.bits.gz
+1cde308ffd99b23f5779750bd37c28ae4a105a9f012f17688cafc135d30cd821  2793  .ultramath/smx71kety/m8/work/r4_adv.json
+f4aad4529beb82f1d001f017a1cb6ac3917602d8bb066709008dd9f6f448134e  4978042  .ultramath/smx71kety/m8/work/r4_next.cnf.gz
+6615ae8f6126991a4af4630cb8c10801f76a1a5cdbae99334b89b129ecb6f336  3046761  .ultramath/smx71kety/m8/work/r4a.log
+23d814e3336e4df897a7793ed3b5fec0ef1017b511bd10e3f8706f364536bc64  3099289  .ultramath/smx71kety/m8/work/r4b.log
+1b4d7bda1f52f7fd1cd5d83f47c19febb9bbac3deeb81691f086715d1803b4ec  18812  .ultramath/smx71kety/m8/work/r5.bits.gz
+f5713e55e0cbf75a50e6835a41d89df4d4e6b31a2630b546f10f964e993b32ec  3861  .ultramath/smx71kety/m8/work/r5_adv.json
+c6cde7e6287ea034a901b5e422c613ddfc853c8be6e571fc1be6dda8608729ad  5578540  .ultramath/smx71kety/m8/work/r5_next.cnf.gz
+7a7dbab3a187743adb459478e1ca8743ca82b9c24f849875aefdc548ec076764  23154  .ultramath/smx71kety/m8/work/r6.bits.gz
+a5eb212ede6a267bccd081bd5c5b2c825bdbdd9fe7dd8b2da74d593d56e61418  257  .ultramath/smx71kety/m8/work/r6_adv.json
+3aff7c8f06496d830611dc29e7f29a728acf6f8c745c77427342be9213d463ad  21883684  .ultramath/smx71kety/m8/work/r6_in.cnf
+ac27d76b748d6eee326095fbb0c86eea7a5c7bbea81cf3207285683ccc8ee6a1  1414  .ultramath/smx71kety/m8/work/rounds.jsonl
+7a7dbab3a187743adb459478e1ca8743ca82b9c24f849875aefdc548ec076764  23154  .ultramath/smx71kety/m8/work/results/clean_red_model.bits.gz
+00697c31564a4f1f218d07bcffe211cd64a06b2a4e204212da51146d964c0ff5  3239306  .ultramath/smx71kety/m8/work/review131/strengthened/14b_111_next.cnf.gz
+82aab75f29b0f6646471032c1dcdf35f5040b7bfebc4f6b9ca8127b2e03a8cd4  2657633  .ultramath/smx71kety/m8/work/review131/strengthened/14b_111_guarded.cnf.gz
+d3d6c9ef6e056662928b8d6fcdc3623e178fb3040cb874d17e6749402e0c3554  2639773  .ultramath/smx71kety/m8/work/review131/strengthened/4bc_111_guarded.cnf.gz
+0c89c4e6d65a95b4b872cf7c698539a04d05a2d88fdb3a2530a1bd27cb95d538  8945635  .scratch/k58-131-2026-12-03/bundle/first-full.cnf
+MISSING           -                 .scratch/k58-131-2026-12-03/bundle/first-strengthened.cnf
+15f60c1a1b5847a50115ea16e2c3bddf6e1ed984e2cb82b5a6e1ec688f2121fc  1001595  .scratch/k58-131-2026-12-03/bundle/joint131/jobs/14b_111.cnf.gz
+f142d3103d336b9ef16b3ef544c2702a43cca37730d1829556b69fc589cacc98  1001424  .scratch/k58-131-2026-12-03/bundle/joint131/jobs/4bc_111.cnf.gz
+f3636e64c15f35f745257fbcde8e6cb8dbf8b386f730b5e53cd97e784a2729da  4734647  .ultramath/smx71kety/m3/run/round4.cnf.gz
+d036e2a3078e970200ae9ea1630cc4dd0ca222bab1c09071613292d45e07289f  3674331  .ultramath/smx71kety/m3/run/round4_base.cnf.gz
+
+# decompressed hashes (gzip -dc | sha256sum) for gz members
+42435826c2a89da3d87cfaaba0e613cc85a5b6689c35dc324e33b500e89de949  .ultramath/smx71kety/m8/work/r3_next.cnf.gz
+717190e5c00c901a1a56c82a05f8f1b80f5ffe1141ac6f37a38d9719a8ff7ce4  .ultramath/smx71kety/m8/work/r4_next.cnf.gz
+3aff7c8f06496d830611dc29e7f29a728acf6f8c745c77427342be9213d463ad  .ultramath/smx71kety/m8/work/r5_next.cnf.gz
+449db164564a1d3fd2d17710c3c75217f6bce6f66d9e5407ce977ccefcb4bacc  .ultramath/smx71kety/m8/work/r4.bits.gz
+817daf536fc4b51a3be4bf6d94b04b73d5569c32d16da35e7f1f5f48ffb1547d  .ultramath/smx71kety/m8/work/r5.bits.gz
+ba68357bef5c48a95b27644f76d35055a8543378d231ad28c288895d91d963b8  .ultramath/smx71kety/m8/work/r6.bits.gz
+ba68357bef5c48a95b27644f76d35055a8543378d231ad28c288895d91d963b8  .ultramath/smx71kety/m8/work/results/clean_red_model.bits.gz
+adb2c14a7b52142959cf48af0804806bf801a65115b4206dee8ddca85a04c9ce  .ultramath/smx71kety/m8/work/review131/strengthened/14b_111_next.cnf.gz
+78f14ec8637c3439b97b9614b22b965690e7b81ae71a4c216f328b4b554c5b57  .ultramath/smx71kety/m8/work/review131/strengthened/4bc_111_guarded.cnf.gz
+c7802a12efac76d3f7b9ce46c8bc8c2fd04379c1fc07f2c4014d18291c8ecf9b  .scratch/k58-131-2026-12-03/bundle/joint131/jobs/14b_111.cnf.gz
+63d1de4e93310d033a63f37d92c1709a79c0c64a8e79750c5e92a912ca1b4d5b  .scratch/k58-131-2026-12-03/bundle/joint131/jobs/4bc_111.cnf.gz
+492727e1c834ab6c77b5c65b7c03a553a22c3745e63233ec1d946882a6694c56  .ultramath/smx71kety/m3/run/round4.cnf.gz

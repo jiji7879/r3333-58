@@ -1,0 +1,13 @@
+{
+  "added_clause_sha256": "6a6e94a8e2b517b37dcb1acb3c3c709eca7205557c95e3781b149221b3043751",
+  "added_clauses": 59180,
+  "all_clauses_decode_to_complete_K14_gates": true,
+  "base_clauses": 468335,
+  "base_sha256": "0c89c4e6d65a95b4b872cf7c698539a04d05a2d88fdb3a2530a1bd27cb95d538",
+  "gates": 198,
+  "output_file_sha256": "63789c30a442f80d96fa9198e16ec8581b703ff26097dc4bac68353f8c537399",
+  "output_uncompressed_sha256": "a8b6dfc54c745d713815f34780472c21ba4b1b4ec5b480b782bdab49c26e11b6",
+  "prefix_byte_identical": true,
+  "scope": "Validated strengthening only; not an UNSAT proof or placement closure.",
+  "status": "PASS"
+}

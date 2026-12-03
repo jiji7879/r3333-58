@@ -1,0 +1,3 @@
+'K58.T0K14.nonred_link_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.T0K14.commonNbr_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'K58.T0K14.common_support_le_four' depends on axioms: [propext, Classical.choice, Quot.sound]

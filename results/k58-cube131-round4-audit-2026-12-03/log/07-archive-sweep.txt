@@ -1,0 +1,17 @@
+== archive sweep 2026-12-03T09:43:55Z: cube-131 scope archives, entries matching 'round.?4'
+.scratch/k58-131-2026-12-03/bundle-v2/archives/K58_131_structural_certificates.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle-v2/archives/K58_131_simultaneous_certificates.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle-v2/archives/K58_T0_442_heavy_solver_handoff.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle-v2/archives/K58_cube442_overlap11_certificates.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle-v2/archives/K58_131_joint_solver_jobs.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle-v2/archives/K58_T0_handoff_and_certificates.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle-v2/archives/K58_T0_triple_neighbour_sweep.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle-v2/archives/K58_131_red_refinement.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle/archives/K58_131_structural_certificates.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle/archives/K58_131_simultaneous_certificates.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle/archives/K58_T0_442_heavy_solver_handoff.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle/archives/K58_cube442_overlap11_certificates.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle/archives/K58_131_joint_solver_jobs.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle/archives/K58_T0_handoff_and_certificates.zip : round4-ish entries = 0
+.scratch/k58-131-2026-12-03/bundle/archives/K58_T0_triple_neighbour_sweep.zip : round4-ish entries = 0
+== conclusion: no archive in cube-131 scope holds an entry matching round.?4
