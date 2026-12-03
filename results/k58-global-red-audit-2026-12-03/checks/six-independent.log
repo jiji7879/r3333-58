@@ -1,0 +1,103 @@
+PASS six saved exteriors present  ['14b_111', 'assignment', 'cold', 'fiberbase', 'r1', 'ready14b']
+PASS [14b_111] 15-regular on 58 labels
+PASS [14b_111] triangle-free
+PASS [14b_111] root neighbourhood is 1..15
+PASS [14b_111] prescribed supports are A,B,C
+PASS [14b_111] all 15 supports split 4,5,5
+PASS [14b_111] archive bank_size reproduced (codegree filters)  119 == 119
+PASS [14b_111] weak bank is a superset  260 >= 119
+PASS [14b_111] (x,Q) property holds in the archive bank
+PASS [14b_111] (x,Q) property holds WITHOUT the codegree filters
+PASS [14b_111] Q is red-independent and inside O
+PASS [14b_111] needed count = free marks adjacent to x  4 == 4
+PASS [14b_111] fixed_misses recorded correctly  [1, 2, 3]
+PASS [14b_111] total >= 17  10+4+3 = 17
+PASS [14b_111] the claimed 17-set is red-independent (not checked by the archive)  |U| = 17
+PASS [14b_111] sharpness: max size with x,q in S and caps is exactly 13 for all such q  [(43, 13), (52, 13)]
+PASS [14b_111] alpha(red) >= 17 on this completion  alpha=18
+PASS [assignment] 15-regular on 58 labels
+PASS [assignment] triangle-free
+PASS [assignment] root neighbourhood is 1..15
+PASS [assignment] prescribed supports are A,B,C
+PASS [assignment] all 15 supports split 4,5,5
+PASS [assignment] archive bank_size reproduced (codegree filters)  160 == 160
+PASS [assignment] weak bank is a superset  204 >= 160
+PASS [assignment] (x,Q) property holds in the archive bank
+PASS [assignment] (x,Q) property holds WITHOUT the codegree filters
+PASS [assignment] Q is red-independent and inside O
+PASS [assignment] needed count = free marks adjacent to x  4 == 4
+PASS [assignment] fixed_misses recorded correctly  [1, 2]
+PASS [assignment] total >= 17  11+4+2 = 17
+PASS [assignment] the claimed 17-set is red-independent (not checked by the archive)  |U| = 17
+PASS [assignment] sharpness: max size with x,q in S and caps is exactly 13 for all such q  [(27, 13), (39, 13), (52, 13)]
+PASS [assignment] alpha(red) >= 17 on this completion  alpha=17
+PASS [cold] 15-regular on 58 labels
+PASS [cold] triangle-free
+PASS [cold] root neighbourhood is 1..15
+PASS [cold] prescribed supports are A,B,C
+PASS [cold] all 15 supports split 4,5,5
+PASS [cold] archive bank_size reproduced (codegree filters)  276 == 276
+PASS [cold] weak bank is a superset  450 >= 276
+PASS [cold] (x,Q) property holds in the archive bank
+PASS [cold] (x,Q) property holds WITHOUT the codegree filters
+PASS [cold] Q is red-independent and inside O
+PASS [cold] needed count = free marks adjacent to x  4 == 4
+PASS [cold] fixed_misses recorded correctly  [1, 2, 3]
+PASS [cold] total >= 17  10+4+3 = 17
+PASS [cold] the claimed 17-set is red-independent (not checked by the archive)  |U| = 17
+PASS [cold] sharpness: max size with x,q in S and caps is exactly 13 for all such q  [(38, 13)]
+PASS [cold] alpha(red) >= 17 on this completion  alpha=18
+PASS [fiberbase] 15-regular on 58 labels
+PASS [fiberbase] triangle-free
+PASS [fiberbase] root neighbourhood is 1..15
+PASS [fiberbase] prescribed supports are A,B,C
+PASS [fiberbase] all 15 supports split 4,5,5
+PASS [fiberbase] archive bank_size reproduced (codegree filters)  380 == 380
+PASS [fiberbase] weak bank is a superset  527 >= 380
+PASS [fiberbase] (x,Q) property holds in the archive bank
+PASS [fiberbase] (x,Q) property holds WITHOUT the codegree filters
+PASS [fiberbase] Q is red-independent and inside O
+PASS [fiberbase] needed count = free marks adjacent to x  4 == 4
+PASS [fiberbase] fixed_misses recorded correctly  []
+PASS [fiberbase] total >= 17  13+4+0 = 17
+PASS [fiberbase] the claimed 17-set is red-independent (not checked by the archive)  |U| = 17
+PASS [fiberbase] sharpness: max size with x,q in S and caps is exactly 13 for all such q  [(23, 13), (39, 13)]
+PASS [fiberbase] alpha(red) >= 17 on this completion  alpha=17
+PASS [r1] 15-regular on 58 labels
+PASS [r1] triangle-free
+PASS [r1] root neighbourhood is 1..15
+PASS [r1] prescribed supports are A,B,C
+PASS [r1] all 15 supports split 4,5,5
+PASS [r1] archive bank_size reproduced (codegree filters)  692 == 692
+PASS [r1] weak bank is a superset  1011 >= 692
+PASS [r1] (x,Q) property holds in the archive bank
+PASS [r1] (x,Q) property holds WITHOUT the codegree filters
+PASS [r1] Q is red-independent and inside O
+PASS [r1] needed count = free marks adjacent to x  6 == 6
+PASS [r1] fixed_misses recorded correctly  [1, 2, 3]
+PASS [r1] total >= 17  8+6+3 = 17
+PASS [r1] the claimed 17-set is red-independent (not checked by the archive)  |U| = 17
+PASS [r1] sharpness: max size with x,q in S and caps is exactly 13 for all such q  []
+PASS [r1] alpha(red) >= 17 on this completion  alpha=18
+PASS [ready14b] 15-regular on 58 labels
+PASS [ready14b] triangle-free
+PASS [ready14b] root neighbourhood is 1..15
+PASS [ready14b] prescribed supports are A,B,C
+PASS [ready14b] all 15 supports split 4,5,5
+PASS [ready14b] archive bank_size reproduced (codegree filters)  384 == 384
+PASS [ready14b] weak bank is a superset  530 >= 384
+PASS [ready14b] (x,Q) property holds in the archive bank
+PASS [ready14b] (x,Q) property holds WITHOUT the codegree filters
+PASS [ready14b] Q is red-independent and inside O
+PASS [ready14b] needed count = free marks adjacent to x  3 == 3
+PASS [ready14b] fixed_misses recorded correctly  [1, 2, 3]
+PASS [ready14b] total >= 17  11+3+3 = 17
+PASS [ready14b] the claimed 17-set is red-independent (not checked by the archive)  |U| = 17
+PASS [ready14b] sharpness: max size with x,q in S and caps is exactly 13 for all such q  [(24, 13), (39, 13), (52, 13), (54, 13), (55, 13)]
+PASS [ready14b] alpha(red) >= 17 on this completion  alpha=18
+PASS [graph.json] alpha = 16 (archive invariant)
+PASS [graph.json] (x,Q) certificate maximum is 16, one short of 17  val=16
+PASS [comparison.json] alpha = 16 (archive invariant)
+PASS [comparison.json] (x,Q) certificate maximum is 16, one short of 17  val=16
+
+ALL CHECKS PASS

@@ -1,0 +1,15 @@
+{
+  "all_pair_literals_positive_red": true,
+  "base_clauses": 527515,
+  "base_uncompressed_sha256": "a8b6dfc54c745d713815f34780472c21ba4b1b4ec5b480b782bdab49c26e11b6",
+  "clauses": 627811,
+  "negative_control": "Changed one decoded counter variable; mismatch detected",
+  "output_file_sha256": "81734dd270f9135b3b7a207adff2bcee4f4dfcf79a4fdcf602e2502ba2e687a7",
+  "output_uncompressed_sha256": "a3df4e71f890d83173ea2be96b260df9ad57b3ed3b47f0bb31698f2bfef60ded",
+  "pair_clauses": 2016,
+  "prefix_byte_identical": true,
+  "scope": "Encoder and clause semantics verified; no UNSAT claim and no placement closure.",
+  "status": "PASS",
+  "triple_clauses": 98280,
+  "variables": 211953
+}

@@ -1,0 +1,13 @@
+{
+  "status": "UNKNOWN",
+  "exit_code": 0,
+  "wall_limit_seconds": 1200,
+  "conflicts": 9769970,
+  "decisions": 35094667,
+  "process_seconds": 1195.73,
+  "input_uncompressed_sha256": "a3df4e71f890d83173ea2be96b260df9ad57b3ed3b47f0bb31698f2bfef60ded",
+  "trace_sha256": "bfd40c39f135ba7cb42a818d5520312fdb23346a38ce7c1263e265d4faaf149f",
+  "trace_complete": false,
+  "drat_verified": false,
+  "scope": "Negative bounded run only; pair/triple additions are redundant over the base cell semantics, so this is not a strength measurement."
+}

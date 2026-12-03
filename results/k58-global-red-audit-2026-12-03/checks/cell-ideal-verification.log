@@ -1,0 +1,7 @@
+reduced 16 1456 implications: all UNSAT on negation
+full 16 1456 implications: all UNSAT on negation
+reduced 30 1456 implications: all UNSAT on negation
+full 30 1456 implications: all UNSAT on negation
+reduced 44 1456 implications: all UNSAT on negation
+full 44 1456 implications: all UNSAT on negation
+PASS 47 full ideal clauses are shorter pinned forms, but all implications hold
