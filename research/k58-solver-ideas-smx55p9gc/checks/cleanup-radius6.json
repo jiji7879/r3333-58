@@ -1,0 +1,64 @@
+{
+  "target": "unfinished radius-six run out6, explicitly not part of accepted cover",
+  "deleted_cnf_inputs": 1989,
+  "deleted_bytes": 1247000239,
+  "first_deleted_records": [
+    {
+      "path": ".ultramath/smx55p9gc/m2/out6/swapB0_1_10_11_12_13_T_14_8.cnf",
+      "bytes": 626937,
+      "sha256": "8a742b1a4b6a70eb9e5b951059f45f67b31feb393371ccf69c8c6f190cd4171b"
+    },
+    {
+      "path": ".ultramath/smx55p9gc/m2/out6/swapB0_1_2_10_11_12_T_14_8.cnf",
+      "bytes": 626952,
+      "sha256": "88ab1e2ef5849012ee7be9c36b72e60ac0fc6e9f0a6da82ff0d54ffd7f370bc1"
+    },
+    {
+      "path": ".ultramath/smx55p9gc/m2/out6/swapB0_1_2_10_11_13_T_14_8.cnf",
+      "bytes": 626952,
+      "sha256": "e1fc1c1d193d4afc72831a544d74ec0ae5e3bcc5cbdb341f1116f0d014a1a242"
+    }
+  ],
+  "last_deleted_records": [
+    {
+      "path": ".ultramath/smx55p9gc/m2/out6/swapB1_5_6_9_11_13_T_14_8.cnf",
+      "bytes": 626930,
+      "sha256": "6739828d4d65040337b74e13c3ff86718f1b7f800ce6624362cf48e4deda801f"
+    },
+    {
+      "path": ".ultramath/smx55p9gc/m2/out6/swapB1_5_6_9_12_13_T_14_8.cnf",
+      "bytes": 626930,
+      "sha256": "bf81ed0101a47fe24a6f744b94d2a115cc808ed5addaea175382eec1e7a030c0"
+    },
+    {
+      "path": ".ultramath/smx55p9gc/m2/out6/swapB1_5_7_8_9_10_T_14_8.cnf",
+      "bytes": 626920,
+      "sha256": "867f6c4d194348ac3845ad5005215d0838ae657684e1dcd5d16c96c717f5eb78"
+    }
+  ],
+  "first_case_metadata_retained": {
+    "tag": "swapB0_1_2_3_4_5_T_14_8",
+    "cnf_sha256": "09f184b483fd03d2980a7037a1e115cabe4e635b8537d5cc19310e37401d65c0",
+    "units_file": ".ultramath/smx55p9gc/m2/out6/swapB0_1_2_3_4_5_T_14_8.units.json"
+  },
+  "retained": [
+    "all native proof cores",
+    "all unit manifests (including repair6-summary.json and repair6-summary.partial.json)",
+    "all solver and proof-checking logs",
+    "repairn.py and repair2.py",
+    "out5 radius-five certified cover unchanged"
+  ],
+  "verification_pending": false,
+  "regenerated_first_cube": {
+    "tag": "swapB0_1_2_3_4_5_T_14_8",
+    "path_in_review": ".ultramath/smx55p9gc/m2/review-radius6-rebuild/swapB0_1_2_3_4_5_T_14_8.cnf",
+    "sha256": "09f184b483fd03d2980a7037a1e115cabe4e635b8537d5cc19310e37401d65c0",
+    "matches_original": true,
+    "preserved_core_replay_verified": true,
+    "preserved_core_sha256": "8fb0b167d75d1ab69646f909fce1349cbff62d893677d0e2890fe025d0b15ed6",
+    "checker": "tools/color-resolved-wallcc/bin/drat-trim",
+    "native_log": "research/k58-solver-ideas-smx55p9gc/checks/cleanup-radius6-replay.log",
+    "units": 225
+  },
+  "cleanup_notes": "Only generated radius-six cube CNFs were deleted. All 1,989 proof cores, unit manifests, logs and scripts remain. Any audit needing a deleted CNF should first regenerate it from its stored unit metadata. The separate base CNF remains. The out5 certified radius-five cover was untouched. The legacy scratch checker path was missing at recovery; replay used the repository checker instead."
+}
