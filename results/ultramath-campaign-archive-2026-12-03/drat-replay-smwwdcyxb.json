@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "formula": ".ultramath/smwwdcyxb/m1/k16-regular/k16-deg0eq1.cnf",
+  "proof": ".ultramath/smwwdcyxb/m1/k16-regular/k16-deg0eq1.drat",
+  "formula_sha256": "a35592a95184004abca947584b59eada0c43dbc2ec09cb214bbbedfed14284e9",
+  "proof_sha256": "b4329092910f06cfdf583dd210014f5e060abcf7dc00d89424e95bff18139b2e",
+  "checker": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim",
+  "checker_sha256": "dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454",
+  "command": [
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/ultramath-archive-replays/smwwdcyxb/input.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/ultramath-archive-replays/smwwdcyxb/input.drat",
+    "-t",
+    "120"
+  ],
+  "exit": 0,
+  "drat_result": "s VERIFIED",
+  "warnings_option_used": false,
+  "temporary_rehydration": ".scratch/ultramath-archive-replays/smwwdcyxb"
+}

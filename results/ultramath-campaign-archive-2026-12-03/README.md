@@ -132,3 +132,89 @@ Small local copies: [verification](verification-smx2bfozl.json),
 [retirement receipt](retirement-smx2bfozl.json),
 [full checker output](drat-replay-smx2bfozl.log), and
 [post-retirement verification log](verify-smx2bfozl.log).
+
+## 2. `smx24rf10` — completed
+
+- Original manifest: **13,724 files, 4,176 directories, no symlinks**;
+  12,452,641,200 logical file bytes. Its source-file allocation was
+  12,481,748,992 bytes (before directory overheads).
+- Archive: **3,750,172,982 bytes**, SHA-256 `c12d45c85fec99091130625a12ae0d8e98e48b507790dd24caee3ff9621bae8e`.
+- Full streamed verification matched all **17,900 entries**,
+  including every file hash and every directory record.
+- Rehydrated replay: `m5/work/certificates/r33_k6_2col.drat` returned
+  **`s VERIFIED`**, checker exit 0, without `-w`. CNF SHA-256
+  `572a1140f63fa85963bdc1b086cf7e5d11d2e8aa907d9c9f170ae5f9c4144188`; proof SHA-256 `f771a7b279abd590ab128b6a6ef38bef8d7d20bbf7cacf0835ac428810a71621`.
+- **13,724** validated file duplicates and the empty
+  directories were unlinked. The original source path is absent.
+- An independent post-retirement `--verify-only` pass again checked the whole archive.
+- Retained bundle allocation, including metadata and receipts: **3,751,030,784 bytes**;
+  logical file data: 3,751,008,585 bytes. Rounded filesystem snapshots moved
+  from `173G used/73G free` to `167G used/79G free`; other sessions wrote concurrently,
+  so these net figures are not claimed as isolated cleanup savings.
+
+Receipts: [verification](verification-smx24rf10.json),
+[DRAT replay](drat-replay-smx24rf10.json),
+[retirement](retirement-smx24rf10.json),
+[checker output](drat-replay-smx24rf10.log), and
+[post-retirement validation](verify-smx24rf10.log).
+
+## 3. `smwwdcyxb` — completed
+
+- Original manifest: **28,347 files, 7,902 directories, no symlinks**;
+  9,520,888,297 logical file bytes. This includes the retained
+  entrance proof store and the 9,520,888,297-byte source's other
+  solver and report material. The entrance store's mathematical scope remains
+  the earlier scoped acceptance, not a new proof made by this storage pass.
+- Archive: **8,537,550,105 bytes**, SHA-256 `3195d5320c639ad743b7e1a0a9b5707a4336bffea36d9844b2da59ca230dc05a`.
+- Verification matched all **36,249 entries**,
+  including 28,347 file payloads. Much of the large proof store was already
+  gzip-compressed, so its smaller compression ratio is expected.
+- Replay: freshly rehydrated `m1/k16-regular/k16-deg0eq1.drat` returned
+  **`s VERIFIED`**, checker exit 0, 0 RAT lemmas, without `-w`. CNF SHA-256
+  `a35592a95184004abca947584b59eada0c43dbc2ec09cb214bbbedfed14284e9`; proof SHA-256 `b4329092910f06cfdf583dd210014f5e060abcf7dc00d89424e95bff18139b2e`.
+- An earlier small `m3/.../iter00.drat` probe returned `s NOT VERIFIED` and was
+  therefore not used for retirement. It is, nevertheless, retained byte-for-byte
+  in the complete archive. No negative probe discarded evidence or changed any
+  mathematical acceptance scope.
+- **28,347** validated file duplicates and 7,902 empty
+  directories were unlinked. The old source path is absent.
+- An independent post-retirement `--verify-only` pass checked the whole archive.
+- Source-file allocation was 9,600,409,600 bytes; retained bundle
+  allocation, including metadata and receipts, is **8,539,262,976 bytes**. The
+  source-file-minus-retained-bundle reduction is 1,061,146,624
+  bytes. Rounded filesystem snapshots moved from `168G used/78G free` to
+  `169G used/77G free`; concurrent writes mean these net snapshots are not an
+  isolated compression saving.
+
+Receipts: [verification](verification-smwwdcyxb.json),
+[DRAT replay](drat-replay-smwwdcyxb.json),
+[retirement](retirement-smwwdcyxb.json),
+[checker output](drat-replay-smwwdcyxb.log), and
+[post-retirement validation](verify-smwwdcyxb.log).
+
+## Close-out inventory and scope
+
+This pass completed the three named workspaces above. It did **not** compress
+all ~115 GB originally reported under `.ultramath`, and it did not delete
+`.scratch` or any other session's new work. Specifically, `smx71kety`,
+`smx7co87u`, and the remaining unprocessed historical trees are untouched
+(apart from read-only inspection).
+
+The three sources had **38,235,115,520 source-file allocated bytes** in aggregate.
+Their retained bundles now occupy **14,985,158,656 allocated bytes**, including
+archive manifests and operational receipts. The source-file-minus-bundle
+comparison is **23,249,956,864 bytes**; this excludes former directory
+overhead and is not a claim about net `df` changes while other sessions run.
+No archives were committed to Git. Only tools, small receipts and reports were
+committed. `.ultramath/campaign-archive/` retains the actual compressed files.
+
+Each source was checked for live process references before work. Every retired
+source had a whole-archive integrity/content/metadata check, an explicit fresh
+DRAT replay, a complete source pre-prune rehash, a checked duplicate-only removal,
+and a separate post-retirement archive verification. No unbounded `rm -rf`,
+proof-suffix selection, or unverified source-bank deletion was used.
+
+This is byte and workflow verification, **not a re-audit of 81,422 archive
+entries or a new Ramsey-bound claim**. An archived historical file can contain
+incomplete or invalid attempts; one selected proof per archive demonstrates
+retention and rehydration, not the correctness of every old solver run.

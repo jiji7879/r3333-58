@@ -1,0 +1,62 @@
+{
+  "status": "complete_for_three_named_sources",
+  "sources": [
+    {
+      "name": "smx2bfozl",
+      "archive": ".ultramath/campaign-archive/smx2bfozl/smx2bfozl.tar.zst",
+      "archive_sha256": "5e595f4a59f8d311c93e228932ee2fe1cbaa1e6d903e73e05af3d6336d4e808a",
+      "archive_bytes": 2693393850,
+      "file_count": 27208,
+      "directory_count": 61,
+      "symlink_count": 4,
+      "logical_file_bytes": 16070488087,
+      "source_file_allocated_bytes": 16152956928,
+      "retained_bundle_allocated_bytes": 2694864896,
+      "replayed_proof": ".ultramath/smx2bfozl/m6/proofs/P0_pivot_63d40828.drat",
+      "replayed_result": "s VERIFIED",
+      "checker_sha256": "dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454",
+      "source_currently_absent": true,
+      "post_retirement_archive_verified": true
+    },
+    {
+      "name": "smx24rf10",
+      "archive": ".ultramath/campaign-archive/smx24rf10/smx24rf10.tar.zst",
+      "archive_sha256": "c12d45c85fec99091130625a12ae0d8e98e48b507790dd24caee3ff9621bae8e",
+      "archive_bytes": 3750172982,
+      "file_count": 13724,
+      "directory_count": 4176,
+      "symlink_count": 0,
+      "logical_file_bytes": 12452641200,
+      "source_file_allocated_bytes": 12481748992,
+      "retained_bundle_allocated_bytes": 3751030784,
+      "replayed_proof": ".ultramath/smx24rf10/m5/work/certificates/r33_k6_2col.drat",
+      "replayed_result": "s VERIFIED",
+      "checker_sha256": "dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454",
+      "source_currently_absent": true,
+      "post_retirement_archive_verified": true
+    },
+    {
+      "name": "smwwdcyxb",
+      "archive": ".ultramath/campaign-archive/smwwdcyxb/smwwdcyxb.tar.zst",
+      "archive_sha256": "3195d5320c639ad743b7e1a0a9b5707a4336bffea36d9844b2da59ca230dc05a",
+      "archive_bytes": 8537550105,
+      "file_count": 28347,
+      "directory_count": 7902,
+      "symlink_count": 0,
+      "logical_file_bytes": 9520888297,
+      "source_file_allocated_bytes": 9600409600,
+      "retained_bundle_allocated_bytes": 8539262976,
+      "replayed_proof": ".ultramath/smwwdcyxb/m1/k16-regular/k16-deg0eq1.drat",
+      "replayed_result": "s VERIFIED",
+      "checker_sha256": "dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454",
+      "source_currently_absent": true,
+      "post_retirement_archive_verified": true
+    }
+  ],
+  "aggregate": {
+    "source_file_allocated_bytes": 38235115520,
+    "retained_bundle_allocated_bytes": 14985158656,
+    "difference_bytes": 23249956864
+  },
+  "scope_note": "Not an all-.ultramath cleanup; smx71kety and other live/unprocessed trees not changed. One DRAT replay per archive, not a full old-proof audit."
+}

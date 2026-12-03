@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "formula": ".ultramath/smx24rf10/m5/work/certificates/r33_k6_2col.cnf",
+  "proof": ".ultramath/smx24rf10/m5/work/certificates/r33_k6_2col.drat",
+  "formula_sha256": "572a1140f63fa85963bdc1b086cf7e5d11d2e8aa907d9c9f170ae5f9c4144188",
+  "proof_sha256": "f771a7b279abd590ab128b6a6ef38bef8d7d20bbf7cacf0835ac428810a71621",
+  "checker": "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim",
+  "checker_sha256": "dad6a5ffbec31f137711a3ebc44dd7cc5505ec74697824d0a75898421663d454",
+  "command": [
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.ultramath/smx2ohdb1/m6/bin/drat-trim",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/ultramath-archive-replays/smx24rf10/input.cnf",
+    "/workspace/nucleus/work/projects/p-764e12eeb9f34762ad544edb924f4680/repo/.scratch/ultramath-archive-replays/smx24rf10/input.drat",
+    "-t",
+    "120"
+  ],
+  "exit": 0,
+  "drat_result": "s VERIFIED",
+  "warnings_option_used": false,
+  "temporary_rehydration": ".scratch/ultramath-archive-replays/smx24rf10"
+}

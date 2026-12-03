@@ -1,0 +1,17 @@
+{
+  "schema": "ultramath-lossless-tree-v1",
+  "status": "PASS",
+  "source": ".ultramath/smx24rf10",
+  "archive": ".ultramath/campaign-archive/smx24rf10/smx24rf10.tar.zst",
+  "archive_sha256": "c12d45c85fec99091130625a12ae0d8e98e48b507790dd24caee3ff9621bae8e",
+  "archive_bytes": 3750172982,
+  "entries_stream_verified": 17900,
+  "file_count": 13724,
+  "directory_count": 4176,
+  "symlink_count": 0,
+  "logical_file_bytes": 12452641200,
+  "zstd_integrity": true,
+  "streamed_file_hashes_match": true,
+  "member_types_metadata_and_symlinks_match": true,
+  "note": "Validation of retained bytes and metadata, not of old partial solver results."
+}

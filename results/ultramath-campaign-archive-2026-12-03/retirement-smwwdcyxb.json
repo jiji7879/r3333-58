@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "source": ".ultramath/smwwdcyxb",
+  "archive": ".ultramath/campaign-archive/smwwdcyxb/smwwdcyxb.tar.zst",
+  "archive_sha256": "3195d5320c639ad743b7e1a0a9b5707a4336bffea36d9844b2da59ca230dc05a",
+  "files_and_symlinks_unlinked": 28347,
+  "source_pre_prune_fully_rehashed": true,
+  "source_absent_after": true,
+  "restore_from_repository_root": "zstd -dc .ultramath/campaign-archive/smwwdcyxb/smwwdcyxb.tar.zst | tar -x",
+  "verify_again": "python3 tools/lossless_ultramath_archive.py smwwdcyxb --verify-only",
+  "note": "Only manifest-listed validated duplicates were removed. No suffix selection; no raw-proof exclusion."
+}

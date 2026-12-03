@@ -1,0 +1,17 @@
+{
+  "schema": "ultramath-lossless-tree-v1",
+  "status": "PASS",
+  "source": ".ultramath/smwwdcyxb",
+  "archive": ".ultramath/campaign-archive/smwwdcyxb/smwwdcyxb.tar.zst",
+  "archive_sha256": "3195d5320c639ad743b7e1a0a9b5707a4336bffea36d9844b2da59ca230dc05a",
+  "archive_bytes": 8537550105,
+  "entries_stream_verified": 36249,
+  "file_count": 28347,
+  "directory_count": 7902,
+  "symlink_count": 0,
+  "logical_file_bytes": 9520888297,
+  "zstd_integrity": true,
+  "streamed_file_hashes_match": true,
+  "member_types_metadata_and_symlinks_match": true,
+  "note": "Validation of retained bytes and metadata, not of old partial solver results."
+}

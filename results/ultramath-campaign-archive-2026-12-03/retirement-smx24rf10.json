@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "source": ".ultramath/smx24rf10",
+  "archive": ".ultramath/campaign-archive/smx24rf10/smx24rf10.tar.zst",
+  "archive_sha256": "c12d45c85fec99091130625a12ae0d8e98e48b507790dd24caee3ff9621bae8e",
+  "files_and_symlinks_unlinked": 13724,
+  "source_pre_prune_fully_rehashed": true,
+  "source_absent_after": true,
+  "restore_from_repository_root": "zstd -dc .ultramath/campaign-archive/smx24rf10/smx24rf10.tar.zst | tar -x",
+  "verify_again": "python3 tools/lossless_ultramath_archive.py smx24rf10 --verify-only",
+  "note": "Only manifest-listed validated duplicates were removed. No suffix selection; no raw-proof exclusion."
+}
