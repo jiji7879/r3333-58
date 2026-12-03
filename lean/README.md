@@ -20,10 +20,25 @@ declarations.
 `K58.three_zero_spokes`: on a nonred colour-$s$ edge $vh$ with a 14-vertex
 $s$-link at $v$, at least three of the other thirteen link vertices are red
 neighbours of $h$. These are local milestones only. Deriving the actual T0
-`Inputs`, the two centre-to-51 spokes, and the final K14 common-neighbour
-exclusion remains open; no parent or ledger status changes. The original
-projection, LRAT proof, deletion controls and independent verifier are in
+`Inputs` and the two centre-to-51 spokes remains open; no parent or ledger
+status changes. The original projection, LRAT proof, deletion controls and
+independent verifier are in
 [the S42 package](../results/k58-t0-s42-five-spokes-2026-12-02/README.md).
+
+## The K14 three-colour bound, 2026-12-03
+
+`K58.S42K14.k14ThreeColourBound_core` proves that in every triangle-free
+three-colouring of a 14-point type two distinct vertices have at most four
+common neighbours in any one colour. `K58.S42K14.k14Exclusion` proves the
+concrete colour-0 five-set formulation directly. The proof derives the exact
+$2,2,3$ residual structure, constructs the three complementary five-cycles,
+and discharges the finite attachment search by kernel evaluation in
+`K14Core`. `K58.S42K14.excluded_of_inputs_three_core` supplies the S42 bridge,
+with the T0 degree and placement facts still explicit. The independently
+kernel-checked controls in `K14Sharp` show that 14 vertices and three colours
+are both necessary. See [the proof package](../results/k58-k14-three-colour-2026-12-03/README.md).
+This proves the K14 obstruction only; it proves no parent and no global K58
+upper bound.
 
 ## Structural neighbourhood bounds, 2026-12-01
 

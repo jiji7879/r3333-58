@@ -2,6 +2,8 @@ import K58.Arm
 import K58.Attachment
 import K58.MatchingSpokes
 import K58.S42Bridge
+import K58.K14Final
+import K58.K14Sharp
 import K58.LemmaD
 import K58.OutsideFamily
 import K58.OutsideFamilyFifteen
@@ -643,3 +645,12 @@ import K58.WallDelimitation
 #print axioms K58.S42.good_of_triangleFree
 #print axioms K58.S42.fiveSpokes_of_triangleFree
 #print axioms K58.three_zero_spokes
+
+-- Full K14 common-neighbour bound, its S42 corollary, and sharpness controls.
+#print axioms K58.S42K14.k14Exclusion
+#print axioms K58.S42K14.k14ThreeColourBound_core
+#print axioms K58.S42K14.excluded_of_inputs_three_core
+#print axioms K58.S42K14Sharp.k13_triangleFree
+#print axioms K58.S42K14Sharp.k13_common_five
+#print axioms K58.S42K14Sharp.k14four_triangleFree
+#print axioms K58.S42K14Sharp.k14four_common_five

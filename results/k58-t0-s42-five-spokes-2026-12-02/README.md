@@ -7,6 +7,12 @@ The supplied restart bundle is now reproducible in the repository's Lean
 has exactly the standard foundational axioms
 `[propext, Classical.choice, Quot.sound]`.
 
+> **Update, 2026-12-03.** The K14 common-neighbour obstruction is now proved in
+> `K58.S42K14.k14ThreeColourBound_core` and its concrete exclusion form. See
+> [the K14 proof package](../k58-k14-three-colour-2026-12-03/README.md).
+> The original T0 placement and degree transport remain the open part of the
+> S42 application; no parent or ledger status changes.
+
 Two small integration steps were added:
 
 * `K58.S42.good_of_triangleFree` derives the bundle's ordered `Good` predicate
