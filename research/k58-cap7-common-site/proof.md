@@ -1,4 +1,11 @@
-# The common-exterior-site case is impossible under cap seven
+# RETRACTED: the alleged common-exterior-site elimination
+
+**Status: retracted (user correction).** The earlier version of this file claimed
+that C7d follows immediately from C2. That claim is false. The valid conclusion
+is only **at most one** exterior common site. The C2 neighbourhood proof below
+is retained; the concluding inference in the old file is explicitly rejected.
+The computational C7d evidence and the 147 special-layout proofs remain
+necessary.
 
 ## Setting
 
@@ -30,38 +37,27 @@ $z\in R(s_i)\cap R(t_j)$; then $s_it_j$ is red from $K_{4,4}$, so $z s_i t_j$
 would be a red triangle. Hence the two unions would contain at least 60
 vertices, contradicting $|V(G)|=58$. This is a self-contained proof of C2.
 
-## New lemma: four charts cannot share an exterior site
+## What follows, and the failed inference
 
 Let $u,v$ have common red neighbourhood $H$, and let $m_1,\ldots,m_4$ be distinct
-vertices of $H$. Put
-$$A_i=R(m_i)\setminus\{u,v\}.$$
-If $x\in P=\bigcap_i A_i$, then $u$, $v$ and $x$ all belong to
-$\bigcap_i R(m_i)$. The first two are red neighbours by definition of $H$, and
-$x$ is a red neighbour by the choice of $A_i$.
+vertices of $H$. Put $A_i=R(m_i)\setminus\{u,v\}$. If $x\in\bigcap_i A_i$, then
+$u,v,x\in\bigcap_i R(m_i)$. A fourth common neighbour $y$ outside this set
+would make a red $K_{4,4}$ with parts
+$$\{m_1,m_2,m_3,m_4\}\quad\text{and}\quad\{u,v,x,y\},$$
+which C2 rules out. Thus if $x$ exists, the four marks' common red neighbourhood
+is exactly $\{u,v,x\}$. Two distinct exterior common sites would supply two such
+neighbours, after $u,v$, and would give the same forbidden $K_{4,4}$. Therefore
+the valid bound is
+$$\boxed{\left|\bigcap_{i=1}^4 A_i\right|\le1.}$$
 
-Now let $y\in\bigcap_i R(m_i)\setminus\{u,v,x\}$. The two disjoint four-sets
-$$\{m_1,m_2,m_3,m_4\}\quad\text{and}\quad\{u,v,x,y\}$$
-have all sixteen cross edges red, i.e. they form a red $K_{4,4}$. This is
-impossible by the preceding elementary lemma. Consequently,
-$$\boxed{\ \bigcap_{i=1}^4 R(m_i)=\{u,v,x\}\ }$$
-whenever there is an exterior vertex $x$ in all four $A_i$.
+The earlier file then incorrectly inferred $\bigcap_i A_i=\varnothing$. That
+inference is invalid: the singleton case $\{x\}$ gives three common neighbours
+$u,v,x$, forming a red $K_{4,3}$. This is not excluded by C2, and the kit already
+constructs many such triples. **C7d has not been proved. The original general
+elimination claim is retracted.** The 147 size-28 proofs and further chart or
+counting work cannot be replaced by this observation.
 
-But the same reasoning applies to every common exterior vertex: another such
-vertex would itself provide the forbidden fourth common neighbour. Hence
-$$\boxed{\ \bigcap_{i=1}^4 A_i=\varnothing.\ }$$
-
-## Scope and consequence
-
-This proves the common-site assertion C7d **in general**, not only for the
-160 screened anchor pairs or 147 layouts at size 28. In fact, C7 and C7b are
-now unnecessary for the common-site branch: the premise of one common site is
-already contradictory under cap 7. All common-site layouts, at any exterior
-union size, disappear in one argument. No 42-vertex SAT proof, template type,
-fourth inner edge, colour-preserving chart map, or special equality case is
-needed.
-
-This does **not** refute cap 7 globally. The four marks may still have pairwise
-codegree seven with no common site, and the remaining large chart families
-must still be addressed. It removes the common-exterior-site subfamily and can
-be inserted immediately after the upper bound C2, replacing the computational
-C7d stage and its associated 147 place proofs.
+Different work is required: the independent site lemma derived from the exact
+triplet identities, the $h=4$ trade-off, and the full chart constraints. The
+result above is merely a concise bound on common-site multiplicity, not a
+counterexample or general placement exclusion.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Two typesetting/numerical controls for the elementary common-site proof."""
+"""Two typesetting/numerical controls for the at-most-one exterior site bound."""
 from itertools import combinations
 
 # On either side of a red K4,4, remove its four opposite vertices from

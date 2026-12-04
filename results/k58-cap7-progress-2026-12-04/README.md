@@ -1,34 +1,33 @@
-# Cap-seven: common-site elimination and four-colour cell counts
+# Cap-seven: corrected site bound and four-colour cell counts
 
 ## Scope
 
-This package contains two independently checked results. **Neither is a complete
-cap-7 refutation or a Ramsey upper-bound proof.** The remaining large chart and
-root-profile families stay open.
+**Retraction of the first version (user correction).** The earlier version of
+this package claimed that C7d had been proved directly. That claim was wrong.
+The valid bound is **at most one** exterior common site, not zero. A singleton
+common site produces a red $K_{4,3}$, which is allowed. The 147 special-layout
+computations and the general C7d problem remain necessary and open.
 
-### 1. No common exterior site (new direct general proof)
+### 1. What survives: at most one common exterior site
 
 Let the red graph be triangle-free, 15-regular on 58 vertices, and have all
 nonedge codegrees at most seven. Let $u,v$ have common red neighbourhood $H$.
-For four distinct marks $m_i\in H$, put $A_i=R(m_i)\setminus\{u,v\}$. Then
-$$\bigcap_{i=1}^4 A_i=\varnothing.$$
+For four distinct marks $m_i\in H$, put $A_i=R(m_i)\setminus\{u,v\}$. If $x$ is
+a common exterior site, then $u,v,x$ belong to all four $R(m_i)$. A fourth common
+neighbour $y$ would produce a red $K_{4,4}$ on the marks and $\{u,v,x,y\}$.
 
-Suppose $x$ is a common exterior site. Then $u,v,x\in\bigcap_i R(m_i)$. If $y$
-is any fourth common red neighbour of the four marks, all sixteen pairs between
-$\{m_1,m_2,m_3,m_4\}$ and $\{u,v,x,y\}$ are red, yielding a red $K_{4,4}$. Under
-cap-7 its two neighbourhood unions are disjoint and each has at least 30
-vertices, which is impossible on 58 points:
+Under cap-7 such a $K_{4,4}$ cannot exist: its two neighbourhood unions are
+disjoint and each has at least 30 vertices, by the residual-pair bound
 $$4+4(15-4)-6(7-4)=30.$$
-Each pair-of-chart intersection has at most three residual vertices after
-removing its four opposite vertices from the $K_{4,4}$.
-Thus no such $y$ exists; applying the same argument to another exterior vertex
-itself rules out a common site altogether.
+This uses $15-4=11$ residual neighbours per side vertex and at most $7-4=3$ per
+residual pair intersection. Hence the common red neighbourhood is exactly
+$\{u,v,x\}$, and there cannot be two exterior common sites:
+$$\left|\bigcap_i A_i\right|\le 1.$$
 
-The full elementary proof, including exact neighbourhood-disjointness, is in
-`COMMON_SITE_LEMMA.md`. It needs no chart/template input. It replaces the C7d
-finite 42-vertex common-site computation, including the reported 147 layouts at
-size 28. Those are excluded by one general lemma, not by additional layout
-enumeration. C7/C7b are not needed for this branch.
+**This is not a placement exclusion and not a general proof of C7d.** The single
+singleton case is compatible with a red $K_{4,3}$. The old claims that this
+eliminates C7b/c, the common-site branch, or the 147 size-28 proofs are
+retracted. See `COMMON_SITE_LEMMA.md`, now marked explicitly as retracted.
 
 ### 2. Exact four-colour cell and triangle identities (independently replayed)
 
@@ -53,7 +52,7 @@ read as showing that every conceivable LP/SDP approach is ineffective.
 ## Reproduction
 
 ```sh
-python3 results/k58-cap7-progress-2026-12-04/work/no_common_site.py
+python3 results/k58-cap7-progress-2026-12-04/work/unique_common_site.py
 python3 results/k58-cap7-progress-2026-12-04/work/verify_cells.py
 ```
 
