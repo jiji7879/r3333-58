@@ -1,0 +1,73 @@
+== A1. closed form for f, against brute force ==
+  closed form agrees with brute force on n<=6, m<=12: True
+== A2. the lemma reproduces the C1 triple bound (h <= 4) ==
+  for a red-independent triple with h common neighbours: |N| <= 31-h,
+  12h incidences, upper bound 4*C(h,2) on sum C(a_y,2).
+  h=1: f(30,12) =    0  vs 4*C(1,2) =    0   OK 
+  h=2: f(29,24) =    0  vs 4*C(2,2) =    4   OK 
+  h=3: f(28,36) =    8  vs 4*C(3,2) =   12   OK 
+  h=4: f(27,48) =   21  vs 4*C(4,2) =   24   OK 
+  h=5: f(26,60) =   42  vs 4*C(5,2) =   40   FAIL
+  h=6: f(25,72) =   69  vs 4*C(6,2) =   60   FAIL
+  h=7: f(24,84) =  108  vs 4*C(7,2) =   84   FAIL
+  h=5,6,7 all fail (so h<=4): True
+== A3. h = 4 (a site red to four marks): the trade-off table ==
+  n = 21+alpha+beta, 24-D = sum(q-3), need f(n,48) <= 24-D
+  alpha+beta  n   f(n,48)    D-bound   (D = sum of (7-q) over the 6 pairs)
+      0      21      33      D <= -9
+      1      22      30      D <= -6
+      2      23      27      D <= -3
+      3      24      24      D <= 0
+      4      25      23      D <= 1
+      5      26      22      D <= 2
+      6      27      21      D <= 3
+  => D + 3 <= alpha+beta <= 6, hence q(u,x)+q(v,x) >= 11 and D <= 3
+== A4. h = 3 (a site red to three marks) -- CORRECTED ==
+     alpha+beta= 0  n=20  f(n,36)= 16   sum_3 q >= 9+f = 25  (max 21)  IMPOSSIBLE since sum_3 q <= 21
+     alpha+beta= 1  n=21  f(n,36)= 15   sum_3 q >= 9+f = 24  (max 21)  IMPOSSIBLE since sum_3 q <= 21
+     alpha+beta= 2  n=22  f(n,36)= 14   sum_3 q >= 9+f = 23  (max 21)  IMPOSSIBLE since sum_3 q <= 21
+     alpha+beta= 3  n=23  f(n,36)= 13   sum_3 q >= 9+f = 22  (max 21)  IMPOSSIBLE since sum_3 q <= 21
+     alpha+beta= 4  n=24  f(n,36)= 12   sum_3 q >= 9+f = 21  (max 21)  ok
+     alpha+beta= 5  n=25  f(n,36)= 11   sum_3 q >= 9+f = 20  (max 21)  ok
+     alpha+beta= 6  n=26  f(n,36)= 10   sum_3 q >= 9+f = 19  (max 21)  ok
+     alpha+beta= 7  n=27  f(n,36)=  9   sum_3 q >= 9+f = 18  (max 21)  ok
+     alpha+beta= 8  n=28  f(n,36)=  8   sum_3 q >= 9+f = 17  (max 21)  ok
+  => alpha+beta >= 4, i.e. q(u,x)+q(v,x) = 6+(alpha+beta) >= 10 (NOT 14).
+  => at least one of q(u,x),q(v,x) is >= 5; and sum over the 3 mark pairs is >= 17.
+  => if alpha+beta = 4 then all three mark pairs are seven-paired (sum = 21).
+== A5. h = 2 ==
+     alpha+beta= 0  n=19  f(n,24)= 5   need <= 8   ok
+     alpha+beta= 1  n=20  f(n,24)= 4   need <= 8   ok
+     alpha+beta= 2  n=21  f(n,24)= 3   need <= 8   ok
+     alpha+beta= 3  n=22  f(n,24)= 2   need <= 8   ok
+     alpha+beta= 4  n=23  f(n,24)= 1   need <= 8   ok
+== A6. uniqueness of the extremal distributions ==
+  n=24: partitions of 48 with sum C(a,2)=24 and <= n parts: 1; all satisfy sum (a-1)(a-2) = 0: True; n=24 case is exactly 24 twos (a_y in {1,2} and sum 48): True
+  n=25: partitions of 48 with sum C(a,2)=24 and <= n parts: 2; all satisfy sum (a-1)(a-2) = 2: True; n=24 case is exactly 24 twos (a_y in {1,2} and sum 48): -
+  n=26: partitions of 48 with sum C(a,2)=24 and <= n parts: 3; all satisfy sum (a-1)(a-2) = 4: True; n=24 case is exactly 24 twos (a_y in {1,2} and sum 48): -
+  n=27: partitions of 48 with sum C(a,2)=24 and <= n parts: 5; all satisfy sum (a-1)(a-2) = 6: True; n=24 case is exactly 24 twos (a_y in {1,2} and sum 48): -
+== A8. the diamond coupling table (free diagonal vs centre codegrees) ==
+  D = 7-q(c,d); need f(21+alpha+beta,48) <= 24-D
+  q(c,d)=4: D=3, min alpha+beta=6, q(u,x)+q(v,x) >= 14, boundary tight: True
+  q(c,d)=5: D=2, min alpha+beta=5, q(u,x)+q(v,x) >= 13, boundary tight: True
+  q(c,d)=6: D=1, min alpha+beta=4, q(u,x)+q(v,x) >= 12, boundary tight: True
+  q(c,d)=7: D=0, min alpha+beta=3, q(u,x)+q(v,x) >= 11, boundary tight: True
+  (q(c,d)<=3 forces D>=4 > 3, impossible => no common exterior site)
+== A7. the C7 count |R(x) & P| (independent re-derivation) ==
+  gamma = 15 - h - alpha - beta with alpha = q(u,x)-h, beta = q(v,x)-h
+        = 15 + h - q(u,x) - q(v,x) ;  C7 states 1 + h + (7-q(u,x)) + (7-q(v,x))
+  the two expressions agree identically: True
+== B. the identities hold on explicit triangle-free graphs ==
+  [Z29 control 15-regular triangle-free] identities I1,I2,I3 and inequality I4 hold on 21924 triples with h>=1
+   random Cayley connection set: [5, 8, 9, 12, 15, 22, 26, 29, 32, 36, 43, 46, 49, 50, 53]
+  [random Cayley Z58 triangle-free 15-regular] identities I1,I2,I3 and inequality I4 hold on 25230 triples with h>=1
+   degree-5 Cayley connection set: [8, 19, 29, 39, 50]
+  [random Cayley Z58 triangle-free 5-regular] identities I1,I2,I3 and inequality I4 hold on 106 triples with h>=1
+== C. arithmetic cross-checks of the global seven-pair counts ==
+  sum over non-neighbours of q(x,.) = 15*14 = 210
+  sites of a seven-pair: 58 - 2 - (15+15-7) = 33
+  sum_{y in P} r(y) = 7*13 = 91
+  sum over the 21 mark pairs of q = sum_y C(r(y),2) <= 21*7 = 147
+  convexity lower bound with r<=4 on 33 sites: f(33,91) = 83  (handoff section 6.4 quotes >= 83)
+
+All checks completed.

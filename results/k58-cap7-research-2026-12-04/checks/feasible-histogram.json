@@ -1,0 +1,20 @@
+{
+  "n": [
+    0,
+    151,
+    0,
+    0,
+    0,
+    765,
+    0,
+    302
+  ],
+  "total_nonred_pairs": 1218,
+  "total_codegree": 6090,
+  "n0_le_58": true,
+  "n7_ge_302": true,
+  "G_lhs": 6644,
+  "G_rhs": 5355,
+  "feasible_relaxation": true,
+  "scope": "Does not refute cap 7; it shows the pointed aggregate inequality alone is not enough."
+}

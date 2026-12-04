@@ -1,0 +1,3 @@
+alpha=16 certificate graph   n=58 d=15 maxq=12 c=12 lambdas in [-10.7709,5.2540] bound hi=12.2483 lo=-24.2483 OK=True
+circulants checked: 5042 violations: 0
+c=5 forces eigenvalues 1.5311, -6.5311 with multiplicities f=44.3144 g=12.6856 (not integers)

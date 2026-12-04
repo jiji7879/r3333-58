@@ -1,0 +1,113 @@
+# Cap-seven: verified lemmas and remaining gaps
+
+## Status
+
+**Cap-7 is not refuted. C7d is not proved.** Earlier claims to the contrary
+from this session were invalid and are retracted. The exact correction is in
+[../k58-cap7-progress-2026-12-04/RETRACTION.md](../k58-cap7-progress-2026-12-04/RETRACTION.md).
+There can be at most one common exterior site, but a singleton common site is
+allowed (red $K_{4,3}$). The unrelated four-colour cell counts remain valid.
+
+## Accepted structural results
+
+### Site identities and common-site constraints
+
+For a seven-pair $(u,v)$ and a site $x\in P$, put $S=R(x)\cap H$, $h=|S|$.
+Let $N$ be vertices red to none of $u,v,x$ and $a_y=|R(y)\cap S|$. Then
+$$\sum_{y\in N}a_y=12h,\qquad
+\sum_{y\in N}\binom{a_y}{2}=\sum_{\{s,s'\}\subseteq S}(q(s,s')-3),$$
+$$|N|=17+q(u,x)+q(v,x)-h.$$
+Cap-7 plus convexity gives $h\le4$. At $h=4$,
+let $\alpha=q(u,x)-4$, $\beta=q(v,x)-4$ and $D=\sum_{\{s,s'\}\subseteq S}(7-q)$.
+Then
+$$D+3\le\alpha+\beta\le6,$$
+so common-site marks have pairwise codegree deficit at most 3, and the sum of
+the two centre codegrees is at least 11. For the C4 diamond this gives
+$$q(c,d)+q(u,x)+q(v,x)\ge18.$$
+This constrains common-site layouts; it does not eliminate them.
+At $h=3$ the corrected conclusion is $q(u,x)+q(v,x)\ge10$, not both being 7.
+At least 13 of the 33 exterior sites have $|R(x)\cap H|\ge3$.
+See `work/site/site_lemma.md`; `checks/site.log` reproduces all integer tables
+and 21,924 + 25,230 + 106 explicit-graph identity checks.
+
+### Exterior transfer
+
+For an overlap-$t$ pair, with $Q$ the cap,
+$$B(26+t,13t)\le\sum_p\binom{s_p}{2}
+=\sum_{h<h'}(q(h,h')-2)\le(Q-2)\binom t2.$$
+It proves $q_{\max}\ge7$ and handles the tight $Q=6$ regime explicitly.
+For each seven-pair, an exterior site has at most four red neighbours among
+its seven marks, and $\sum_{h<h'}q(h,h')\ge125$.
+Using $\alpha\le16$, mutually-seven mark triples have 1–2 common exterior
+sites. This is not an $\alpha\ge17$ proof. See `work/transfer/`.
+Its feasible aggregate histogram is explicitly retained in
+`checks/feasible-histogram.json`; the auxiliary LP script's SciPy API failure
+was handled by direct arithmetic, not treated as evidence either way.
+
+### Corrected spectral cap inequality
+
+Let $A$ be a triangle-free $d$-regular adjacency matrix and $C=A^2-dI$.
+If all nonedge codegrees are at most $c$, then $C'=c(J-I-A)-C$ is nonnegative
+with row sum $R=c(n-d-1)-d(d-1)$, and for $\lambda\ne d$:
+$$|\lambda^2+c\lambda+c-d|\le R.$$
+The proof uses Perron's nonnegative-row-sum bound, not an erroneous
+entrywise-to-spectral implication. Cap 7 yields $\lambda_2\le6.710$ and
+$\lambda_{\min}\ge-13.710$ to 3 decimals. This is a candidate filter, not a
+refutation. `checks/spectral.log` verifies it on all 5,042 cyclic graphs and on
+the $\alpha=16$ graph. Low-order traces/moments are feasible; that does not
+exclude higher-order methods.
+
+### Exact finite exclusions and template countermodels
+
+Native independent replays found no cap-7 Cayley graph of either order-58 group.
+They reproduced 5,042 circulants and Dihedral triangle-free counts
+$0,0,51156,313432,192038,45066,14210,77558760$, all with zero cap-7 survivors.
+Cyclic max-codegree counts at $8,\ldots,14$ are
+$(2,196,2100,1610,966,140,28)$. These exclude only Cayley red graphs.
+
+All 982 forbidden chart triples have placements satisfying the stated
+label/codegree layer. Hence the pure-T-impossible conjecture is false: 7,454 of
+8,436 pure-T triples are possible. U charts have zero trades (monochromatic
+4-cycles with differently coloured diagonals); every T chart has 36.
+`checks/stats.log` distinguishes the full intersection set ($|P|$) from the
+actual class-bound subset ($|P^+|$): the latter has min 152, max 34,672 and
+mean 5296.965. The nesting superset's max is 38,304; these counts are not
+interchangeable. `fastcheck.py` passed all 982 countermodels and the full
+`trace.py` output passed independent replay.
+
+## What remains open
+
+* There is no general solution of cap-7 or proof that $\alpha(G)\ge17$.
+* Singleton common sites can exist; common-site cases need the actual colour
+  or template constraints, not a misapplied $K_{4,4}$ exclusion.
+* Pure-T mutual-seven triples still occur; codegree/label counting alone is
+  insufficient for C8.
+* Non-Cayley red graphs, all remaining chart families, other parents and the
+  unreturned-ticket side are not resolved by these results.
+
+## Reproduction
+
+Run from the project root (the named working directory for template/census data):
+
+```sh
+python3 results/k58-cap7-research-2026-12-04/work/site/verify_site_lemma.py
+python3 results/k58-cap7-research-2026-12-04/work/transfer/verify.py
+
+cd results/k58-cap7-research-2026-12-04/work/template/code
+python3 fastcheck.py
+python3 verify.py
+python3 stats.py
+
+cd ../../cayley
+cc -std=c99 -O2 circ58_census.c -o circ58_census && ./circ58_census
+cc -std=c99 -O2 dihedral29b.c -o dihedral29b
+for k in 1 3 5 7 9 11 13 15; do ./dihedral29b $k; done
+
+cd ../spectral
+python3 spectral_check.py
+```
+
+The full Cayley replay takes several minutes. All raw logs are included in
+`checks/`. Python's standard library suffices for the site and template
+checks; numpy/HiGHS are needed only for spectral/moment checks. No large
+solver is required for the lemmas themselves.

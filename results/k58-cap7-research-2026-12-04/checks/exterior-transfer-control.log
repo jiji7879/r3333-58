@@ -1,0 +1,16 @@
+|S| = 15 (S symmetric: True )
+n = 58 degrees: {15}
+triangles: 0
+nonadjacent pairs: 1218  sum q = 6090  mean = 5.0
+codegree distribution n_t: {0: 406, 7: 406, 8: 406}
+max codegree over nonadjacent pairs: 8
+identity: sum over pairs of sum_{h<h' in H}(q-2) = 110838  vs sum_t (t-2)C(t,2)n_t = 110838 OK
+
+per-pair check of B(26+t,13t) <= sum C(s_p,2) (=LHS per pair):
+  violations of the per-pair convexity bound: 0 (must be 0)
+
+(G): sum_t B(26+t,13t)n_t - sum_t (t-2)C(t,2)n_t = -33292  (<=0 required)
+   t=0: n_t=  406  B(26+t,13t)=   0  (t-2)C(t,2)=   0  coeff c_t=0
+   t=7: n_t=  406  B(26+t,13t)=  83  (t-2)C(t,2)= 105  coeff c_t=-22
+   t=8: n_t=  406  B(26+t,13t)= 108  (t-2)C(t,2)= 168  coeff c_t=-60
+  G = -33292

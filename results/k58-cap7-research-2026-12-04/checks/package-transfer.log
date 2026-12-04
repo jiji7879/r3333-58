@@ -1,0 +1,45 @@
+B_dp vs closed form:
+  B(31,65) dp=37 closed=37 OK
+  B(32,78) dp=60 closed=60 OK
+  B(33,91) dp=83 closed=83 OK
+  B(34,104) dp=108 closed=108 OK
+  B(35,117) dp=141 closed=141 OK
+  B(25,36) dp=11 closed=11 OK
+  B(24,48) dp=24 closed=24 OK
+  B(26,24) dp=0 closed=0 OK
+  B(23,60) dp=51 closed=51 OK
+  B(22,72) dp=84 closed=84 OK
+
+TRANSFER INEQUALITY: nonadjacent pair of codegree t, cap Q  =>  B(26+t,13t) <= (Q-2)C(t,2)
+ t=1 |P|=27 13t=13 B=0   Q=5:0<=0  Q=6:0<=0  Q=7:0<=0  Q=8:0<=0
+ t=2 |P|=28 13t=26 B=0   Q=5:0<=3  Q=6:0<=4  Q=7:0<=5  Q=8:0<=6
+ t=3 |P|=29 13t=39 B=10   Q=5:10<=9 IMPOSSIBLE  Q=6:10<=12  Q=7:10<=15  Q=8:10<=18
+ t=4 |P|=30 13t=52 B=22   Q=5:22<=18 IMPOSSIBLE  Q=6:22<=24  Q=7:22<=30  Q=8:22<=36
+ t=5 |P|=31 13t=65 B=37   Q=5:37<=30 IMPOSSIBLE  Q=6:37<=40  Q=7:37<=50  Q=8:37<=60
+ t=6 |P|=32 13t=78 B=60   Q=5:60<=45 IMPOSSIBLE  Q=6:60<=60  Q=7:60<=75  Q=8:60<=90
+ t=7 |P|=33 13t=91 B=83   Q=5:83<=63 IMPOSSIBLE  Q=6:83<=84  Q=7:83<=105  Q=8:83<=126
+ t=8 |P|=34 13t=104 B=108   Q=5:108<=84 IMPOSSIBLE  Q=6:108<=112  Q=7:108<=140  Q=8:108<=168
+ t=9 |P|=35 13t=117 B=141   Q=5:141<=108 IMPOSSIBLE  Q=6:141<=144  Q=7:141<=180  Q=8:141<=216
+
+Q=6 tight case uniqueness: b_i=a_i-2, sum a=78 over 32 slots, sum a^2 = 2*60+78 = 198
+  => sum b = 14, sum b^2 = 14, b >= -2.  Since b(b-1)>=0 for b in {-2,-1,0,1} and 2 for b>=2,
+     sum b(b-1) = sum b^2 - sum b = 0 forces b in {0,1}: 14 ones, 18 zeros.
+  => multiset is 3^14 2^18, uniquely.  (sum a = 42+36 = 78, sum C(a,2) = 14*3 = 42)
+  check: 42 should equal sum C(a,2) = 60: 60
+
+Triple bound table: independent triple, h common neighbours, cap Q.
+  necessary: B(|U|,12h) <= (Q-3)C(h,2) with |U| <= 10+3Q-h
+  Q=5: admissible h = [1, 2]  => h <= 2
+  Q=6: admissible h = [1, 2]  => h <= 2
+  Q=7: admissible h = [1, 2, 3, 4]  => h <= 4
+
+--- uniqueness of extremal multisets (exact, via the b=a-2 argument) ---
+  slots=32 sum=78 sumC=60: sum b=14, sum b^2=14, sum b(b-1)=0 -> multiset = 3^14 2^18  (unique)
+    reconstruction check: sum=78 sumC=60 ok, expected 3^14 2^18
+  slots=33 sum=91 sumC=83: sum b=25, sum b^2=25, sum b(b-1)=0 -> multiset = 3^25 2^8  (unique)
+    reconstruction check: sum=91 sumC=83 ok, expected 3^25 2^8
+
+--- the cap-7 design relaxation of section 5 is satisfiable ---
+  pair multiplicities of 25 chosen triples: max = 5
+  after adding 8 pairs (where multiplicity <=4): max pair multiplicity = 5
+  total size = 91  pair-sum = 83  triple multiplicity = 1 each

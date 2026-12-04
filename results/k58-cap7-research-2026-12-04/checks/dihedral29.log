@@ -1,0 +1,8 @@
+k= 1 |M|=7 : triangle-free candidates 0, cap7 survivors 0
+k= 3 |M|=6 : triangle-free candidates 0, cap7 survivors 0
+k= 5 |M|=5 : triangle-free candidates 51156, cap7 survivors 0
+k= 7 |M|=4 : triangle-free candidates 313432, cap7 survivors 0
+k= 9 |M|=3 : triangle-free candidates 192038, cap7 survivors 0
+k=11 |M|=2 : triangle-free candidates 45066, cap7 survivors 0
+k=13 |M|=1 : triangle-free candidates 14210, cap7 survivors 0
+k=15 |M|=0 : triangle-free candidates 77558760, cap7 survivors 0

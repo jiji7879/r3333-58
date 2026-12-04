@@ -1,0 +1,5 @@
+|P|  (counting-layer-consistent placements): n=982 min=152 max=38304 mean=5487.4012 total=5388628
+|P+| (also class bound): n=982 min=152 max=34672 mean=5296.9654 total=5201620
+#class-bound failures: n=982 min=0 max=3632 mean=190.4358 total=187008
+argmax |P| : [18, 42, 43] argmax |P+|: [18, 42, 43]
+triples with >=1 class-bound failure: 946 / 982
