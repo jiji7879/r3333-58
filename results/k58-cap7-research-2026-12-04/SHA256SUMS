@@ -1,11 +1,13 @@
-628ed19675f594b435f6c342c33247d49c98285f4c1bb8ef87fec3104e5d376f  ./README.md
+7416f11c493d1c51eb68410bbb18c1d3847b282d1aa2c9a3fcc5a6b9f733df50  ./README.md
 d28992329039826603a3dea9a3b5918d75d5b47e69452f2f5dd7ad61b5b891a7  ./checks/circ-verify.log
 a97f45f5c8fb4da74ff9843e5e23dd24d548a278af652180f8813a9e6704c025  ./checks/circ58.log
+7a4135e820ffff1c839941af7d01e9f68256e6f9f128f9e28057a87dbfcbf5de  ./checks/countercheck.log
 df3817efd16f924f9069e95b750ba1ef4fca50c3a3d4da31be3805de83bc7ced  ./checks/dihedral29.log
 a15c27b26ec7c45c07f5074f9c712b34a131377826edc2cd904df360f6d60693  ./checks/exterior-transfer-control.log
 6a7703b131dab5d64cd7d4b3c64a43a091939b090b831595f43b929eadd12509  ./checks/exterior-transfer-verify.log
 426a48c34e1a6aabe73e46e61c439f0cb786c8e2a858935af66d904ef8a57f6a  ./checks/fastcheck.log
 af0529638c08c59242af23ba0d9f2a42e9aab463bc1bb533c1d55a3428d68ca7  ./checks/feasible-histogram.json
+7a4135e820ffff1c839941af7d01e9f68256e6f9f128f9e28057a87dbfcbf5de  ./checks/package-countercheck.log
 426a48c34e1a6aabe73e46e61c439f0cb786c8e2a858935af66d904ef8a57f6a  ./checks/package-fastcheck.log
 756f8c9ad6643625bdc96b17c4aa7acac1fe44504003c8aad83999469334abac  ./checks/package-site.log
 b59010ca0daec34f5aeb5197916714e66e99b4251f723b0b749d1e798da3e121  ./checks/package-spectral.log
@@ -34,6 +36,7 @@ c21b0abbdd0987d5bd8e1afd77115abf835e82f5a418922282cd40ca506ed6a9  ./work/templat
 127a2d261388256e13181b4f2c7db9f25850330ead044d7a4432ab1be3a5b6d1  ./work/template/code/trace.py
 59033b722e5b3500f26793a150beffd15e9b680287fef0797c93f9ae654aab0f  ./work/template/code/trades.py
 186361fd2600cee7e2e4a9a2d9a87cbd80c60bd030fe8db0609d266984e1936b  ./work/template/code/verify.py
+7c406e24ec14b0b5a1a4e7c03575000b3e08e49229e345acd90fda59bcfc6cee  ./work/template/countercheck.py
 8a29cb36c4705562748b4b3aa46e59a358a49630283f9f6fa79a94aabb1107a7  ./work/template/kit/data/full_triples.tsv
 f75e9af525bb1868bcedfb281ecf5ffb1b01fdf5dd4616e9389a44a50bfce726  ./work/template/kit/tools/charts44.txt
 a6c1e953a4bf4b7f8be258954ee5f956beb3185f3051ab6f56a9b2d76c5f57d7  ./work/template/proof.md

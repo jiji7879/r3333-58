@@ -75,6 +75,15 @@ mean 5296.965. The nesting superset's max is 38,304; these counts are not
 interchangeable. `fastcheck.py` passed all 982 countermodels and the full
 `trace.py` output passed independent replay.
 
+### Trade-diagonal audit cross-check
+
+An independent enumerator uses the **complement of each actual cycle's edges**
+for its two diagonals, rather than hard-coding the same diagonal pair for all
+three cyclic orders. It returns 0 U16 trades and 0 U15 trades, versus 48 T16
+trades and 36 T15 trades. The alternative $(14,20)$ computation produced an
+incorrect diagonal assignment, not a counterexample to the kit invariant. See
+`work/template/countercheck.py` and `checks/package-countercheck.log`.
+
 ## What remains open
 
 * There is no general solution of cap-7 or proof that $\alpha(G)\ge17$.

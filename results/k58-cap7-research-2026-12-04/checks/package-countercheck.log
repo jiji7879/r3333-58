@@ -1,0 +1,5 @@
+U16 trades= 0 U15 trades= 0
+T16 trades= 48 T15 trades= 36
+Corrected enumeration: diagonal edges are the complement of each actual cycle.
+Using (M[a][c],M[b][d]) for all three cycle orders is invalid for the other two.
+Common-neighbourhood monochromatic clique bound: <=2, not 6.
