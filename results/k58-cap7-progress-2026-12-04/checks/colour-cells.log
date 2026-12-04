@@ -1,0 +1,16 @@
+== 1. templates U15 / T15 ==
+  U15: good; edges per colour [35, 35, 35]; every vertex has colour-degree profile (4,5,5); exactly 5 vertices of degree 4 in each colour.
+  T15: good; edges per colour [35, 35, 35]; every vertex has colour-degree profile (4,5,5); exactly 5 vertices of degree 4 in each colour.
+  => each colour class of a template has 35 edges and degrees (4^5,5^10).
+== 2. K16 RULE colouring ==
+  OK: good, 40 edges per colour, every vertex 5-regular in each colour;
+      deleting v gives colour-c degree 5-[c(y,v)=c], i.e. (4^5,5^10) in K15.
+== 3. Cell Lemma (exhaustive on K5, random on K16/K22) ==
+  exhaustive: all 78354 good 4-colourings of K5 satisfy every cross cell <= 5.
+  random: 1 greedy good 4-colourings on 16 and 22 vertices: all cross cells <= 5.
+== 4. branch arithmetic (n=58, degrees 14,14,14,15) ==
+  tau(3,3;j) = 2030
+  V + 2A = 5278   (V = #(j,j;3)-triangles, A = #(j,j;j')-triangles)
+  C(58,3) = 30856;  rainbow triangles rho = 8932
+  1218 <= V <= 2030   (2*1218 = 2436 = 58*2*21, 2*2030 = 4060 = 58*70)
+== all checks passed ==
