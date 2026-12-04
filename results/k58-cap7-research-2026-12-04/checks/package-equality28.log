@@ -1,0 +1,11 @@
+symbolic solution:
+   S = a3 + 4*a4 + 4
+   a0 = g - 1
+   a1 = a3 + 2*a4 - 2*g + 2*s - 14
+   a2 = -2*a3 - 3*a4 + g - s + 31
+   beta = a3 + 3*a4 + g - s + 11
+   t4 = a4 + 1
+=> a0 = g-1, hence g >= 1: the union never attains 33-p.
+admissible integer solutions found: 10
+all have g >= 1 (union <= 33-p-1) and s >= 8 (q(U,X)+q(V,X) >= 12)
+bound: |union| = 13 + q(U,X) + q(V,X) - g <= 27

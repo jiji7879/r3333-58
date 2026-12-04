@@ -2,13 +2,36 @@
 
 ## Status
 
-**Cap-7 is not refuted. C7d is not proved.** Earlier claims to the contrary
+**Cap-7 is not refuted. General C7d remains open; the common-site union-28 case is now refuted by a separate incidence proof.** Earlier claims to the contrary
 from this session were invalid and are retracted. The exact correction is in
 [../k58-cap7-progress-2026-12-04/RETRACTION.md](../k58-cap7-progress-2026-12-04/RETRACTION.md).
 There can be at most one common exterior site, but a singleton common site is
 allowed (red $K_{4,3}$). The unrelated four-colour cell counts remain valid.
 
 ## Accepted structural results
+
+## Equality-28 eliminated by an exact hand proof
+
+Under the same cap-7 hypotheses, take the C4 diamond marks $a,b,c,d$ of a
+seven-pair $(U,V)$ and an exterior vertex $X$ red to all four. Let
+$A_s=R(s)\cap P$ be the four exterior charts of size 13. Set $q_U=q(U,X)$,
+$q_V=q(V,X)$, $s=q_U+q_V-4$, and let $g$ be sites of $P\setminus R(X)$ lying in
+none of the charts. The chart-incidence identities give
+$$|A_a\cup A_b\cup A_c\cup A_d|=18+s-g,$$
+and, with $a_0$ the number of $M\setminus X$ vertices meeting no selected mark,
+$a_0=g-1$. Hence $g\ge1$, which forces
+$$|A_a\cup A_b\cup A_c\cup A_d|\le17+s=13+q_U+q_V\le27.$$
+In particular union 28 cannot occur. The same identities yield the further
+strengthened bound $q_U+q_V\ge12$.
+
+This kills exactly the equality-28 branch, not singleton common sites in
+general and not unions below 28. The proof uses only triangle-freeness,
+15-regularity, cap-7 and C1/C4, and does not use a template, affine chart
+enumeration or a SAT solver. `work/equality28/lemma.md` has the complete
+derivation. `work/equality28/check_counts.py` was independently replayed: all
+10 admissible integer solutions satisfy these conclusions; there is no
+union-28 solution. The smaller 42-vertex model in `scope.md` is only an
+auxiliary experiment, not a lift to the full 58-vertex situation.
 
 ### Site identities and common-site constraints
 
