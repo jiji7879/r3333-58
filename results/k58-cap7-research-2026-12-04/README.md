@@ -10,6 +10,34 @@ allowed (red $K_{4,3}$). The unrelated four-colour cell counts remain valid.
 
 ## Accepted structural results
 
+## Finite K15 balance theorem and exact per-colour mass
+
+Every good three-colouring of $K_{15}$ has deficiency profile $(5,5,5)$,
+hence 35 edges in each colour. The proof is a normalized finite computation,
+not a completeness claim about isomorphism classes. Root normalization leaves
+91 graph edge variables. One case handles colour-0 deficiency one, and all 91
+ordered pairs cover colour-0 deficiency three. Independently regenerated CNFs
+for every case are UNSAT and **all 92 DRAT proofs were replayed to `s VERIFIED`**
+with the trusted checker. The balanced U15 control is SAT. Case coverage was
+re-checked using the complete list of pairs.
+
+This proves the per-colour codegree sum
+$$58\cdot35=2030$$
+with mean exactly 5 and total cap-deficit 812. The local codegree identity in
+the site analysis is consequently $60+a_c(y)=70$. There is no need to assume
+the two-template classification for this statement. It does not prove cap-7.
+
+The self-contained verification code is in `work/k0/replay_k0.py`. It
+regenerates each exact formula, checks a balanced positive control, hashes the
+CNFs and DRATs, and requires proof-checker success for every case. Its default
+encoder is `work/k0/k0_cert.py` in this package. `checks/coverage.json` and
+`checks/replay.log` record the case coverage and trusted-checker outcomes.
+The raw proofs (~4.14GB) remain under `.scratch/k58-cap7-k0-proof/`, outside
+Git, not as an unvalidated archive claim. `work/k0/README.md` has replay
+instructions and scope; `checks/templates.log` confirms the corrected 0/36/48
+U15/T15/T16 trade tables. Conditional wording in the intermediate notes is
+superseded by this completed certificate.
+
 ## Equality-28 eliminated by an exact hand proof
 
 Under the same cap-7 hypotheses, take the C4 diamond marks $a,b,c,d$ of a

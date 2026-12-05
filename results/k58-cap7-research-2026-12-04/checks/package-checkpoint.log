@@ -1,0 +1,35 @@
+Checkpoint verification of the finite K15 certificate
+92/92 regenerated CNF and current DRAT hashes match the verified replay.jsonl records.
+a154eb800f6ddaca4f3c43f9cfcfce899165133e93fd6838b1409d020812bcb1  .scratch/k58-cap7-k0-proof/replay.jsonl
+Independent proof replay: X0 = [0,10,11]
+
+c turning on binary mode checking
+
+c parsing input formula with 3357 variables and 7594 clauses
+
+c finished parsing, read 3960917 bytes from proof file
+
+c detected empty clause; start verification via backward checking
+
+c 1517 of 7594 clauses in core
+
+c 49156 of 81532 lemmas in core using 1261493 resolution steps
+
+c 0 RAT lemmas in core; 8701 redundant literals in core lemmas
+
+s VERIFIED
+
+c verification time: 0.660 seconds
+Negative control: half-length DRAT file (length change confirmed)
+
+c turning on binary mode checking
+
+c parsing input formula with 3357 variables and 7594 clauses
+
+c finished parsing, read 1980459 bytes from proof file
+
+c ERROR: no conflict
+
+s NOT VERIFIED
+
+c verification time: 0.073 seconds

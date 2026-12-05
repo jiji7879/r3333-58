@@ -1,0 +1,10 @@
+U16 {'mono_tri': 0, 'edges': [40, 40, 40], 'profiles': [(5, 5, 5)], 'k': None, 'mono4': (0, 0, 120), 'aut': 160}
+T16 {'mono_tri': 0, 'edges': [40, 40, 40], 'profiles': [(5, 5, 5)], 'k': None, 'mono4': (48, 48, 120), 'aut': 32}
+U15 {'mono_tri': 0, 'edges': [35, 35, 35], 'profiles': [(4, 5, 5)], 'k': [5, 5, 5], 'mono4': (0, 0, 90), 'aut': 10}
+T15 {'mono_tri': 0, 'edges': [35, 35, 35], 'profiles': [(4, 5, 5)], 'k': [5, 5, 5], 'mono4': (36, 36, 90), 'aut': 2}
+U15_common_nbhd ({1: 30, 2: 180}, 2, 0, 210)
+T15_common_nbhd ({1: 30, 2: 180}, 2, 0, 210)
+U15_iso_T15 False
+U16_iso_T16 False
+T16_deletions [(False, True)]
+U16_deletions [(True, False)]
