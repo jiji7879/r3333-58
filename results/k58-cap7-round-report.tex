@@ -1,0 +1,297 @@
+\documentclass[11pt]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array}
+\usepackage[table]{xcolor}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\definecolor{accent}{RGB}{31,72,112}
+\definecolor{pale}{RGB}{239,244,249}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt}
+\renewcommand{\arraystretch}{1.22}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Cap-7 research: verified checkpoint}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\newcommand{\artifact}[1]{\par\smallskip{\small\ttfamily\detokenize{#1}}\par}
+\newcommand{\R}{\mathbb R}
+\DeclareMathOperator{\capdef}{capdef}
+\title{\color{accent}Cap-7 Research: Results from This Round\\[4pt]
+\large Exact $K_{15}$ balance and the common-site union-28 exclusion}
+\author{R(3,3,3,3) upper-bound campaign --- research checkpoint}
+\date{Finite certificate commit: \texttt{f1e5a4f17889aca9f1a9a9505a22907b62d8e60c}}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\begin{quote}
+\textbf{Bottom line.} This round produced a completed 92-case,
+DRAT-backed finite proof that every good three-colouring of $K_{15}$ has
+$35$ edges in every colour. It also gave a hand proof excluding union size
+$28$ in the common-site diamond configuration. These imply new exact
+per-colour codegree identities. They do \textbf{not} refute cap-7 as a whole,
+exclude every common-site configuration, or change any Ramsey-number bound.
+\end{quote}
+
+\section{Results at a glance}
+
+\rowcolors{2}{pale}{white}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.27\textwidth}Y>{\raggedright\arraybackslash}p{0.15\textwidth}}
+\rowcolor{white}
+\toprule
+Result & Consequence & Evidence \\
+\midrule
+Every good $3$-coloured $K_{15}$ has deficiency profile $(5,5,5)$. &
+Each colour has $35$ edges; no template-classification assumption is used. &
+$92$ exact CNFs, all UNSAT; all $92$ archived DRAT proofs checked. \\
+For each nonred colour $c$, $\sum_{yz\in E_c}q(y,z)=2030$. &
+Mean $q$ is exactly $5$ on that colour's $406$ edges; total cap-deficit is
+$812$. & Exact double count from the $K_{15}$ theorem. \\
+Common-site diamond charts cannot have union $28$. &
+Their union has size at most $13+q(U,X)+q(V,X)\le27$; moreover
+$q(U,X)+q(V,X)\ge12$. & General hand proof plus exact integer replay. \\
+The red codegree maximum satisfies $q_{\max}\ge7$. &
+Codegree maxima $5$ and $6$ are impossible in every triangle-free
+$15$-regular graph on $58$ vertices. & Exterior-transfer and triple-bound
+arguments; no templates. \\
+Native family computations exclude cap-7 Cayley red graphs of order $58$. &
+This covers the cyclic and dihedral groups only, not non-Cayley graphs. &
+Independent census replay. \\
+\bottomrule
+\end{tabularx}
+\rowcolors{1}{}{}
+
+The working graph throughout is the red graph: $R(x)$ is the red
+neighbourhood and $q(x,y)=|R(x)\cap R(y)|$. In the uniform branch it is
+triangle-free and $15$-regular on $58$ vertices; ``cap-7'' means
+$q(x,y)\le7$ for every pair.
+
+\section{The finite $K_{15}$ balance certificate}
+
+\subsection{Statement and proof reduction}
+
+A \emph{good} three-colouring of $K_{15}$ has no monochromatic triangle.
+Every colour-degree is between $4$ and $5$: colour-degree $6$ would give a
+two-coloured $K_6$ in the other two colours, contradicting $R(3,3)=6$.
+Thus each vertex is deficient in exactly one colour.
+
+Let $k_c$ count vertices of colour-$c$ degree $4$. Double counting the
+colour-$c$ degree sum gives
+\[
+ e_c=\frac{75-k_c}{2},\qquad k_0+k_1+k_2=15,
+\]
+so each $k_c$ is odd. If $k_0<5$, it is therefore either $1$ or $3$.
+After colour permutation and vertex relabelling, choose a
+colour-$0$-deficient vertex $0$ and normalize its neighbourhoods to
+\[
+ A=N_0(0)=\{1,2,3,4\},\qquad B=N_1(0)=\{5,\ldots,9\},\qquad
+ C=N_2(0)=\{10,\ldots,14\}.
+\]
+This leaves $91$ free edges, each with three colour variables. It remains
+to rule out exactly:
+\begin{itemize}
+ \item one case $X_0=\{0\}$, where $k_0=1$; and
+ \item all $91$ cases $X_0=\{0,a,b\}$, $1\le a<b\le14$, where $k_0=3$.
+\end{itemize}
+Every case also prescribes the exact colour-$0$ degree at every vertex.
+All $92$ formulas are UNSAT. Hence $k_0\ge5$ in every good colouring;
+colour symmetry and $\sum_c k_c=15$ now force
+\[
+ \boxed{k_0=k_1=k_2=5},\qquad\boxed{e_0=e_1=e_2=35}.
+\]
+A normalized balanced $U_{15}$ instance is a SAT positive control. This is
+an exhaustive normalized cover of the mathematical cases, not an
+isomorphism classification of good $K_{15}$ colourings.
+
+\subsection{Exact consequences in the $58$-vertex problem}
+
+For each vertex $x$ and nonred colour $c$, the induced colouring on
+$R(x)\cong K_{15}$ has $35$ colour-$c$ edges. Double counting these edges
+over all $58$ centres gives
+\[
+ \boxed{\sum_{yz\in E_c}q(y,z)=58\cdot35=2030.}
+\]
+The colour class has $58\cdot14/2=406$ edges, so its mean red codegree is
+exactly $5$, and
+\[
+ \sum_{yz\in E_c}(7-q(y,z))=7\cdot406-2030=\boxed{812}.
+\]
+This splits the previous aggregate identity into three exact colour
+identities.
+
+There is also a strengthened local identity. In a balanced $K_{15}$,
+exactly ten vertices have degree $5$ in each colour. Therefore the
+quantity $a_c(y)$, counting $x\in R(y)$ for which $y$ has colour-$c$
+degree $5$ inside $R(x)$, is exactly $10$. The local double-counting
+identity becomes
+\[
+ \boxed{\sum_{z\in N_c(y)}q(y,z)=60+a_c(y)=70.}
+\]
+These are equations, not additional inequalities or heuristic bounds.
+
+\subsection{Verification status}
+
+The archived finite run checked all $92$ DRAT proofs with the trusted
+\texttt{drat-trim} checker, requiring \texttt{s VERIFIED}; there are no
+SAT or UNKNOWN cases. The proofs contain $4{,}138{,}914{,}383$ bytes in
+total. Their manifest hash is
+{\small\ttfamily a154eb800f6ddaca4f3c43f9cfcfce899165133e93fd6838b1409d020812bcb1}.
+
+At the checkpoint, all $92$ CNFs were regenerated and every current CNF
+and DRAT file matched the hashes in the verified manifest. A fresh
+independent check of case $X_0=\{0,10,11\}$ returned \texttt{s VERIFIED}
+with zero RAT lemmas. A confirmed half-length proof was rejected with
+\texttt{s NOT VERIFIED}. Merely removing a trailing newline is not a
+meaningful negative control and was not counted as one.
+
+The replay harness now reuses an existing record only when both the CNF
+and proof hashes match; the summary describes the current case results,
+not the cumulative length of a possibly repeated log. The large proofs
+remain outside Git under \texttt{.scratch/k58-cap7-k0-proof/}; the code,
+case coverage, input/proof hashes and verification logs are in the
+repository.
+
+\artifact{results/k58-cap7-research-2026-12-04/work/k0/README.md}
+\artifact{results/k58-cap7-research-2026-12-04/checks/replay.jsonl}
+\artifact{results/k58-cap7-research-2026-12-04/checks/package-checkpoint.log}
+
+\section{Equality-28 is impossible for a diamond common site}
+
+Let $q(U,V)=7$, $H=R(U)\cap R(V)$, and let $P$ be the $33$ vertices red to
+neither $U$ nor $V$. Select the C4 diamond marks $a,b,c,d\in H$ and an
+exterior site $X$ red to all four. Write
+\[
+ A_s=R(s)\cap P\quad(|A_s|=13),\qquad q_U=q(U,X),\qquad q_V=q(V,X).
+\]
+With $s=q_U+q_V-4$ and $g$ the number of exterior sites outside $R(X)$
+belonging to none of the four charts, chart incidence gives
+\[
+ |A_a\cup A_b\cup A_c\cup A_d|=18+s-g.
+\]
+The double counts of vertices meeting one, two, three and four marks,
+together with inclusion--exclusion, yield
+\[
+ a_0=g-1,
+\]
+where $a_0$ is the number of $M\setminus\{X\}$ vertices meeting no
+selected mark. Since $a_0\ge0$, necessarily $g\ge1$, and consequently
+\[
+ \boxed{|A_a\cup A_b\cup A_c\cup A_d|\le17+s
+       =13+q_U+q_V\le27.}
+\]
+The same equations give $s\ge8$, equivalently
+$\boxed{q_U+q_V\ge12}$. The integer verifier checks all $10$ admissible
+solutions in the stated box.
+
+This proof uses only triangle-freeness, $15$-regularity, cap-7 and the
+project's C1/C4 lemmas. It does not use $U_{15}/T_{15}$ or an affine-chart
+classification. Its scope is precise: union $28$ is gone, but a common
+site is not gone, and unions below $28$ remain possible at this level of
+analysis. In particular, a singleton common site can occur in a red
+$K_{4,3}$ configuration. The earlier broader common-site elimination was
+retracted and is not claimed here.
+
+\artifact{results/k58-cap7-research-2026-12-04/work/equality28/lemma.md}
+\artifact{results/k58-cap7-research-2026-12-04/work/equality28/check_counts.py}
+Full hand-proof commit: \texttt{af763798b681b65a262efaf14a5db33a66aabc5d}.
+
+\section{Supporting structural results}
+
+\subsection{Exterior transfer and $q_{\max}\ge7$}
+
+For a nonedge with codegree $t$, let $B(m,N)$ be the minimum of
+$\sum_i\binom{a_i}{2}$ over $m$ nonnegative integers totaling $N$.
+Exterior transfer gives
+\[
+ B(26+t,13t)\le\sum_p\binom{s_p}{2}
+ =\sum_{h<h'}(q(h,h')-2)\le(Q-2)\binom{t}{2}.
+\]
+At $Q=5$, the mean and maximum force $q=5$ on every nonedge, and the
+inequality becomes $37\le30$. At $Q=6$ it is tight: $60\le60$, forcing
+exterior degrees $3$ fourteen times and $2$ eighteen times. Such a
+degree-$3$ site contradicts the independent-triple bound $h\le2$ at
+$Q=6$. Since the mean nonedge codegree is $5$, this proves $Q\ge7$.
+
+For a seven-pair in the cap-7 world, exterior sites meet at most four of
+the seven marks, and
+\[
+ \sum_{h<h'}q(h,h')\ge125.
+\]
+Summed transfer also gives
+\[
+ 22n_7\ge7n_3+10n_4+7n_5,
+\]
+but a feasible aggregate histogram remains. At $t=Q=7$ the local
+inequality is $83\le105$, not a contradiction; annealing that found no
+cap-7 graph is numerical evidence only.
+
+\subsection{Other exact calculations and their limits}
+
+\rowcolors{2}{pale}{white}
+\begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.23\textwidth}Y}
+\rowcolor{white}
+\toprule
+Component & Checked result and scope \\
+\midrule
+Site identities & An exterior site has $h=|R(x)\cap H|\le4$. At $h=4$ the
+centre-codegree sum is at least $11$; at $h=3$ the corrected bound is
+$q(U,x)+q(V,x)\ge10$, not ``both are 7''. At least $13$ exterior sites
+have $h\ge3$. The scripts reproduce the integer tables and explicit-graph
+identity checks. \\
+Trade-diagonal audit & The number of monochromatic $4$-cycles with
+differently coloured diagonals is $0$ for $U_{15}$ and $U_{16}$, $36$ for
+$T_{15}$, and $48$ for $T_{16}$. This confirms the corrected
+complement-of-the-cycle diagonal convention; the earlier $(14,20)$ output
+was an enumerator defect. \\
+Chart countermodels & All $982$ previously forbidden chart triples have
+placements at the stated label/codegree layer. Thus the pure-$T$-
+impossibility conjecture is false: $7{,}454$ of $8{,}436$ pure-$T$ triples
+are possible there. This does not establish realizable full graph
+colours. \\
+Cayley census & Independent replays found no cap-7 Cayley graph of either
+order-$58$ group, reproducing $5{,}042$ circulants and the dihedral
+triangle-free strata. The conclusion is restricted to these Cayley
+families. \\
+Spectral filter & For the corrected nonnegative-codegree matrix argument,
+cap-7 gives $\lambda_2\le6.710$ and $\lambda_{\min}\ge-13.710$ to three
+decimals. It is a candidate filter, not a refutation, and the tested
+low-order moments are feasible. \\
+\bottomrule
+\end{tabularx}
+\rowcolors{1}{}{}
+
+\section{What remains open}
+
+\begin{enumerate}
+ \item General cap-7 is \textbf{not refuted}; neither is
+ $\alpha(G)\ge17$ proved.
+ \item The singleton common-site branch and unions below $28$ remain
+ unresolved. Counting alone is insufficient.
+ \item Pure-$T$ mutually-seven triples still occur at the chart layer.
+ \item Non-Cayley red graphs, remaining chart families, other parents,
+ and the unreturned-ticket side are outside this round's closures.
+ \item The $K_{15}$ theorem is not a proof that there are only two good
+ $K_{15}$ templates. It proves balance and exact colour masses without
+ assuming that classification.
+\end{enumerate}
+
+\textbf{Verification record.} The package's
+\texttt{SHA256SUMS} passed in full at the checkpoint. The main new
+certificate code and provenance are in the commit named on the title
+page. The finite proof is a finite computational certificate with exact
+DRAT replays; the equality-28 and transfer results are hand proofs with
+independent arithmetic checks. Computations on restricted families or
+relaxations are explicitly labeled as such above and are not used to
+claim a general cap-7 closure.
+
+\artifact{results/k58-cap7-research-2026-12-04/README.md}
+\artifact{results/k58-cap7-research-2026-12-04/checks/}
+
+\end{document}
