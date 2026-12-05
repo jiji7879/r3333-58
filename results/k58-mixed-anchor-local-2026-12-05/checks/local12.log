@@ -1,0 +1,7 @@
+Trade occurrences in U15/T15: 0 36
+Distinct trade 4-sets in U15/T15: 0 36
+Literal order-12 map: all 66 entries agree; colour edge counts: [22, 22, 22]
+Unique trade-free T12: (0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 13, 14)
+Trade-free T13 count: 0
+Every order-13 common type is excluded, because U15 contains no trade.
+LOCAL ORDER-12 OVERLAP VERIFIED; this is not a K58 or cap-7 counterexample.

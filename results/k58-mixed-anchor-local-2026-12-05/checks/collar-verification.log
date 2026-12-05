@@ -1,0 +1,8 @@
+monochromatic triangles in the 25-vertex collar: 0
+|R(u)| = 15 |R(v)| = 15 R(u) cap R(v) = [2, 3, 4, 5, 6, 7, 8] size 7
+colour(u,v) = 0
+link at u has U15 class: True  has T15 class: False
+link at v has T15 class: True  has U15 class: False
+H-colouring equal in the two links: True (trivially true; the real check is that both links induce it)
+H class induced in U15: True  and in T15: True
+CERTIFICATE VALID: True

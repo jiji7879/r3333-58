@@ -1,0 +1,8 @@
+k=3: U classes 2, T classes 2, intersection 2, U-only 0, T-only 0
+k=4: U classes 5, T classes 8, intersection 5, U-only 0, T-only 3
+k=5: U classes 8, T classes 16, intersection 8, U-only 0, T-only 8
+k=6: U classes 14, T classes 41, intersection 14, U-only 0, T-only 27
+k=7: U classes 17, T classes 61, intersection 15, U-only 2, T-only 46
+  U classes contained in T classes? False
+  intersection classes having a trade-free 7-subset of T15: 15 of 15
+  histogram (#trade-free T representatives per class): {27: 3, 54: 2, 108: 5, 162: 1, 216: 4}

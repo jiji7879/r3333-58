@@ -1,0 +1,29 @@
+U 7-classes 17 T 7-classes 61 shared 15 U-only 2
+U 7-subsets falling in the U-only classes: 630 of 6435
+
+--- the two U-only 7-classes (7 vertices, 21 pairs, 3 colours) ---
+  class word: (0, 0, 1, 0, 1, 2, 1, 0, 0, 1, 1, 1, 0, 2, 2, 2, 0, 2, 1, 2, 0)
+   U representative 7-set: (0, 1, 2, 3, 4, 9, 12) colour-count vector (7, 8, 6) number of U 7-subsets in class: 540
+   colour-degree multiset: Counter({(1, 2, 3): 4, (2, 2, 2): 2, (0, 3, 3): 1})
+  class word: (0, 0, 1, 0, 1, 2, 1, 1, 0, 2, 2, 0, 2, 1, 0, 2, 2, 0, 2, 1, 1)
+   U representative 7-set: (0, 1, 2, 4, 9, 12, 14) colour-count vector (7, 7, 7) number of U 7-subsets in class: 90
+   colour-degree multiset: Counter({(1, 2, 3): 6, (2, 2, 2): 1})
+
+--- shared classes: counts and a mixed collar for each ---
+  shared class ok; U-rep (0, 1, 2, 3, 4, 8, 14) T-rep (0, 1, 2, 3, 4, 8, 14) colour counts in H (8, 7, 6) nr U 7-subsets in class 270 nr T 162
+  shared class ok; U-rep (0, 1, 2, 3, 4, 8, 11) T-rep (0, 1, 2, 3, 4, 8, 11) colour counts in H (8, 8, 5) nr U 7-subsets in class 540 nr T 108
+  shared class ok; U-rep (0, 1, 2, 3, 4, 6, 13) T-rep (0, 1, 2, 3, 4, 7, 9) colour counts in H (4, 9, 8) nr U 7-subsets in class 540 nr T 216
+  shared class ok; U-rep (0, 1, 2, 3, 4, 6, 8) T-rep (0, 1, 2, 3, 4, 7, 13) colour counts in H (5, 8, 8) nr U 7-subsets in class 540 nr T 216
+  shared class ok; U-rep (0, 1, 2, 3, 4, 8, 13) T-rep (0, 1, 2, 3, 4, 8, 13) colour counts in H (7, 7, 7) nr U 7-subsets in class 540 nr T 216
+  shared class ok; U-rep (0, 1, 2, 3, 5, 8, 14) T-rep (0, 1, 2, 4, 7, 10, 14) colour counts in H (6, 9, 6) nr U 7-subsets in class 135 nr T 27
+  shared class ok; U-rep (0, 1, 2, 3, 4, 9, 14) T-rep (0, 1, 2, 3, 4, 9, 14) colour counts in H (7, 9, 5) nr U 7-subsets in class 270 nr T 108
+  shared class ok; U-rep (0, 1, 2, 3, 4, 8, 12) T-rep (0, 1, 2, 3, 4, 9, 13) colour counts in H (8, 7, 6) nr U 7-subsets in class 540 nr T 108
+  shared class ok; U-rep (0, 1, 2, 3, 4, 6, 12) T-rep (0, 1, 2, 3, 4, 7, 8) colour counts in H (6, 8, 7) nr U 7-subsets in class 540 nr T 216
+  shared class ok; U-rep (0, 1, 2, 3, 4, 5, 8) T-rep (0, 1, 2, 4, 7, 8, 11) colour counts in H (6, 8, 7) nr U 7-subsets in class 540 nr T 108
+  shared class ok; U-rep (0, 1, 2, 3, 4, 9, 10) T-rep (0, 1, 2, 3, 4, 9, 10) colour counts in H (6, 9, 6) nr U 7-subsets in class 270 nr T 54
+  shared class ok; U-rep (0, 1, 2, 3, 8, 11, 12) T-rep (0, 1, 2, 3, 8, 11, 12) colour counts in H (8, 9, 4) nr U 7-subsets in class 270 nr T 54
+  shared class ok; U-rep (0, 1, 2, 3, 4, 5, 6) T-rep (0, 1, 2, 3, 8, 9, 10) colour counts in H (3, 9, 9) nr U 7-subsets in class 135 nr T 27
+  shared class ok; U-rep (0, 1, 2, 3, 4, 6, 9) T-rep (0, 1, 2, 3, 4, 9, 11) colour counts in H (5, 9, 7) nr U 7-subsets in class 540 nr T 108
+  shared class ok; U-rep (0, 1, 2, 3, 4, 11, 12) T-rep (0, 1, 2, 4, 7, 9, 11) colour counts in H (8, 8, 5) nr U 7-subsets in class 135 nr T 27
+
+wrote results/final_summary.json and results/collar_example.json
