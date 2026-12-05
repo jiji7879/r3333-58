@@ -95,7 +95,32 @@ The 9.79% ratio 630/6435 is **only** a ratio among labelled U15 seven-subsets.
 It is not a fraction of the campaign's weighted assignments or of the 224
 mixed anchor pairs.
 
-## Result 3: every one of the remaining 15 classes has a mixed collar
+## Result 3: a one-way cross-compatibility constraint
+
+For a mixed pair, let $H$ be the seven shared marks, $A$ and $B$ the two
+8-element arms, and for $a\in A$, $b\in B$ define
+$$\Lambda(a,b)=\{c\in\{0,1,2\}:\exists h\in H,\;\operatorname{col}(a,h)=\operatorname{col}(b,h)=c\}.$$
+If $\Lambda(a,b)=\{0,1,2\}$, the edge $ab$ must be red, or else one of the
+shared marks gives a monochromatic triangle. Such **full** pairs are
+therefore mandatory red edges. This is one-way only: a non-full pair may
+also be red. If it is nonred, its colour must avoid $\Lambda(a,b)$.
+
+The exhaustive fixed-palette enumeration in `work/code/cross_counts.py`
+reproduces all $137{,}295$ matching subset pairs and all $157{,}950$ labelled
+seeds. It verifies 5–16 full pairs per seed and at most 3 full partners at a
+vertex. These are exact finite-template counts, not estimates. Only the full
+pairs are forced red: their count is a lower bound on the total number of
+red $A\!-\!B$ edges, and no exact cross-edge count is inferred. The second
+independent hull has 5 mandatory full pairs and 19 actual red cross edges.
+
+Do **not** encode `AB red $\iff$ full`. That would over-constrain the
+exterior extension and invalidate any later UNSAT transfer. Under cap-7,
+each vertex has at most 7 red cross-partners, hence at most 56 red cross
+edges altogether; the computed full-pair statistics give no contradiction.
+The full output is in `checks/cross-counts.log`. The replay writes only a
+summary unless a destination is explicitly supplied with `WRITE_SEEDS`.
+
+## Result 4: every one of the remaining 15 classes has a mixed collar
 
 `code/final.py` constructs a mixed collar for every one of those 15 shared
 classes. Each collar has:
@@ -142,6 +167,7 @@ PYTHONDONTWRITEBYTECODE=1 python3 ../canonical_census.py
 PYTHONDONTWRITEBYTECODE=1 python3 code/iso_classes.py
 PYTHONDONTWRITEBYTECODE=1 python3 code/final.py
 PYTHONDONTWRITEBYTECODE=1 python3 code/verify_collar.py
+PYTHONDONTWRITEBYTECODE=1 python3 code/cross_counts.py
 ```
 
 Python's standard library suffices except for `canonical_census.py`, which

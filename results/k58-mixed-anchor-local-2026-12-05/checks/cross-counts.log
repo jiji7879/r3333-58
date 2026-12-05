@@ -1,0 +1,12 @@
+k=4 |Pat(U)|=22 |Pat(T)|=33 |int|=22  U-subsets common 1365/1365  T-subsets common 1209/1365
+k=5 |Pat(U)|=39 |Pat(T)|=87 |int|=39  U-subsets common 3003/3003  T-subsets common 1947/3003
+k=6 |Pat(U)|=71 |Pat(T)|=229 |int|=71  U-subsets common 5005/5005  T-subsets common 2205/5005
+k=7 |Pat(U)|=89 |Pat(T)|=345 |int|=81  U-subsets common 5805/6435  T-subsets common 1755/6435
+k=8 |Pat(U)|=108 |Pat(T)|=450 |int|=75  U-subsets common 4215/6435  T-subsets common 987/6435
+k=9 |Pat(U)|=89 |Pat(T)|=375 |int|=35  U-subsets common 1855/5005  T-subsets common 385/5005
+(S1,S2) matching pairs: 137295
+labelled seeds (S1,S2,sigma): 157950
+#full distribution: {5: 240, 6: 2400, 7: 14160, 8: 6750, 9: 17520, 10: 51840, 11: 25920, 12: 15600, 13: 11520, 14: 2880, 15: 7680, 16: 1440}
+max-a-full distribution: {1: 8430, 2: 112560, 3: 36960}
+max-b-full distribution: {1: 8430, 2: 112560, 3: 36960}
+summary-only replay; no large JSON export written
