@@ -2,8 +2,14 @@
 
 ## Status
 
-**Cap-7 is not refuted. General C7d remains open; the common-site union-28 case is now refuted by a separate incidence proof.** Earlier claims to the contrary
-from this session were invalid and are retracted. The exact correction is in
+**Cap-7 is not refuted. General C7d and the common-site union-28 case remain open.**
+The claimed separate union-28 proof has now been checked and is withdrawn due
+to an off-by-one count; the exact correction is in
+[`work/equality28/RETRACTION.md`](work/equality28/RETRACTION.md). The pointwise
+`60+a_c(y)=70` claim is also withdrawn, as detailed below. These corrections
+do not affect the per-colour codegree sum 2030.
+
+The earlier retraction of the broader no-common-site claim is in
 [../k58-cap7-progress-2026-12-04/RETRACTION.md](../k58-cap7-progress-2026-12-04/RETRACTION.md).
 There can be at most one common exterior site, but a singleton common site is
 allowed (red $K_{4,3}$). The unrelated four-colour cell counts remain valid.
@@ -23,9 +29,18 @@ re-checked using the complete list of pairs.
 
 This proves the per-colour codegree sum
 $$58\cdot35=2030$$
-with mean exactly 5 and total cap-deficit 812. The local codegree identity in
-the site analysis is consequently $60+a_c(y)=70$. There is no need to assume
+with mean exactly 5 and total cap-deficit 812. There is no need to assume
 the two-template classification for this statement. It does not prove cap-7.
+
+**Correction.** The pointwise local identity remains
+$$\sum_{z\in N_c(y)}q(y,z)=60+a_c(y),\qquad a_0(y)+a_1(y)+a_2(y)=30.$$
+Here $a_c(y)$ counts the red links $R(x)$ containing $y$ in which $y$ has
+colour-$c$ degree 5. Each link has 10 such vertices, but these vertices can
+vary from link to link, so the finite theorem gives only
+$\sum_y a_c(y)=58\cdot10$ for fixed $c$, hence average $a_c(y)=10$ and the
+global sum 2030 above. It does **not** give $a_c(y)=10$ or
+$60+a_c(y)=70$ at each $y$. The stronger statement printed in an earlier
+version of this README is retracted; only its averaged consequence is valid.
 
 The self-contained verification code is in `work/k0/replay_k0.py`. It
 regenerates each exact formula, checks a balanced positive control, hashes the
@@ -38,28 +53,27 @@ instructions and scope; `checks/templates.log` confirms the corrected 0/36/48
 U15/T15/T16 trade tables. Conditional wording in the intermediate notes is
 superseded by this completed certificate.
 
-## Equality-28 eliminated by an exact hand proof
+## Equality-28 claim withdrawn after proof-file audit
 
-Under the same cap-7 hypotheses, take the C4 diamond marks $a,b,c,d$ of a
-seven-pair $(U,V)$ and an exterior vertex $X$ red to all four. Let
-$A_s=R(s)\cap P$ be the four exterior charts of size 13. Set $q_U=q(U,X)$,
-$q_V=q(V,X)$, $s=q_U+q_V-4$, and let $g$ be sites of $P\setminus R(X)$ lying in
-none of the charts. The chart-incidence identities give
-$$|A_a\cup A_b\cup A_c\cup A_d|=18+s-g,$$
-and, with $a_0$ the number of $M\setminus X$ vertices meeting no selected mark,
-$a_0=g-1$. Hence $g\ge1$, which forces
-$$|A_a\cup A_b\cup A_c\cup A_d|\le17+s=13+q_U+q_V\le27.$$
-In particular union 28 cannot occur. The same identities yield the further
-strengthened bound $q_U+q_V\ge12$.
+The proposed hand proof has an off-by-one error. Its set $M$ of vertices red
+to none of $U,V,X$ excludes $X$ and has cardinality $17+s$, not $16+s$.
+The draft and its original checker both used $16+s$, effectively removing $X$
+twice, and derived $a_0=g-1$. The correct identity is
+$$a_0=g.$$
+Indeed, the sites in $P\setminus R(X)$ meeting no chart are exactly the
+$M$-vertices meeting no selected mark. Thus $g\ge0$ gives no contradiction.
+Only the earlier weak bounds
+$$|\cup A_i|\le28,\qquad q(U,X)+q(V,X)\ge11$$
+survive. The 27-site bound, the union-28 exclusion and the codegree-12 bound
+are withdrawn. Corrected arithmetic finds 21 systems in the exploratory box
+and five union-28 systems satisfying every one of the six incidence equations;
+this kills the attempted arithmetic contradiction, not the full graphs (which
+are not constructed). See `work/equality28/RETRACTION.md`,
+`work/equality28/check_counts.py`, and `checks/correction-counts.log`.
+The old `counts.log` and `package-equality28.log` are retained only as records
+of the failed shared-assumption check. The smaller 42-vertex model in
+`scope.md` remains an auxiliary relaxation, not a full 58-vertex conclusion.
 
-This kills exactly the equality-28 branch, not singleton common sites in
-general and not unions below 28. The proof uses only triangle-freeness,
-15-regularity, cap-7 and C1/C4, and does not use a template, affine chart
-enumeration or a SAT solver. `work/equality28/lemma.md` has the complete
-derivation. `work/equality28/check_counts.py` was independently replayed: all
-10 admissible integer solutions satisfy these conclusions; there is no
-union-28 solution. The smaller 42-vertex model in `scope.md` is only an
-auxiliary experiment, not a lift to the full 58-vertex situation.
 
 ### Site identities and common-site constraints
 
@@ -139,7 +153,8 @@ incorrect diagonal assignment, not a counterexample to the kit invariant. See
 
 * There is no general solution of cap-7 or proof that $\alpha(G)\ge17$.
 * Singleton common sites can exist; common-site cases need the actual colour
-  or template constraints, not a misapplied $K_{4,4}$ exclusion.
+  or template constraints, not a misapplied $K_{4,4}$ exclusion. The diamond
+  common-site union can still have size 28; no new bound has replaced it.
 * Pure-T mutual-seven triples still occur; codegree/label counting alone is
   insufficient for C8.
 * Non-Cayley red graphs, all remaining chart families, other parents and the
@@ -150,6 +165,7 @@ incorrect diagonal assignment, not a counterexample to the kit invariant. See
 Run from the project root (the named working directory for template/census data):
 
 ```sh
+python3 results/k58-cap7-research-2026-12-04/work/equality28/check_counts.py
 python3 results/k58-cap7-research-2026-12-04/work/site/verify_site_lemma.py
 python3 results/k58-cap7-research-2026-12-04/work/transfer/verify.py
 

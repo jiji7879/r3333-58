@@ -150,6 +150,13 @@ hidden contradiction.  (Similarly for (e): `Σ_{y,c}(38 - a_c(y)) = 2·Σ_{noned
 
 ## 4. Theorem 4: per-colour codegree sums
 
+**Correction at the front of this section.** The local parameters must not be
+confused with their averages: (H) gives `Σ_y a_c(y) = 58·10`, but does **not**
+imply `a_c(y)=10` at every `y`. The pointwise local identity remains Lemma
+3(b), `Σ_z q(y,z) = 60+a_c(y)`, with `Σ_c a_c(y)=30`. Only its average over
+`y` is 70. Any stronger pointwise “=70” assertion is erroneous and is not a
+consequence of (H) or Theorem 4.
+
 **Fact (H) [proved from the finite check of §6].**  Every good 3-colouring of `K15` has
 exactly 5 vertices of colour degree 4 in each colour, i.e. exactly 35 edges in each colour.
 `U15` and `T15` satisfy (H) [§5]; §6 gives a hand-checkable reduction of `(H)` to 92

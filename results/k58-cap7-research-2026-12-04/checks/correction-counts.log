@@ -1,0 +1,17 @@
+Corrected symbolic solution (M excludes X):
+   S = a3 + 4*a4 + 4
+   a0 = g
+   a1 = a3 + 2*a4 - 2*g + 2*s - 14
+   a2 = -2*a3 - 3*a4 + g - s + 31
+   beta = a3 + 3*a4 + g - s + 11
+   t4 = a4 + 1
+=> a0 = g, not g-1. No g >= 1 contradiction follows.
+Admissible integer systems in the exploratory box: 21
+Union-28 systems surviving all six identities:
+  s,beta,g,a3,a4,(a0..a4) = (10, 1, 0, 0, 0, [0, 6, 21, 0, 0])
+  s,beta,g,a3,a4,(a0..a4) = (10, 2, 0, 1, 0, [0, 7, 19, 1, 0])
+  s,beta,g,a3,a4,(a0..a4) = (10, 3, 0, 2, 0, [0, 8, 17, 2, 0])
+  s,beta,g,a3,a4,(a0..a4) = (10, 4, 0, 0, 1, [0, 8, 18, 0, 1])
+  s,beta,g,a3,a4,(a0..a4) = (10, 4, 0, 3, 0, [0, 9, 15, 3, 0])
+These are arithmetic systems, not full graph constructions. Union 28 remains open.
+Surviving weak consequences: union <= 28 and q_U+q_V >= 11.

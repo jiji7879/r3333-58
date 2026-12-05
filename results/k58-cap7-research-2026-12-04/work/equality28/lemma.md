@@ -1,9 +1,37 @@
-# The union-28 common-site case is impossible: a hand proof
+# WITHDRAWN: the claimed union-28 hand proof has an off-by-one error
 
-**Status: complete hand proof, no case enumeration.** This replaces the 42-vertex
+**Current status: union 28 is unresolved. This file is retained only as an
+erratum; its theorem and corollaries must not be used.** The same error also
+appeared in the first round report and in `check_counts.py`. See
+`RETRACTION.md` and the corrected `check_counts.py`.
+
+## Exact location of the failure
+
+In §2, $M$ is defined as the vertices red to none of $U,V,X$. Thus $X\notin M$,
+and equations (1)--(3) correctly give $|M|=17+s$. In particular, $M\setminus\{X\}=M$.
+Nevertheless the counts $a_j$ and the comparison following (13) use $16+s$,
+as though $X$ had to be removed again. Replacing that erroneous count by
+$|M|=17+s$ gives
+$$a_0=g,$$
+not $a_0=g-1$. In fact this is immediate from the definitions: an exterior
+site outside $R(X)$ that belongs to no chart is precisely a vertex of $M$
+meeting no selected mark.
+
+Therefore nonnegativity gives only $g\ge0$, not $g\ge1$. The surviving
+consequences are the pre-existing weak bounds
+$$|\cup A_i|\le28,\qquad q(U,X)+q(V,X)\ge11.$$
+The claimed 27-site bound, exclusion of union 28, and 12-codegree corollary
+are withdrawn. Corrected enumeration of the arithmetic finds 21 systems in
+the stated exploratory box and five union-28 systems, so no last-line rescue
+follows from these equations. These arithmetic systems are not claimed to be
+full graphs.
+
+## Historical proposal (invalid below this line)
+
+This was intended to replace the 42-vertex
 verifications of the 147 equality layouts in `docs/equality_README.md` by a general
-argument, and it strengthens C7 from `|A_1 u A_2 u A_3 u A_4| <= 28` to
-`<= 13 + q(U,X) + q(V,X) <= 27` for the four marks of a diamond.
+argument, and to strengthen C7 from $|A_1 u A_2 u A_3 u A_4| <= 28$ to
+`<= 13 + q(U,X) + q(V,X) <= 27` for the four marks of a diamond. It does not.
 
 ## 1. Setting and notation
 

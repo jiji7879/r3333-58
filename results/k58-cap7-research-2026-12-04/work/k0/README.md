@@ -16,13 +16,21 @@ There are no UNKNOWN or SAT cases. A balanced U15 positive control is SAT.
 $coverage.json$ in `checks/` verifies all 92 expected pairs.
 
 Since $\sum_c k_c=15$, this gives $(k_0,k_1,k_2)=(5,5,5)$ and 35 edges in every
-colour. It is **not** an isomorphism classification of K15 graphs and does not
-prove cap-7.
+colour. The averaged local statement is **not** an isomorphism classification of K15
+graphs. The accepted two-template classification already implies the same
+$35$-edge count, so this computation is an independent derivation of a known
+fact, not a necessary new computation for the campaign. It does not prove cap-7.
 
 For any nonred colour $c$ in the uniform branch, the corresponding codegree sum
 is exactly $58\cdot35=2030$, so its mean is 5 and its total cap-deficit is 812.
-The local codegree identity of the other packages therefore becomes
-$$60+a_c(y)=70.$$
+The pointwise local identity is only
+$$\sum_{z\in N_c(y)}q(y,z)=60+a_c(y),\qquad a_0(y)+a_1(y)+a_2(y)=30,$$
+where $a_c(y)$ counts the different links $R(x)$ containing $y$ in which $y$
+has colour-$c$ degree 5. The finite theorem gives $\sum_y a_c(y)=58\cdot10$
+for fixed $c$, not $a_c(y)=10$ at each vertex. Thus only the averaged local
+sum is 70, and it gives the global codegree sum by summation over $y$.
+No pointwise $60+a_c(y)=70$ assertion is used or claimed here; its appearance
+in an earlier version was an invalid inference.
 No extra use of U15/T15 as a classification assumption is needed for these
 statements; they come from the finite proof over all normalized good K15 graphs.
 

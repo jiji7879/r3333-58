@@ -1,4 +1,16 @@
-# Scope of the red-only reduction (computation, for context)
+# Scope notes after the equality-28 retraction
+
+**The claims attributed to `lemma.md` below are withdrawn.** Its count should
+use $|M|=17+s$, giving $a_0=g$, not $|M|-1=16+s$ and $a_0=g-1$. Hence it does
+not exclude union 28 or prove $q(U,X)+q(V,X)\ge12$. The SAT calculations below
+were auxiliary relaxations only and never closed the original case. In
+particular, an unfinished equality-28 CNF can no longer be called an input that
+"should be UNSAT" on the strength of this note. See `RETRACTION.md` for the
+checked off-by-one correction and `check_counts.py` for the corrected algebra.
+
+The remainder is retained as historical context, not as a valid proof summary.
+
+## Historical scope of the red-only reduction (computation, for context)
 
 Two SAT experiments bound what the lemma in `lemma.md` can and cannot reach.
 All instances are mine (`eq42.py`, `eqmodel3.py`), built from the definitions,

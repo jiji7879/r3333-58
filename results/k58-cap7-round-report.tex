@@ -22,8 +22,8 @@
 \newcommand{\artifact}[1]{\par\smallskip{\small\ttfamily\detokenize{#1}}\par}
 \newcommand{\R}{\mathbb R}
 \DeclareMathOperator{\capdef}{capdef}
-\title{\color{accent}Cap-7 Research: Results from This Round\\[4pt]
-\large Exact $K_{15}$ balance and the common-site union-28 exclusion}
+\title{\color{accent}Cap-7 Research: Corrected Results from This Round\\[4pt]
+\large Exact $K_{15}$ balance, with two claim retractions}
 \author{R(3,3,3,3) upper-bound campaign --- research checkpoint}
 \date{Finite certificate commit: \texttt{f1e5a4f17889aca9f1a9a9505a22907b62d8e60c}}
 
@@ -32,12 +32,22 @@
 \thispagestyle{fancy}
 
 \begin{quote}
-\textbf{Bottom line.} This round produced a completed 92-case,
-DRAT-backed finite proof that every good three-colouring of $K_{15}$ has
-$35$ edges in every colour. It also gave a hand proof excluding union size
-$28$ in the common-site diamond configuration. These imply new exact
-per-colour codegree identities. They do \textbf{not} refute cap-7 as a whole,
-exclude every common-site configuration, or change any Ramsey-number bound.
+\textbf{Corrections to the first version of this report.} The pointwise
+identity $60+a_c(y)=70$ was wrong: only its average is 70, with
+$a_0(y)+a_1(y)+a_2(y)=30$ still valid. Audit of the supplied
+\texttt{lemma.md} also exposed an off-by-one error in the equality-28
+argument. Its alleged 27-site exclusion is withdrawn (Section 3). The
+global per-colour double counts do not depend on either error.
+\end{quote}
+
+\begin{quote}
+\textbf{Current bottom line.} The DRAT-backed finite result correctly
+rederives that every good three-colouring of $K_{15}$ has 35 edges per
+colour and gives the exact per-colour codegree sum $2030$. That mass
+already follows from the accepted two-template classification. Neither
+the pointwise local ``70'' identity nor the union-28 exclusion survives
+review. Cap-7, common-site union 28, and the mixed-anchor question remain
+open. No Ramsey-number bound changed.
 \end{quote}
 
 \section{Results at a glance}
@@ -54,9 +64,10 @@ $92$ exact CNFs, all UNSAT; all $92$ archived DRAT proofs checked. \\
 For each nonred colour $c$, $\sum_{yz\in E_c}q(y,z)=2030$. &
 Mean $q$ is exactly $5$ on that colour's $406$ edges; total cap-deficit is
 $812$. & Exact double count from the $K_{15}$ theorem. \\
-Common-site diamond charts cannot have union $28$. &
-Their union has size at most $13+q(U,X)+q(V,X)\le27$; moreover
-$q(U,X)+q(V,X)\ge12$. & General hand proof plus exact integer replay. \\
+Proposed common-site union-28 exclusion. &
+\textbf{Withdrawn.} The identities give $a_0=g$, not $g-1$: union 28 remains
+open. Only the older bounds $|\cup A_i|\le28$ and $q(U,X)+q(V,X)\ge11$ survive.
+& Off-by-one found after reading the supplied proof; corrected exact arithmetic. \\
 The red codegree maximum satisfies $q_{\max}\ge7$. &
 Codegree maxima $5$ and $6$ are impossible in every triangle-free
 $15$-regular graph on $58$ vertices. & Exterior-transfer and triple-bound
@@ -108,7 +119,10 @@ colour symmetry and $\sum_c k_c=15$ now force
 \]
 A normalized balanced $U_{15}$ instance is a SAT positive control. This is
 an exhaustive normalized cover of the mathematical cases, not an
-isomorphism classification of good $K_{15}$ colourings.
+isomorphism classification of good $K_{15}$ colourings. It also rederives
+something already known from the accepted two-template classification; the
+certificate is an independent derivation, not a new structural advance or a
+necessary computation for the campaign.
 
 \subsection{Exact consequences in the $58$-vertex problem}
 
@@ -126,15 +140,21 @@ exactly $5$, and
 This splits the previous aggregate identity into three exact colour
 identities.
 
-There is also a strengthened local identity. In a balanced $K_{15}$,
-exactly ten vertices have degree $5$ in each colour. Therefore the
-quantity $a_c(y)$, counting $x\in R(y)$ for which $y$ has colour-$c$
-degree $5$ inside $R(x)$, is exactly $10$. The local double-counting
-identity becomes
+The local parameters are \emph{not} constant. Here $a_c(y)$ counts those
+distinct links $R(x)$ containing $y$ in which $y$ has colour-$c$ degree
+$5$. Its exact local identity is
 \[
- \boxed{\sum_{z\in N_c(y)}q(y,z)=60+a_c(y)=70.}
+ \boxed{\sum_{z\in N_c(y)}q(y,z)=60+a_c(y)},\qquad
+ \boxed{a_0(y)+a_1(y)+a_2(y)=30}.
 \]
-These are equations, not additional inequalities or heuristic bounds.
+Every individual link has ten degree-$5$ vertices of each colour, but
+these differ between links. Summing over centres $x$ therefore gives only
+\[
+ \sum_y a_c(y)=58\cdot10,\qquad
+ \frac1{58}\sum_y\sum_{z\in N_c(y)}q(y,z)=70.
+\]
+Dividing the resulting sum by $2$ recovers the global identity $2030$.
+No pointwise ``$=70$'' follows.
 
 \subsection{Verification status}
 
@@ -162,49 +182,59 @@ repository.
 \artifact{results/k58-cap7-research-2026-12-04/checks/replay.jsonl}
 \artifact{results/k58-cap7-research-2026-12-04/checks/package-checkpoint.log}
 
-\section{Equality-28 is impossible for a diamond common site}
+\section{Withdrawal of the proposed equality-28 exclusion}
 
-Let $q(U,V)=7$, $H=R(U)\cap R(V)$, and let $P$ be the $33$ vertices red to
-neither $U$ nor $V$. Select the C4 diamond marks $a,b,c,d\in H$ and an
-exterior site $X$ red to all four. Write
+Reviewing the actual \texttt{lemma.md}, rather than only its summary,
+exposed a cardinality error. With $s=q(U,X)+q(V,X)-4$, let $M$ be the
+vertices red to none of $U,V,X$. By definition $X\notin M$, and the
+inclusion--exclusion calculation in the draft itself correctly gives
 \[
- A_s=R(s)\cap P\quad(|A_s|=13),\qquad q_U=q(U,X),\qquad q_V=q(V,X).
+ |M|=17+s.
 \]
-With $s=q_U+q_V-4$ and $g$ the number of exterior sites outside $R(X)$
-belonging to none of the four charts, chart incidence gives
+The four-chart incidence equations remain
 \[
- |A_a\cup A_b\cup A_c\cup A_d|=18+s-g.
+ |A_a\cup A_b\cup A_c\cup A_d|=18+s-g,
 \]
-The double counts of vertices meeting one, two, three and four marks,
-together with inclusion--exclusion, yield
+where $g$ counts sites in $P\setminus R(X)$ that belong to no chart.
+But the proof then subtracted $X$ again, used a vertex count $16+s$, and
+derived $a_0=g-1$. The correct count gives
 \[
- a_0=g-1,
+ \boxed{a_0=g.}
 \]
-where $a_0$ is the number of $M\setminus\{X\}$ vertices meeting no
-selected mark. Since $a_0\ge0$, necessarily $g\ge1$, and consequently
-\[
- \boxed{|A_a\cup A_b\cup A_c\cup A_d|\le17+s
-       =13+q_U+q_V\le27.}
-\]
-The same equations give $s\ge8$, equivalently
-$\boxed{q_U+q_V\ge12}$. The integer verifier checks all $10$ admissible
-solutions in the stated box.
+Indeed the sites counted by $g$ are exactly the $M$-vertices meeting no
+selected mark: they are already red to neither $U$ nor $V$, and are also
+outside $R(X)$.
 
-This proof uses only triangle-freeness, $15$-regularity, cap-7 and the
-project's C1/C4 lemmas. It does not use $U_{15}/T_{15}$ or an affine-chart
-classification. Its scope is precise: union $28$ is gone, but a common
-site is not gone, and unions below $28$ remain possible at this level of
-analysis. In particular, a singleton common site can occur in a red
-$K_{4,3}$ configuration. The earlier broader common-site elimination was
-retracted and is not claimed here.
+Since the equations imply only $g\ge0$, they give no contradiction. They
+leave the previous weak bounds
+\[
+ |\cup A_i|\le28,\qquad q(U,X)+q(V,X)\ge11.
+\]
+Corrected arithmetic finds $21$ nonnegative systems in the exploratory
+box, including \textbf{five with union $28$}. For example,
+\[
+ (s,\beta,g,a_3,a_4)=(10,1,0,0,0),\qquad
+ (a_0,a_1,a_2,a_3,a_4)=(0,6,21,0,0)
+\]
+satisfies every one of the six identities. This is an arithmetic
+counterexample to the attempted last inference, not a full red graph.
+The complete common-site union-28 problem is therefore \textbf{unresolved};
+it is neither refuted nor asserted to be realizable.
 
-\artifact{results/k58-cap7-research-2026-12-04/work/equality28/lemma.md}
+The original checker hardcoded the same $16+s$ cardinality. Its ten
+solutions and ``no union 28'' output did not independently test the graph
+consequence. The corrected script prints the surviving systems explicitly.
+
+\artifact{results/k58-cap7-research-2026-12-04/work/equality28/RETRACTION.md}
 \artifact{results/k58-cap7-research-2026-12-04/work/equality28/check_counts.py}
-Full hand-proof commit: \texttt{af763798b681b65a262efaf14a5db33a66aabc5d}.
+\artifact{results/k58-cap7-research-2026-12-04/checks/correction-counts.log}
 
 \section{Supporting structural results}
 
 \subsection{Exterior transfer and $q_{\max}\ge7$}
+
+This subsection rederives an existing conclusion (the handoff's L4); it is
+not a new lower bound or a decisive step.
 
 For a nonedge with codegree $t$, let $B(m,N)$ be the minimum of
 $\sum_i\binom{a_i}{2}$ over $m$ nonnegative integers totaling $N$.
@@ -272,8 +302,8 @@ low-order moments are feasible. \\
 \begin{enumerate}
  \item General cap-7 is \textbf{not refuted}; neither is
  $\alpha(G)\ge17$ proved.
- \item The singleton common-site branch and unions below $28$ remain
- unresolved. Counting alone is insufficient.
+ \item Common sites, including the diamond union-28 case, remain unresolved.
+ The withdrawn incidence argument gives no improvement to the earlier bounds.
  \item Pure-$T$ mutually-seven triples still occur at the chart layer.
  \item Non-Cayley red graphs, remaining chart families, other parents,
  and the unreturned-ticket side are outside this round's closures.
@@ -285,11 +315,11 @@ low-order moments are feasible. \\
 \textbf{Verification record.} The package's
 \texttt{SHA256SUMS} passed in full at the checkpoint. The main new
 certificate code and provenance are in the commit named on the title
-page. The finite proof is a finite computational certificate with exact
-DRAT replays; the equality-28 and transfer results are hand proofs with
-independent arithmetic checks. Computations on restricted families or
-relaxations are explicitly labeled as such above and are not used to
-claim a general cap-7 closure.
+page. The finite balance computation has exact DRAT replays and the
+exterior-transfer statement has arithmetic checks. The equality-28
+proposal failed its proof check and is a withdrawal, not a closure.
+Computations on restricted families or relaxations are labeled as such
+and are not used to claim a general cap-7 closure.
 
 \artifact{results/k58-cap7-research-2026-12-04/README.md}
 \artifact{results/k58-cap7-research-2026-12-04/checks/}
