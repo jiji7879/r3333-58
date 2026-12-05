@@ -48,6 +48,30 @@ regenerate the templates and check these statements with
 complement-of-the-cycle diagonals. Earlier enumerators using one fixed pair of
 diagonals for all three cyclic orders are not used.
 
+### Independent fixed-palette overlap spectrum
+
+`overlap_spectrum.py` uses a separate individualisation/refinement canonical
+form. Its 500 random invariance/completeness checks passed, and at order 7
+that canonical form reproduces the independently exhaustive 89/345/81
+fixed-palette census. The fixed-palette table is:
+
+| order $k$ | U classes | T classes | common classes |
+|---:|---:|---:|---:|
+| 14 | 3 | 9 | 0 |
+| 13 | 7 | 21 | 0 |
+| 12 | 22 | 78 | 1 |
+| 11 | 39 | 147 | 3 |
+| 10 | 71 | 291 | 15 |
+| 9 | 89 | 375 | 35 |
+| 8 | 108 | 450 | 75 |
+| 7 | 89 | 345 | 81 |
+| 6 | 71 | 229 | 71 |
+
+The first table in Result 2 uses a different equivalence relation: **one
+palette permutation on every vertex mapping**, not a fixed palette. Counts
+from the two conventions are not interchangeable. `checks/overlap-spectrum.log`
+is the replayed output, including the identity witness and trade-free subsets.
+
 ## Result 2: the exact seven-vertex class barrier
 
 `canon_lib.py` searches all 5,040 vertex permutations and all six palette
@@ -95,11 +119,25 @@ budgets and local triangle-freeness are necessary local conditions, not a full
 K58 completion. The new finite question is therefore the global extension of
 any such collar, not a local U/T obstruction.
 
+A separate complete 25-vertex hull is retained in `work/hull_witness.txt` and
+checked by `check_hull.py`: zero monochromatic triangles, exact
+$q(u,v)=7$, hull codegrees at most 7, exactly 25 red $A\!-\!B$ cross edges,
+and complementary-diagonal link trade counts 0 and 36. Red $A\!-\!B$ edges
+are free cross data, not forbidden by the two links.
+
+**Generic chart-intersection warning.** If $S_h=R(h)\setminus\{u,v\}$, then
+$|S_h\cap S_{h'}|=q(h,h')-2\le5$ under cap-7. It equals 5 only when
+$q(h,h')=7$. It is an over-constraint to force every pair to intersection
+five, except for the specifically prescribed mutually-seven pairs. A triple
+of marks has at most two common exterior sites by the cap-7 triple bound.
+
 ## Reproduce
 
 ```sh
 cd results/k58-mixed-anchor-local-2026-12-05/work
 PYTHONDONTWRITEBYTECODE=1 python3 ../check_local12.py
+PYTHONDONTWRITEBYTECODE=1 python3 ../overlap_spectrum.py
+PYTHONDONTWRITEBYTECODE=1 python3 ../check_hull.py
 PYTHONDONTWRITEBYTECODE=1 python3 ../canonical_census.py
 PYTHONDONTWRITEBYTECODE=1 python3 code/iso_classes.py
 PYTHONDONTWRITEBYTECODE=1 python3 code/final.py

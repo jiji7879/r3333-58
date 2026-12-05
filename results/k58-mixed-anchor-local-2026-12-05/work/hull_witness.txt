@@ -1,0 +1,58 @@
+Mixed U+T hull witness (25 vertices).  col(x,y) given for every pair; R = red.
+Hull vertices: 0=u 1=v 2..8=h0..h6 (marks H) 9..16=a0..a7 (arm of u) 17..24=b0..b7 (arm of v).
+R(u) = H u A (U-type link), R(v) = H u B (T-type link); U15/T15 template positions for H were [0, 1, 2, 3, 4, 7, 8].
+
+red neighbourhoods:
+    u: h0 h1 h2 h3 h4 h5 h6 a0 a1 a2 a3 a4 a5 a6 a7
+    v: h0 h1 h2 h3 h4 h5 h6 b0 b1 b2 b3 b4 b5 b6 b7
+   h0: u v
+   h1: u v
+   h2: u v
+   h3: u v
+   h4: u v
+   h5: u v
+   h6: u v
+   a0: u b0 b2 b3 b5
+   a1: u b1 b2 b3
+   a2: u b0 b1 b2 b4 b5
+   a3: u b0 b1 b3 b5
+   a4: u b4
+   a5: u b0 b2 b3 b4
+   a6: u b6
+   a7: u b0 b2 b7
+   b0: v a0 a2 a3 a5 a7
+   b1: v a1 a2 a3
+   b2: v a0 a1 a2 a5 a7
+   b3: v a0 a1 a3 a5
+   b4: v a2 a4 a5
+   b5: v a0 a2 a3
+   b6: v a6
+   b7: v a7
+
+full matrix (row = x, column = y, entries in R/0/1/2):
+         u   v  h0  h1  h2  h3  h4  h5  h6  a0  a1  a2  a3  a4  a5  a6  a7  b0  b1  b2  b3  b4  b5  b6  b7
+   u :   .   0   R   R   R   R   R   R   R   R   R   R   R   R   R   R   R   2   1   0   1   0   1   0   0
+   v :   0   .   R   R   R   R   R   R   R   2   1   0   1   0   1   0   0   R   R   R   R   R   R   R   R
+  h0 :   R   R   .   0   1   1   2   1   0   2   2   2   0   1   0   1   2   2   2   2   0   1   0   1   2
+  h1 :   R   R   0   .   1   1   2   2   2   2   1   0   1   0   1   0   0   1   2   0   1   0   2   0   0
+  h2 :   R   R   1   1   .   0   2   2   0   1   2   1   0   2   2   0   0   2   1   1   0   2   1   0   0
+  h3 :   R   R   1   1   0   .   1   2   1   2   2   0   2   0   0   2   1   2   2   0   2   0   0   2   1
+  h4 :   R   R   2   2   2   1   .   1   0   0   1   1   2   0   0   2   0   0   1   1   2   0   0   2   0
+  h5 :   R   R   1   2   2   2   1   .   0   1   0   2   1   0   1   0   2   1   0   2   1   0   1   0   2
+  h6 :   R   R   0   2   0   1   0   0   .   1   2   0   1   1   2   2   2   2   1   0   1   1   1   2   2
+  a0 :   R   2   2   2   1   2   0   1   1   .   1   0   0   2   2   0   1   R   0   R   R   2   R   0   1
+  a1 :   R   1   2   1   2   2   1   0   2   1   .   0   0   1   0   1   0   0   R   R   R   1   0   1   0
+  a2 :   R   0   2   0   1   0   1   2   0   0   0   .   1   1   2   2   1   R   R   R   0   R   R   2   1
+  a3 :   R   1   0   1   0   2   2   1   1   0   0   1   .   0   2   1   2   R   R   0   R   0   R   1   2
+  a4 :   R   0   1   0   2   0   0   0   1   2   1   1   0   .   1   2   2   1   2   1   0   R   2   2   2
+  a5 :   R   1   0   1   2   0   0   1   2   2   0   2   2   1   .   0   1   R   0   R   R   R   2   0   1
+  a6 :   R   0   1   0   0   2   2   0   2   0   1   2   1   2   0   .   1   0   1   2   1   2   0   R   1
+  a7 :   R   0   2   0   0   1   0   2   2   1   0   1   2   2   1   1   .   R   0   R   2   1   1   1   R
+  b0 :   2   R   2   1   2   2   0   1   2   R   0   R   R   1   R   0   R   .   1   0   0   1   2   0   1
+  b1 :   1   R   2   2   1   2   1   0   1   0   R   R   R   2   0   1   0   1   .   0   0   2   0   1   0
+  b2 :   0   R   2   0   1   0   1   2   0   R   R   R   0   1   R   2   R   0   0   .   1   1   2   2   1
+  b3 :   1   R   0   1   0   2   2   1   1   R   R   0   R   0   R   1   2   0   0   1   .   0   2   1   2
+  b4 :   0   R   1   0   2   0   0   0   1   2   1   R   0   R   R   2   1   1   2   1   0   .   2   2   2
+  b5 :   1   R   0   2   1   0   0   1   1   R   0   R   R   2   2   0   1   2   0   2   2   2   .   0   1
+  b6 :   0   R   1   0   0   2   2   0   2   0   1   2   1   2   0   R   1   0   1   2   1   2   0   .   1
+  b7 :   0   R   2   0   0   1   0   2   2   1   0   1   2   2   1   1   R   1   0   1   2   2   1   1   .

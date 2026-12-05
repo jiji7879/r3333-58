@@ -1,0 +1,5 @@
+Complete symmetric K25: no monochromatic triangle
+Anchors nonred, two red stars, q(u,v)=7; maximum hull codegree 7
+25 red A-B cross edges; every residual degree demand lies in [0,33]
+Complementary-diagonal trade counts in the two links: [0, 36]
+MIXED HULL VERIFIED. This does not check a full K58 or the 33-vertex exterior.

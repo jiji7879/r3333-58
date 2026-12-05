@@ -1,0 +1,32 @@
+trade support V_t = [1, 2, 5, 6, 8, 11, 12] #trade pairs = 12
+trade graph independence number 4, witness (1, 2, 8, 11)
+S12 = (0, 1, 2, 3, 4, 7, 8, 9, 10, 11, 13, 14) size 12  U|S12 == T|S12 : True
+identity-agreement at k=13: 0 subsets of the common vertex set
+identity-agreement at k=14: 0 subsets of the common vertex set
+
+ k : #classes(U15) #classes(T15) #common
+15 :       1       1       0
+14 :       3       9       0
+13 :       7      21       0
+12 :      22      78       1
+11 :      39     147       3
+10 :      71     291      15
+ 9 :      89     375      35
+ 8 :     108     450      75
+ 7 :      89     345      81
+ 6 :      71     229      71
+k* = 12 => two good K15 links agreeing on 13 vertices must have the same type
+
+T15 trade 4-sets: 36  U15 trade 4-sets: 0
+  k= 4: trade-free k-subsets of T15 = 1329
+  k= 5: trade-free k-subsets of T15 = 2607
+  k= 6: trade-free k-subsets of T15 = 3205
+  k= 7: trade-free k-subsets of T15 = 2241
+  k= 8: trade-free k-subsets of T15 = 987
+  k= 9: trade-free k-subsets of T15 = 385
+  k=10: trade-free k-subsets of T15 = 99
+  k=11: trade-free k-subsets of T15 = 15
+  k=12: trade-free k-subsets of T15 = 1
+  k=13: trade-free k-subsets of T15 = 0
+  k=14: trade-free k-subsets of T15 = 0
+  k=15: trade-free k-subsets of T15 = 0
