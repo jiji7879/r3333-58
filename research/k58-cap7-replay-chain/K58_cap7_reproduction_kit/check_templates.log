@@ -1,0 +1,16 @@
+PASS U16 has no monochromatic triangle
+PASS T16 has no monochromatic triangle
+PASS 44 rooted chart types (8 U, 36 T) from 840 records
+PASS multiplicities 60 x6, 30 x2, 12 x34, 6 x2
+PASS every chart completes uniquely to a good K16
+PASS every U chart has signature 0
+PASS T signatures split 14 / 14 / 8
+PASS completed ('T', 0) vs ('T', 1): largest common rooted subset 7+2 roots (expected 7+2)
+PASS completed ('T', 0) vs ('T', 2): largest common rooted subset 7+2 roots (expected 7+2)
+PASS completed ('T', 0) vs ('U', 0): largest common rooted subset 10+2 roots (expected 10+2)
+PASS completed ('T', 1) vs ('T', 2): largest common rooted subset 7+2 roots (expected 7+2)
+PASS completed ('T', 1) vs ('U', 0): largest common rooted subset 10+2 roots (expected 10+2)
+PASS completed ('T', 2) vs ('U', 0): largest common rooted subset 10+2 roots (expected 10+2)
+PASS U16: 120 of 120 edges have signature equal to their own colour
+PASS T16: 24 of 120 edges have signature equal to their own colour
+PASS five-site identifications over 990 type pairs: 479644
